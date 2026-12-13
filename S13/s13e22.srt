@@ -244,7 +244,7 @@ ficar acordado até meia-noite.
 53
 00:02:11,216 --> 00:02:12,175
 (MILES RI SEM HUMOR,
-Sinal da escola toca)
+SINAL DA ESCOLA TOCA)
 
 54
 00:02:12,258 --> 00:02:14,093
@@ -841,7 +841,7 @@ não precisamos dormir ♪
 179
 00:06:52,664 --> 00:06:53,456
 (BARULHO ALTO DE CONVERSAS ANIMADAS
-E risadas)
+E RISADAS)
 
 180
 00:06:53,540 --> 00:06:56,167
@@ -1004,7 +1004,7 @@ Vamos dar uma volta.
 214
 00:08:18,374 --> 00:08:20,960
 (CONVIDADOS DA FESTA RIEM E GRITAM,
-Música alta toca)
+MÚSICA ALTA TOCA)
 
 215
 00:08:22,837 --> 00:08:24,339
@@ -1148,7 +1148,7 @@ A sério!
 245
 00:09:34,909 --> 00:09:36,828
 (CONVIDADOS DA FESTA CONVERSAM,
-Música alta toca)
+MÚSICA ALTA TOCA)
 
 246
 00:09:43,084 --> 00:09:45,044
@@ -1719,7 +1719,7 @@ Entendeu?
 371
 00:15:54,789 --> 00:15:56,291
 (CONVIDADOS DA FESTA CONVERSAM
-E gritam)
+E GRITAM)
 
 372
 00:15:59,002 --> 00:16:01,713
@@ -1802,7 +1802,7 @@ Todo mundo para fora!
 388
 00:16:33,870 --> 00:16:35,371
 (CONVIDADOS DA FESTA RIEM
-E gritam)
+E GRITAM)
 
 389
 00:16:39,083 --> 00:16:40,585

@@ -662,7 +662,7 @@ Isso é para meninas!
 141
 00:05:39,174 --> 00:05:40,175
 (SOM DE EXPLOSÃO,
-Pessoas gritando)
+PESSOAS GRITANDO)
 
 142
 00:05:40,258 --> 00:05:42,260
@@ -686,7 +686,7 @@ Vai! Vai! Vai! Vai! Vai! Vai!
 146
 00:05:47,807 --> 00:05:49,309
 (CADEIRAS CAINDO,
-Pessoas gritando)
+PESSOAS GRITANDO)
 
 147
 00:06:02,572 --> 00:06:04,073
@@ -695,7 +695,7 @@ Pessoas gritando)
 148
 00:06:05,200 --> 00:06:07,076
 (BUFADA IRRITADA,
-Celular tocando)
+CELULAR TOCANDO)
 
 149
 00:06:07,160 --> 00:06:08,661
@@ -1141,7 +1141,7 @@ vamos!
 242
 00:09:04,462 --> 00:09:05,964
 (PESSOAS CONVERSANDO,
-Alarme soando)
+ALARME SOANDO)
 
 243
 00:09:07,423 --> 00:09:08,591
@@ -1712,7 +1712,7 @@ história depois.
 367
 00:14:30,205 --> 00:14:33,499
 (ZUMBIDO DE MOSQUITO,
-Tapa forte e audível)
+TAPA FORTE E AUDÍVEL)
 
 368
 00:14:33,583 --> 00:14:36,753
@@ -2332,7 +2332,7 @@ Cuidado!
 
 501
 00:20:27,145 --> 00:20:30,023
-SENtem-SE NO MEIO-FIO
+Sentem-se no meio-fio
 enquanto esperamos o reboque.
 
 502

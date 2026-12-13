@@ -124,7 +124,7 @@ para os acumuladores.
 24
 00:00:55,807 --> 00:00:57,767
 (GRACE E ZOE GEMEM
-Ao entrarem)
+AO ENTRAREM)
 
 25
 00:01:03,982 --> 00:01:06,568
@@ -183,12 +183,12 @@ ZOE: É o Bain.
 36
 00:01:39,934 --> 00:01:40,977
 (CHAVES TILINTAM,
-Bain continua assobiando)
+BAIN CONTINUA ASSOBIANDO)
 
 37
 00:01:41,060 --> 00:01:45,190
 (PORTA ABRE,
-Bain assobia)
+BAIN ASSOBIA)
 
 38
 00:01:45,273 --> 00:01:47,859
@@ -492,7 +492,7 @@ por outra pessoa.
 97
 00:04:16,090 --> 00:04:18,468
 (VIDRO QUEBRA
-E derrota)
+E DERROTA)
 
 98
 00:04:18,551 --> 00:04:19,886
@@ -553,7 +553,7 @@ Só fique aqui.
 109
 00:04:48,164 --> 00:04:49,707
 (CAMINHONETE PARA
-Bruscamente)
+BRUSCAMENTE)
 
 110
 00:04:51,793 --> 00:04:53,294
@@ -574,7 +574,7 @@ Na casa dele, provavelmente.
 00:04:57,257 --> 00:04:59,717
 ZOE:
 Ótimo. Seguimos o predador
-ATÉ SEU COvil.
+até seu covil.
 
 114
 00:04:59,801 --> 00:05:00,885
@@ -603,12 +603,12 @@ até que ele entre em casa.
 119
 00:05:07,976 --> 00:05:09,394
 (BAIN ASSOBIA
-Sem melodia)
+SEM MELODIA)
 
 120
 00:05:12,272 --> 00:05:13,731
 (PORTA FECHA,
-Janela se abre)
+JANELA SE ABRE)
 
 121
 00:05:13,815 --> 00:05:15,775
@@ -642,7 +642,7 @@ o encontrar primeiro.
 127
 00:05:32,834 --> 00:05:35,628
 (BIPS DE DISCAGEM,
-Campainha)
+CAMPAINHA)
 
 128
 00:05:35,712 --> 00:05:37,547
@@ -659,7 +659,7 @@ aquela garota desaparecida.
 130
 00:05:40,842 --> 00:05:43,011
 (PORTA FECHA,
-Passos se aproximando)
+PASSOS SE APROXIMANDO)
 
 131
 00:05:50,018 --> 00:05:52,812
@@ -896,7 +896,7 @@ toma, noob!
 176
 00:07:39,502 --> 00:07:42,505
 (PERSONAGEM GEME COM ESFORÇO,
-Pessoas no videogame gritam)
+PESSOAS NO VIDEOGAME GRITAM)
 
 177
 00:07:42,589 --> 00:07:44,424
@@ -1043,7 +1043,7 @@ HUNTER:
 204
 00:08:46,986 --> 00:08:49,280
 (RESPIRAÇÕES NERVOSAS
-E tremulas)
+E TREMULAS)
 
 205
 00:08:51,699 --> 00:08:54,327
@@ -1496,7 +1496,7 @@ tinha a dizer?
 295
 00:12:41,888 --> 00:12:44,015
 (PÁSSAROS CANTAM,
-Água da fonte corre)
+ÁGUA DA FONTE CORRE)
 
 296
 00:12:44,098 --> 00:12:46,476
@@ -1629,7 +1629,7 @@ MAYA: Agora não, Everett.
 321
 00:13:51,207 --> 00:13:54,252
 (ZUMBIS GEMEM
-E rosnam)
+E ROSNAM)
 
 322
 00:13:54,335 --> 00:13:56,546
@@ -2165,7 +2165,7 @@ Esqueça esse filme idiota.
 426
 00:18:17,891 --> 00:18:20,602
 (PASSOS SE AFASTANDO,
-Porta abre e fecha)
+PORTA ABRE E FECHA)
 
 427
 00:18:24,939 --> 00:18:27,358
@@ -2298,7 +2298,7 @@ Feliz em ser sua cobaia.
 452
 00:19:41,057 --> 00:19:44,143
 (ALUNOS CONVERSAM,
-Porta bate e fecha)
+PORTA BATE E FECHA)
 
 453
 00:19:44,227 --> 00:19:48,314
@@ -2376,7 +2376,7 @@ MAYA:
 467
 00:20:21,306 --> 00:20:24,350
 (BAIXO ZUMBIDO DE CONVERSA,
-Pratos tilintam)
+PRATOS TILINTAM)
 
 468
 00:20:31,024 --> 00:20:32,025

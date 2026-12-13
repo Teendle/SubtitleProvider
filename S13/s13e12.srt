@@ -9,7 +9,7 @@
 3
 00:00:09,594 --> 00:00:11,095
 (APITO,
-Bola quicando)
+BOLA QUICANDO)
 
 4
 00:00:12,222 --> 00:00:16,309
@@ -643,7 +643,7 @@ de que não pode me dar um comprimido?
 137
 00:05:38,298 --> 00:05:39,340
 (PORTA BATE,
-Comprimidos caem)
+COMPRIMIDOS CAEM)
 
 138
 00:05:39,424 --> 00:05:41,426

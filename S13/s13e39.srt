@@ -1,7 +1,7 @@
 1
 00:00:00,001 --> 00:00:01,503
 (ESTRONDOS BAIXOS,
-Pássaros cantam)
+PÁSSAROS CANTAM)
 
 2
 00:00:03,004 --> 00:00:04,797
@@ -1328,7 +1328,7 @@ Chega de Drew Torres!
 286
 00:10:06,566 --> 00:10:08,610
 (RANGER,
-Árvore cai)
+ÁRVORE CAI)
 
 287
 00:10:08,693 --> 00:10:10,445
@@ -1569,7 +1569,7 @@ dessa vez!
 339
 00:11:56,134 --> 00:11:58,928
 (TROVÃO RONCA,
-Sirenes tocam)
+SIRENES TOCAM)
 
 340
 00:11:59,012 --> 00:12:00,597
@@ -1869,7 +1869,7 @@ Frio, cara!
 404
 00:14:22,655 --> 00:14:23,656
 (PORTA ABRE,
-Trovão ronca)
+TROVÃO RONCA)
 
 405
 00:14:23,740 --> 00:14:25,575
@@ -2259,7 +2259,7 @@ Uma pessoa.
 488
 00:17:32,345 --> 00:17:34,639
 (VENTO UIVA,
-Chuva cai)
+CHUVA CAI)
 
 489
 00:17:36,850 --> 00:17:38,351
@@ -2357,7 +2357,7 @@ por você em Paris.
 509
 00:18:33,573 --> 00:18:35,658
 (VENTO UIVA,
-Metal bate)
+METAL BATE)
 
 510
 00:18:35,742 --> 00:18:36,618
@@ -2604,7 +2604,7 @@ Vamos!
 563
 00:20:32,650 --> 00:20:34,152
 (VENTO UIVA,
-Metal bate)
+METAL BATE)
 
 564
 00:20:36,613 --> 00:20:38,114

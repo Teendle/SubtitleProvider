@@ -1074,7 +1074,7 @@ o que aconteceu ontem à noite?
 219
 00:09:57,432 --> 00:10:00,435
 (ALUNOS CONVERSAM,
-Sinal toca)
+SINAL TOCA)
 
 220
 00:10:00,518 --> 00:10:02,020
@@ -1319,7 +1319,7 @@ Tenho certeza de que não é nada.
 269
 00:11:58,303 --> 00:12:01,306
 (JAQUETA FAZ BARULHO,
-Zig suspira profundamente)
+ZIG SUSPIRA PROFUNDAMENTE)
 
 270
 00:12:04,851 --> 00:12:07,353
@@ -1434,7 +1434,7 @@ malhado?
 292
 00:12:55,568 --> 00:12:57,111
 (BARULHO DE MOTO PRÓXIMA,
-Alunos conversam)
+ALUNOS CONVERSAM)
 
 293
 00:13:00,073 --> 00:13:01,449
@@ -1841,7 +1841,7 @@ um dinheiro e ia procurá-lo.
 372
 00:16:31,117 --> 00:16:33,786
 (GRUNHIDOS DE LUTA,
-Baque forte)
+BAQUE FORTE)
 
 373
 00:16:33,870 --> 00:16:36,956
@@ -1859,7 +1859,7 @@ ZIG: Sim, estamos bem.
 
 376
 00:16:41,711 --> 00:16:43,087
-(PASSOS APressados)
+(PASSOS APRESSADOS)
 
 377
 00:16:52,722 --> 00:16:55,225

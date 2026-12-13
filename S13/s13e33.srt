@@ -622,7 +622,7 @@ Literalmente.
 
 133
 00:04:15,397 --> 00:04:17,232
-EI! CALMA, APressadinho!
+Ei! Calma, apressadinho!
 
 134
 00:04:17,315 --> 00:04:19,443
@@ -772,7 +772,7 @@ me veja assim.
 166
 00:05:15,624 --> 00:05:16,917
 Ele só queria que eu te
-DISSEsse QUE VOCÊ... HUM...
+dissesse que você... hum...
 
 167
 00:05:17,000 --> 00:05:18,168
@@ -1033,7 +1033,7 @@ Seu porco!
 
 222
 00:07:52,322 --> 00:07:54,616
-(RI, INCréDULO)
+(RI, INCRÉDULO)
 
 223
 00:07:54,700 --> 00:07:58,245
@@ -1302,7 +1302,7 @@ Vamos pegá-la!
 280
 00:10:48,373 --> 00:10:51,293
 (GRITOS DE LUTA,
-Espadas se chocam)
+ESPADAS SE CHOCAM)
 
 281
 00:10:51,376 --> 00:10:52,878

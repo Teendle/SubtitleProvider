@@ -861,7 +861,7 @@ permanente!
 182
 00:06:36,564 --> 00:06:38,691
 (TELEFONE TOCANDO
-Do outro lado da linha)
+DO OUTRO LADO DA LINHA)
 
 183
 00:06:44,864 --> 00:06:45,740
@@ -1098,7 +1098,7 @@ Desculpa!
 232
 00:08:38,186 --> 00:08:39,812
 (MÚSICA ABFAFADA,
-Pessoas gritam)
+PESSOAS GRITAM)
 
 233
 00:08:41,439 --> 00:08:42,941
@@ -1448,7 +1448,7 @@ Ai!
 307
 00:12:00,180 --> 00:12:01,806
 (ZUMBIDO,
-Música para)
+MÚSICA PARA)
 
 308
 00:12:01,890 --> 00:12:04,809
@@ -1623,7 +1623,7 @@ Claro, sim!
 346
 00:13:37,026 --> 00:13:39,696
 (BATIDAS,
-Maçaneta gira)
+MAÇANETA GIRA)
 
 347
 00:13:39,779 --> 00:13:41,531
@@ -1743,7 +1743,7 @@ num piscar de olhos.
 372
 00:14:56,689 --> 00:14:57,982
 IMOGEN:
-ENTÃO VOCÊ VAI FICAR CERCAda
+Então você vai ficar cercada
 de homens o verão todo?
 
 373
@@ -2095,7 +2095,7 @@ Eu vou ficar bem.
 449
 00:18:50,465 --> 00:18:52,258
 (A PORTA FECHA,
-Chaves tilintam)
+CHAVES TILINTAM)
 
 450
 00:19:04,187 --> 00:19:05,688

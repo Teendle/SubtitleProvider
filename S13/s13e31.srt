@@ -374,7 +374,7 @@ uma personagem de histórias em quadrinhos!
 82
 00:02:46,209 --> 00:02:49,546
 (GUIA DO CACHORRO TILINTA,
-Cachorro ofega)
+CACHORRO OFEGA)
 
 83
 00:02:49,629 --> 00:02:52,757
@@ -2510,7 +2510,7 @@ Só...
 543
 00:20:23,892 --> 00:20:24,809
 ZIG:
-ESCUta, EU TENHO QUE IR.
+Escuta, eu tenho que ir.
 
 544
 00:20:24,893 --> 00:20:26,394

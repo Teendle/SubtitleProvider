@@ -1,12 +1,12 @@
 1
 00:00:00,000 --> 00:00:03,922
 (PORTA DA GELADEIRA ABRE,
-Objetos se movem)
+OBJETOS SE MOVEM)
 
 2
 00:00:06,466 --> 00:00:07,300
 (PORTA BATE,
-Maya se assusta)
+MAYA SE ASSUSTA)
 
 3
 00:00:07,383 --> 00:00:10,637
@@ -95,7 +95,7 @@ Parece certo.
 21
 00:01:02,188 --> 00:01:05,191
 (LUZ ACENDE,
-Maya se assusta)
+MAYA SE ASSUSTA)
 
 22
 00:01:05,275 --> 00:01:06,526
@@ -243,13 +243,13 @@ Devemos pelo menos considerar.
 
 51
 00:02:29,400 --> 00:02:32,820
-(ANÚNCIO ABafADO
-No sistema de som do hospital)
+(ANÚNCIO ABAFADO
+NO SISTEMA DE SOM DO HOSPITAL)
 
 52
 00:02:32,904 --> 00:02:36,366
 (CLICKS DE CANETA REPETIDAMENTE,
-Alunos conversam)
+ALUNOS CONVERSAM)
 
 53
 00:02:36,449 --> 00:02:37,867
@@ -511,7 +511,7 @@ Você é tão frustrante.
 104
 00:04:42,325 --> 00:04:44,327
 (HUNTER SUSPIRO,
-Porta abre atrás dele)
+PORTA ABRE ATRÁS DELE)
 
 105
 00:04:44,410 --> 00:04:46,663
@@ -604,7 +604,7 @@ Apenas trace as linhas em ♪
 123
 00:05:42,093 --> 00:05:44,804
 (SUSPIRO IRRITADO,
-Telefone continua tocando)
+TELEFONE CONTINUA TOCANDO)
 
 124
 00:05:44,888 --> 00:05:47,432
@@ -713,7 +713,7 @@ vai terminar com a Maya?
 143
 00:06:28,556 --> 00:06:30,934
 (SINAL TOCA,
-Zig suspiro profundamente)
+ZIG SUSPIRO PROFUNDAMENTE)
 
 144
 00:06:34,354 --> 00:06:36,272
@@ -768,7 +768,7 @@ para Arlene Takahashi.
 155
 00:07:08,680 --> 00:07:11,724
 (ALUNOS ZOMBAM
-Com "ooh" e "aww")
+COM "OOH" E "AWW")
 
 156
 00:07:19,274 --> 00:07:22,068
@@ -914,7 +914,7 @@ com o responsável pelas admissões.
 184
 00:08:24,339 --> 00:08:27,091
 (PORTAS ABREM,
-Trânsito passa perto)
+TRÂNSITO PASSA PERTO)
 
 185
 00:08:27,175 --> 00:08:28,635
@@ -1384,7 +1384,7 @@ depois de perder um bebê!"
 280
 00:13:03,117 --> 00:13:07,539
 (ALUNOS CONVERSAM NOS CORREDORES,
-Passos correndo)
+PASSOS CORRENDO)
 
 281
 00:13:07,622 --> 00:13:10,959

@@ -331,7 +331,7 @@ Não, você quis dizer:
 72
 00:02:57,512 --> 00:02:59,097
 "eu conheci um príncipe
-PARISiense BONITO
+parisiense bonito
 
 73
 00:02:59,180 --> 00:03:01,224
@@ -485,7 +485,7 @@ Ah, obrigado.
 105
 00:04:12,128 --> 00:04:13,630
 (CRIANÇAS CONVERSAM,
-Pássaros cantam)
+PÁSSAROS CANTAM)
 
 106
 00:04:15,924 --> 00:04:17,425
@@ -834,7 +834,7 @@ Hm!
 181
 00:07:31,160 --> 00:07:32,662
 (ACAMPANTES CONVERSAM,
-Pássaros cantam)
+PÁSSAROS CANTAM)
 
 182
 00:07:38,459 --> 00:07:39,460
@@ -1432,7 +1432,7 @@ ensopada!
 309
 00:12:56,152 --> 00:12:56,903
 Oh, cuidado onde você está
-SACUDINDO ISSO, DESgrenHADO!
+sacudindo isso, desgrenhado!
 
 310
 00:12:56,986 --> 00:12:59,531
@@ -2197,9 +2197,9 @@ Fique comigo, sinal!
 476
 00:20:42,035 --> 00:20:43,536
 (ARFA,
-Pneus cantam)
+PNEUS CANTAM)
 
 477
 00:20:44,579 --> 00:20:46,080
 (VIDRO SE QUEBRA,
-Buzina toca)
+BUZINA TOCA)

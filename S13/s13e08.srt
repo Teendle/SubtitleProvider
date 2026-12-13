@@ -175,7 +175,7 @@ sua família está esperando.
 38
 00:01:58,578 --> 00:02:00,371
 DALLAS:
-ESCUCanonicalTA, O DREW ESTÁ
+Escuta, o Drew está
 uma bagunça, tá?
 
 39
@@ -1129,7 +1129,7 @@ para lá.
 243
 00:12:06,227 --> 00:12:08,021
 (ESTUDANTES E AMIGOS
-Murmuram baixinho)
+MURMURAM BAIXINHO)
 
 244
 00:12:12,317 --> 00:12:16,613

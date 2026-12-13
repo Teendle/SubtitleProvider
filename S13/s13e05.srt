@@ -184,7 +184,7 @@ nos visite em: teendle.win
 41
 00:01:37,265 --> 00:01:39,058
 (APITO,
-Buzinas de carro)
+BUZINAS DE CARRO)
 
 42
 00:01:39,142 --> 00:01:40,310
@@ -1011,7 +1011,7 @@ Sua diabinha!
 218
 00:08:04,611 --> 00:08:07,572
 (ÁGUA RESPINGA,
-Gritos)
+GRITOS)
 
 219
 00:08:07,655 --> 00:08:08,948
@@ -2026,7 +2026,7 @@ Tem muitos lugares isolados,
 433
 00:16:54,641 --> 00:16:56,768
 perfeito se vocês quiserem ficar
-ÍNtimos um com o outro.
+íntimos um com o outro.
 
 434
 00:16:56,851 --> 00:16:58,353
@@ -2226,7 +2226,7 @@ de te beijar.
 475
 00:18:30,153 --> 00:18:31,905
 (DREW, DALLAS
-E Imogen rim)
+E IMOGEN RIM)
 
 476
 00:18:31,988 --> 00:18:33,573
@@ -2412,7 +2412,7 @@ Eu sei, é só que...
 516
 00:19:55,655 --> 00:19:56,739
 BECKY:
-O QUÊ, VOCÊ PREfere invadir
+O quê, você prefere invadir
 minha conta,
 
 517

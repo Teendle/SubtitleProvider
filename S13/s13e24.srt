@@ -466,7 +466,7 @@ Chewy.
 
 99
 00:04:08,166 --> 00:04:10,335
-NO JARgÃO POLICIAL
+No jargão policial
 oficial,
 
 100
@@ -1747,7 +1747,7 @@ De jeito nenhum!
 368
 00:17:50,405 --> 00:17:53,324
 (CACOFONIA DE CONVERSAS,
-Saltos de Zoe clicam rapidamente)
+SALTOS DE ZOE CLICAM RAPIDAMENTE)
 
 369
 00:17:53,408 --> 00:17:56,035

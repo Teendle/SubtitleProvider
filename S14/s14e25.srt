@@ -193,7 +193,7 @@ Eu fico bem.
 39
 00:01:30,341 --> 00:01:31,634
 (RESPIRA FUNDO
-E suspiro)
+E SUSPIRO)
 
 40
 00:01:35,972 --> 00:01:37,432
@@ -481,7 +481,7 @@ eu tenho um plano para isso.
 96
 00:03:45,435 --> 00:03:47,604
 Perfeito! Uma nota 9,
-AQUI PARA SE ADIantar.
+aqui para se adiantar.
 
 97
 00:03:47,687 --> 00:03:49,856
@@ -516,7 +516,7 @@ Ah, os haters vão odiar.
 103
 00:04:03,161 --> 00:04:05,538
 (MÚSICA PUNK TOCA ALTO
-Nos fones de ouvido)
+NOS FONES DE OUVIDO)
 
 104
 00:04:05,622 --> 00:04:06,748
@@ -654,7 +654,7 @@ e cobri-la.
 131
 00:05:25,910 --> 00:05:27,579
 (MAYA GEME COM ESFORÇO,
-Apito sopra)
+APITO SOPRA)
 
 132
 00:05:27,662 --> 00:05:29,289
@@ -690,7 +690,7 @@ Pode culpá-los?
 138
 00:05:42,510 --> 00:05:44,345
 (ONDAS QUEBRAM NA AREIA,
-Gaivotas gritam)
+GAIVOTAS GRITAM)
 
 139
 00:05:44,429 --> 00:05:47,265
@@ -828,7 +828,7 @@ Eu só quero passar.
 166
 00:06:49,536 --> 00:06:51,412
 (SOM ALTO DE BATIDA,
-Barulho forte)
+BARULHO FORTE)
 
 167
 00:06:51,496 --> 00:06:54,707
@@ -875,7 +875,7 @@ Tá.
 176
 00:07:11,224 --> 00:07:13,560
 (ZOE GEME,
-Expira nervosamente)
+EXPIRA NERVOSAMENTE)
 
 177
 00:07:18,815 --> 00:07:21,401
@@ -979,7 +979,7 @@ JORDYN: Ótimo.
 
 197
 00:08:14,579 --> 00:08:16,748
-VOCÊ REALMENTE REPROVou
+Você realmente reprovou
 na sua aula de salva-vidas?
 
 198
@@ -1069,7 +1069,7 @@ OK, vamos limpar.
 215
 00:08:57,747 --> 00:09:02,043
 (ESTAGIÁRIOS CONVERSAM,
-Telefones tocam)
+TELEFONES TOCAM)
 
 216
 00:09:02,126 --> 00:09:07,006
@@ -1132,7 +1132,7 @@ em vez do Miles.
 228
 00:09:33,741 --> 00:09:34,409
 (DISCO ARRANHA,
-Bebida cai)
+BEBIDA CAI)
 
 229
 00:09:34,492 --> 00:09:36,286
@@ -1241,7 +1241,7 @@ Vamos.
 250
 00:10:25,877 --> 00:10:29,047
 (MÚSICA ROCK ALTA TOCA,
-Garotas gritam e rim)
+GAROTAS GRITAM E RIM)
 
 251
 00:10:29,130 --> 00:10:47,649
@@ -1328,7 +1328,7 @@ LOGAN: Você está bem?
 267
 00:11:30,191 --> 00:11:31,442
 (PRESENTE CAI,
-Barulho alto de metal)
+BARULHO ALTO DE METAL)
 
 268
 00:11:31,526 --> 00:11:34,737
@@ -1496,7 +1496,7 @@ Hã?
 300
 00:13:02,242 --> 00:13:03,701
 (BURBURINHO BAIXO DE CONVERSA,
-Telefones tocam)
+TELEFONES TOCAM)
 
 301
 00:13:03,785 --> 00:13:06,162
@@ -1536,7 +1536,7 @@ e se concentre.
 308
 00:13:21,386 --> 00:13:23,137
 (PORTA FECHA PERTO,
-Telefones tocam)
+TELEFONES TOCAM)
 
 309
 00:13:23,221 --> 00:13:24,889
@@ -1746,22 +1746,22 @@ certo, boba?
 348
 00:15:01,945 --> 00:15:04,322
 (BURBURINHO BAIXO DE CONVERSA,
-Rolos passam)
+ROLOS PASSAM)
 
 349
 00:15:07,951 --> 00:15:09,369
 (ESTAGIÁRIOS CONVERSAM,
-Rolos passam)
+ROLOS PASSAM)
 
 350
 00:15:12,205 --> 00:15:15,500
 (PÁSSAROS CANTAM,
-Estagiários conversam)
+ESTAGIÁRIOS CONVERSAM)
 
 351
 00:15:15,583 --> 00:15:17,460
 (CORVO GRACITA,
-Música circense toca)
+MÚSICA CIRCENSE TOCA)
 
 352
 00:15:20,046 --> 00:15:23,299
@@ -2088,7 +2088,7 @@ eu tive que pagar meus próprios custos -
 
 415
 00:18:23,938 --> 00:18:26,232
-BISCATes,
+biscates,
 muita economia.
 
 416

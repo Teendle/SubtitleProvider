@@ -391,7 +391,7 @@ Ah, tom...
 83
 00:03:20,451 --> 00:03:22,954
 (CADEADO ABRE,
-Armário faz barulho)
+ARMÁRIO FAZ BARULHO)
 
 84
 00:03:23,037 --> 00:03:25,915
@@ -870,7 +870,7 @@ Nem eu acredito nisso.
 182
 00:07:20,024 --> 00:07:21,526
 (TELEFONE DESLIGA,
-Fim da chamada)
+FIM DA CHAMADA)
 
 183
 00:07:22,861 --> 00:07:24,362
@@ -1433,7 +1433,7 @@ Bom, eu preciso de alguém!
 300
 00:12:04,893 --> 00:12:07,520
 (RATO CHIA,
-Clare grita)
+CLARE GRITA)
 
 301
 00:12:07,604 --> 00:12:09,856
@@ -1773,12 +1773,12 @@ Dois...
 371
 00:14:44,219 --> 00:14:45,386
 (DREW GRUNE,
-Geladeira faz barulho)
+GELADEIRA FAZ BARULHO)
 
 372
 00:14:45,470 --> 00:14:48,515
 (DREW E CLARE
-Gritam e choram)
+GRITAM E CHORAM)
 
 373
 00:14:48,598 --> 00:14:49,349
@@ -1799,7 +1799,7 @@ Edwards!
 376
 00:14:55,688 --> 00:14:57,190
 (RI,
-Arfa)
+ARFA)
 
 377
 00:14:57,273 --> 00:14:59,359
@@ -2147,7 +2147,7 @@ e prazerosos?
 451
 00:18:25,648 --> 00:18:28,109
 (CAMPAINHA TOCA,
-Telefone da Zoe vibra)
+TELEFONE DA ZOE VIBRA)
 
 452
 00:18:28,193 --> 00:18:29,694
@@ -2274,7 +2274,7 @@ triângulo ♪
 479
 00:19:32,006 --> 00:19:34,384
 (TRIÂNGULO TOCA,
-Sra. Oh e alunos comemoram)
+SRA. OH E ALUNOS COMEMORAM)
 
 480
 00:19:36,386 --> 00:19:38,555

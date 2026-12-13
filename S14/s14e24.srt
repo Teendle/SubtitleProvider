@@ -1,7 +1,7 @@
 1
 00:00:00,001 --> 00:00:01,711
 (RANGIDO DE PNEUS,
-Porta de carro bate)
+PORTA DE CARRO BATE)
 
 2
 00:00:06,758 --> 00:00:07,759
@@ -188,7 +188,7 @@ nos visite em: teendle.win
 38
 00:01:26,296 --> 00:01:29,215
 (BAIXO ZUMBIDO DE CONVERSAS
-E trânsito)
+E TRÂNSITO)
 
 39
 00:01:29,299 --> 00:01:32,010
@@ -1885,7 +1885,7 @@ Wooooo!
 379
 00:18:38,786 --> 00:18:41,206
 (RISOS, CLIQUES DE CÂMERA,
-Zumbido de conversas animadas)
+ZUMBIDO DE CONVERSAS ANIMADAS)
 
 380
 00:18:41,289 --> 00:18:42,373

@@ -9,7 +9,7 @@
 3
 00:00:24,609 --> 00:00:26,736
 (BATIDA LEVE NA PORTA,
-Maçaneta gira)
+MAÇANETA GIRA)
 
 4
 00:00:26,819 --> 00:00:28,321
@@ -1051,7 +1051,7 @@ você está falando sério!
 218
 00:08:31,679 --> 00:08:33,723
 (ZUMBIDO DE CONVERSAS
-De alunos)
+DE ALUNOS)
 
 219
 00:08:43,942 --> 00:08:45,276
@@ -1228,7 +1228,7 @@ por uma pessoa anônima,
 254
 00:10:03,062 --> 00:10:05,523
 (RAPAZES RIEM AO FUNDO
-Na gravação do celular)
+NA GRAVAÇÃO DO CELULAR)
 
 255
 00:10:09,485 --> 00:10:12,488
@@ -1320,7 +1320,7 @@ A Zoe, da festa.
 273
 00:11:03,039 --> 00:11:05,124
 (CONVERSA E RISOS ABATIDOS
-No vídeo)
+NO VÍDEO)
 
 274
 00:11:09,921 --> 00:11:11,297
@@ -1676,7 +1676,7 @@ eu aguento.
 346
 00:13:55,545 --> 00:13:57,172
 (CONVERSA E RISOS ABATIDOS
-No vídeo)
+NO VÍDEO)
 
 347
 00:14:10,935 --> 00:14:12,437
@@ -2066,7 +2066,7 @@ que vocês merecem um 9,8!
 427
 00:17:55,285 --> 00:17:57,120
 (ALUNOS ASSOBIAM,
-Comemoram e aplaudem)
+COMEMORAM E APLAUDEM)
 
 428
 00:18:02,625 --> 00:18:04,586
@@ -2086,7 +2086,7 @@ Frankie e Keisha!
 431
 00:18:14,345 --> 00:18:16,097
 (MÚSICA "LET'S GET PHYSICAL"
-Começa)
+COMEÇA)
 
 432
 00:18:21,644 --> 00:18:24,230
@@ -2115,7 +2115,7 @@ para um lugar íntimo... ♪
 437
 00:18:38,620 --> 00:18:40,872
 (VOZ MASCULINA DISTORCIDA
-Da gravação)
+DA GRAVAÇÃO)
 
 438
 00:18:40,955 --> 00:18:45,084
@@ -2134,7 +2134,7 @@ para conversar ♪
 441
 00:18:49,172 --> 00:18:52,258
 (RESPIRAÇÕES LENTAS E PESADAS
-Na gravação)
+NA GRAVAÇÃO)
 
 442
 00:18:52,342 --> 00:18:56,387
@@ -2309,7 +2309,7 @@ vai durar bastante.
 477
 00:20:18,052 --> 00:20:19,554
 (SINAL TOCA,
-Maya ri)
+MAYA RI)
 
 478
 00:20:25,810 --> 00:20:27,312
