@@ -1,2270 +1,2212 @@
 1
-00:00:00,585 --> 00:00:03,296
-JONAH:
-Toma, cara.
-
-2
-00:00:03,379 --> 00:00:05,256
-BECKY:
-Então, de qualquer forma, acontece
-que meu livro estava no meu armário
-
-3
-00:00:05,340 --> 00:00:07,967
-o tempo todo, não é
-a coisa mais engraçada? Certo, tchau!
-
-4
-00:00:08,051 --> 00:00:09,552
-SRA. BAKER:
-Oi, Becky...
-
-5
-00:00:09,636 --> 00:00:11,638
-Eu sei que a situação do seu irmão
-tem sido difícil para você,
-
-6
-00:00:11,721 --> 00:00:13,389
-você lidou com isso tão bem.
-
-7
-00:00:13,473 --> 00:00:15,475
-Bem, essa sou eu,
-calma como um pepino.
-
-8
-00:00:15,558 --> 00:00:17,644
-Eu gostaria de poder dizer
-o mesmo do Luke.
-
-9
-00:00:17,727 --> 00:00:20,146
-Ele está passando por um momento difícil.
-
-10
-00:00:20,230 --> 00:00:23,066
-Eu sei que uma visita da irmã dele
-realmente levantaria o astral dele.
-
-11
-00:00:23,149 --> 00:00:23,733
-Você realmente acha que ele quer
-ver a pessoa
-
-12
-00:00:23,816 --> 00:00:25,318
-que o mandou para a prisão?
-
-13
-00:00:25,401 --> 00:00:28,571
+00:00:00,000 --> 00:00:00,671
 Detenção juvenil.
 E eu sei que ele quer.
 
-14
-00:00:30,740 --> 00:00:35,078
+2
+00:00:02,840 --> 00:00:07,178
 Ele escreveu isso para você.
 
-15
-00:00:35,161 --> 00:00:39,624
+3
+00:00:07,261 --> 00:00:11,724
 JONAH:
 Testes para a banda.
 
-16
-00:00:39,707 --> 00:00:41,584
+4
+00:00:11,807 --> 00:00:13,684
 Sabe, eu realmente, realmente
 queria poder, mãe,
 
-17
-00:00:41,668 --> 00:00:43,086
+5
+00:00:13,768 --> 00:00:15,186
 mas eu tenho ensaio da banda.
 
-18
-00:00:43,169 --> 00:00:45,004
+6
+00:00:15,269 --> 00:00:17,104
 SRA. BAKER:
 Você está em uma banda?
 Desde quando?
 
-19
-00:00:45,088 --> 00:00:46,214
+7
+00:00:17,188 --> 00:00:18,314
 Bem, eu queria algo
 para substituir as líderes de torcida,
 
-20
-00:00:46,297 --> 00:00:48,299
+8
+00:00:18,397 --> 00:00:20,399
 e você sabe o quanto
 eu amo... bandas.
 
-21
-00:00:48,383 --> 00:00:50,260
+9
+00:00:20,483 --> 00:00:22,360
 Certo,
 então quando são os ensaios?
 
-22
-00:00:50,343 --> 00:00:51,511
+10
+00:00:22,443 --> 00:00:23,611
 Podemos apenas agendar
 em torno deles.
 
-23
-00:00:51,594 --> 00:00:53,221
+11
+00:00:23,694 --> 00:00:25,321
 Eu não sei, é...
 
-24
-00:00:53,304 --> 00:00:55,306
+12
+00:00:25,404 --> 00:00:27,406
 Minha agenda está bem cheia,
 e é um grande compromisso,
 
-25
-00:00:55,390 --> 00:00:57,100
+13
+00:00:27,490 --> 00:00:29,200
 eu não quero decepcionar
 meus colegas de banda!
 
-26
-00:00:57,183 --> 00:00:58,852
+14
+00:00:29,283 --> 00:00:30,952
 (SINAL TOCA)
 Desculpa, tenho que ir!
 
-27
-00:00:58,935 --> 00:01:01,020
+15
+00:00:31,035 --> 00:00:33,120
 JONAH:
 Testes para a banda!
 Valeu, cara.
 
-28
-00:01:01,104 --> 00:01:02,814
+16
+00:00:33,204 --> 00:00:34,914
 Oi, preciso de uma dessas.
 
-29
-00:01:02,897 --> 00:01:04,107
+17
+00:00:34,997 --> 00:00:36,207
 De nada!
 
-30
-00:01:06,109 --> 00:01:07,652
+18
+00:00:38,209 --> 00:00:39,752
 ♪ O que for preciso ♪
 
-31
-00:01:07,735 --> 00:01:10,029
+19
+00:00:39,835 --> 00:00:42,129
 ♪ O melhor que eu posso ser ♪
 
-32
-00:01:10,113 --> 00:01:11,698
+20
+00:00:42,213 --> 00:00:43,798
 ♪ Ooh-oh-oh... ♪
 
-33
-00:01:11,781 --> 00:01:14,033
+21
+00:00:43,881 --> 00:00:46,133
 ♪ Eu sei que posso superar ♪
 
-34
-00:01:14,233 --> 00:01:18,129
+22
+00:00:46,333 --> 00:00:50,229
 Legendas pelo projeto Teendle!
 nos visite em: teendle.win
 
-35
-00:01:18,329 --> 00:01:20,373
+23
+00:00:50,429 --> 00:00:52,473
 (GAROTAS GEMEM COM ESFORÇO)
 
-36
-00:01:20,456 --> 00:01:21,958
+24
+00:00:52,556 --> 00:00:54,058
 ZOE:
 Frankie, eu disse
 "estique a perna",
 
-37
-00:01:22,041 --> 00:01:23,877
+25
+00:00:54,141 --> 00:00:55,977
 ou "parecer um sapo bêbado?!"
 
-38
-00:01:23,960 --> 00:01:24,961
+26
+00:00:56,060 --> 00:00:57,061
 Ah! Opa! Oh!
 
-39
-00:01:27,130 --> 00:01:29,382
+27
+00:00:59,230 --> 00:01:01,482
 Eu não consigo fazer isso.
 É muito difícil.
 
-40
-00:01:29,465 --> 00:01:30,884
+28
+00:01:01,565 --> 00:01:02,984
 Equipes de elite executam
 o "Arco e Flecha".
 
-41
-00:01:30,967 --> 00:01:32,677
+29
+00:01:03,067 --> 00:01:04,777
 Faça de novo!
 
-42
-00:01:32,760 --> 00:01:33,761
+30
+00:01:04,860 --> 00:01:05,861
 Eu não entendo por que
 você está tão obcecada com isso,
 
-43
-00:01:33,845 --> 00:01:35,889
+31
+00:01:05,945 --> 00:01:07,989
 não é um movimento obrigatório!
 
-44
-00:01:35,972 --> 00:01:37,056
+32
+00:01:08,072 --> 00:01:09,156
 Estou tão obcecada com isso,
 Francesca,
 
-45
-00:01:37,140 --> 00:01:39,142
+33
+00:01:09,240 --> 00:01:11,242
 porque eu quero que a gente ganhe!
 
-46
-00:01:39,225 --> 00:01:40,059
+34
+00:01:11,325 --> 00:01:12,159
 Bem, talvez se trabalhássemos
 em nossas outras acrobacias,
 
-47
-00:01:40,143 --> 00:01:41,561
+35
+00:01:12,243 --> 00:01:13,661
 não precisaríamos disso!
 
-48
-00:01:41,644 --> 00:01:43,688
+36
+00:01:13,744 --> 00:01:15,788
 Não vamos jogar fora
 todo o nosso trabalho duro.
 
-49
-00:01:43,771 --> 00:01:44,939
+37
+00:01:15,871 --> 00:01:17,039
 FRANKIE:
 Por "trabalho duro", você quer dizer
 nossa linha de tumbling,
 
-50
-00:01:45,023 --> 00:01:46,858
+38
+00:01:17,123 --> 00:01:18,958
 ou nosso esquema de mostrar os
 seios por dinheiro no Oomfchat?!
 
-51
-00:01:46,941 --> 00:01:49,569
+39
+00:01:19,041 --> 00:01:21,669
 Ambos.
 
-52
-00:01:49,652 --> 00:01:52,113
+40
+00:01:21,752 --> 00:01:24,213
 Você sabe o que todo mundo
 diz sobre nós, certo?
 
-53
-00:01:52,197 --> 00:01:55,033
+41
+00:01:24,297 --> 00:01:27,133
 Que não somos atletas de verdade!
 
-54
-00:01:55,116 --> 00:01:56,993
+42
+00:01:27,216 --> 00:01:29,093
 Precisamos provar
 que os haters estão errados!
 
-55
-00:01:57,076 --> 00:01:58,203
+43
+00:01:29,176 --> 00:01:30,303
 Se realmente quiséssemos
 provar nossa integridade,
 
-56
-00:01:58,286 --> 00:01:59,245
+44
+00:01:30,386 --> 00:01:31,345
 pararíamos de enviar nudes!
 
-57
-00:01:59,329 --> 00:02:01,080
+45
+00:01:31,429 --> 00:01:33,180
 Aham, claro!
 
-58
-00:02:01,164 --> 00:02:02,707
+46
+00:01:33,264 --> 00:01:34,807
 A noite passada foi recorde!
 
-59
-00:02:02,790 --> 00:02:05,001
+47
+00:01:34,890 --> 00:01:37,101
 Olha nossa conta.
 
-60
-00:02:05,084 --> 00:02:06,002
+48
+00:01:37,184 --> 00:01:38,102
 GAROTAS:
 (SUSPIRO) Oh! Nossa!
 
-61
-00:02:06,085 --> 00:02:08,421
+49
+00:01:38,185 --> 00:01:40,521
 São tipo, muitos zeros!
 
-62
-00:02:08,505 --> 00:02:10,048
+50
+00:01:40,605 --> 00:01:42,148
 SHAY:
 Mas isso não muda o fato
 
-63
-00:02:10,131 --> 00:02:12,509
+51
+00:01:42,231 --> 00:01:44,609
 de que não conseguimos
 fazer essa acrobacia.
 (SINAL TOCA)
 
-64
-00:02:12,592 --> 00:02:16,179
+52
+00:01:44,692 --> 00:01:48,279
 Todo mundo, me encontre aqui
 no almoço. Viagem de campo.
 
-65
-00:02:16,262 --> 00:02:19,933
+53
+00:01:48,362 --> 00:01:52,033
 Vou mostrar a vocês
 contra o que estão lutando.
 
-66
-00:02:20,016 --> 00:02:22,018
+54
+00:01:52,116 --> 00:01:54,118
 (TRANSEUNTES CONVERSAM)
 
-67
-00:02:24,145 --> 00:02:25,396
+55
+00:01:56,245 --> 00:01:57,496
 TRISTAN:
 Eli Goldsworthy?
 
-68
-00:02:25,480 --> 00:02:27,065
+56
+00:01:57,580 --> 00:01:59,165
 Ei!
 
-69
-00:02:27,148 --> 00:02:28,358
+57
+00:01:59,248 --> 00:02:00,458
 De volta da sua escola de cinema
 na Big Apple,
 
-70
-00:02:28,441 --> 00:02:30,026
+58
+00:02:00,541 --> 00:02:02,126
 e arrasando com a calça skinny!
 
-71
-00:02:30,109 --> 00:02:31,569
+59
+00:02:02,209 --> 00:02:03,669
 Então, qual é o plano?
 
-72
-00:02:31,653 --> 00:02:32,779
+60
+00:02:03,753 --> 00:02:04,879
 Trabalhando para o Tarantino
 durante o verão,
 
-73
-00:02:32,862 --> 00:02:34,280
+61
+00:02:04,962 --> 00:02:06,380
 reuniões na costa?
 
-74
-00:02:34,364 --> 00:02:36,783
+62
+00:02:06,464 --> 00:02:08,883
 Heh. Não exatamente.
 Nova York é muito cara,
 
-75
-00:02:36,866 --> 00:02:38,993
+63
+00:02:08,966 --> 00:02:11,093
 então estou preso aqui tentando
 conseguir um emprego de barista
 no The Dot.
 
-76
-00:02:39,077 --> 00:02:41,496
+64
+00:02:11,177 --> 00:02:13,596
 Glamouroso, eu sei.
 
-77
-00:02:41,579 --> 00:02:43,790
+65
+00:02:13,679 --> 00:02:15,890
 Você voltou para se reconciliar
 com a Clare.
 
-78
-00:02:43,873 --> 00:02:45,291
+66
+00:02:15,973 --> 00:02:17,391
 ELI: Oh...
 TRISTAN: Agora, ei, ei.
 
-79
-00:02:45,375 --> 00:02:47,293
+67
+00:02:17,475 --> 00:02:19,393
 Para o que vale a pena,
 eu totalmente apoio vocês dois.
 
-80
-00:02:47,377 --> 00:02:50,421
+68
+00:02:19,477 --> 00:02:22,521
 Vocês são meu OTP.
 E ela é totalmente seu OTL.
 
-81
-00:02:50,505 --> 00:02:52,298
+69
+00:02:22,605 --> 00:02:24,398
 Eu não entendi
 uma palavra do que você acabou de dizer.
 
-82
-00:02:52,382 --> 00:02:54,634
+70
+00:02:24,482 --> 00:02:26,734
 Eu só acho tão romântico
 que você sacrificou
 
-83
-00:02:54,717 --> 00:02:57,303
+71
+00:02:26,817 --> 00:02:29,403
 todas as suas esperanças e sonhos para
 reconquistar o amor da sua vida.
 
-84
-00:02:57,387 --> 00:02:59,180
+72
+00:02:29,487 --> 00:02:31,280
 Sim, bem,
 dados os desenvolvimentos recentes,
 
-85
-00:02:59,264 --> 00:03:01,140
+73
+00:02:31,364 --> 00:02:33,240
 não tenho certeza se é assim
 que as coisas vão acontecer.
 
-86
-00:03:01,224 --> 00:03:03,268
+74
+00:02:33,324 --> 00:02:35,368
 Por que não?
 O amor não conquista tudo?
 
-87
-00:03:03,351 --> 00:03:07,647
+75
+00:02:35,451 --> 00:02:39,747
 ELI: (RI) Até mais.
 TRISTAN: Até mais.
 
-88
-00:03:07,730 --> 00:03:10,400
+76
+00:02:39,830 --> 00:02:42,500
 BECKY: (CANTANDO MELODIOSAMENTE)
 ♪ Olá papai.
 Olá mamãe ♪
 
-89
-00:03:10,483 --> 00:03:14,362
+77
+00:02:42,583 --> 00:02:46,462
 ♪ Eu sou sua ch-ch-ch-ch-ch-
 Cherry Bomb ♪
 
-90
-00:03:14,445 --> 00:03:17,782
+78
+00:02:46,545 --> 00:02:49,882
 ♪ Olá mundo
 Eu sou sua garota selvagem ♪
 
-91
-00:03:17,866 --> 00:03:21,995
+79
+00:02:49,966 --> 00:02:54,095
 ♪ Eu sou sua...
 Cherry Bomb! ♪
 
-92
-00:03:24,706 --> 00:03:27,458
+80
+00:02:56,806 --> 00:02:59,558
 Nossa, querida, uh...
 
-93
-00:03:27,542 --> 00:03:29,586
+81
+00:02:59,642 --> 00:03:01,686
 você sabe sobre o que
 é essa música?
 
-94
-00:03:29,669 --> 00:03:32,172
+82
+00:03:01,769 --> 00:03:04,272
 Eu pesquisei "música de rock feminina"
 no Google, e foi isso que apareceu.
 
-95
-00:03:32,255 --> 00:03:33,006
+83
+00:03:04,355 --> 00:03:05,106
 DREW:
 E desde quando você está
 fazendo teste para...
 
-96
-00:03:33,089 --> 00:03:34,674
+84
+00:03:05,189 --> 00:03:06,774
 "Prodigal Spoon"?
 
-97
-00:03:34,757 --> 00:03:36,509
+85
+00:03:06,857 --> 00:03:08,609
 BECKY:
 Desde que minha mãe me pediu
 para visitar o Luke,
 
-98
-00:03:36,593 --> 00:03:39,929
+86
+00:03:08,693 --> 00:03:12,029
 e eu disse a ela que não podia
 porque tinha ensaio da banda!
 
-99
-00:03:40,013 --> 00:03:42,807
+87
+00:03:12,113 --> 00:03:14,907
 O que é uma mentira,
 o que é um pecado,
 
-100
-00:03:42,891 --> 00:03:46,436
+88
+00:03:14,991 --> 00:03:18,536
 então, eu tenho que tornar
 a mentira uma verdade!
 
-101
-00:03:46,519 --> 00:03:49,314
+89
+00:03:18,619 --> 00:03:21,414
 Além disso, eu realmente preciso
 de algo para me ocupar
 
-102
-00:03:49,397 --> 00:03:52,066
+90
+00:03:21,497 --> 00:03:24,166
 que me mantenha super ocupada
 o tempo todo para sempre.
 
-103
-00:03:52,150 --> 00:03:54,485
+91
+00:03:24,250 --> 00:03:26,585
 IMOGEN:
 Ou você pode simplesmente dizer à sua mãe
 que não quer visitar o Luke.
 
-104
-00:03:54,569 --> 00:03:56,988
+92
+00:03:26,669 --> 00:03:29,088
 Eu prefiro arrasar
 neste teste.
 
-105
-00:03:57,071 --> 00:03:59,699
+93
+00:03:29,171 --> 00:03:31,799
 Certo, então, como eu estou soando?
 
-106
-00:03:59,782 --> 00:04:02,827
+94
+00:03:31,882 --> 00:03:34,927
 Você soou...
 
-107
-00:04:02,911 --> 00:04:05,038
+95
+00:03:35,011 --> 00:03:37,138
 IMOGEN:
 Incrível!
 Você soou incrível.
 
-108
-00:04:05,121 --> 00:04:06,456
+96
+00:03:37,221 --> 00:03:38,556
 Olha, cuidado, Karen O!
 
-109
-00:04:06,539 --> 00:04:08,708
+97
+00:03:38,639 --> 00:03:40,808
 (RI)
 
-110
-00:04:08,791 --> 00:04:11,211
+98
+00:03:40,891 --> 00:03:43,311
 Quem?
 
-111
-00:04:11,294 --> 00:04:14,047
+99
+00:03:43,394 --> 00:03:46,147
 ♪ Acordei me sentindo diferente
 com regras diferentes para quebrar ♪
 
-112
-00:04:14,130 --> 00:04:15,840
+100
+00:03:46,230 --> 00:03:47,940
 ♪ Você acha que estou ficando louca ♪
 
-113
-00:04:15,924 --> 00:04:17,884
+101
+00:03:48,024 --> 00:03:49,984
 ♪ Mas isso é um grande erro ♪
 
-114
-00:04:17,967 --> 00:04:19,636
+102
+00:03:50,067 --> 00:03:51,736
 ♪ Deixei minha mente no Brooklyn ♪
 
-115
-00:04:19,719 --> 00:04:21,387
+103
+00:03:51,819 --> 00:03:53,487
 ♪ Estou indo para Los Angeles ♪
 
-116
-00:04:21,471 --> 00:04:24,724
+104
+00:03:53,571 --> 00:03:56,824
 Oh. Meu. Deus.
 
-117
-00:04:24,807 --> 00:04:26,100
+105
+00:03:56,907 --> 00:03:58,200
 Estamos ferradas.
 
-118
-00:04:26,184 --> 00:04:28,269
+106
+00:03:58,284 --> 00:04:00,369
 Não estamos ferradas,
 
-119
-00:04:28,353 --> 00:04:30,355
+107
+00:04:00,453 --> 00:04:02,455
 mas se quisermos ganhar,
 temos que ser melhores que isso.
 
-120
-00:04:30,438 --> 00:04:32,857
+108
+00:04:02,538 --> 00:04:04,957
 Como elas conseguem
 fazer isso com as pernas?
 
-121
-00:04:32,941 --> 00:04:34,526
+109
+00:04:05,041 --> 00:04:06,626
 LOLA:
 Os laços de cabelo delas são tipo
 duas vezes maiores que os nossos!
 
-122
-00:04:34,609 --> 00:04:36,319
+110
+00:04:06,709 --> 00:04:08,419
 ♪ Estou indo para Los Angeles ♪
 
-123
-00:04:36,402 --> 00:04:38,446
+111
+00:04:08,502 --> 00:04:10,546
 ♪ Incendiei meu coração ♪
 
-124
-00:04:38,530 --> 00:04:41,241
+112
+00:04:10,630 --> 00:04:13,341
 ♪ E estou apagando
 a chama ♪
 
-125
-00:04:41,324 --> 00:04:43,618
+113
+00:04:13,424 --> 00:04:15,718
 ♪ Vou acendê-lo
 Vou- Vou- ♪
 
-126
-00:04:46,412 --> 00:04:49,249
+114
+00:04:18,512 --> 00:04:21,349
 Eu odeio perder e se formos contra
 elas, vamos perder.
 
-127
-00:04:49,332 --> 00:04:51,584
+115
+00:04:21,432 --> 00:04:23,684
 De verdade. Além disso,
 acho que preciso de uma pausa.
 
-128
-00:04:51,668 --> 00:04:54,295
+116
+00:04:23,768 --> 00:04:26,395
 Tudo o que eu sonho à noite
 é ser líder de torcida.
 
-129
-00:04:54,379 --> 00:04:57,257
+117
+00:04:26,479 --> 00:04:29,357
 Então, vocês vão simplesmente
 desistir?!
 
-130
-00:04:57,340 --> 00:04:59,717
+118
+00:04:29,440 --> 00:04:31,817
 Poderíamos conseguir se
 treinássemos por um milhão de horas.
 
-131
-00:04:59,801 --> 00:05:01,886
+119
+00:04:31,901 --> 00:04:33,986
 Nenhuma quantidade de treino
 vai nos tornar tão boas.
 
-132
-00:05:01,970 --> 00:05:03,888
+120
+00:04:34,070 --> 00:04:35,988
 Onde estão seus ovários,
 meninas?
 
-133
-00:05:03,972 --> 00:05:05,890
+121
+00:04:36,072 --> 00:04:37,990
 Nós podemos fazer isso!
 
-134
-00:05:05,974 --> 00:05:06,850
+122
+00:04:38,074 --> 00:04:38,950
 E eu vou provar para vocês.
 
-135
-00:05:08,518 --> 00:05:11,479
+123
+00:04:40,618 --> 00:04:43,579
 ("CHERRY BOMB" TOCA)
 
-136
-00:05:11,563 --> 00:05:14,899
+124
+00:04:43,663 --> 00:04:46,999
 BECKY: (CANTANDO MELODIOSAMENTE)
 ♪ Não posso ficar em casa
 Não posso ficar na escola ♪
 
-137
-00:05:14,983 --> 00:05:18,528
+125
+00:04:47,083 --> 00:04:50,628
 ♪ Os velhos dizem,
 Sua pobre tola ♪
 
-138
-00:05:18,611 --> 00:05:21,447
+126
+00:04:50,711 --> 00:04:53,547
 ♪ Rua abaixo
 Eu sou a garota da porta ao lado ♪
 
-139
-00:05:21,531 --> 00:05:24,450
+127
+00:04:53,631 --> 00:04:56,550
 JONAH:
 Obrigado, é tudo que eu preciso.
 
-140
-00:05:25,076 --> 00:05:27,787
+128
+00:04:57,176 --> 00:04:59,887
 Há algum problema?
 
-141
-00:05:27,871 --> 00:05:29,914
+129
+00:04:59,971 --> 00:05:02,014
 Você está afinada,
 e é meio gata,
 
-142
-00:05:29,998 --> 00:05:32,750
+130
+00:05:02,098 --> 00:05:04,850
 mas você não foi feita
 para a "Prodigal Spoon".
 
-143
-00:05:32,834 --> 00:05:34,836
+131
+00:05:04,934 --> 00:05:06,936
 Eu não entendo, meus amigos
 disseram que eu soe incrível.
 
-144
-00:05:34,919 --> 00:05:37,172
+132
+00:05:07,019 --> 00:05:09,272
 Seus amigos estavam mentindo.
 Próxima!
 
-145
-00:05:40,008 --> 00:05:41,009
+133
+00:05:12,108 --> 00:05:13,109
 (SUSPIROS)
 
-146
-00:05:41,092 --> 00:05:44,304
+134
+00:05:13,192 --> 00:05:16,404
 Oh...
 
-147
-00:05:44,387 --> 00:05:46,973
+135
+00:05:16,487 --> 00:05:19,073
 Não, não precisa!
 Estou totalmente bem!
 
-148
-00:05:51,728 --> 00:05:53,104
+136
+00:05:23,828 --> 00:05:25,204
 (SUSPIRA PROFUNDAMENTE)
 
-149
-00:05:56,691 --> 00:05:57,859
+137
+00:05:28,791 --> 00:05:29,959
 DREW: Sanduíche de almôndega saboroso!
 CLARE: Não, por favor!
 
-150
-00:05:57,942 --> 00:06:01,237
+138
+00:05:30,042 --> 00:05:33,337
 Estou me sentindo enjoada o suficiente! Eu só...
 não quero, por favor!
 
-151
-00:06:01,321 --> 00:06:04,365
+139
+00:05:33,421 --> 00:05:36,465
 (SUSPIRA COM RAIVA)
 
-152
-00:06:04,449 --> 00:06:07,368
+140
+00:05:36,549 --> 00:05:39,468
 DREW: É muito bom.
 CLARE: Eli!
 
-153
-00:06:07,452 --> 00:06:08,912
+141
+00:05:39,552 --> 00:05:41,012
 Eli, o que você está fazendo aqui?
 
-154
-00:06:08,995 --> 00:06:10,246
+142
+00:05:41,095 --> 00:05:42,346
 DREW:
 Desculpa interromper
 seu almoço romântico.
 
-155
-00:06:10,330 --> 00:06:11,331
+143
+00:05:42,430 --> 00:05:43,431
 CLARE:
 Não, nós só estávamos trabalhando
 em coisas do conselho estudantil.
 
-156
-00:06:11,414 --> 00:06:15,418
+144
+00:05:43,514 --> 00:05:47,518
 Por favor, fala comigo!
 
-157
-00:06:15,502 --> 00:06:17,378
+145
+00:05:47,602 --> 00:05:49,478
 Você o ama?
 
-158
-00:06:17,462 --> 00:06:19,005
+146
+00:05:49,562 --> 00:05:51,105
 Quem, o Drew?!
 Não, claro que não!
 
-159
-00:06:19,088 --> 00:06:20,840
+147
+00:05:51,188 --> 00:05:52,940
 OK, bom.
 
-160
-00:06:20,924 --> 00:06:22,550
+148
+00:05:53,024 --> 00:05:54,650
 Porque estou prestes a me arriscar
 seriamente aqui,
 
-161
-00:06:22,634 --> 00:06:24,135
+149
+00:05:54,734 --> 00:05:56,235
 e eu realmente gostaria de evitar
 mais humilhação.
 
-162
-00:06:24,219 --> 00:06:25,220
+150
+00:05:56,319 --> 00:05:57,320
 Do que você está falando?
 
-163
-00:06:25,303 --> 00:06:28,014
+151
+00:05:57,403 --> 00:06:00,114
 Estou falando sobre nós!
 
-164
-00:06:28,097 --> 00:06:32,936
+152
+00:06:00,197 --> 00:06:05,036
 O jeito que eu me sinto por você,
 é como se eu não conseguisse respirar.
 
-165
-00:06:33,019 --> 00:06:34,312
+153
+00:06:05,119 --> 00:06:06,412
 E eu não estou pronto para desistir
 disso.
 
-166
-00:06:34,395 --> 00:06:36,564
+154
+00:06:06,495 --> 00:06:08,664
 Então eu acho que isso é apenas
 uma maneira muito estranha
 
-167
-00:06:36,648 --> 00:06:39,901
+155
+00:06:08,748 --> 00:06:12,001
 e prolixa
 de perguntar se...
 
-168
-00:06:39,984 --> 00:06:42,570
+156
+00:06:12,084 --> 00:06:14,670
 Você quer sair
 amanhã?
 
-169
-00:06:42,654 --> 00:06:45,698
+157
+00:06:14,754 --> 00:06:17,798
 Tipo um encontro?
 
-170
-00:06:45,782 --> 00:06:50,078
+158
+00:06:17,882 --> 00:06:22,178
 Tipo um...
 Tipo um alguma coisa.
 
-171
-00:06:50,161 --> 00:06:53,331
+159
+00:06:22,261 --> 00:06:25,431
 Sim, claro.
 
-172
-00:06:53,414 --> 00:06:56,042
+160
+00:06:25,514 --> 00:06:28,142
 É sempre um sim
 com você, Eli.
 
-173
-00:06:59,254 --> 00:07:02,549
+161
+00:06:31,354 --> 00:06:34,649
 Só, ah, coloque ali,
 e não risque o chão.
 
-174
-00:07:04,592 --> 00:07:06,928
+162
+00:06:36,692 --> 00:06:39,028
 O que são essas coisas?
 
-175
-00:07:07,011 --> 00:07:09,389
+163
+00:06:39,111 --> 00:06:41,489
 Novos equipamentos,
 para provar que se trabalharmos duro,
 
-176
-00:07:09,472 --> 00:07:11,099
+164
+00:06:41,572 --> 00:06:43,199
 podemos vencer quem quisermos.
 
-177
-00:07:11,182 --> 00:07:13,434
+165
+00:06:43,282 --> 00:06:45,534
 Mas como você pagou por isso?
 
-178
-00:07:13,518 --> 00:07:15,728
+166
+00:06:45,618 --> 00:06:47,828
 Você se esqueceu que temos
 uma fonte renovável de renda?
 
-179
-00:07:15,812 --> 00:07:16,729
+167
+00:06:47,912 --> 00:06:48,829
 Você usou o dinheiro dos nudes
 de Degrassi?!
 
-180
-00:07:16,813 --> 00:07:18,147
+168
+00:06:48,913 --> 00:06:50,247
 Dã!
 
-181
-00:07:18,231 --> 00:07:20,108
+169
+00:06:50,331 --> 00:06:52,208
 Todo aquele dinheiro já estava
 comprometido!
 
-182
-00:07:20,191 --> 00:07:21,901
+170
+00:06:52,291 --> 00:06:54,001
 Precisávamos dele para as taxas
 de competição e aluguel do ônibus!
 
-183
-00:07:21,985 --> 00:07:23,486
+171
+00:06:54,085 --> 00:06:55,586
 Então, vamos fazer mais,
 sem problemas!
 
-184
-00:07:23,570 --> 00:07:24,946
+172
+00:06:55,670 --> 00:06:57,046
 Quanto mais tempo fizermos isso,
 
-185
-00:07:25,029 --> 00:07:27,282
+173
+00:06:57,129 --> 00:06:59,382
 maior a chance
 de sermos pegas!
 
-186
-00:07:27,365 --> 00:07:29,117
+174
+00:06:59,465 --> 00:07:01,217
 Você deveria ter nos perguntado primeiro.
 
-187
-00:07:29,200 --> 00:07:31,619
+175
+00:07:01,300 --> 00:07:03,719
 Eu não preciso pedir sua
 permissão, eu sou a capitã.
 
-188
-00:07:31,703 --> 00:07:33,162
+176
+00:07:03,803 --> 00:07:05,262
 Mas não é seu trabalho
 como capitã
 
-189
-00:07:33,246 --> 00:07:37,250
+177
+00:07:05,346 --> 00:07:09,350
 fazer o que é melhor para a equipe?
 
-190
-00:07:37,333 --> 00:07:40,712
+178
+00:07:09,433 --> 00:07:12,812
 Temos a oportunidade de ser
 conhecidas por algo incrível!
 
-191
-00:07:40,795 --> 00:07:44,048
+179
+00:07:12,895 --> 00:07:16,148
 De ter a escola inteira
 nos admirando!
 
-192
-00:07:44,132 --> 00:07:46,926
+180
+00:07:16,232 --> 00:07:19,026
 (GAROTA ZOMBA)
 
-193
-00:07:47,010 --> 00:07:49,345
+181
+00:07:19,110 --> 00:07:21,445
 Tudo bem.
 
-194
-00:07:49,429 --> 00:07:51,848
+182
+00:07:21,529 --> 00:07:23,948
 Mas não venham chorar para mim
 quando forem velhas
 
-195
-00:07:51,931 --> 00:07:53,099
+183
+00:07:24,031 --> 00:07:25,199
 e se arrependerem
 
-196
-00:07:53,183 --> 00:07:55,852
+184
+00:07:25,283 --> 00:07:27,952
 de terem recusado a chance
 de serem a realeza do colégio!
 
-197
-00:07:57,896 --> 00:08:01,441
+185
+00:07:29,996 --> 00:07:33,541
 ♪♪
 
-198
-00:08:01,524 --> 00:08:03,818
+186
+00:07:33,624 --> 00:07:35,918
 ♪ Primeiro você era um estranho ♪
 
-199
-00:08:03,902 --> 00:08:05,320
+187
+00:07:36,002 --> 00:07:37,420
 ♪ Então eu te conheci
 no show de rock ♪
 
-200
-00:08:05,403 --> 00:08:07,113
+188
+00:07:37,503 --> 00:07:39,213
 Ei, estrela do rock!
 
-201
-00:08:07,197 --> 00:08:08,615
+189
+00:07:39,297 --> 00:07:40,715
 Como foi o teste?
 
-202
-00:08:08,698 --> 00:08:10,533
+190
+00:07:40,798 --> 00:07:42,633
 Minha melhor amiga arrasou?
 
-203
-00:08:10,617 --> 00:08:12,327
+191
+00:07:42,717 --> 00:07:44,427
 Não, na verdade.
 Foi meio que o pior.
 
-204
-00:08:12,410 --> 00:08:13,953
+192
+00:07:44,510 --> 00:07:46,053
 Por quê? O que aconteceu?
 
-205
-00:08:14,037 --> 00:08:16,623
+193
+00:07:46,137 --> 00:07:48,723
 Bem, o cara era um idiota,
 ele disse que eu era péssima,
 
-206
-00:08:16,706 --> 00:08:18,666
+194
+00:07:48,806 --> 00:07:50,766
 e que vocês estavam mentindo
 quando disseram que eu soe incrível.
 
-207
-00:08:18,750 --> 00:08:21,669
+195
+00:07:50,850 --> 00:07:53,769
 Mas vocês não mentiriam assim,
 mentiriam?
 
-208
-00:08:21,753 --> 00:08:24,506
+196
+00:07:53,853 --> 00:07:56,606
 Talvez um pouquinho.
 
-209
-00:08:24,589 --> 00:08:25,673
+197
+00:07:56,689 --> 00:07:57,773
 Me desculpa,
 você estava tão animada,
 
-210
-00:08:25,757 --> 00:08:27,217
+198
+00:07:57,857 --> 00:07:59,317
 eu não queria ferir
 seus sentimentos!
 
-211
-00:08:27,300 --> 00:08:30,011
+199
+00:07:59,400 --> 00:08:02,111
 Quem se importa com o que você queria fazer,
 eu sou a que se machucou!
 
-212
-00:08:30,094 --> 00:08:32,222
+200
+00:08:02,194 --> 00:08:04,322
 (ARMÁRIO BATE)
 
-213
-00:08:32,305 --> 00:08:33,765
+201
+00:08:04,405 --> 00:08:05,865
 Becky!
 
-214
-00:08:39,270 --> 00:08:40,772
+202
+00:08:11,370 --> 00:08:12,872
 O que você quer?!
 
-215
-00:08:40,855 --> 00:08:42,482
+203
+00:08:12,955 --> 00:08:14,582
 Não, sabe de uma coisa?
 Eu não me importo!
 
-216
-00:08:42,565 --> 00:08:44,859
+204
+00:08:14,665 --> 00:08:16,959
 Sai da minha frente,
 Sr. Camiseta Rasgada de Rock,
 Cabelo Estúpido!
 
-217
-00:08:44,943 --> 00:08:46,361
+205
+00:08:17,043 --> 00:08:18,461
 Certo, eu não vou levar
 para o lado pessoal,
 
-218
-00:08:46,444 --> 00:08:47,654
+206
+00:08:18,544 --> 00:08:19,754
 porque eu sei que eu não sou com
 quem você está realmente brava.
 
-219
-00:08:47,737 --> 00:08:48,571
+207
+00:08:19,837 --> 00:08:20,671
 Ah, não?
 Com quem eu estou brava?!
 
-220
-00:08:48,655 --> 00:08:51,991
+208
+00:08:20,755 --> 00:08:24,091
 Seu irmão!
 
-221
-00:08:52,075 --> 00:08:55,036
+209
+00:08:24,175 --> 00:08:27,136
 Você deixou isso cair
 quando saiu.
 
-222
-00:08:55,119 --> 00:08:56,412
+210
+00:08:27,219 --> 00:08:28,512
 Você abriu?
 
-223
-00:08:56,496 --> 00:08:58,039
+211
+00:08:28,596 --> 00:08:30,139
 O envelope estava em branco.
 
-224
-00:08:58,122 --> 00:08:59,707
+212
+00:08:30,222 --> 00:08:31,807
 Eu precisava descobrir
 a quem pertencia.
 
-225
-00:08:59,791 --> 00:09:02,001
+213
+00:08:31,891 --> 00:08:34,101
 E você não poderia ter parado
 no "Querida Becky?!"
 
-226
-00:09:02,085 --> 00:09:03,920
+214
+00:08:34,185 --> 00:08:36,020
 OK, olha, parece que
 você está carregando muita bagagem.
 
-227
-00:09:04,003 --> 00:09:07,298
+215
+00:08:36,103 --> 00:08:39,398
 Esse tipo de peso
 pode realmente te prejudicar.
 
-228
-00:09:07,382 --> 00:09:09,467
+216
+00:08:39,482 --> 00:08:41,567
 "Eu sou aquele que apaga
 as tuas transgressões
 por amor de mim mesmo."
 
-229
-00:09:09,551 --> 00:09:10,677
+217
+00:08:41,651 --> 00:08:42,777
 O que é isso,
 alguma música de rock idiota
 
-230
-00:09:10,760 --> 00:09:12,011
+218
+00:08:42,860 --> 00:08:44,111
 que eu não sou legal o suficiente
 para conhecer?
 
-231
-00:09:12,095 --> 00:09:14,389
+219
+00:08:44,195 --> 00:08:46,489
 Isaías, 43:25.
 
-232
-00:09:18,101 --> 00:09:21,521
+220
+00:08:50,201 --> 00:08:53,621
 ♪♪
 
-233
-00:09:23,523 --> 00:09:24,482
+221
+00:08:55,623 --> 00:08:56,582
 (SINAL TOCA)
 
-234
-00:09:27,443 --> 00:09:30,488
+222
+00:08:59,543 --> 00:09:02,588
 GAROTA:
 Espera!
 
-235
-00:09:30,572 --> 00:09:32,699
+223
+00:09:02,672 --> 00:09:04,799
 HOMEM: (NO SISTEMA DE SOM)
 A primeira regra da estrada
 é dirigir com segurança.
 
-236
-00:09:32,782 --> 00:09:35,034
+224
+00:09:04,882 --> 00:09:07,134
 Venha descobrir quais são as regras
 de dois a duzentos
 
-237
-00:09:35,118 --> 00:09:38,162
+225
+00:09:07,218 --> 00:09:10,262
 na minha oficina de direção
 defensiva amanhã no almoço.
 
-238
-00:09:39,497 --> 00:09:41,833
+226
+00:09:11,597 --> 00:09:13,933
 (SUSPIRA)
 E aí, Zoe?
 
-239
-00:09:41,916 --> 00:09:43,877
+227
+00:09:14,016 --> 00:09:15,977
 As líderes de torcida
 estão em revolta.
 
-240
-00:09:43,960 --> 00:09:45,628
+228
+00:09:16,060 --> 00:09:17,728
 GRACE: O que você fez?
 ZOE: O que eu fiz?!
 
-241
-00:09:45,712 --> 00:09:47,839
+229
+00:09:17,812 --> 00:09:19,939
 Eu tentei ajudá-las
 a serem incríveis!
 
-242
-00:09:47,922 --> 00:09:49,549
+230
+00:09:20,022 --> 00:09:21,649
 A Frankie é o verdadeiro problema.
 
-243
-00:09:49,549 --> 00:09:52,635
+231
+00:09:21,649 --> 00:09:24,735
 Ela ainda está irritada
 por ter que usar o Oomfchat.
 
-244
-00:09:52,719 --> 00:09:55,180
+232
+00:09:24,819 --> 00:09:27,280
 Isso é estranho, visto que ela
 nem tem feito isso.
 
-245
-00:09:55,263 --> 00:09:58,266
+233
+00:09:27,363 --> 00:09:30,366
 Ela enviou uma,
 e depois nada.
 
-246
-00:09:58,349 --> 00:10:01,019
+234
+00:09:30,449 --> 00:09:33,119
 O quê? Por que você não me avisou
 sobre isso antes?
 
-247
-00:10:01,102 --> 00:10:03,605
+235
+00:09:33,202 --> 00:09:35,705
 Porque não é problema meu.
 
-248
-00:10:03,688 --> 00:10:05,940
+236
+00:09:35,788 --> 00:09:38,040
 Controlar aquelas garotas
 é seu trabalho.
 
-249
-00:10:06,024 --> 00:10:07,525
+237
+00:09:38,124 --> 00:09:39,625
 Por que você se importa tanto?
 
-250
-00:10:07,609 --> 00:10:09,194
+238
+00:09:39,709 --> 00:09:41,294
 Quando as pessoas olham para mim,
 
-251
-00:10:09,277 --> 00:10:12,363
+239
+00:09:41,377 --> 00:09:44,463
 tudo o que veem são todas as coisas
 ruins que aconteceram.
 
-252
-00:10:12,447 --> 00:10:13,615
+240
+00:09:44,547 --> 00:09:45,715
 Eu quero um novo começo.
 
-253
-00:10:13,698 --> 00:10:16,367
+241
+00:09:45,798 --> 00:09:48,467
 Então você está enviando nudes,
 
-254
-00:10:16,451 --> 00:10:21,122
+242
+00:09:48,551 --> 00:09:53,222
 para superar os nudes que
 foram enviados por outras pessoas?
 
-255
-00:10:21,206 --> 00:10:22,665
+243
+00:09:53,306 --> 00:09:54,765
 Eu só achei que alguém deveria
 apontar a ironia.
 
-256
-00:10:22,749 --> 00:10:24,501
+244
+00:09:54,849 --> 00:09:56,601
 ZOE:
 Os fins justificam os meios,
 e neste caso,
 
-257
-00:10:24,584 --> 00:10:27,545
+245
+00:09:56,684 --> 00:09:59,645
 o fim sou eu sendo
 uma amada campeã de torcida!
 
-258
-00:10:27,629 --> 00:10:29,339
+246
+00:09:59,729 --> 00:10:01,439
 Mas não importa agora,
 
-259
-00:10:29,422 --> 00:10:31,216
+247
+00:10:01,522 --> 00:10:03,316
 porque todas elas
 me abandonaram.
 
-260
-00:10:31,299 --> 00:10:35,345
+248
+00:10:03,399 --> 00:10:07,445
 Bem, talvez você tivesse mais sorte
 se não fosse tão vadia.
 
-261
-00:10:39,057 --> 00:10:41,893
+249
+00:10:11,157 --> 00:10:13,993
 ELI: Ei.
 CLARE: Oi.
 
-262
-00:10:41,976 --> 00:10:43,853
+250
+00:10:14,076 --> 00:10:15,953
 ELI:
 Então, como está sua mãe?
 
-263
-00:10:43,937 --> 00:10:46,564
+251
+00:10:16,037 --> 00:10:18,664
 (CELULAR TOCA)
 CLARE: Oh!
 
-264
-00:10:46,648 --> 00:10:48,775
+252
+00:10:18,748 --> 00:10:20,875
 Quem está te ligando?
 
-265
-00:10:48,858 --> 00:10:52,946
+253
+00:10:20,958 --> 00:10:25,046
 N-ninguém,
 é só telemarketing.
 
-266
-00:10:53,029 --> 00:10:54,572
+254
+00:10:25,129 --> 00:10:26,672
 CLARE: Então, como foi...
 ELI: Então, como você...
 
-267
-00:10:54,656 --> 00:10:56,658
+255
+00:10:26,756 --> 00:10:28,758
 está?
 
-268
-00:10:56,741 --> 00:10:59,410
+256
+00:10:28,841 --> 00:10:31,510
 Então, como você está se sentindo?
 
-269
-00:10:59,494 --> 00:11:01,162
+257
+00:10:31,594 --> 00:10:33,262
 Bem, eu não sabia que
 podia me sentir enjoada
 
-270
-00:11:01,246 --> 00:11:03,081
+258
+00:10:33,346 --> 00:10:35,181
 e com fome ao mesmo tempo,
 então...
 
-271
-00:11:03,164 --> 00:11:04,916
+259
+00:10:35,264 --> 00:10:37,016
 eu acho que me sinto diferente.
 
-272
-00:11:04,999 --> 00:11:06,459
+260
+00:10:37,099 --> 00:10:38,559
 ELI:
 Falando nisso,
 
-273
-00:11:06,543 --> 00:11:08,837
+261
+00:10:38,643 --> 00:10:40,937
 você acha que temos tempo
 para um rolo de atum apimentado
 
-274
-00:11:08,920 --> 00:11:10,088
+262
+00:10:41,020 --> 00:10:42,188
 antes de você voltar para a escola?
 
-275
-00:11:10,171 --> 00:11:13,633
+263
+00:10:42,271 --> 00:10:45,733
 Eu não posso comer sushi.
 
-276
-00:11:13,716 --> 00:11:14,801
+264
+00:10:45,816 --> 00:10:46,901
 Mas isso não é para sempre,
 certo?
 
-277
-00:11:14,884 --> 00:11:16,845
+265
+00:10:46,984 --> 00:10:48,945
 Porque eu conheço um lugar
 no Bowery
 
-278
-00:11:16,928 --> 00:11:19,639
+266
+00:10:49,028 --> 00:10:51,739
 para o qual eu tenho que te levar,
 que tem o melhor sashimi.
 
-279
-00:11:19,722 --> 00:11:22,934
+267
+00:10:51,822 --> 00:10:55,034
 Sim,
 talvez quando eu for te visitar?
 
-280
-00:11:23,017 --> 00:11:24,561
+268
+00:10:55,117 --> 00:10:56,661
 Você não vai para a Columbia?
 
-281
-00:11:24,644 --> 00:11:25,979
+269
+00:10:56,744 --> 00:10:58,079
 Eu só não vejo como eu posso,
 não este ano, pelo menos.
 
-282
-00:11:26,062 --> 00:11:27,689
+270
+00:10:58,162 --> 00:10:59,789
 Mas esse é o seu sonho!
 
-283
-00:11:27,772 --> 00:11:31,109
+271
+00:10:59,872 --> 00:11:03,209
 E eu não vou desistir dele,
 estou apenas adiando.
 
-284
-00:11:31,192 --> 00:11:34,279
+272
+00:11:03,292 --> 00:11:06,379
 E além disso, a Columbia não
 vai a lugar nenhum, certo?
 
-285
-00:11:34,362 --> 00:11:36,614
+273
+00:11:06,462 --> 00:11:08,714
 DREW:
 Ei, você está bem?
 Estou te ligando sem parar!
 
-286
-00:11:36,698 --> 00:11:38,741
+274
+00:11:08,798 --> 00:11:10,841
 Oh, eu estava saindo
 com o Eli.
 
-287
-00:11:38,825 --> 00:11:40,410
+275
+00:11:10,925 --> 00:11:12,510
 Eu pensei que você disse
 que era telemarketing.
 
-288
-00:11:40,493 --> 00:11:43,162
+276
+00:11:12,593 --> 00:11:15,262
 CLARE: Eu só não...
 ELI: Mais mentiras?! Sério?
 
-289
-00:11:43,246 --> 00:11:44,330
+277
+00:11:15,346 --> 00:11:16,430
 DREW:
 Olha, estou feliz
 que você esteja bem.
 
-290
-00:11:44,414 --> 00:11:46,791
+278
+00:11:16,514 --> 00:11:18,891
 Certo, eu estava preocupado
 que algo tivesse acontecido.
 
-291
-00:11:46,875 --> 00:11:48,668
+279
+00:11:18,975 --> 00:11:20,768
 Sim, eu não consigo fazer isso.
 
-292
-00:11:48,751 --> 00:11:50,295
+280
+00:11:20,851 --> 00:11:22,395
 CLARE: Fazer o quê?
 ELI: Fazer isso, com você,
 
-293
-00:11:50,378 --> 00:11:51,880
+281
+00:11:22,478 --> 00:11:23,980
 se ele vai estar por perto
 o tempo todo.
 
-294
-00:11:51,963 --> 00:11:52,755
+282
+00:11:24,063 --> 00:11:24,855
 Olha, cara, me desculpa,
 não é culpa dela...
 
-295
-00:11:52,839 --> 00:11:55,925
+283
+00:11:24,939 --> 00:11:28,025
 Eu não estava falando com você.
 
-296
-00:11:56,009 --> 00:11:57,760
+284
+00:11:28,109 --> 00:11:29,860
 Clare, eu quero ficar com você.
 
-297
-00:11:57,844 --> 00:12:00,054
+285
+00:11:29,944 --> 00:11:32,154
 Eu não quero ficar
 com você e o Drew.
 
-298
-00:12:00,138 --> 00:12:02,432
+286
+00:11:32,238 --> 00:11:34,532
 DREW: Mas eu sou o pai.
 ELI: Ainda não estou falando com você!
 
-299
-00:12:04,392 --> 00:12:06,644
+287
+00:11:36,492 --> 00:11:38,744
 Clare?
 
-300
-00:12:06,728 --> 00:12:08,479
+288
+00:11:38,828 --> 00:11:40,579
 Se você quiser fazer isso,
 
-301
-00:12:08,563 --> 00:12:10,607
+289
+00:11:40,663 --> 00:11:42,707
 você tem que aceitar que
 o Drew vai estar envolvido.
 
-302
-00:12:10,690 --> 00:12:13,067
+290
+00:11:42,790 --> 00:11:45,167
 Você consegue fazer isso?
 
-303
-00:12:14,986 --> 00:12:17,238
+291
+00:11:47,086 --> 00:11:49,338
 Eu não sei.
 
-304
-00:12:22,827 --> 00:12:24,495
+292
+00:11:54,927 --> 00:11:56,595
 ♪♪
 
-305
-00:12:24,579 --> 00:12:27,081
+293
+00:11:56,679 --> 00:11:59,181
 ♪ Ei, ei! ♪
 
-306
-00:12:27,165 --> 00:12:28,708
+294
+00:11:59,265 --> 00:12:00,808
 Não estávamos falando de você,
 eu juro!
 
-307
-00:12:28,958 --> 00:12:31,169
+295
+00:12:01,058 --> 00:12:03,269
 ZOE:
 Eu entenderia se estivessem.
 
-308
-00:12:31,252 --> 00:12:33,588
+296
+00:12:03,352 --> 00:12:05,688
 Eu só queria dizer que
 devolvi o equipamento,
 
-309
-00:12:33,671 --> 00:12:35,965
+297
+00:12:05,771 --> 00:12:08,065
 e usei todo o dinheiro
 para comprar isso para vocês.
 
-310
-00:12:41,387 --> 00:12:42,847
+298
+00:12:13,487 --> 00:12:14,947
 Agora que não vamos precisar
 do dinheiro para as competições,
 
-311
-00:12:42,931 --> 00:12:44,057
+299
+00:12:15,031 --> 00:12:16,157
 eu achei que vocês mereciam
 
-312
-00:12:44,140 --> 00:12:46,059
+300
+00:12:16,240 --> 00:12:18,159
 aproveitar os frutos
 do seu trabalho.
 
-313
-00:12:47,894 --> 00:12:50,438
+301
+00:12:19,994 --> 00:12:22,538
 E eu queria me desculpar.
 
-314
-00:12:50,522 --> 00:12:52,106
+302
+00:12:22,622 --> 00:12:24,206
 Eu pensei que se conseguíssemos
 levar esta equipe até o fim,
 
-315
-00:12:52,190 --> 00:12:54,025
+303
+00:12:24,290 --> 00:12:26,125
 talvez isso pudesse desfazer
 alguma da feiúra
 
-316
-00:12:54,108 --> 00:12:56,194
+304
+00:12:26,208 --> 00:12:28,294
 que eu passei este ano.
 
-317
-00:12:56,277 --> 00:12:57,820
+305
+00:12:28,377 --> 00:12:29,920
 Tudo o que eu sempre quis foi ser
 a capitã incrível
 
-318
-00:12:57,904 --> 00:13:00,865
+306
+00:12:30,004 --> 00:12:32,965
 de uma equipe de líderes de torcida
 ainda mais incrível.
 
-319
-00:13:00,949 --> 00:13:02,283
+307
+00:12:33,049 --> 00:12:34,383
 Aproveitem os presentes, meninas.
 
-320
-00:13:06,079 --> 00:13:08,039
+308
+00:12:38,179 --> 00:12:40,139
 ♪ Ei, ei! ♪
 
-321
-00:13:11,125 --> 00:13:12,544
+309
+00:12:43,225 --> 00:12:44,644
 Se alguma de vocês
 mudar de ideia,
 
-322
-00:13:12,627 --> 00:13:15,713
+310
+00:12:44,727 --> 00:12:47,813
 eu estarei no vestiário
 depois da aula.
 
-323
-00:13:15,797 --> 00:13:20,760
+311
+00:12:47,897 --> 00:12:52,860
 ♪♪
 
-324
-00:13:20,844 --> 00:13:23,346
+312
+00:12:52,944 --> 00:12:55,446
 "Estas foram algumas das
 semanas mais difíceis da minha vida,
 
-325
-00:13:23,429 --> 00:13:26,391
+313
+00:12:55,529 --> 00:12:58,491
 mas acho que esse é
 o objetivo.
 
-326
-00:13:26,474 --> 00:13:28,643
+314
+00:12:58,574 --> 00:13:00,743
 Há algumas coisas
 que eu gostaria de te dizer,
 
-327
-00:13:28,726 --> 00:13:30,645
+315
+00:13:00,826 --> 00:13:02,745
 significaria muito para mim
 se você pudesse vir me visitar.
 
-328
-00:13:30,728 --> 00:13:32,647
+316
+00:13:02,828 --> 00:13:04,747
 Luke."
 
-329
-00:13:32,730 --> 00:13:34,691
+317
+00:13:04,830 --> 00:13:06,791
 Pesado.
 
-330
-00:13:34,774 --> 00:13:36,985
+318
+00:13:06,874 --> 00:13:09,085
 Não admira que você estivesse
 tão preocupada.
 
-331
-00:13:37,068 --> 00:13:38,862
+319
+00:13:09,168 --> 00:13:10,962
 Me desculpa por ter te atacado antes.
 
-332
-00:13:38,945 --> 00:13:41,573
+320
+00:13:11,045 --> 00:13:13,673
 Não, não precisa se desculpar.
 
-333
-00:13:41,656 --> 00:13:43,825
+321
+00:13:13,756 --> 00:13:15,925
 (SINAL TOCA)
 
-334
-00:13:43,908 --> 00:13:46,661
+322
+00:13:16,008 --> 00:13:18,761
 "Significaria muito para mim."
 
-335
-00:13:46,744 --> 00:13:47,745
+323
+00:13:18,844 --> 00:13:19,845
 Significaria muito para mim
 se ele não fosse um estuprador!
 
-336
-00:13:47,829 --> 00:13:49,414
+324
+00:13:19,929 --> 00:13:21,514
 Becky...
 
-337
-00:13:49,497 --> 00:13:50,498
+325
+00:13:21,597 --> 00:13:22,598
 Meus pais querem que eu seja
 a pessoa maior,
 
-338
-00:13:50,582 --> 00:13:53,084
+326
+00:13:22,682 --> 00:13:25,184
 e vá vê-lo.
 Mas talvez eu não queira,
 
-339
-00:13:53,168 --> 00:13:54,752
+327
+00:13:25,268 --> 00:13:26,852
 talvez eu queira ser a pessoa menor
 por uma vez!
 
-340
-00:13:54,836 --> 00:13:57,213
+328
+00:13:26,936 --> 00:13:29,313
 Então, você nunca vai
 visitá-lo?
 
-341
-00:13:57,297 --> 00:13:58,923
+329
+00:13:29,397 --> 00:13:31,023
 Se eu for falar com ele, ninguém
 vai gostar do que eu tenho a dizer.
 
-342
-00:13:59,007 --> 00:14:00,341
+330
+00:13:31,107 --> 00:13:32,441
 Sim, mas se você guardar
 tudo isso para si,
 
-343
-00:14:00,425 --> 00:14:02,552
+331
+00:13:32,525 --> 00:13:34,652
 você pode explodir,
 ou implodir!
 
-344
-00:14:02,635 --> 00:14:05,597
+332
+00:13:34,735 --> 00:13:37,697
 E nenhuma dessas opções
 parece muito saudável.
 
-345
-00:14:05,680 --> 00:14:08,349
+333
+00:13:37,780 --> 00:13:40,449
 SR. PERINO:
 OK, quem está animado com
 a reconstrução pós-guerra?
 
-346
-00:14:08,433 --> 00:14:11,769
+334
+00:13:40,533 --> 00:13:43,869
 Todo mundo? Ótimo!
 
-347
-00:14:11,853 --> 00:14:14,480
+335
+00:13:43,953 --> 00:13:46,580
 Vamos começar com os
 países não comunistas.
 
-348
-00:14:14,564 --> 00:14:17,150
+336
+00:13:46,664 --> 00:13:49,250
 Porque... alerta de spoiler!
 A União Soviética impediu...
 
-349
-00:14:17,233 --> 00:14:25,366
+337
+00:13:49,333 --> 00:13:57,466
 ♪♪
 
-350
-00:14:25,450 --> 00:14:27,619
+338
+00:13:57,550 --> 00:13:59,719
 (SUSPIRA PROFUNDAMENTE)
 
-351
-00:14:30,246 --> 00:14:31,623
+339
+00:14:02,346 --> 00:14:03,723
 (LÍDERES DE TORCIDA CONVERSAM)
 
-352
-00:14:33,917 --> 00:14:35,877
+340
+00:14:06,017 --> 00:14:07,977
 Você estava certa, Zoe.
 
-353
-00:14:36,085 --> 00:14:37,420
+341
+00:14:08,185 --> 00:14:09,520
 JACK:
 Nós desistimos muito fácil.
 
-354
-00:14:37,504 --> 00:14:39,422
+342
+00:14:09,604 --> 00:14:11,522
 Então, estamos aqui,
 e estamos prontas para trabalhar.
 
-355
-00:14:39,506 --> 00:14:40,924
+343
+00:14:11,606 --> 00:14:13,024
 E se você quiser devolver isso
 para pegar o equipamento de volta,
 
-356
-00:14:41,007 --> 00:14:42,175
+344
+00:14:13,107 --> 00:14:14,275
 tudo bem.
 
-357
-00:14:42,258 --> 00:14:45,053
+345
+00:14:14,358 --> 00:14:17,153
 Não, eles foram um presente.
 
-358
-00:14:45,136 --> 00:14:46,596
+346
+00:14:17,236 --> 00:14:18,696
 E se todas vocês concordarem
 com a Frankie,
 
-359
-00:14:46,679 --> 00:14:51,059
+347
+00:14:18,779 --> 00:14:23,159
 e acharem que devemos parar
 de usar o Oomfchat, podemos.
 
-360
-00:14:51,142 --> 00:14:54,729
+348
+00:14:23,242 --> 00:14:26,829
 Mas pensem em todas
 as possibilidades!
 
-361
-00:14:54,812 --> 00:14:57,273
+349
+00:14:26,912 --> 00:14:29,373
 Bolsas combinando para
 combinar com essas pulseiras?
 
-362
-00:14:59,776 --> 00:15:02,695
+350
+00:14:31,876 --> 00:14:34,795
 Se estamos realmente ganhando
 tanto, seria burrice parar.
 
-363
-00:15:02,779 --> 00:15:04,822
+351
+00:14:34,879 --> 00:14:36,922
 Fiscalmente irresponsável, até.
 
-364
-00:15:04,906 --> 00:15:07,617
+352
+00:14:37,006 --> 00:14:39,717
 Então está decidido.
 
-365
-00:15:07,700 --> 00:15:09,494
+353
+00:14:39,800 --> 00:14:41,594
 (GEME)
 
-366
-00:15:09,577 --> 00:15:13,456
+354
+00:14:41,677 --> 00:14:45,556
 Só uma coisa.
 
-367
-00:15:13,540 --> 00:15:14,832
+355
+00:14:45,640 --> 00:14:46,932
 Há algo que você gostaria
 de compartilhar
 
-368
-00:15:14,916 --> 00:15:16,835
+356
+00:14:47,016 --> 00:14:48,935
 com suas colegas de equipe, Frankie?
 
-369
-00:15:16,918 --> 00:15:18,336
+357
+00:14:49,018 --> 00:14:50,436
 Tipo o quê?
 
-370
-00:15:18,419 --> 00:15:19,629
+358
+00:14:50,519 --> 00:14:51,729
 Me informaram
 
-371
-00:15:19,712 --> 00:15:22,006
+359
+00:14:51,812 --> 00:14:54,106
 que a Francesca não tem
 cumprido com sua parte.
 
-372
-00:15:22,090 --> 00:15:23,800
+360
+00:14:54,190 --> 00:14:55,900
 Eu simplesmente não consegui fazer isso.
 
-373
-00:15:23,883 --> 00:15:25,552
+361
+00:14:55,983 --> 00:14:57,652
 Desculpa, o que está acontecendo?
 
-374
-00:15:25,635 --> 00:15:27,011
+362
+00:14:57,735 --> 00:14:59,111
 A Frankie não tem
 usado o Oomfchat.
 
-375
-00:15:27,095 --> 00:15:29,305
+363
+00:14:59,195 --> 00:15:01,405
 Simplesmente não é quem eu sou!
 
-376
-00:15:29,389 --> 00:15:31,140
+364
+00:15:01,489 --> 00:15:03,240
 E você acha que é quem
 o resto de nós somos?!
 
-377
-00:15:31,224 --> 00:15:33,268
+365
+00:15:03,324 --> 00:15:05,368
 ZOE:
 Você nos traiu, Frankie.
 
-378
-00:15:33,351 --> 00:15:34,310
+366
+00:15:05,451 --> 00:15:06,410
 E se eu vou levar
 esta equipe até o fim,
 
-379
-00:15:34,394 --> 00:15:37,856
+367
+00:15:06,494 --> 00:15:09,956
 eu preciso de todo mundo a bordo!
 
-380
-00:15:37,939 --> 00:15:41,943
+368
+00:15:10,039 --> 00:15:14,043
 O que você está dizendo?
 
-381
-00:15:42,026 --> 00:15:44,320
+369
+00:15:14,126 --> 00:15:16,420
 Estou dizendo que você precisa
 fazer a sua parte,
 
-382
-00:15:44,404 --> 00:15:47,156
+370
+00:15:16,504 --> 00:15:19,256
 ou você não é mais bem-vinda
 nesta equipe.
 
-383
-00:15:47,240 --> 00:15:48,950
+371
+00:15:19,340 --> 00:15:21,050
 E nem pense
 em nos dedurar.
 
-384
-00:15:49,033 --> 00:15:51,953
+372
+00:15:21,133 --> 00:15:24,053
 Você está tão implicada
 quanto nós.
 
-385
-00:15:52,036 --> 00:15:54,247
+373
+00:15:24,136 --> 00:15:26,347
 Então...
 o que vai ser?
 
-386
-00:15:57,834 --> 00:15:59,836
+374
+00:15:29,934 --> 00:15:31,936
 Eu acho que eu desisto.
 
-387
-00:15:59,919 --> 00:16:02,922
+375
+00:15:32,019 --> 00:15:35,022
 LOLA:
 Frankie!
 
-388
-00:16:10,763 --> 00:16:13,057
+376
+00:15:42,863 --> 00:15:45,157
 (SUSPIRA)
 
-389
-00:16:13,141 --> 00:16:16,519
+377
+00:15:45,241 --> 00:15:48,619
 (PORTA BATE)
 
-390
-00:16:16,603 --> 00:16:19,689
+378
+00:15:48,703 --> 00:15:51,789
 GUARDA:
 Vire-se, levante os braços.
 
-391
-00:16:19,772 --> 00:16:22,483
+379
+00:15:51,872 --> 00:15:54,583
 Estendidos, como um "T".
 
-392
-00:16:25,445 --> 00:16:27,530
+380
+00:15:57,545 --> 00:15:59,630
 O que você está procurando?
 
-393
-00:16:27,614 --> 00:16:30,533
+381
+00:15:59,714 --> 00:16:02,633
 GUARDA:
 Facas, drogas,
 qualquer outro contrabando.
 
-394
-00:16:30,617 --> 00:16:32,493
+382
+00:16:02,717 --> 00:16:04,593
 As pessoas tentam trazer
 essas coisas aqui?
 
-395
-00:16:32,577 --> 00:16:34,078
+383
+00:16:04,677 --> 00:16:06,178
 GUARDA:
 Você não sabe nem a metade.
 
-396
-00:16:34,162 --> 00:16:35,747
+384
+00:16:06,262 --> 00:16:07,847
 (VOZ MURMURA NO RÁDIO)
 
-397
-00:16:35,830 --> 00:16:40,335
+385
+00:16:07,930 --> 00:16:12,435
 GUARDA:
 Por aqui.
 
-398
-00:16:40,418 --> 00:16:42,295
+386
+00:16:12,518 --> 00:16:14,395
 Significa muito para mim
 que você esteja aqui.
 
-399
-00:16:42,378 --> 00:16:45,632
+387
+00:16:14,478 --> 00:16:17,732
 BECKY:
 É, bem, hum...
 A mãe disse que você queria me ver?
 
-400
-00:16:45,715 --> 00:16:48,468
+388
+00:16:17,815 --> 00:16:20,568
 E sua carta dizia que você queria
 me contar algo.
 
-401
-00:16:48,551 --> 00:16:50,970
+389
+00:16:20,651 --> 00:16:23,070
 Sim, Becky,
 eu queria te dizer que...
 
-402
-00:16:52,764 --> 00:16:55,642
+390
+00:16:24,864 --> 00:16:27,742
 Eu não te culpo.
 
-403
-00:16:58,895 --> 00:17:00,563
+391
+00:16:30,995 --> 00:16:32,663
 Você não me culpa?!
 
-404
-00:17:00,647 --> 00:17:02,065
+392
+00:16:32,747 --> 00:16:34,165
 Por fazer o que você fez.
 
-405
-00:17:02,148 --> 00:17:05,568
+393
+00:16:34,248 --> 00:16:37,668
 Por fazer a coisa certa,
 você quer dizer?
 
-406
-00:17:05,652 --> 00:17:07,403
+394
+00:16:37,752 --> 00:16:39,503
 Nossa, isso é realmente
 muito nobre da sua parte, Luke!
 
-407
-00:17:07,487 --> 00:17:08,821
+395
+00:16:39,587 --> 00:16:40,921
 Você quer uma medalha,
 ou algo assim?!
 
-408
-00:17:08,905 --> 00:17:10,698
+396
+00:16:41,005 --> 00:16:42,798
 Que tal uma ovação de pé?
 
-409
-00:17:10,782 --> 00:17:12,325
+397
+00:16:42,882 --> 00:16:44,425
 Vamos tentar lembrar qual de nós
 está na prisão aqui, OK?!
 
-410
-00:17:12,408 --> 00:17:13,910
+398
+00:16:44,508 --> 00:16:46,010
 Eu estou tentando me arrepender!
 
-411
-00:17:13,993 --> 00:17:17,789
+399
+00:16:46,093 --> 00:16:49,889
 BECKY: Quem se importa?
 LUKE: O quê?
 
-412
-00:17:17,872 --> 00:17:18,289
+400
+00:16:49,972 --> 00:16:50,389
 BECKY:
 Quem se importa
 se você está tentando se arrepender?!
 
-413
-00:17:18,373 --> 00:17:23,378
+401
+00:16:50,473 --> 00:16:55,478
 Isso não muda o que você fez!
 
-414
-00:17:23,461 --> 00:17:26,714
+402
+00:16:55,561 --> 00:16:58,814
 Minha vida é uma droga agora,
 e é tudo culpa sua.
 
-415
-00:17:30,426 --> 00:17:33,763
+403
+00:17:02,526 --> 00:17:05,863
 Você errou, e não importa o que
 você diga ou faça,
 
-416
-00:17:33,847 --> 00:17:36,182
+404
+00:17:05,947 --> 00:17:08,282
 não vai melhorar as coisas.
 
-417
-00:17:38,059 --> 00:17:40,937
+405
+00:17:10,159 --> 00:17:13,037
 ♪ Você vai... ♪
 
-418
-00:17:41,020 --> 00:17:42,730
+406
+00:17:13,120 --> 00:17:14,830
 ♪ Cair fora ♪
 
-419
-00:17:44,566 --> 00:17:45,441
+407
+00:17:16,666 --> 00:17:17,541
 ♪ E vai... ♪
 
-420
-00:17:51,406 --> 00:17:52,699
+408
+00:17:23,506 --> 00:17:24,799
 Eu sei que não tenho
 muita experiência,
 
-421
-00:17:54,075 --> 00:17:55,702
+409
+00:17:26,175 --> 00:17:27,802
 mas ser assistente de produção me ensinou
 a carregar dez smoothies
 
-422
-00:17:55,785 --> 00:17:57,912
+410
+00:17:27,885 --> 00:17:30,012
 de uma vez, então...
 
-423
-00:17:57,996 --> 00:18:00,957
+411
+00:17:30,096 --> 00:17:33,057
 Certo.
 
-424
-00:18:01,040 --> 00:18:03,585
+412
+00:17:33,140 --> 00:17:35,685
 Uh, tudo bem, então como está sua
 disponibilidade
 
-425
-00:18:03,668 --> 00:18:05,503
+413
+00:17:35,768 --> 00:17:37,603
 nos próximos meses?
 
-426
-00:18:05,587 --> 00:18:07,630
+414
+00:17:37,687 --> 00:17:39,730
 Sim, posso ter um café torrado escuro grande
 e um descafeinado médio.
 
-427
-00:18:07,714 --> 00:18:09,924
+415
+00:17:39,814 --> 00:17:42,024
 Certifique-se de que seja realmente descafeinado.
 
-428
-00:18:10,008 --> 00:18:11,092
+416
+00:17:42,108 --> 00:17:43,192
 GAROTA: Sem problemas.
 DREW: Ela está grávida.
 
-429
-00:18:11,176 --> 00:18:13,761
+417
+00:17:43,276 --> 00:17:45,861
 SPINNER: Eli?
 ELI: Hum?
 
-430
-00:18:13,845 --> 00:18:14,929
+418
+00:17:45,945 --> 00:17:47,029
 Sua disponibilidade,
 nos próximos meses.
 
-431
-00:18:15,013 --> 00:18:17,473
+419
+00:17:47,113 --> 00:17:49,573
 Nós realmente precisamos de ajuda.
 
-432
-00:18:17,557 --> 00:18:20,685
+420
+00:17:49,657 --> 00:17:52,785
 M-me desculpe, eu só tenho que
 cuidar de uma coisa. OK?
 
-433
-00:18:22,562 --> 00:18:24,439
+421
+00:17:54,662 --> 00:17:56,539
 Crianças!
 
-434
-00:18:24,522 --> 00:18:26,191
+422
+00:17:56,622 --> 00:17:58,291
 Drew! Posso falar com você?
 
-435
-00:18:26,274 --> 00:18:27,483
+423
+00:17:58,374 --> 00:17:59,583
 Olha, cara, talvez seja melhor
 se ficarmos
 
-436
-00:18:27,567 --> 00:18:28,818
+424
+00:17:59,667 --> 00:18:00,918
 fora do caminho um do outro.
 
-437
-00:18:29,152 --> 00:18:29,944
+425
+00:18:01,252 --> 00:18:02,044
 Você engravida minha alma gêmea,
 arruína minha vida,
 
-438
-00:18:30,028 --> 00:18:31,070
+426
+00:18:02,128 --> 00:18:03,170
 e isso é tudo
 o que você tem a dizer?!
 
-439
-00:18:31,154 --> 00:18:32,197
+427
+00:18:03,254 --> 00:18:04,297
 Bem, é uma situação
 complicada.
 
-440
-00:18:32,280 --> 00:18:35,200
+428
+00:18:04,380 --> 00:18:07,300
 É,
 e quem fez a bagunça?!
 
-441
-00:18:35,283 --> 00:18:36,743
+429
+00:18:07,383 --> 00:18:08,843
 Ei, talvez possamos tentar
 ser civilizados, OK?
 
-442
-00:18:36,826 --> 00:18:38,870
+430
+00:18:08,926 --> 00:18:10,970
 Pelo menos pelo bem da Clare?
 
-443
-00:18:38,953 --> 00:18:40,538
+431
+00:18:11,053 --> 00:18:12,638
 Cala a boca.
 
-444
-00:18:40,622 --> 00:18:41,873
+432
+00:18:12,722 --> 00:18:13,973
 Você pode se acalmar, cara?
 
-445
-00:18:41,956 --> 00:18:42,999
+433
+00:18:14,056 --> 00:18:15,099
 Você acha que a Clare vai querer
 nosso filho
 
-446
-00:18:43,082 --> 00:18:45,293
+434
+00:18:15,182 --> 00:18:17,393
 perto de um maluco
 como você?
 
-447
-00:18:45,376 --> 00:18:49,047
+435
+00:18:17,476 --> 00:18:21,147
 CLARE:
 Ai meu Deus! Eli!
 O que há de errado com você?!
 
-448
-00:18:49,130 --> 00:18:50,882
+436
+00:18:21,230 --> 00:18:22,982
 Tudo bem, eu mereci.
 
-449
-00:18:50,965 --> 00:18:52,800
+437
+00:18:23,065 --> 00:18:24,900
 Não, você não mereceu!
 
-450
-00:18:52,884 --> 00:18:55,011
+438
+00:18:24,984 --> 00:18:27,111
 CLARE: Você se sente melhor agora?
 ELI: Não, na verdade, não!
 
-451
-00:18:55,094 --> 00:18:56,054
+439
+00:18:27,194 --> 00:18:28,154
 Todo esse tempo eu pensei
 que estava bravo com ele,
 
-452
-00:18:56,137 --> 00:18:59,432
+440
+00:18:28,237 --> 00:18:31,532
 mas sabe, na verdade,
 estou bravo com você!
 
-453
-00:18:59,516 --> 00:19:01,142
+441
+00:18:31,616 --> 00:18:33,242
 Estou muito,
 muito bravo com você!
 
-454
-00:19:13,238 --> 00:19:15,156
+442
+00:18:45,338 --> 00:18:47,256
 Você estava perguntando
 sobre minha disponibilidade?
 
-455
-00:19:15,240 --> 00:19:17,575
+443
+00:18:47,340 --> 00:18:49,675
 Parece que estou livre
 pelo resto do verão.
 
-456
-00:19:17,659 --> 00:19:18,576
+444
+00:18:49,759 --> 00:18:50,676
 Bem, então você está contratado.
 
-457
-00:19:18,660 --> 00:19:20,036
+445
+00:18:50,760 --> 00:18:52,136
 (RI)
 
-458
-00:19:22,664 --> 00:19:24,499
+446
+00:18:54,764 --> 00:18:56,599
 (CARRO RONCA)
 
-459
-00:19:28,461 --> 00:19:32,006
+447
+00:19:00,561 --> 00:19:04,106
 SRA. BAKER:
 Você acha que algum dia
 conseguirá perdoá-lo?
 
-460
-00:19:32,090 --> 00:19:34,634
+448
+00:19:04,190 --> 00:19:06,734
 Eu não tenho ideia.
 
-461
-00:19:34,717 --> 00:19:36,427
+449
+00:19:06,817 --> 00:19:08,527
 Eu só pensei que você estava começando
 a ficar bem com tudo,
 
-462
-00:19:36,511 --> 00:19:37,929
+450
+00:19:08,611 --> 00:19:10,029
 sabe, com ele.
 
-463
-00:19:38,012 --> 00:19:40,431
+451
+00:19:10,112 --> 00:19:12,531
 Como eu poderia estar bem
 com ele, mãe?
 
-464
-00:19:40,515 --> 00:19:41,766
+452
+00:19:12,615 --> 00:19:13,866
 Olha, eu não estava fazendo nenhum
 favor a ninguém
 
-465
-00:19:41,850 --> 00:19:44,686
+453
+00:19:13,950 --> 00:19:16,786
 fingindo que estava tudo bem.
 
-466
-00:19:46,646 --> 00:19:49,065
+454
+00:19:18,746 --> 00:19:21,165
 Eu tenho que ir.
 
-467
-00:19:51,025 --> 00:19:52,402
+455
+00:19:23,125 --> 00:19:24,502
 (SUSPIRA)
 Ei, Jonah?
 
-468
-00:19:54,821 --> 00:19:56,865
+456
+00:19:26,921 --> 00:19:28,965
 Oh, você está falando comigo,
 é uma surpresa.
 
-469
-00:19:56,948 --> 00:19:59,158
+457
+00:19:29,048 --> 00:19:31,258
 BECKY:
 Você estava certo.
 
-470
-00:19:59,242 --> 00:20:02,287
+458
+00:19:31,342 --> 00:19:34,387
 Sobre com quem eu estava
 realmente brava.
 
-471
-00:20:02,370 --> 00:20:07,166
+459
+00:19:34,470 --> 00:19:39,266
 E sobre eu não ser feita
 para o rock and roll.
 
-472
-00:20:07,250 --> 00:20:09,669
+460
+00:19:39,350 --> 00:19:41,769
 Eu realmente queria falar
 com você sobre isso.
 
-473
-00:20:09,752 --> 00:20:11,421
+461
+00:19:41,852 --> 00:19:43,521
 O que você quer dizer?
 
-474
-00:20:11,504 --> 00:20:12,505
+462
+00:19:43,604 --> 00:19:44,605
 Sua versão esquisita
 daquela música do "Runaways"
 
-475
-00:20:12,589 --> 00:20:15,091
+463
+00:19:44,689 --> 00:19:47,191
 ficou presa na minha cabeça
 o dia todo.
 
-476
-00:20:15,175 --> 00:20:17,594
+464
+00:19:47,275 --> 00:19:49,694
 Você tem algo
 meio inegável.
 
-477
-00:20:17,677 --> 00:20:19,012
+465
+00:19:49,777 --> 00:19:51,112
 Obrigada?
 
-478
-00:20:19,095 --> 00:20:21,472
+466
+00:19:51,195 --> 00:19:53,572
 Certo,
 se nos juntarmos,
 
-479
-00:20:21,556 --> 00:20:23,183
+467
+00:19:53,656 --> 00:19:55,283
 talvez possamos fazer
 algo meio especial.
 
-480
-00:20:23,266 --> 00:20:27,478
+468
+00:19:55,366 --> 00:19:59,578
 Só pense nisso.
 
-481
-00:20:27,562 --> 00:20:29,647
+469
+00:19:59,662 --> 00:20:01,747
 DREW:
 Ei.
 
-482
-00:20:29,731 --> 00:20:31,608
+470
+00:20:01,831 --> 00:20:03,708
 Oh, nossa!
 
-483
-00:20:31,691 --> 00:20:34,152
+471
+00:20:03,791 --> 00:20:06,252
 É, as coisas ficaram meio...
 complicadas.
 
-484
-00:20:34,235 --> 00:20:35,653
+472
+00:20:06,335 --> 00:20:07,753
 Bem, o que mais há de novo?
 
-485
-00:20:35,737 --> 00:20:39,449
+473
+00:20:07,837 --> 00:20:11,549
 (RI)
 Bem, você está bem?
 
-486
-00:20:39,532 --> 00:20:41,910
+474
+00:20:11,632 --> 00:20:14,010
 Sim, na verdade.
 Eu meio que estou.
