@@ -929,1123 +929,1115 @@ Porta número três!
 
 206
 00:08:58,706 --> 00:09:00,124
-
-207
-00:08:58,706 --> 00:09:00,124
 Aww!
 Eu te disse!
 
-208
+207
 00:09:01,125 --> 00:09:02,335
 E aí, querida?
 
-209
+208
 00:09:02,418 --> 00:09:04,796
 Hum... quando você fizer
 o tratamento,
 
-210
+209
 00:09:04,879 --> 00:09:07,173
 você vai perder
 todo o seu cabelo?
 
-211
+210
 00:09:07,257 --> 00:09:09,133
 Mm, não,
 não com radioterapia.
 
-212
+211
 00:09:09,217 --> 00:09:10,218
 Que bom.
 
-213
+212
 00:09:13,012 --> 00:09:15,348
 Mas ainda pode ser assustador.
 
-214
+213
 00:09:15,431 --> 00:09:19,018
 Eu vou estar cansada;
 provavelmente enjoada.
 
-215
+214
 00:09:19,102 --> 00:09:20,979
 Mas ela vai ficar bem,
 certo?
 
-216
+215
 00:09:21,062 --> 00:09:23,273
 O quê, esta velha guerreira?
 
-217
+216
 00:09:23,356 --> 00:09:25,149
 Claro!
 
-218
+217
 00:09:25,233 --> 00:09:27,902
 Eu gostaria muito que você estivesse na
 consulta médica amanhã.
 
-219
+218
 00:09:30,655 --> 00:09:32,282
 Que tal. Depois do jantar,
 por que não fazemos
 
-220
+219
 00:09:32,365 --> 00:09:33,867
 as unhas uma da outra?
 
-221
+220
 00:09:33,950 --> 00:09:35,994
 Eu não posso deixar o médico bonitão
 me ver com unhas assim.
 
-222
+221
 00:09:36,077 --> 00:09:38,246
 Olha só!
 
-223
+222
 00:09:38,329 --> 00:09:39,873
 HAROLD:
 Vamos torcer para que ele esteja mais focado
 na sua saúde
 
-224
+223
 00:09:39,956 --> 00:09:40,874
 do que nas suas unhas.
 
-225
+224
 00:09:40,957 --> 00:09:43,960
 Aww!
 Não fique com ciúmes, querido!
 
-226
+225
 00:09:44,043 --> 00:09:45,420
 Tanto faz!
 
-227
+226
 00:09:45,503 --> 00:09:47,630
 Como vocês conseguem rir
 agora?
 
-228
+227
 00:09:47,714 --> 00:09:48,631
 Anya!
 
-229
+228
 00:09:48,715 --> 00:09:50,675
 Não, quero dizer, você acabou de dizer
 que ela pode não ficar bem,
 
-230
+229
 00:09:50,758 --> 00:09:51,885
 e vocês estão agindo
 como se nada estivesse errado.
 
-231
+230
 00:09:51,968 --> 00:09:53,970
 Vocês não estão tristes?
 Ou...
 
-232
+231
 00:09:54,971 --> 00:09:56,181
 HAROLD:
 Claro que sim, abelhinha,
 
-233
+232
 00:09:56,264 --> 00:09:58,850
 mas não podemos parar de viver.
 
-234
+233
 00:10:01,394 --> 00:10:02,937
 Certo, eu não consigo lidar
 com vocês agora.
 
-235
+234
 00:10:03,021 --> 00:10:03,938
 Eu vou para a escola
 
-236
+235
 00:10:04,022 --> 00:10:05,356
 e vou terminar
 meu projeto, ok?
 
-237
+236
 00:10:05,440 --> 00:10:06,441
 Anya?
 
-238
+237
 00:10:07,775 --> 00:10:08,776
 (GEME)
 
-239
+238
 00:10:11,696 --> 00:10:12,947
 AVÓ:
 Você sempre me leva
 a restaurantes
 
-240
+239
 00:10:13,031 --> 00:10:14,240
 com fotos no cardápio!
 
-241
+240
 00:10:14,324 --> 00:10:15,909
 Você está tentando me dizer
 alguma coisa?
 
-242
+241
 00:10:15,992 --> 00:10:18,578
 Não, mãe. Nós só ouvimos dizer
 que a comida é boa aqui.
 
-243
+242
 00:10:18,661 --> 00:10:20,079
 Nem uma risadinha!
 
-244
+243
 00:10:20,163 --> 00:10:22,874
 A Gracie sempre gosta das minhas piadas -
 onde ela está?
 
-245
+244
 00:10:22,957 --> 00:10:25,126
 Hum, ela está triste
 por não ter conseguido vir,
 
-246
+245
 00:10:25,210 --> 00:10:27,712
 mas, sabe, ela tinha
 compromissos depois da aula.
 
-247
+246
 00:10:27,795 --> 00:10:28,796
 Oi.
 
-248
+247
 00:10:30,924 --> 00:10:32,008
 OMAR:
 Gracie.
 
-249
+248
 00:10:33,009 --> 00:10:35,053
 Que bom que você conseguiu vir.
 
-250
+249
 00:10:35,136 --> 00:10:37,305
 DREW:
 É. Não te vejo
 há um tempo.
 
-251
+250
 00:10:43,728 --> 00:10:44,771
 (TELEFONE APITA)
 
-252
+251
 00:10:46,856 --> 00:10:49,192
 Ei, Holly J,
 onde vocês estão?
 
-253
+252
 00:10:49,275 --> 00:10:51,945
 Eu pensei que iríamos trabalhar
 em Pompeia...
 
-254
+253
 00:10:53,571 --> 00:10:56,991
 E claro que você terminou
 sem mim.
 
-255
+254
 00:10:57,075 --> 00:10:58,701
 Tchau.
 
-256
+255
 00:10:58,785 --> 00:11:03,081
 ♪ E eu sangro
 como qualquer um ♪
 
-257
+256
 00:11:06,668 --> 00:11:10,380
 ♪ Às vezes, não é todo mundo ♪
 
-258
+257
 00:11:10,463 --> 00:11:14,717
 Vocês todos estão prestes a morrer
 e nem sabem disso.
 
-259
+258
 00:11:18,221 --> 00:11:23,476
 ♪ Eu sei que às vezes
 eu estou apenas correndo solto ♪
 
-260
+259
 00:11:26,062 --> 00:11:29,148
 ♪ Eu me sinto
 como uma criança ♪
 
-261
+260
 00:11:29,232 --> 00:11:30,567
 ♪ Mas me diga ♪
 
-262
+261
 00:11:30,650 --> 00:11:32,986
 ♪ Não é todo mundo ♪
 
-263
+262
 00:11:35,738 --> 00:11:40,660
 ♪ Às vezes, não é todo mundo ♪
 
-264
+263
 00:11:42,829 --> 00:11:47,166
 ♪ Às vezes, não é todo mundo ♪
 
-265
+264
 00:11:51,546 --> 00:11:52,589
 ♪ Às vezes... ♪
 
-266
+265
 00:11:52,672 --> 00:11:54,340
 Eu estava limpando
 uma gaveta velha,
 
-267
+266
 00:11:54,424 --> 00:11:55,175
 e lá estavam elas.
 
-268
+267
 00:11:55,258 --> 00:11:56,259
 Oh!
 
-269
+268
 00:11:58,344 --> 00:12:00,096
 AUDRA:
 Gracie e Drew
 eram melhores amigos
 
-270
+269
 00:12:00,180 --> 00:12:01,931
 desde o dia em que se conheceram.
 
-271
+270
 00:12:02,015 --> 00:12:04,309
 OMAR:
 Essa foto foi tirada
 logo depois do nosso casamento.
 
-272
+271
 00:12:04,392 --> 00:12:06,728
 Uma garota tão linda.
 
-273
+272
 00:12:08,438 --> 00:12:11,983
 OMAR:
 Ah, é, que livro você estava
 esmagando aí, Gracie?
 
-274
+273
 00:12:16,196 --> 00:12:17,989
 Na verdade, eu tenho algo
 para contar à vovó.
 
-275
+274
 00:12:18,072 --> 00:12:19,824
 Gracie, por favor.
 
-276
+275
 00:12:25,205 --> 00:12:26,206
 Eu estou, uh...
 
-277
+276
 00:12:28,666 --> 00:12:30,960
 fazendo aulas de dança de salão.
 
-278
+277
 00:12:31,044 --> 00:12:34,047
 AVÓ:
 Oh, que maravilha.
 
-279
+278
 00:12:36,382 --> 00:12:38,176
 Sinto tanto a sua falta.
 
-280
+279
 00:12:53,024 --> 00:12:56,319
 ♪ Eu gritei
 em uma noite enluarada ♪
 
-281
+280
 00:12:56,402 --> 00:13:00,740
 ♪ Eu estava pensando no passado ♪
 
-282
+281
 00:13:02,742 --> 00:13:06,079
 ♪ Brisa fria
 me domina ♪
 
-283
+282
 00:13:06,162 --> 00:13:09,582
 ♪ Whoa...
 Ele era um amigo meu ♪
 
-284
+283
 00:13:09,666 --> 00:13:11,292
 DREW:
 (BATENDO) Abre.
 Você está aí dentro há séculos!
 
-285
+284
 00:13:11,376 --> 00:13:12,335
 Vamos!
 
-286
+285
 00:13:12,418 --> 00:13:15,672
 ♪ Eu continuarei mirando
 para o sol ♪
 
-287
+286
 00:13:15,755 --> 00:13:19,759
 ♪ Para que minhas sombras
 fiquem para trás ♪
 
-288
+287
 00:13:20,802 --> 00:13:24,764
 ♪ Whoa...
 e a vida apenas desperdiçando meu tempo ♪
 
-289
+288
 00:13:25,765 --> 00:13:29,435
 ♪ Whoa...
 e a vida apenas desperdiçando meu tempo ♪
 
-290
+289
 00:13:36,317 --> 00:13:39,070
 HOLLY J:
 Isso é um desastre.
 
-291
+290
 00:13:39,153 --> 00:13:40,363
 Vamos ser reprovadas!
 
-292
+291
 00:13:40,446 --> 00:13:42,115
 Você tem algo
 a dizer em sua defesa?!
 
-293
+292
 00:13:43,116 --> 00:13:44,701
 Não.
 
-294
+293
 00:13:44,784 --> 00:13:45,702
 Me desculpe.
 
-295
+294
 00:13:45,785 --> 00:13:47,203
 Eu não acredito que
 você colocaria nossas notas em risco
 
-296
+295
 00:13:47,287 --> 00:13:49,539
 por algo tão estúpido.
 
-297
+296
 00:13:49,622 --> 00:13:50,456
 Com licença?
 
-298
+297
 00:13:50,540 --> 00:13:51,291
 Vamos, Anya!
 
-299
+298
 00:13:51,374 --> 00:13:53,626
 Você não acha
 que está exagerando, só...?
 
-300
+299
 00:13:53,710 --> 00:13:54,961
 ANYA:
 Exagerando?!
 
-301
+300
 00:13:55,962 --> 00:13:57,380
 Me tira daqui.
 
-302
+301
 00:13:58,381 --> 00:13:59,382
 Ugh.
 
-303
+302
 00:14:02,093 --> 00:14:03,428
 Me deixa em paz.
 
-304
+303
 00:14:03,511 --> 00:14:05,096
 Anya.
 
-305
+304
 00:14:05,180 --> 00:14:07,056
 Eu sei que não deveríamos
 estar juntos,
 
-306
+305
 00:14:07,140 --> 00:14:11,227
 mas eu não pensei
 que você estragaria nosso semestre.
 
-307
+306
 00:14:12,395 --> 00:14:14,063
 Do que você
 está falando?
 
-308
+307
 00:14:14,147 --> 00:14:16,900
 Você arruinou o projeto
 porque eu e o Sav estamos...
 
-309
+308
 00:14:16,983 --> 00:14:17,984
 juntos!
 
-310
+309
 00:14:27,660 --> 00:14:29,204
 Minha mãe tem câncer.
 
-311
+310
 00:14:30,205 --> 00:14:31,164
 E eu não consigo nem
 olhar para ela
 
-312
+311
 00:14:31,247 --> 00:14:34,918
 sem pensar
 que ela vai morrer.
 
-313
+312
 00:14:35,001 --> 00:14:36,461
 Oh.
 
-314
+313
 00:14:36,544 --> 00:14:38,254
 Eu sou uma filha horrível.
 
-315
+314
 00:14:38,338 --> 00:14:40,089
 Você não é uma filha horrível.
 
-316
+315
 00:14:40,173 --> 00:14:41,424
 Então por que eu estou aqui
 
-317
+316
 00:14:41,508 --> 00:14:43,927
 e não na consulta
 médica?
 
-318
+317
 00:14:44,010 --> 00:14:44,928
 Uma filha horrível
 
-319
+318
 00:14:45,011 --> 00:14:45,929
 não levaria
 sopa para sua mãe
 
-320
+319
 00:14:46,012 --> 00:14:47,889
 do jeito que você faz.
 
-321
+320
 00:14:54,938 --> 00:14:57,649
 Sabe, sopa não vai
 curar o câncer, Holly J.
 
-322
+321
 00:14:57,732 --> 00:14:59,150
 Mas você pode
 se arrepender mais tarde
 
-323
+322
 00:14:59,234 --> 00:15:02,612
 se você não estiver lá
 para ela agora.
 
-324
+323
 00:15:02,695 --> 00:15:04,531
 É.
 (FUNGA)
 
-325
+324
 00:15:08,034 --> 00:15:09,536
 Obrigada.
 
-326
+325
 00:15:13,581 --> 00:15:14,874
 MENARD:
 Dia de avaliação!
 
-327
+326
 00:15:14,958 --> 00:15:17,919
 E lembrem-se, vou descontar pontos
 por braços de espaguete -
 
-328
+327
 00:15:18,002 --> 00:15:20,505
 mantenham a tensão!
 
-329
+328
 00:15:22,841 --> 00:15:25,218
 Você é uma garota feia.
 
-330
+329
 00:15:28,555 --> 00:15:31,266
 Uh, é Gracie?
 Ou...?
 
-331
+330
 00:15:31,349 --> 00:15:32,767
 Traveco?
 
-332
+331
 00:15:32,851 --> 00:15:35,103
 Bianca,
 diretoria.
 
-333
+332
 00:15:35,186 --> 00:15:35,979
 Diretor, se eu for mais uma vez-
 
-334
+333
 00:15:36,062 --> 00:15:37,063
 Agora!
 
-335
+334
 00:15:39,148 --> 00:15:41,317
 Se você quiser pular
 a avaliação...
 
-336
+335
 00:15:41,401 --> 00:15:44,696
 Hum, na verdade, eu estava esperando
 para dançar com você.
 
-337
+336
 00:15:44,779 --> 00:15:45,780
 Claro.
 
-338
+337
 00:15:46,990 --> 00:15:49,158
 E, uh, é Gracie.
 
-339
+338
 00:15:49,242 --> 00:15:50,159
 Certo, Gracie.
 
-340
+339
 00:15:51,536 --> 00:15:53,496
 (MÚSICA DE TANGO TOCA)
 
-341
+340
 00:16:05,884 --> 00:16:07,010
 DAVE:
 Sra. Oh.
 
-342
+341
 00:16:07,093 --> 00:16:09,888
 Eu queria me desculpar;
 eu passei dos limites.
 
-343
+342
 00:16:09,971 --> 00:16:11,764
 Tudo bem, Dave.
 Não faça de novo.
 
-344
+343
 00:16:13,516 --> 00:16:15,602
 Se te ajudar,
 fica mais fácil com o tempo.
 
-345
+344
 00:16:15,685 --> 00:16:16,519
 Com licença?
 
-346
+345
 00:16:16,603 --> 00:16:17,937
 Um término.
 
-347
+346
 00:16:18,021 --> 00:16:20,732
 Um aluno não está me dando
 conselhos amorosos.
 
-348
+347
 00:16:27,530 --> 00:16:30,033
 Sua tarefa da motocicleta?
 Ela, ela mexeu comigo.
 
-349
+348
 00:16:30,116 --> 00:16:31,826
 Andar de moto era nossa paixão.
 
-350
+349
 00:16:31,910 --> 00:16:33,077
 Então eu não poderia ter escolhido
 um tópico pior
 
-351
+350
 00:16:33,161 --> 00:16:34,537
 para puxar o saco, né?
 
-352
+351
 00:16:34,621 --> 00:16:36,206
 (RI)
 É.
 
-353
+352
 00:16:36,289 --> 00:16:38,750
 Ah, qual é,
 eu te fiz rir.
 
-354
+353
 00:16:38,833 --> 00:16:41,044
 Então, isso significa que eu posso ter
 uma segunda chance com o blog?
 
-355
+354
 00:16:41,127 --> 00:16:43,505
 Charme não te dá notas
 na minha aula;
 
-356
+355
 00:16:43,588 --> 00:16:44,964
 trabalho duro sim.
 
-357
+356
 00:16:45,965 --> 00:16:47,634
 Eu posso fazer isso.
 
-358
+357
 00:16:51,846 --> 00:16:52,764
 E eu mencionei,
 
-359
+358
 00:16:52,847 --> 00:16:53,890
 que você poderia arranjar coisa
 muito melhor do que aquele cara.
 
-360
+359
 00:16:53,973 --> 00:16:56,142
 Chega, Dave.
 Sem puxação de saco.
 
-361
+360
 00:16:56,226 --> 00:16:58,311
 Legal.
 Certo, entendi.
 
-362
+361
 00:16:59,938 --> 00:17:00,939
 (RI)
 
-363
+362
 00:17:02,607 --> 00:17:04,192
 (RESPIRA PESADAMENTE)
 
-364
+363
 00:17:16,871 --> 00:17:17,872
 (FUNGA)
 
-365
+364
 00:17:22,627 --> 00:17:24,003
 (RESPIRA COM DOR)
 
-366
+365
 00:17:27,173 --> 00:17:28,174
 O que você está fazendo?
 
-367
+366
 00:17:39,894 --> 00:17:40,895
 Adam...
 
-368
+367
 00:17:42,772 --> 00:17:46,276
 Se eu for a Gracie,
 tudo fica mais fácil, certo?
 
-369
+368
 00:17:46,359 --> 00:17:47,861
 Para todos.
 
-370
+369
 00:17:47,944 --> 00:17:48,945
 (FUNGA)
 
-371
+370
 00:17:50,154 --> 00:17:52,448
 Quando eu era ela,
 eu costumava me queimar.
 
-372
+371
 00:17:52,532 --> 00:17:54,033
 Era como eu liberava a raiva.
 
-373
+372
 00:17:55,285 --> 00:17:56,536
 Mas você não é ela.
 
-374
+373
 00:17:56,619 --> 00:17:58,121
 Eu tenho que ser ela.
 
-375
+374
 00:17:58,204 --> 00:17:59,956
 Pela minha mãe,
 minha família -
 
-376
+375
 00:18:00,039 --> 00:18:01,374
 por todos.
 
-377
+376
 00:18:02,375 --> 00:18:03,877
 Estou me esforçando tanto.
 
-378
+377
 00:18:03,960 --> 00:18:05,461
 Você não precisa mudar
 quem você é;
 
-379
+378
 00:18:05,545 --> 00:18:07,630
 todos os outros precisam.
 
-380
+379
 00:18:09,299 --> 00:18:11,801
 Aqui, deixa eu te ajudar
 a chegar em casa, ok?
 
-381
+380
 00:18:11,885 --> 00:18:12,802
 Vamos.
 
-382
+381
 00:18:12,886 --> 00:18:14,804
 Não com essas roupas.
 
-383
+382
 00:18:16,264 --> 00:18:18,641
 Entra.
 Eu te encontro algo.
 
-384
+383
 00:18:18,725 --> 00:18:21,644
 ♪ Hoje à noite eu descubro ♪
 
-385
+384
 00:18:21,728 --> 00:18:25,982
 ♪ Que estou de volta
 onde estava antes ♪
 
-386
+385
 00:18:28,860 --> 00:18:29,736
 ANYA:
 Desculpe o atraso!
 
-387
+386
 00:18:29,819 --> 00:18:31,654
 Estou tão feliz que você veio.
 
-388
+387
 00:18:31,738 --> 00:18:32,572
 ANYA E PAM:
 MMMM!
 
-389
+388
 00:18:32,655 --> 00:18:33,656
 Oi!
 
-390
+389
 00:18:35,116 --> 00:18:37,327
 Olá, eu sou o Dr. Christopoulos.
 
-391
+390
 00:18:37,410 --> 00:18:40,079
 É um bocado,
 então Dr. Chris está ótimo.
 
-392
+391
 00:18:40,163 --> 00:18:41,164
 ANYA, PAM E HAROLD:
 Oi, Dr. Chris.
 
-393
+392
 00:18:41,247 --> 00:18:42,624
 DR. CHRIS:
 Uau. Em uníssono.
 
-394
+393
 00:18:42,707 --> 00:18:44,209
 Certo.
 
-395
+394
 00:18:44,292 --> 00:18:45,960
 Bem, fico feliz que todos
 puderam vir.
 
-396
+395
 00:18:46,044 --> 00:18:49,506
 É importante que vocês estejam lá
 uns para os outros durante isso.
 
-397
+396
 00:18:49,589 --> 00:18:52,175
 Então, pode falar,
 doutor.
 
-398
+397
 00:18:52,258 --> 00:18:53,718
 Nós detectamos o câncer
 em um bom momento para combatê-lo.
 
-399
+398
 00:18:53,801 --> 00:18:55,303
 (SUSPIRO DE ALÍVIO)
 
-400
+399
 00:18:55,386 --> 00:18:56,304
 Não vai ser fácil,
 
-401
+400
 00:18:56,387 --> 00:18:58,014
 você vai ter que se manter forte
 durante isso.
 
-402
+401
 00:18:58,097 --> 00:18:59,849
 Isso não vai ser
 um problema.
 
-403
+402
 00:18:59,933 --> 00:19:01,309
 A Anya é minha rocha.
 
-404
+403
 00:19:01,392 --> 00:19:04,229
 ♪ Ela é como uma imagem minha ♪
 
-405
+404
 00:19:04,312 --> 00:19:08,441
 ♪ Não como ela se parece,
 como ela vê o mundo ♪
 
-406
+405
 00:19:08,525 --> 00:19:10,276
 ♪ Nós vemos a mesma coisa ♪
 
-407
+406
 00:19:15,156 --> 00:19:17,367
 O que aconteceu?
 
-408
-00:19:17,450 --> 00:19:20,036
-Quando você olha para mim,
-você vê um menino
-
-409
+407
 00:19:17,450 --> 00:19:20,036
 Quando você olha para mim,
 você vê um menino ou uma menina?
 
-410
+408
 00:19:20,119 --> 00:19:21,204
 Ugh, Adam...
 
-411
+409
 00:19:21,287 --> 00:19:22,997
 Só me responda.
 
-412
+410
 00:19:28,545 --> 00:19:29,546
 Uma menina.
 
-413
+411
 00:19:32,674 --> 00:19:34,551
 Eu me despedi da Gracie
 há muito tempo,
 
-414
+412
 00:19:34,634 --> 00:19:37,595
 mas você não
 e isso é péssimo.
 
-415
+413
 00:19:38,596 --> 00:19:39,514
 Você pode olhar para mim?!
 
-416
+414
 00:19:39,597 --> 00:19:41,641
 Estou tentando o meu melhor.
 
-417
+415
 00:19:45,270 --> 00:19:49,315
 Eu só não sei se consigo
 me despedir da minha filha.
 
-418
+416
 00:19:49,399 --> 00:19:52,861
 A única vez que eu a vejo
 é quando a vovó vem,
 
-419
+417
 00:19:52,944 --> 00:19:54,445
 em fotos.
 
-420
+418
 00:19:56,239 --> 00:19:59,075
 Você era uma menina tão bonita.
 
-421
+419
 00:19:59,951 --> 00:20:01,244
 Mas eu nunca fui feliz.
 
-422
+420
 00:20:01,327 --> 00:20:02,328
 Eu sei.
 
-423
+421
 00:20:04,289 --> 00:20:06,291
 Eu só não entendo.
 
-424
+422
 00:20:08,168 --> 00:20:10,295
 Você não precisa entender;
 apenas aceite.
 
-425
+423
 00:20:10,378 --> 00:20:12,797
 Aceitar o quê?
 Que sua vida vai ser difícil?
 
-426
+424
 00:20:12,881 --> 00:20:16,009
 Mãe, é mais difícil
 quando eu sou a Gracie.
 
-427
+425
 00:20:16,092 --> 00:20:18,928
 Se eu quiser superar isso,
 eu preciso que você me veja como Adam.
 
-428
+426
 00:20:19,012 --> 00:20:20,013
 Seu filho.
 
-429
+427
 00:20:21,764 --> 00:20:24,601
 Nós temos que deixar a Gracie descansar.
 
-430
+428
 00:20:24,684 --> 00:20:27,562
 ♪ Ela é minha ♪
 
-431
+429
 00:20:27,645 --> 00:20:29,689
 ♪ Ela é minha ♪
 
-432
+430
 00:20:30,690 --> 00:20:31,691
 ♪ Ela é minha ♪
 
-433
+431
 00:20:36,404 --> 00:20:37,655
 (FOGO ESTALA)
 
-434
+432
 00:20:38,281 --> 00:20:41,034
 ELI:
 Eu adoro uma fogueira!
 
-435
+433
 00:20:41,117 --> 00:20:43,786
 Pensei que seria uma boa maneira
 de me despedir da Gracie
 
-436
+434
 00:20:43,870 --> 00:20:45,705
 que não envolvesse
 me machucar.
 
-437
+435
 00:20:45,788 --> 00:20:47,665
 O que seu conselheiro
 disse?
 
-438
+436
 00:20:47,749 --> 00:20:48,666
 Nós vamos nos esforçar muito
 
-439
+437
 00:20:48,750 --> 00:20:50,752
 para garantir
 que isso não aconteça de novo.
 
-440
+438
 00:20:51,753 --> 00:20:53,463
 DREW:
 Woo-hoo.
 
-441
+439
 00:20:53,546 --> 00:20:55,381
 Você a obrigou a vir?
 
-442
+440
 00:20:56,090 --> 00:20:57,425
 DREW:
 Não. Então, vamos fazer isso?
 
-443
+441
 00:20:57,509 --> 00:21:00,512
 Temos algumas roupas horríveis
 para queimar.
 
-444
+442
 00:21:00,595 --> 00:21:01,930
 ADAM:
 Depois de você.
 
-445
+443
 00:21:04,516 --> 00:21:05,892
 DREW:
 (RI)
 Certo.
 
-446
+444
 00:21:06,893 --> 00:21:08,102
 (FOGO ESTALA)
 
-447
+445
 00:21:09,103 --> 00:21:11,981
 ♪ Ela tem um sorriso inocente ♪
 
-448
+446
 00:21:12,065 --> 00:21:14,317
 ♪ Ela vai partir seu coração
 por um tempo ♪
 
-449
+447
 00:21:14,400 --> 00:21:15,985
 Tem certeza?
 
-450
+448
 00:21:22,784 --> 00:21:24,494
 Não está pronto para queimar?
 
-451
+449
 00:21:26,538 --> 00:21:28,206
 Ainda sou eu.
 
-452
+450
 00:21:29,791 --> 00:21:44,681
 ♪♪♪
 
-453
+451
 00:21:44,764 --> 00:21:47,475
 ♪♪♪
