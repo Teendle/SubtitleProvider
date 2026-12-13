@@ -183,7 +183,7 @@ DEIXA EU ME VESTIR!
 (PORTA FECHA)
 
 43
-00:02:10,330 --> 00:02:14,351
+00:02:10,330 --> 00:02:13,330
 Legendas pelo projeto Teendle!
 nos visite em: teendle.win
 
@@ -1755,7 +1755,9 @@ TEM CERTEZA
 QUE FOI CONSENSUAL?
 
 383
-00:14:09
+00:14:09,099 --> 00:14:10,100
+(GAGUEJA)
+COM CERTEZA.
 
 384
 00:14:10,184 --> 00:14:12,311

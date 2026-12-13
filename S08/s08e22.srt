@@ -937,839 +937,837 @@ Obrigada por ligar.
 Pare o ônibus!
 
 203
-00:10:48,941 --> 00:10:51,31
+00:10:48,941 --> 00:10:51,318
+ACABEI DE VER O BEN AFFLECK!
 
 204
-Eu acabei de ver o Ben Affleck!
-
-205
 00:10:53,946 --> 00:10:55,405
 (ARFA)
 Pare o ônibus,
 cara!
 
-206
+205
 00:10:56,406 --> 00:10:57,491
 Pare o ônibus.
 
-207
+206
 00:10:57,574 --> 00:10:58,700
 DANNY, PETER, SAV E MIA:
 (CONVERSAS SOBREPOSTAS,
 IMPRESSIONADOS)
 
-208
+207
 00:10:58,784 --> 00:11:01,954
 Mas o seu filme...
 Jay, pare o ônibus.
 
-209
+208
 00:11:06,625 --> 00:11:08,460
 (MULTIDÃO CONVERSA ANIMADAMENTE)
 
-210
+209
 00:11:14,341 --> 00:11:15,676
 (BURBURINHO DE CONVERSAS ANIMADAS)
 
-211
+210
 00:11:17,845 --> 00:11:20,055
 PAIGE:
 Você acha mesmo
 que os fotógrafos vão pegar isso?
 
-212
+211
 00:11:20,138 --> 00:11:23,684
 HAILEY:
 Claro. Não há uma boa
 "foto reveladora" há dias.
 
-213
+212
 00:11:23,767 --> 00:11:26,770
 (SUSPIRA) Não é grande coisa.
 Só lembre-se:
 
-214
+213
 00:11:26,854 --> 00:11:27,980
 Levante a saia,
 
-215
+214
 00:11:28,063 --> 00:11:30,232
 pareça surpresa
 e levemente safada.
 
-216
+215
 00:11:32,067 --> 00:11:33,443
 O que eu estou fazendo?
 
-217
+216
 00:11:33,527 --> 00:11:35,195
 HAILEY:
 Sendo esperta.
 
-218
+217
 00:11:36,613 --> 00:11:39,783
 Este é o seu último
 convite VIP, lembra?
 
-219
+218
 00:11:43,161 --> 00:11:44,162
 Você tem razão.
 
-220
+219
 00:11:51,003 --> 00:11:52,671
 AMBAS:
 (RESPIRAM FUNDO)
 
-221
+220
 00:11:56,049 --> 00:11:58,385
 (PORTA ABRE, FLASHES DE CÂMERAS,
 MULTIDÃO APLAUDE)
 
-222
+221
 00:12:06,602 --> 00:12:07,686
 Paige?
 
-223
+222
 00:12:07,769 --> 00:12:08,687
 Manny?!
 
-224
+223
 00:12:08,770 --> 00:12:09,813
 OHHH!
 
-225
+224
 00:12:09,897 --> 00:12:10,647
 AI!
 
-226
+225
 00:12:10,731 --> 00:12:11,815
 (GASPIDOS DE CHOQUE E RISOS)
 
-227
+226
 00:12:11,899 --> 00:12:13,483
 PAIGE:
 (GEMIDO DE DOR)
 
-228
+227
 00:12:14,484 --> 00:12:15,485
 Minha perna!
 
-229
+228
 00:12:16,737 --> 00:12:18,155
 (FOTÓGRAFOS CHAMAM POR HAILEY)
 
-230
+229
 00:12:18,238 --> 00:12:21,408
 (PAIGE GEME DE DOR,
 MULTIDÃO APLAUDE)
 
-231
+230
 00:12:29,625 --> 00:12:31,752
 Paige?
 Ai! Minha perna!
 
-232
+231
 00:12:31,835 --> 00:12:34,505
 Vai ficar tudo bem.
 Vai ficar tudo bem.
 
-233
+232
 00:12:34,588 --> 00:12:36,507
 (RESPIRA COM DOR)
 Minha perna.
 
-234
+233
 00:12:47,059 --> 00:12:48,644
 Eu provavelmente deveria ir.
 
-235
+234
 00:12:48,727 --> 00:12:50,646
 A segurança pode demorar um pouco.
 
-236
+235
 00:12:50,729 --> 00:12:51,730
 Sim.
 
-237
+236
 00:12:53,148 --> 00:12:55,776
 Obrigada novamente
 por toda a sua ajuda.
 
-238
+237
 00:12:55,859 --> 00:12:58,946
 Você realmente me ajudou
 muito.
 
-239
+238
 00:13:00,239 --> 00:13:01,782
 Estamos quites.
 
-240
+239
 00:13:01,865 --> 00:13:05,035
 ♪ Eu vejo isso no jeito
 que você faria ♪
 
-241
+240
 00:13:05,118 --> 00:13:08,080
 ♪ Quando ninguém mais
 conseguiria ♪
 
-242
+241
 00:13:08,163 --> 00:13:11,500
 ♪ Me segurando
 até eu aparecer ♪
 
-243
+242
 00:13:11,583 --> 00:13:15,087
 ♪ Repetidamente
 você espera eu chegar e... ♪
 
-244
+243
 00:13:15,170 --> 00:13:18,549
 ♪ E você realmente
 olhou para mim ♪
 
-245
+244
 00:13:18,632 --> 00:13:21,969
 ♪ Porque ninguém poderia
 ter visto isso chegando ♪
 
-246
+245
 00:13:22,052 --> 00:13:24,137
 ♪ Eu nunca te decepcionaria ♪
 
-247
+246
 00:13:24,221 --> 00:13:27,683
 ♪ Se estivesse correndo para trás
 em tempo integral ♪
 
-248
+247
 00:13:27,766 --> 00:13:30,477
 ♪ Então eu posso e eu vou ♪
 
-249
+248
 00:13:31,478 --> 00:13:34,940
 ♪ E você verá
 seu herói correndo ♪
 
-250
+249
 00:13:35,023 --> 00:13:38,026
 ♪ Repetidamente esta noite ♪
 
-251
+250
 00:13:41,613 --> 00:13:45,409
 ♪ E eu quero te amar ♪
 
-252
+251
 00:13:46,410 --> 00:13:48,245
 ♪ Se você me vir correndo de volta ♪
 
-253
+252
 00:13:48,328 --> 00:13:52,291
 ♪ E eu quero tentar ♪
 
-254
+253
 00:13:54,668 --> 00:13:58,672
 ♪ Porque se me apaixonar por você,
 garota, é loucura... ♪
 
-255
+254
 00:13:59,673 --> 00:14:02,885
 Sempre teremos Los Angeles,
 certo?
 
-256
+255
 00:14:02,968 --> 00:14:04,678
 Algum dia, talvez.
 
-257
+256
 00:14:04,761 --> 00:14:06,722
 ♪ ...desta vez ♪
 
-258
+257
 00:14:09,266 --> 00:14:12,394
 ♪ Eu, estou acostumado a estar
 cansado e sangrando ♪
 
-259
+258
 00:14:12,477 --> 00:14:15,647
 ♪ Mas você acreditou
 que eu poderia ser alguém ♪
 
-260
+259
 00:14:15,731 --> 00:14:18,734
 ♪ Você colocou seu mundo
 em espera por mim ♪
 
-261
+260
 00:14:18,817 --> 00:14:22,613
 ♪ Desistiu de tudo para seguir o fracasso
 através do fogo ♪
 
-262
+261
 00:14:22,696 --> 00:14:24,239
 ♪ Eu preciso que você... ♪
 
-263
+262
 00:14:24,323 --> 00:14:25,616
 Então me encontre no meio do caminho.
 
-264
+263
 00:14:25,699 --> 00:14:27,701
 O estúdio está realmente animado
 com a sua história
 
-265
+264
 00:14:27,784 --> 00:14:29,244
 e com você dirigindo.
 
-266
+265
 00:14:29,328 --> 00:14:30,787
 Olha, isso não é apenas um filme,
 cara.
 
-267
+266
 00:14:30,871 --> 00:14:32,581
 É a história da minha vida.
 
-268
+267
 00:14:32,664 --> 00:14:35,626
 E você estragando tudo?
 Não estou interessado.
 
-269
+268
 00:14:35,709 --> 00:14:36,752
 Eu preciso de você!
 
-270
+269
 00:14:37,294 --> 00:14:38,462
 Eu até te encontrei
 uma nova Trixie.
 
-271
+270
 00:14:38,545 --> 00:14:39,922
 MEWES:
 Você só pode estar brincando.
 
-272
+271
 00:14:40,005 --> 00:14:42,341
 PAIGE:
 Você precisa ir até a janela.
 
-273
+272
 00:14:42,424 --> 00:14:43,884
 E você quer trazê-la de volta
 também, cara?
 
-274
+273
 00:14:43,967 --> 00:14:45,636
 Desista, engravatado!
 
-275
+274
 00:14:45,719 --> 00:14:46,970
 O que você está fazendo aqui?
 
-276
+275
 00:14:47,054 --> 00:14:49,681
 Pessoal, eu não estou aqui por mim.
 Vocês só...
 
-277
+276
 00:14:49,765 --> 00:14:52,226
 Vocês precisam vir
 até a janela, agora!
 
-278
+277
 00:15:00,442 --> 00:15:02,819
 (MANNY CANTA, STUDZ TOCA)
 
-279
+278
 00:15:02,903 --> 00:15:05,197
 Confie em mim, Robbie,
 você vai querer ver isso.
 
-280
+279
 00:15:08,784 --> 00:15:13,830
 MANNY:
 ♪ E FICAR NO PALCO
 É ONDE EU PERTENÇO ♪
 
-281
+280
 00:15:13,914 --> 00:15:17,793
 ♪ OH! A VIDA É UM SHOW ♪
 
-282
+281
 00:15:17,876 --> 00:15:21,672
 ♪ SALTO DE PARAQUEDAS
 PRESTES A ME SOLTAR ♪
 
-283
+282
 00:15:21,755 --> 00:15:24,591
 ♪ ANDANDO NA CORDA BAMBA
 SEM NADA EMBAIXO ♪
 
-284
+283
 00:15:24,675 --> 00:15:25,843
 ♪ VOCÊ NÃO SABE ♪
 
-285
+284
 00:15:25,926 --> 00:15:28,637
 ♪ VOCÊ NÃO SABE ♪
 
-286
+285
 00:15:28,720 --> 00:15:30,472
 ♪ PORQUE A VIDA É UM SHOW ♪
 
-287
+286
 00:15:31,807 --> 00:15:35,644
 ♪ EM TODOS OS TONS
 DO ARCO-ÍRIS ♪
 
-288
+287
 00:15:35,727 --> 00:15:38,981
 Essa é a minha Manny.
 Você fez isso?
 
-289
+288
 00:15:39,064 --> 00:15:41,108
 Tentando fazer pelo menos
 uma coisa certa.
 
-290
+289
 00:15:41,942 --> 00:15:45,612
 Olha, eu faço o filme
 se a minha Manny aqui for a Trixie.
 
-291
+290
 00:15:45,696 --> 00:15:48,115
 Parece que estamos de volta
 aos negócios, Mewes.
 
-292
+291
 00:15:48,198 --> 00:15:50,909
 MEWES:
 Ei, Manny!
 
-293
+292
 00:15:50,993 --> 00:15:53,370
 Você é a Trixie!
 
-294
+293
 00:15:53,453 --> 00:15:56,373
 Eu... eu consegui o papel?!
 
-295
+294
 00:15:56,456 --> 00:15:58,166
 Você é o papel!
 
-296
+295
 00:15:58,250 --> 00:15:59,793
 (RI)
 
-297
+296
 00:16:01,128 --> 00:16:03,630
 ♪ VAMOS LÁ!
 VAI! VAI! VAI! ♪
 
-298
+297
 00:16:03,714 --> 00:16:05,340
 ♪ A VIDA É UM SHOW ♪
 
-299
+298
 00:16:05,424 --> 00:16:07,050
 ♪ A VIDA É UM SHOW ♪
 
-300
+299
 00:16:07,134 --> 00:16:08,760
 ♪ PORQUE A VIDA É UM SHOW ♪
 
-301
+300
 00:16:08,844 --> 00:16:10,721
 ♪ A VIDA É UM SHOW ♪
 
-302
+301
 00:16:10,804 --> 00:16:12,264
 ♪ A VIDA É UM SHOW ♪
 
-303
+302
 00:16:12,347 --> 00:16:15,058
 ♪ A VIDA É UM...
 A VIDA É UMA MENTIRA ♪
 
-304
+303
 00:16:15,142 --> 00:16:17,352
 ♪ EU QUERO ESTAR NO SHOW ♪
 
-305
+304
 00:16:17,436 --> 00:16:19,855
 ♪ A VIDA É UM SHOW ♪
 
-306
+305
 00:16:19,938 --> 00:16:21,773
 MULTIDÃO:
 (APLAUDINDO E VIBRANDO)
 
-307
+306
 00:16:31,825 --> 00:16:34,453
 Seu café, Sr. Mewes.
 Puro. Cinco açúcares.
 
-308
+307
 00:16:34,536 --> 00:16:35,746
 Perfeito.
 Obrigado, cara.
 
-309
+308
 00:16:35,829 --> 00:16:37,581
 Posso te oferecer
 mais alguma coisa?
 
-310
+309
 00:16:37,664 --> 00:16:40,584
 Eu tenho a minha Trixie.
 Eu tenho minha lista de tomadas.
 
-311
+310
 00:16:40,667 --> 00:16:42,252
 Está tudo ótimo.
 
-312
+311
 00:16:42,336 --> 00:16:44,338
 Certo, aqui vamos nós.
 
-313
+312
 00:16:44,421 --> 00:16:46,715
 Mewsey tentou
 todos os tipos de coisas
 
-314
+313
 00:16:46,798 --> 00:16:48,383
 para conquistar Trixie.
 
-315
+314
 00:16:48,467 --> 00:16:51,720
 Mas é aqui que ele deixa toda
 a sua bondade natural de Mewsey
 
-316
+315
 00:16:51,803 --> 00:16:53,055
 transparecer!
 
-317
+316
 00:16:53,138 --> 00:16:55,098
 Então, Manny? Michael?
 
-318
+317
 00:16:56,099 --> 00:16:57,100
 Ação!
 
-319
+318
 00:17:03,232 --> 00:17:05,317
 ♪ VIVENDO NO LADO SELVAGEM ♪
 
-320
+319
 00:17:06,318 --> 00:17:07,319
 ♪ TODA NOITE ♪
 
-321
+320
 00:17:09,780 --> 00:17:12,074
 ♪ SAINDO
 SEM NADA PARA FAZER ♪
 
-322
+321
 00:17:12,157 --> 00:17:13,825
 ♪ SIGNIFICAVA QUE O MUNDO
 ESTAVA CERTO ♪
 
-323
+322
 00:17:15,994 --> 00:17:19,706
 MANNY E MICHAEL:
 ♪ E EU ESTAVA ESPERANDO
 PODER TE MUDAR ♪
 
-324
+323
 00:17:19,790 --> 00:17:21,333
 ♪ EU SERIA A ÚNICA A TE DOMAR ♪
 
-325
+324
 00:17:21,416 --> 00:17:24,461
 ♪ MAS VOCÊ NUNCA CHEGOU PERTO ♪
 
-326
+325
 00:17:24,545 --> 00:17:27,172
 ♪ QUERIDO, VOCÊ NÃO SABIA, OH! ♪
 
-327
+326
 00:17:28,173 --> 00:17:30,676
 ♪ VOCÊ ERA INTOCÁVEL ♪
 
-328
+327
 00:17:31,677 --> 00:17:33,387
 ♪ IMPOSSÍVEL ♪
 
-329
+328
 00:17:34,388 --> 00:17:36,306
 ♪ VOCÊ ERA LEGAL DEMAIS ♪
 
-330
+329
 00:17:36,390 --> 00:17:39,935
 ♪ CRIMINOSO DEMAIS PARA ACREDITAR ♪
 
-331
+330
 00:17:40,936 --> 00:17:44,314
 ♪ VOCÊ ESTAVA SEMPRE
 A UM SÁBADO À NOITE ♪
 
-332
+331
 00:17:44,398 --> 00:17:48,402
 ♪ SEMPRE A UM SÁBADO À NOITE
 DE DISTÂNCIA DE MIM ♪
 
-333
+332
 00:17:52,197 --> 00:17:55,617
 ♪ A UM SÁBADO À NOITE
 DE DISTÂNCIA ♪
 
-334
+333
 00:18:00,414 --> 00:18:02,499
 (CHORANDO)
 Oi, papai.
 
-335
+334
 00:18:08,463 --> 00:18:09,464
 (SOLUÇANDO)
 
-336
+335
 00:18:11,925 --> 00:18:13,886
 (RESPIRA ALIVIADA)
 
-337
+336
 00:18:13,969 --> 00:18:15,053
 Ellie.
 
-338
+337
 00:18:15,137 --> 00:18:16,138
 Oi.
 (SOLUÇANDO)
 
-339
+338
 00:18:18,432 --> 00:18:19,433
 Está tudo bem...
 
-340
+339
 00:18:20,684 --> 00:18:22,811
 ELLIE:
 (SOLUÇANDO)
 
-341
+340
 00:18:42,039 --> 00:18:44,249
 MANNY:
 ♪ VOCÊ ACHOU QUE POSSUÍA ♪
 
-342
+341
 00:18:44,333 --> 00:18:47,711
 MICHAEL:
 ♪ MAS ISSO ERA SÓ UMA FARSA ♪
 
-343
+342
 00:18:47,794 --> 00:18:50,214
 MANNY:
 ♪ EU ACHEI QUE VOCÊ ESTAVA
 ACIMA DISSO ♪
 
-344
+343
 00:18:50,297 --> 00:18:51,965
 Funciona para você, cara?
 
-345
+344
 00:18:52,966 --> 00:18:55,010
 Sim, senhor. Funciona.
 
-346
+345
 00:18:55,093 --> 00:18:56,470
 AMBOS:
 ♪ NÓS... ♪
 
-347
+346
 00:18:56,553 --> 00:18:58,013
 ♪ NÓS... ♪
 
-348
+347
 00:18:58,096 --> 00:18:59,598
 ♪ NÓS... ♪
 
-349
+348
 00:18:59,681 --> 00:19:01,808
 ♪ VOLTARÍAMOS?!
 É! ♪
 
-350
+349
 00:19:02,809 --> 00:19:03,810
 ♪ INTOCÁVEL! ♪
 
-351
+350
 00:19:05,479 --> 00:19:07,272
 ♪ IMPOSSÍVEL! ♪
 
-352
+351
 00:19:08,273 --> 00:19:10,067
 MANNY:
 ♪ VOCÊ ERA LEGAL DEMAIS ♪
 
-353
+352
 00:19:10,150 --> 00:19:12,819
 MICHAEL:
 ♪ BONITO DEMAIS PARA ACREDITAR ♪
 
-354
+353
 00:19:14,863 --> 00:19:16,949
 ♪ VOCÊ ESTAVA SEMPRE
 A UM SÁBADO À NOITE ♪
 
-355
+354
 00:19:17,950 --> 00:19:20,494
 MANNY:
 ♪ VOCÊ ESTAVA SEMPRE
 A UM SÁBADO À NOITE ♪
 
-356
+355
 00:19:21,495 --> 00:19:23,455
 ♪ SEMPRE A UM
 SÁBADO À NOITE ♪
 
-357
+356
 00:19:23,539 --> 00:19:25,999
 AMBOS:
 ♪ DE DISTÂNCIA DE MIM ♪
 
-358
+357
 00:19:32,256 --> 00:19:34,049
 (SUSPIRA)
 
-359
+358
 00:19:34,132 --> 00:19:37,386
 Então eu acho que isso é...
 um adeus.
 
-360
+359
 00:19:37,469 --> 00:19:38,470
 Sim.
 
-361
+360
 00:19:41,849 --> 00:19:42,850
 (SUSPIRA)
 
-362
+361
 00:19:44,977 --> 00:19:47,145
 Sabe,
 eu te amo.
 
-363
+362
 00:19:48,689 --> 00:19:49,690
 Eu sei.
 
-364
+363
 00:19:53,694 --> 00:19:57,239
 Bem, este ônibus não vai voltar
 para Degrassi sozinho.
 
-365
+364
 00:20:09,084 --> 00:20:11,587
 Estou muito orgulhoso de você.
 
-366
+365
 00:20:18,635 --> 00:20:19,636
 Espere.
 
-367
+366
 00:20:26,185 --> 00:20:28,312
 Eu volto
 antes que você perceba.
 
-368
+367
 00:20:30,564 --> 00:20:31,773
 Eu estarei esperando por você,
 querida.
 
-369
+368
 00:20:37,738 --> 00:20:40,490
 Manny:
 ♪ Tudo que
 me derruba ♪
 
-370
+369
 00:20:40,574 --> 00:20:43,368
 ♪ Está me fortalecendo ♪
 
-371
+370
 00:20:44,369 --> 00:20:49,541
 ♪ E ficar neste palco
 é onde eu pertenço ♪
 
-372
+371
 00:20:49,625 --> 00:20:51,752
 ♪ Oh, a vida é um show ♪
 
-373
+372
 00:20:53,420 --> 00:20:55,464
 ♪ Salto de paraquedas
 prestes a me soltar ♪
 
-374
+373
 00:20:59,426 --> 00:21:00,427
 Ei, pessoal.
 
-375
+374
 00:21:01,762 --> 00:21:03,347
 Studz manda!
 
-376
+375
 00:21:03,430 --> 00:21:06,767
 PESSOAL:
 (VIBRANDO E RINDO)
 É! Studz!
 
-377
+376
 00:21:08,894 --> 00:21:11,021
 Cortesia do Sr. Mewes,
 
-378
+377
 00:21:11,104 --> 00:21:14,566
 sua hora de chegada amanhã:
 6h em ponto.
 
-379
+378
 00:21:14,650 --> 00:21:17,486
 ♪ A vida é um show ♪
 
-380
+379
 00:21:17,569 --> 00:21:20,239
 ♪ Salto de paraquedas
 prestes a me soltar ♪
 
-381
+380
 00:21:20,322 --> 00:21:21,657
 PESSOAL:
 Tchau, Jay!
 
-382
+381
 00:21:21,740 --> 00:21:24,368
 ♪ Andando pelo mundo
 com nada além de amor ♪
 
-383
+382
 00:21:24,451 --> 00:21:25,661
 ♪ Você não sabe! ♪
 
-384
+383
 00:21:25,744 --> 00:21:28,330
 ♪ Você não sabe? ♪
 
-385
+384
 00:21:28,413 --> 00:21:30,624
 ♪ Porque a vida é um show ♪
 
-386
+385
 00:21:31,625 --> 00:21:34,378
 ♪ Em todos os tons
 do arco-íris... ♪

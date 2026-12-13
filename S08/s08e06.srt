@@ -937,7 +937,9 @@ Eu tenho uma personalidade
 muito tranquila;
 
 208
-0
+00:09:20,269 --> 00:09:22,104
+A Kelly tem uma personalidade
+muito tranquila.
 
 209
 00:09:22,187 --> 00:09:23,105

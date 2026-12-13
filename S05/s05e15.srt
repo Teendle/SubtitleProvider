@@ -922,7 +922,9 @@ EMMA:
 Claro que mexi.
 
 205
-00:09:10,175 -->
+00:09:10,175 --> 00:09:13,470
+Sua comida é algo
+que sentimos muita falta por aqui.
 
 206
 00:09:13,554 --> 00:09:17,015
@@ -1838,247 +1840,244 @@ a me assustar.
 
 408
 00:19:44,685 --> 00:19:45,769
-
-409
-00:19:44,685 --> 00:19:45,769
 Eu sou nojenta, Manny.
 
-410
+409
 00:19:45,853 --> 00:19:46,687
 Eu pareço horrível.
 
-411
+410
 00:19:46,770 --> 00:19:48,522
 Quando foi a última vez
 que você comeu?
 
-412
+411
 00:19:49,815 --> 00:19:51,316
 Alguns dias atrás.
 
-413
+412
 00:19:52,734 --> 00:19:54,069
 Eu me sinto bem.
 
-414
+413
 00:19:54,152 --> 00:19:55,654
 Mas você parece doente.
 
-415
+414
 00:19:56,321 --> 00:19:58,365
 E do jeito que você está falando,
 você pode estar doente.
 
-416
+415
 00:20:00,993 --> 00:20:05,664
 Certo. Snake vai trazer sua
 lasanha especial hoje à noite.
 
-417
+416
 00:20:07,207 --> 00:20:07,958
 Eu como um pouco.
 
-418
+417
 00:20:08,709 --> 00:20:10,127
 Ele está voltando?
 
-419
+418
 00:20:10,836 --> 00:20:12,337
 Essa é a melhor parte.
 
-420
+419
 00:20:12,421 --> 00:20:14,298
 E eu vou devorar
 aquela lasanha.
 
-421
+420
 00:20:16,008 --> 00:20:18,343
 Que essa dieta
 descanse em paz.
 
-422
+421
 00:20:20,762 --> 00:20:21,763
 MANNY:
 Ótimo.
 
-423
+422
 00:20:21,847 --> 00:20:23,891
 Porque eu preciso de você saudável,
 Emma.
 
-424
+423
 00:20:23,974 --> 00:20:26,810
 Você é mais do que apenas
 minha guru de estilo de vida, sabe.
 
-425
+424
 00:20:33,108 --> 00:20:34,234
 TODOS:
 (RIDO)
 
-426
+425
 00:20:34,318 --> 00:20:36,445
 Ei, pessoal, saúde.
 
-427
+426
 00:20:36,528 --> 00:20:37,946
 Vocês são uma família
 incrível.
 
-428
+427
 00:20:38,030 --> 00:20:39,031
 TODOS:
 Saúde!
 
-429
+428
 00:20:40,824 --> 00:20:41,283
 Ops!
 
-430
+429
 00:20:41,366 --> 00:20:42,701
 Oh, e-e-e-espera!
 Na verdade,
 
-431
+430
 00:20:42,784 --> 00:20:43,952
 eu tenho um anúncio a fazer.
 
-432
+431
 00:20:44,036 --> 00:20:45,537
 EMMA:
 Vocês finalmente vão parar
 de se chamar
 
-433
+432
 00:20:45,621 --> 00:20:46,496
 pelos seus apelidos
 do colégio?
 
-434
+433
 00:20:46,580 --> 00:20:47,331
 MANNY:
 (RI)
 
-435
+434
 00:20:47,414 --> 00:20:49,166
 Não é uma má ideia,
 mas não.
 
-436
+435
 00:20:49,249 --> 00:20:50,459
 Uh, como todos vocês sabem,
 
-437
+436
 00:20:50,542 --> 00:20:52,127
 eu ainda tenho
 um fundo para motocicletas.
 
-438
+437
 00:20:52,211 --> 00:20:53,045
 Que eu gostaria de usar
 
-439
+438
 00:20:53,128 --> 00:20:55,214
 não para comprar
 outra motocicleta,
 
-440
+439
 00:20:55,297 --> 00:20:56,632
 mas para levar todos nós
 
-441
+440
 00:20:56,715 --> 00:20:59,176
 para a capital das compras
 do mundo -
 
-442
+441
 00:20:59,259 --> 00:21:00,385
 Nova York.
 
-443
+442
 00:21:00,469 --> 00:21:02,137
 Nova York?
 Você tem certeza?
 
-444
+443
 00:21:02,221 --> 00:21:03,514
 Eu fiz toda a matemática chata
 e prática
 
-445
+444
 00:21:03,597 --> 00:21:04,306
 e nós vamos, baby.
 
-446
+445
 00:21:04,389 --> 00:21:05,015
 SPIKE:
 Certo!
 
-447
+446
 00:21:05,098 --> 00:21:06,767
 Espera.
 Quem está incluído no "nós"?
 
-448
+447
 00:21:06,850 --> 00:21:08,769
 Bem, hum, você faz parte
 do clã Nelson-Simpson,
 
-449
+448
 00:21:08,852 --> 00:21:09,895
 não é?
 
-450
+449
 00:21:09,978 --> 00:21:11,688
 Eu te amo!
 Eu amo vocês!
 
-451
+450
 00:21:11,772 --> 00:21:13,857
 Quantas malas vazias
 eu posso levar?
 
-452
+451
 00:21:13,941 --> 00:21:14,816
 (ADVERTINDO MANNY BRINCANDO)
 Ei, calma! Ei.
 
-453
+452
 00:21:14,900 --> 00:21:17,152
 EMMA:
 Certo, isso é-
 isso é demais.
 
-454
+453
 00:21:17,236 --> 00:21:18,570
 Pode realmente ser um daqueles
 momentos.
 
-455
+454
 00:21:18,654 --> 00:21:19,446
 Então eu vou
 pegar a câmera.
 
-456
+455
 00:21:19,530 --> 00:21:21,031
 SIMPSON:
 Oh, sim! Saúde, pessoal!
 
-457
+456
 00:21:21,114 --> 00:21:22,282
 SPIKE:
 Saúde!
 
-458
+457
 00:21:22,366 --> 00:21:23,325
 MANNY:
 Saúde!
 
-459
+458
 00:21:23,408 --> 00:21:25,327
 SIMPSON:
 Uhu!
 
-460
+459
 00:21:27,412 --> 00:21:29,248
 (DESCARGA DA PRIVADA)

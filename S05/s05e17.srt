@@ -1875,7 +1875,10 @@ o funcionamento interno
 de Degrassi.
 
 411
-00:19:45,853 -->
+00:19:45,853 --> 00:19:48,188
+DEREK:
+Bem, é parte de você,
+certo?
 
 412
 00:19:48,272 --> 00:19:49,189
