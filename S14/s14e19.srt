@@ -956,7 +956,8 @@ Eu também não.
 (Pássaros cantando)
 
 191
-00:07:41,712 --> 00:07:43
+00:07:40,712 --> 00:07:42,630
+(FOLHAGEM ESTALA SOB OS PÉS)
 
 192
 00:07:42,714 --> 00:07:44,257
@@ -1891,6 +1892,9 @@ Estou a fim de... sushi?
 
 380
 00:15:43,486 --> 00:15:46,114
+ZIG:
+Hum, não posso, cara,
+tenho que praticar.
 
 381
 00:15:46,197 --> 00:15:48,116

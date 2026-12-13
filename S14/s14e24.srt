@@ -1,164 +1,164 @@
 1
 00:00:00,001 --> 00:00:01,711
 (RANGIDO DE PNEUS,
-PORTA DE CARRO BATE)
+Porta de carro bate)
 
 2
 00:00:06,758 --> 00:00:07,759
 DALLAS:
-E SE ESTIVER TRANCADO?
+E se estiver trancado?
 
 3
 00:00:07,842 --> 00:00:08,843
 DREW:
-AH, ENTÃO A GENTE ARROMBA.
+Ah, então a gente arromba.
 
 4
 00:00:08,927 --> 00:00:10,637
 DALLAS:
-TIPO, QUEBRAR AS JANELAS?
+Tipo, quebrar as janelas?
 
 5
 00:00:10,720 --> 00:00:12,430
 DREW:
-NÃO, IDIOTA, EU SOU O PRESIDENTE.
-EU SEI O CÓDIGO DE SEGURANÇA.
+Não, idiota, eu sou o presidente.
+Eu sei o código de segurança.
 
 6
 00:00:12,514 --> 00:00:14,390
 DALLAS:
-ISSO É LOUCURA.
+Isso é loucura.
 
 7
 00:00:14,474 --> 00:00:15,808
 DREW:
-NÃO, ISSO É O TIPO DE COISA
-QUE AMIGOS FAZEM UNS PELOS OUTROS.
+Não, isso é o tipo de coisa
+que amigos fazem uns pelos outros.
 
 8
 00:00:21,314 --> 00:00:23,650
 DREW:
-DEVIA ESTAR AQUI,
-EM ALGUM LUGAR.
+Devia estar aqui,
+em algum lugar.
 
 9
 00:00:23,733 --> 00:00:25,193
 DALLAS:
-POR QUE VOCÊ ESTÁ FAZENDO ISSO POR MIM?
+Por que você está fazendo isso por mim?
 
 10
 00:00:25,276 --> 00:00:27,362
 DREW:
-QUEM DISSE QUE EU ESTOU FAZENDO ISSO
-POR VOCÊ?
+Quem disse que eu estou fazendo isso
+por você?
 
 11
 00:00:27,445 --> 00:00:29,989
-TEM UM MONTE DE GENTE
-QUE VAI PERDER O BAILE,
-NÉ?
+Tem um monte de gente
+que vai perder o baile,
+né?
 
 12
 00:00:30,073 --> 00:00:31,658
 DALLAS:
-OLHA, EU NÃO TE APOIEI
-QUANDO VOCÊ FOI BANIDO DO BAILE,
+Olha, eu não te apoiei
+quando você foi banido do baile,
 
 13
 00:00:31,741 --> 00:00:34,035
-FOI ERRADO. EU SEI DISSO.
+foi errado. Eu sei disso.
 
 14
 00:00:34,118 --> 00:00:36,996
 DREW:
-VOCÊ FEZ O QUE TINHA QUE FAZER.
-VOCÊ TEM UMA NAMORADA.
+Você fez o que tinha que fazer.
+Você tem uma namorada.
 
 15
 00:00:37,080 --> 00:00:39,374
-VOCÊS DOIS VÃO VIAJAR.
-O BAILE É IMPORTANTE. EU ENTENDO.
+Vocês dois vão viajar.
+O baile é importante. Eu entendo.
 
 16
 00:00:39,457 --> 00:00:41,042
-AGORA, A GENTE TEM QUE SE APRESSAR
-E SAIR DAQUI
+Agora, a gente tem que se apressar
+e sair daqui
 
 17
 00:00:41,125 --> 00:00:43,253
-ANTES QUE O SEGURANÇA
-FAÇA A RONDA.
+antes que o segurança
+faça a ronda.
 
 18
 00:00:43,336 --> 00:00:45,171
 DALLAS:
-O QUE EU POSSO FAZER PARA
-CONSERTAR ISSO?
+O que eu posso fazer para
+consertar isso?
 
 19
 00:00:45,255 --> 00:00:47,632
 DREW:
-(SUSPIRA) A ALLI ESTÁ BEM TRISTE,
-NÉ?
+(SUSPIRA) A Alli está bem triste,
+né?
 
 20
 00:00:47,715 --> 00:00:49,008
 DALLAS:
-DEVASTADA.
+Devastada.
 
 21
 00:00:49,092 --> 00:00:50,009
 DREW:
-TODO MUNDO ESTÁ PUTO TAMBÉM?
+Todo mundo está puto também?
 
 22
 00:00:50,093 --> 00:00:52,303
 DALLAS:
-AH, SIM. MUITO.
+Ah, sim. Muito.
 
 23
 00:00:52,387 --> 00:00:55,181
 DREW:
-ENTÃO, SE A GENTE SALVAR A NOITE
-PARA TODO MUNDO E VIRARMOS HERÓIS,
+Então, se a gente salvar a noite
+para todo mundo e virarmos heróis,
 
 24
 00:00:55,265 --> 00:00:58,977
-TUDO O QUE EU QUERO É QUE VOCÊ
-LEMBRE QUE FIZEMOS ISSO.
+tudo o que eu quero é que você
+lembre que fizemos isso.
 
 25
 00:00:59,060 --> 00:01:01,062
-VOCÊ E EU, JUNTOS.
+Você e eu, juntos.
 
 26
 00:01:01,145 --> 00:01:02,814
 DALLAS:
-CLARO, IRMÃO.
+Claro, irmão.
 
 27
 00:01:02,897 --> 00:01:04,023
-SE CONSEGUIRMOS ISSO,
-EU NUNCA VOU ESQUECER.
+Se conseguirmos isso,
+eu nunca vou esquecer.
 
 28
 00:01:04,107 --> 00:01:06,192
 DREW:
-NUNCA DIGA NUNCA...
+Nunca diga nunca...
 
 29
 00:01:06,276 --> 00:01:07,777
-MESMO QUE EU TENHA ACABADO
-DE DIZER ISSO DUAS VEZES.
+Mesmo que eu tenha acabado
+de dizer isso duas vezes.
 
 30
 00:01:07,861 --> 00:01:08,528
-VOCÊ SABE, VOCÊ SABE
-O QUE EU ESTOU TENTANDO DIZER.
+Você sabe, você sabe
+o que eu estou tentando dizer.
 
 31
 00:01:08,611 --> 00:01:09,445
-VAMOS SIMPLESMENTE SAIR DAQUI.
+Vamos simplesmente sair daqui.
 
 32
 00:01:11,656 --> 00:01:13,575
@@ -188,147 +188,147 @@ nos visite em: teendle.win
 38
 00:01:26,296 --> 00:01:29,215
 (BAIXO ZUMBIDO DE CONVERSAS
-E TRÂNSITO)
+E trânsito)
 
 39
 00:01:29,299 --> 00:01:32,010
 ALLI:
-NÃO ACREDITO QUE O DALLAS ERROU
-A RESERVA DO BARCO!
+Não acredito que o Dallas errou
+a reserva do barco!
 
 40
 00:01:32,093 --> 00:01:33,428
 JENNA:
-NÃO É O FIM
-DO MUNDO.
+Não é o fim
+do mundo.
 
 41
 00:01:33,511 --> 00:01:35,430
 ALLI:
-É, MAS É O FIM
-DO NOSSO MUNDO!
+É, mas é o fim
+do nosso mundo!
 
 42
 00:01:35,513 --> 00:01:37,557
-ESTA É A ÚLTIMA NOITE QUE A NOSSA
-TURMA INTEIRA VAI ESTAR
-JUNTA!
+Esta é a última noite que a nossa
+turma inteira vai estar
+junta!
 
 43
 00:01:37,640 --> 00:01:38,933
 CLARE:
-QUAL É. ISSO NÃO É VERDADE.
+Qual é. Isso não é verdade.
 
 44
 00:01:39,017 --> 00:01:41,019
-VOCÊ AINDA VÊ PESSOAS
-DO SEU ANO, CERTO?
+Você ainda vê pessoas
+do seu ano, certo?
 
 45
 00:01:41,102 --> 00:01:41,811
 ELI:
-NA VERDADE, NÃO... SE VOCÊ NÃO ESTÁ
-NO MESMO LUGAR,
+Na verdade, não... se você não está
+no mesmo lugar,
 
 46
 00:01:41,895 --> 00:01:44,105
-É DIFÍCIL PERMANECER PRÓXIMO.
+é difícil permanecer próximo.
 
 47
 00:01:44,189 --> 00:01:45,481
 ALLI:
-QUANDO EU ASSUMI AS RÉDEAS
-DO COMITÊ DO BAILE,
+Quando eu assumi as rédeas
+do comitê do baile,
 
 48
 00:01:45,565 --> 00:01:47,442
-TUDO O QUE EU QUERIA ERA QUE
-A TURMA DE FORMANDOS
+tudo o que eu queria era que
+a turma de formandos
 
 49
 00:01:47,525 --> 00:01:49,068
-TIVESSE A NOITE MAIS INCRÍVEL
-DE TODAS AS SUAS VIDAS.
+tivesse a noite mais incrível
+de todas as suas vidas.
 
 50
 00:01:49,152 --> 00:01:50,695
-ERA PEDIR DEMAIS?
+Era pedir demais?
 
 51
 00:01:51,070 --> 00:01:54,282
 CONNOR:
-TALVEZ UM POUCO AMBICIOSO.
+Talvez um pouco ambicioso.
 
 52
 00:01:54,365 --> 00:01:56,618
 ALLI:
-E AGORA, NÃO TEMOS BARCO,
-NÃO TEMOS BAILE,
+E agora, não temos barco,
+não temos baile,
 
 53
 00:01:56,701 --> 00:01:58,494
-E NOSSA TURMA ESTÁ VAGANDO
-PELAS RUAS
+e nossa turma está vagando
+pelas ruas
 
 54
 00:01:58,578 --> 00:02:00,788
-COMO UM BANDO DE ZUMBIS
-DE TAFETÁ E SMOKING!
+como um bando de zumbis
+de tafetá e smoking!
 
 55
 00:02:00,872 --> 00:02:02,707
 CLARE:
-PODEMOS TENTAR CONSERTAR ISSO.
+Podemos tentar consertar isso.
 
 56
 00:02:02,790 --> 00:02:05,752
 ALLI:
-COMO? REUNIR TODO MUNDO
-E ENFIÁ-LOS NESTA LIMOUSINE?
+Como? Reunir todo mundo
+e enfiá-los nesta limousine?
 
 57
 00:02:05,835 --> 00:02:07,962
 JENNA:
-BOM, TALVEZ NÃO CONSIGAMOS
-TODO MUNDO,
+Bom, talvez não consigamos
+todo mundo,
 
 58
 00:02:08,046 --> 00:02:11,049
-MAS PODEMOS COMEÇAR COM A
-PESSOA QUE DEVERIA ESTAR AQUI
-CONOSCO.
+mas podemos começar com a
+pessoa que deveria estar aqui
+conosco.
 
 59
 00:02:11,132 --> 00:02:13,092
-ALLI: DALLAS?
+ALLI: Dallas?
 JENNA: É.
 
 60
 00:02:13,176 --> 00:02:15,220
-NÃO NOS FALAMOS DESDE
-NOSSA BRIGA NO CAIS.
+Não nos falamos desde
+nossa briga no cais.
 
 61
 00:02:15,303 --> 00:02:18,473
 CONNOR:
-ACHO QUE ELE ESTÁ NO DOT.
+Acho que ele está no dot.
 
 62
 00:02:18,556 --> 00:02:21,017
-VOCÊ FINALMENTE TRANSCENDEU
-DE APENAS DOTADO PARA
-TOTALMENTE PSÍQUICO?
+Você finalmente transcendeu
+de apenas dotado para
+totalmente psíquico?
 
 63
 00:02:21,100 --> 00:02:23,520
 CONNOR:
-NÃO, ELE ME MANDOU UMA MENSAGEM-
-"ESTOU NO DOT. TRAGA A ALLI.
+Não, ele me mandou uma mensagem-
+"estou no dot. Traga a Alli.
 
 64
 00:02:23,603 --> 00:02:26,064
-NÃO CONTE A ELA QUE EU TE DISSE."
-AH.
+Não conte a ela que eu te disse."
+ah.
 
 65
 00:02:26,147 --> 00:02:27,148
@@ -337,25 +337,25 @@ AH.
 66
 00:02:31,611 --> 00:02:33,071
 DALLAS:
-VOCÊ REALMENTE ACHA
-QUE ISSO VAI FUNCIONAR?
+Você realmente acha
+que isso vai funcionar?
 
 67
 00:02:33,154 --> 00:02:34,656
 DREW:
-SE VOCÊ CONSTRUIR,
-ELES VIRÃO.
+Se você construir,
+eles virão.
 
 68
 00:02:34,739 --> 00:02:36,241
 DALLAS:
-DE ONDE É ISSO?
-DA BÍBLIA?
+De onde é isso?
+Da Bíblia?
 
 69
 00:02:36,324 --> 00:02:37,617
 DREW:
-NÃO, DE ALGUM FILME DO KEVIN COSTNER.
+Não, de algum filme do Kevin Costner.
 
 70
 00:02:37,700 --> 00:02:40,995
@@ -363,8 +363,8 @@ NÃO, DE ALGUM FILME DO KEVIN COSTNER.
 
 71
 00:02:41,079 --> 00:02:43,748
-VOCÊ ALGUMA VEZ DUVIDARÁ
-DO KEVIN NOVAMENTE?
+Você alguma vez duvidará
+do Kevin novamente?
 
 72
 00:02:43,831 --> 00:02:46,918
@@ -373,45 +373,45 @@ DO KEVIN NOVAMENTE?
 73
 00:02:47,001 --> 00:02:50,171
 ALLI:
-ISSO É LINDO.
+Isso é lindo.
 
 74
 00:02:50,255 --> 00:02:52,757
 CLARE:
-VOCÊS FIZERAM ISSO?
-TIPO, SOZINHOS?
+Vocês fizeram isso?
+Tipo, sozinhos?
 
 75
 00:02:52,841 --> 00:02:54,092
 DREW:
-É. A GENTE PEGOU ALGUMAS COISAS
-DA ESCOLA.
+É. A gente pegou algumas coisas
+da escola.
 
 76
 00:02:54,175 --> 00:02:56,678
-REDIRECIONAMOS UM OU DOIS
-CAMINHÕES DE BUFFET.
+Redirecionamos um ou dois
+caminhões de buffet.
 
 77
 00:02:56,761 --> 00:02:59,389
-FIZEMOS UMA PARADA RÁPIDA NA
-LOJA DE MATERIAIS DE CONSTRUÇÃO
-PARA PEGAR ALGUMAS LUZES EXTRAS.
+Fizemos uma parada rápida na
+loja de materiais de construção
+para pegar algumas luzes extras.
 
 78
 00:02:59,472 --> 00:03:01,933
-ALÉM DISSO, TÍNHAMOS UM EXÉRCITO
-DE MACACOS VOADORES NOS AJUDANDO.
+Além disso, tínhamos um exército
+de macacos voadores nos ajudando.
 
 79
 00:03:02,016 --> 00:03:03,852
-FALANDO SÉRIO,
-ISSO É IMPRESSIONANTE.
+Falando sério,
+isso é impressionante.
 
 80
 00:03:03,935 --> 00:03:05,728
 DALLAS:
-QUER VER IMPRESSIONANTE?
+Quer ver impressionante?
 
 81
 00:03:08,231 --> 00:03:11,609
@@ -420,24 +420,24 @@ QUER VER IMPRESSIONANTE?
 82
 00:03:11,693 --> 00:03:15,405
 ALLI:
-(ARFANDO) MEU BAILE NOITE ESTRELADA!
+(ARFANDO) Meu baile noite estrelada!
 
 83
 00:03:15,488 --> 00:03:18,950
 DALLAS:
-É TUDO O QUE VOCÊ QUERIA?
-O QUÊ?
+É tudo o que você queria?
+O quê?
 
 84
 00:03:19,033 --> 00:03:22,370
 ALLI:
-EU SÓ IMAGINEI MAIS PESSOAS.
+Eu só imaginei mais pessoas.
 
 85
 00:03:22,453 --> 00:03:25,915
 DALLAS:
-AH, VOCÊ QUER DIZER COMO ELES...
-E ELES.
+Ah, você quer dizer como eles...
+e eles.
 
 86
 00:03:25,999 --> 00:03:28,334
@@ -445,24 +445,24 @@ E ELES.
 
 87
 00:03:28,418 --> 00:03:29,669
-DIGA O QUE QUISER
-SOBRE AS REDES SOCIAIS,
+Diga o que quiser
+sobre as redes sociais,
 
 88
 00:03:29,752 --> 00:03:33,798
-MAS ELAS TORNAM MUITO FÁCIL
-ESPALHAR A NOTÍCIA.
+mas elas tornam muito fácil
+espalhar a notícia.
 
 89
 00:03:33,882 --> 00:03:36,301
 DREW:
-CERTO, TURMA DE FORMANDOS,
-QUEM ESTÁ PRONTO PARA FESTEJAR?!
+Certo, turma de formandos,
+quem está pronto para festejar?!
 
 90
 00:03:36,384 --> 00:03:37,468
 (GRITOS)
-WOOOO!
+Woooo!
 
 91
 00:03:40,096 --> 00:03:43,516
@@ -475,142 +475,142 @@ WOOOO!
 93
 00:04:01,409 --> 00:04:03,494
 IMOGEN:
-O BAILE VOLTOU, NO DOT.
+O baile voltou, no dot.
 
 94
 00:04:03,578 --> 00:04:05,580
-VAMOS ESQUECER ISSO
-E IR PARA LÁ.
+Vamos esquecer isso
+e ir para lá.
 
 95
 00:04:05,663 --> 00:04:08,208
 BECKY:
-NÃO! PORQUE AGORA VOCÊ TEM
-UM MOTIVO PARA CONVIDÁ-LA.
+Não! Porque agora você tem
+um motivo para convidá-la.
 
 96
 00:04:08,291 --> 00:04:11,127
 IMOGEN:
-QUAL É, EU FAÇO STREAKING
-COM VOCÊ.
+Qual é, eu faço streaking
+com você.
 
 97
 00:04:11,211 --> 00:04:13,713
 BECKY:
-(RI) VAI LÁ, TIGRE.
-VAI VAI VAI!
+(RI) Vai lá, tigre.
+Vai vai vai!
 
 98
 00:04:19,636 --> 00:04:22,305
 (PORTA SE ABRE)
-FAÇA ISSO AGORA
-OU SE ARREPENDERÁ PARA SEMPRE!
+Faça isso agora
+ou se arrependerá para sempre!
 
 99
 00:04:25,141 --> 00:04:28,436
 JACK:
-IMOGEN?
-O QUE VOCÊ ESTÁ FAZENDO AQUI?
+Imogen?
+O que você está fazendo aqui?
 
 100
 00:04:28,520 --> 00:04:30,021
-IMOGEN: AH...
-BECKY: VAI VAI VAI!
+IMOGEN: Ah...
+BECKY: Vai vai vai!
 
 101
 00:04:30,104 --> 00:04:31,397
-SEUS PAIS ESTÃO EM CASA?
+Seus pais estão em casa?
 
 102
 00:04:31,481 --> 00:04:33,733
-NÃO...
+Não...
 
 103
 00:04:33,816 --> 00:04:35,026
-ENTÃO...
+Então...
 
 104
 00:04:38,279 --> 00:04:41,032
-JACK: O QUE É ISSO?!?
-IMOGEN: É UM CACHORRO-QUENTE.
+JACK: O que é isso?!?
+IMOGEN: É um cachorro-quente.
 
 105
 00:04:41,115 --> 00:04:43,910
-EU SEI QUE DEVERIAM SER FLORES,
-MAS ISSO FOI A ÚNICA COISA
-QUE EU ENCONTREI NO CAMINHO.
+Eu sei que deveriam ser flores,
+mas isso foi a única coisa
+que eu encontrei no caminho.
 
 106
 00:04:43,993 --> 00:04:45,286
-VOCÊ GOSTA DE MOSTARDA, CERTO?
+Você gosta de mostarda, certo?
 
 107
 00:04:49,457 --> 00:04:51,709
-DESCULPE POR TE PRESSIONAR A
-SE ASSUMIR QUANDO VOCÊ NÃO ESTÁ PRONTO.
+Desculpe por te pressionar a
+se assumir quando você não está pronto.
 
 108
 00:04:51,793 --> 00:04:54,879
 JACK:
-NÃO, NÃO, EU...
+Não, não, eu...
 
 109
 00:04:54,963 --> 00:04:56,548
-DESCULPE POR TER DESISTIDO
-DA GENTE...
+Desculpe por ter desistido
+da gente...
 
 110
 00:04:56,631 --> 00:04:58,383
 IMOGEN:
-E SE EU NUNCA TE PERGUNTAR ISSO,
+E se eu nunca te perguntar isso,
 
 111
 00:04:58,466 --> 00:05:01,010
-EU SEMPRE VOU ME CHUTAR E
-ME PERGUNTAR O QUE PODERIA TER SIDO.
+eu sempre vou me chutar e
+me perguntar o que poderia ter sido.
 
 112
 00:05:01,094 --> 00:05:03,429
-E SE VOCÊ ESTIVER PREOCUPADO
-COM SEUS PAIS,
+E se você estiver preocupado
+com seus pais,
 
 113
 00:05:03,513 --> 00:05:05,056
-VAMOS NOS CERTIFICAR DE PASSAR
-DESPERCEBIDOS...
+vamos nos certificar de passar
+despercebidos...
 
 114
 00:05:05,139 --> 00:05:07,392
 JACK:
-ME PERGUNTAR O QUÊ?
+Me perguntar o quê?
 
 115
 00:05:07,475 --> 00:05:09,811
-VOCÊ, POR FAVOR, QUER IR COMIGO
-PARA QUALQUER COISA ESTRANHA,
+Você, por favor, quer ir comigo
+para qualquer coisa estranha,
 
 116
 00:05:09,894 --> 00:05:12,730
-TIPO BAILE, QUE ESTÁ ACONTECENDO
-NO DOT AGORA?
+tipo baile, que está acontecendo
+no dot agora?
 
 117
 00:05:12,814 --> 00:05:14,440
-EU ADORARIA.
+Eu adoraria.
 
 118
 00:05:14,524 --> 00:05:15,942
-AQUI.
-SÓ DEIXA EU IR ME TROCAR.
+Aqui.
+Só deixa eu ir me trocar.
 
 119
 00:05:16,025 --> 00:05:17,694
-E OI, BECKY!
+E oi, Becky!
 
 120
 00:05:19,946 --> 00:05:21,656
 BECKY:
-OIIIIIIII...
+Oiiiiiiii...
 
 121
 00:05:23,658 --> 00:05:26,411
@@ -632,20 +632,20 @@ nas nuvens ♪
 125
 00:05:37,213 --> 00:05:39,591
 JENNA:
-AH, CLARE! TIRA ALGUMAS FOTOS!
+Ah, Clare! Tira algumas fotos!
 
 126
 00:05:39,674 --> 00:05:41,759
 CLARE:
-EU NÃO POSSO.
-EU TENHO QUE ENCONTRAR O ELI.
+Eu não posso.
+Eu tenho que encontrar o Eli.
 
 127
 00:05:41,843 --> 00:05:43,803
 ALLI:
-PARA VOCÊS PODEREM ESCOLHER
-AS CORES DA PINTURA
-PARA O NINHO DE AMOR?
+Para vocês poderem escolher
+as cores da pintura
+para o ninho de amor?
 
 128
 00:05:43,887 --> 00:05:46,431
@@ -653,83 +653,83 @@ PARA O NINHO DE AMOR?
 
 129
 00:05:46,514 --> 00:05:48,725
-NA VERDADE, EU DISSE A ELE QUE
-NÃO POSSO IR PARA NOVA YORK COM ELE.
+Na verdade, eu disse a ele que
+não posso ir para nova York com ele.
 
 130
 00:05:48,808 --> 00:05:49,851
-AGORA ELE ESTÁ ESTRANHO.
+Agora ele está estranho.
 
 131
 00:05:49,934 --> 00:05:51,769
-UAU, SÉRIO?
+Uau, sério?
 
 132
 00:05:51,853 --> 00:05:53,938
-EU NÃO POSSO SER APENAS A GAROTA
-QUE SEGUE O NAMORADO, CERTO?
+Eu não posso ser apenas a garota
+que segue o namorado, certo?
 
 133
 00:05:54,022 --> 00:05:55,190
-BOM, O QUE VOCÊ VAI FAZER
-ENTÃO?
+Bom, o que você vai fazer
+então?
 
 134
 00:05:55,273 --> 00:05:57,567
-EU NÃO SEI.
+Eu não sei.
 
 135
 00:05:57,650 --> 00:06:00,904
-MEU CARTÃO ESTÚPIDO DE
-FORMATURA AINDA ESTÁ EM BRANCO.
+Meu cartão estúpido de
+formatura ainda está em branco.
 
 136
 00:06:00,987 --> 00:06:02,864
-A CLARE DA NONA SÉRIE JUROU QUE
-NÃO FARIA O ENSINO MÉDIO
-GIRAR EM TORNO DE GAROTOS.
+A Clare da nona série jurou que
+não faria o ensino médio
+girar em torno de garotos.
 
 137
 00:06:02,947 --> 00:06:04,908
-HUM...
+Hum...
 
 138
 00:06:04,991 --> 00:06:06,951
 CLARE:
-VOCÊ PODE DIZER; EU FALHEI!
+Você pode dizer; eu falhei!
 
 139
 00:06:07,035 --> 00:06:07,952
-EU NÃO VOU COMETER
-ESSE ERRO NOVAMENTE.
+Eu não vou cometer
+esse erro novamente.
 
 140
 00:06:08,036 --> 00:06:09,913
-EU TENHO QUE SER MADURA
-QUANTO A ISSO.
+Eu tenho que ser madura
+quanto a isso.
 
 141
 00:06:09,996 --> 00:06:12,457
 ALLI:
-VOCÊ NÃO FALHOU.
+Você não falhou.
 
 142
 00:06:12,540 --> 00:06:16,961
-VOCÊ SE TORNOU A MULHER
-INCRÍVEL E FANTÁSTICA
-QUE ESTÁ NA MINHA FRENTE.
+Você se tornou a mulher
+incrível e fantástica
+que está na minha frente.
 
 143
 00:06:17,045 --> 00:06:19,923
 JENNA: (SUSPIRA)
-E ALÉM DISSO, VOCÊ NÃO É A
-ÚNICA QUE COMETEU ERROS
-NO ENSINO MÉDIO.
+E além disso, você não é a
+única que cometeu erros
+no ensino médio.
 
 144
 00:06:20,006 --> 00:06:21,633
 ALLI:
-HUM, FALA POR VOCÊ.
+Hum, fala por você.
 
 145
 00:06:21,716 --> 00:06:25,720
@@ -737,18 +737,18 @@ HUM, FALA POR VOCÊ.
 
 146
 00:06:25,803 --> 00:06:30,141
-EU VOU SENTIR MUITA FALTA
-DE VOCÊS, ONDE QUER QUE EU ESTEJA.
+Eu vou sentir muita falta
+de vocês, onde quer que eu esteja.
 
 147
 00:06:30,225 --> 00:06:32,435
-E ONDE QUER QUE VOCÊ ESTEJA,
-NÓS TE APOIAREMOS.
+E onde quer que você esteja,
+nós te apoiaremos.
 
 148
 00:06:32,519 --> 00:06:35,146
-E SE O ELI NÃO APOIAR, ELE NÃO
-MERECE A CLARE EDWARDS.
+E se o Eli não apoiar, ele não
+merece a Clare Edwards.
 
 149
 00:06:35,230 --> 00:06:36,898
@@ -757,23 +757,23 @@ MERECE A CLARE EDWARDS.
 150
 00:06:39,400 --> 00:06:40,985
 JENNA:
-ENTÃO, O QUE VOCÊ VAI
-DIZER A ELE?
+Então, o que você vai
+dizer a ele?
 
 151
 00:06:41,069 --> 00:06:42,987
 CLARE:
-EU NÃO SEI.
+Eu não sei.
 
 152
 00:06:43,071 --> 00:06:44,614
 JENNA:
-BOM, É MELHOR VOCÊ DESCOBRIR.
+Bom, é melhor você descobrir.
 
 153
 00:06:54,415 --> 00:06:55,959
 ELI:
-DANÇA COMIGO?
+Dança comigo?
 
 154
 00:06:56,292 --> 00:06:59,754
@@ -788,33 +788,33 @@ Você tem que levantá-las bem alto ♪
 156
 00:07:03,174 --> 00:07:05,176
 DREW:
-ISSO É UM PESADELO.
+Isso é um pesadelo.
 
 157
 00:07:05,260 --> 00:07:07,679
-COMO UM CARA DEVE
-ESCOLHER?
+Como um cara deve
+escolher?
 
 158
 00:07:07,762 --> 00:07:11,724
 BECKY:
-VOCÊ E O DALLAS SALVARAM O BAILE.
+Você e o Dallas salvaram o baile.
 
 159
 00:07:11,808 --> 00:07:13,893
 DREW:
-É. PODE SER A ÚLTIMA LEMBRANÇA
-QUE VAMOS CRIAR JUNTOS
+É. Pode ser a última lembrança
+que vamos criar juntos
 
 160
 00:07:13,977 --> 00:07:17,313
-JÁ QUE ELE VAI JOGAR HÓQUEI
-NO JAPÃO NO OUTONO.
+já que ele vai jogar hóquei
+no Japão no outono.
 
 161
 00:07:17,397 --> 00:07:19,148
-NOSSA, NUNCA TE VI
-TÃO TRISTE PERTO DE COMIDA.
+Nossa, nunca te vi
+tão triste perto de comida.
 
 162
 00:07:19,232 --> 00:07:22,610
@@ -823,43 +823,43 @@ TÃO TRISTE PERTO DE COMIDA.
 163
 00:07:22,694 --> 00:07:24,529
 DREW:
-OLHA, ME DESCULPE POR TER TE
-CONVIDADO PARA O BAILE DO JEITO QUE EU FIZ.
+Olha, me desculpe por ter te
+convidado para o baile do jeito que eu fiz.
 
 164
 00:07:24,612 --> 00:07:27,782
-PARA SER SINCERO,
-FOI MEIO...
+Para ser sincero,
+foi meio...
 
 165
 00:07:27,866 --> 00:07:30,994
-SUPER CONSTRANGEDOR...
+Super constrangedor...
 
 166
 00:07:31,077 --> 00:07:33,413
 DREW:
-EU SÓ FIZ ISSO PORQUE TODO MUNDO
-ESTÁ INDO FAZER COISAS LEGAIS.
+Eu só fiz isso porque todo mundo
+está indo fazer coisas legais.
 
 167
 00:07:33,496 --> 00:07:36,708
-QUER DIZER, O DALLAS, O CONNOR... VOCÊ.
+Quer dizer, o Dallas, o Connor... você.
 
 168
 00:07:36,791 --> 00:07:38,793
-QUER DIZER, EU NÃO QUERIA
-FICAR SOZINHO NA NOITE DO BAILE TAMBÉM.
+Quer dizer, eu não queria
+ficar sozinho na noite do baile também.
 
 169
 00:07:38,877 --> 00:07:41,421
-E AINDA ASSIM, AQUI ESTÁ VOCÊ
-FALANDO SOZINHO.
+E ainda assim, aqui está você
+falando sozinho.
 
 170
 00:07:41,504 --> 00:07:43,298
 DREW:
-EI, EU ESTOU FALANDO
-COM MEUS AMIGOS.
+Ei, eu estou falando
+com meus amigos.
 
 171
 00:07:43,381 --> 00:07:45,884
@@ -867,1256 +867,1249 @@ COM MEUS AMIGOS.
 
 172
 00:07:45,967 --> 00:07:48,887
-NÃO, MAS... VOCÊ TEM RAZÃO.
+Não, mas... você tem razão.
 
 173
 00:07:48,970 --> 00:07:51,347
-EU TENHO QUE ACEITAR.
+Eu tenho que aceitar.
 
 174
-00:07:52,431 --> 00:07:54,
+00:07:51,431 --> 00:07:53,516
+Mesmo que eu e o Dallas
+tenhamos feito tudo isso,
 
 175
-00:07:51,431 --> 00:07:53,516
-MESMO QUE EU E O DALLAS
-TENHAMOS FEITO TUDO ISSO,
+00:07:53,600 --> 00:07:57,270
+ele ainda vai embora.
 
 176
-00:07:53,600 --> 00:07:57,270
-ELE AINDA VAI EMBORA.
+00:07:57,353 --> 00:07:58,313
+Depois de hoje à noite, todo mundo
+vai seguir em frente
 
 177
-00:07:57,353 --> 00:07:58,313
-DEPOIS DE HOJE À NOITE, TODO MUNDO
-VAI SEGUIR EM FRENTE
+00:07:58,396 --> 00:07:59,898
+e esquecer do velho Drew Torres.
 
 178
-00:07:58,396 --> 00:07:59,898
-E ESQUECER DO VELHO DREW TORRES.
-
-179
 00:07:59,981 --> 00:08:01,816
 BECKY:
-EI, NÃO DIGA ISSO.
+Ei, não diga isso.
+
+179
+00:08:01,900 --> 00:08:04,319
+A gente ainda tem a formatura
+amanhã. Mas depois disso...
 
 180
-00:08:01,900 --> 00:08:04,319
-A GENTE AINDA TEM A FORMATURA
-AMANHÃ. MAS DEPOIS DISSO...
-
-181
 00:08:04,402 --> 00:08:06,196
 (AMBOS RIM)
 
-182
+181
 00:08:06,279 --> 00:08:08,448
-ESTOU BRINCANDO!
+Estou brincando!
+
+182
+00:08:08,531 --> 00:08:11,159
+Ninguém jamais esqueceria
+do Drew Torres.
 
 183
-00:08:08,531 --> 00:08:11,159
-NINGUÉM JAMAIS ESQUECERIA
-DO DREW TORRES.
+00:08:11,242 --> 00:08:13,036
+Eu sei que não esquecerei.
 
 184
-00:08:11,242 --> 00:08:13,036
-EU SEI QUE NÃO ESQUECEREI.
-
-185
 00:08:13,119 --> 00:08:22,253
 ♪♪
 
-186
+185
 00:08:22,337 --> 00:08:25,048
 ♪ Quero te fazer sentir bem ♪
 
-187
+186
 00:08:25,131 --> 00:08:26,841
 IMOGEN:
-VOCÊ ACREDITA?
+Você acredita?
+
+187
+00:08:27,050 --> 00:08:28,551
+Duas horas atrás
+não havia baile,
 
 188
-00:08:27,050 --> 00:08:28,551
-DUAS HORAS ATRÁS
-NÃO HAVIA BAILE,
+00:08:28,635 --> 00:08:31,387
+agora estou aqui no baile,
+com você!
 
 189
-00:08:28,635 --> 00:08:31,387
-AGORA ESTOU AQUI NO BAILE,
-COM VOCÊ!
+00:08:31,471 --> 00:08:34,891
+É como mágica!
 
 190
-00:08:31,471 --> 00:08:34,891
-É COMO MÁGICA!
-
-191
 00:08:34,974 --> 00:08:39,437
 JACK:
-É! MAS VOCÊ NÃO ACHA QUE TODA
-A IDEIA DE BAILE É... ESTRANHA?
+É! Mas você não acha que toda
+a ideia de baile é... estranha?
 
-192
+191
 00:08:39,521 --> 00:08:41,481
 IMOGEN:
-O QUÊ? POR QUÊ?
+O quê? Por quê?
 
-193
+192
 00:08:41,564 --> 00:08:43,233
 JACK:
-QUER DIZER, VOCÊ GASTA CENTENAS
-DE DÓLARES EM UM VESTIDO
+Quer dizer, você gasta centenas
+de dólares em um vestido
+
+193
+00:08:43,316 --> 00:08:44,859
+que você nunca mais usará
 
 194
-00:08:43,316 --> 00:08:44,859
-QUE VOCÊ NUNCA MAIS USARÁ
+00:08:44,943 --> 00:08:46,319
+para vir comer frango malpassado
 
 195
-00:08:44,943 --> 00:08:46,319
-PARA VIR COMER FRANGO MALPASSADO
+00:08:46,402 --> 00:08:49,822
+e dançar ao som de músicas horríveis?
 
 196
-00:08:46,402 --> 00:08:49,822
-E DANÇAR AO SOM DE MÚSICAS HORRÍVEIS?
-
-197
 00:08:49,906 --> 00:08:51,741
 IMOGEN:
-BOM, MEU VESTIDO NÃO FOI
-TÃO CARO.
+Bom, meu vestido não foi
+tão caro.
 
-198
+197
 00:08:51,824 --> 00:08:54,327
 JACK:
-BOM, EU NÃO ME REFERI
-A VOCÊ ESPECIFICAMENTE...
+Bom, eu não me referi
+a você especificamente...
+
+198
+00:08:54,410 --> 00:08:59,165
+É, apenas... todo o complexo
+industrial do baile, sabe.
 
 199
-00:08:54,410 --> 00:08:59,165
-É, APENAS... TODO O COMPLEXO
-INDUSTRIAL DO BAILE, SABE.
+00:08:59,249 --> 00:09:01,668
+Ah. Ah, sim.
+Sim, totalmente.
 
 200
-00:08:59,249 --> 00:09:01,668
-AH. AH, SIM.
-SIM, TOTALMENTE.
-
-201
 00:09:04,295 --> 00:09:07,340
 (BATIDAS NO VIDRO)
-PESSOAL, VAMOS! VAMOS!
+Pessoal, vamos! Vamos!
 
-202
+201
 00:09:07,423 --> 00:09:09,133
 IMOGEN:
-UMA DANÇA ENGRAÇADA!
-PRECISAMOS IR.
+Uma dança engraçada!
+Precisamos ir.
 
-203
+202
 00:09:09,217 --> 00:09:10,635
 JACK:
-EU...
+Eu...
+
+203
+00:09:13,930 --> 00:09:17,517
+É, hum,
+acho que vou passar.
 
 204
-00:09:13,930 --> 00:09:17,517
-É, HUM,
-ACHO QUE VOU PASSAR.
+00:09:17,600 --> 00:09:21,396
+Mas você deveria ir
+se quiser, tá?
 
 205
-00:09:17,600 --> 00:09:21,396
-MAS VOCÊ DEVERIA IR
-SE QUISER, TÁ?
-
-206
 00:09:21,479 --> 00:09:26,401
 IMOGEN:
-AH... NÃO, TUDO BEM.
+Ah... não, tudo bem.
+
+206
+00:09:26,484 --> 00:09:28,903
+Eu me esforcei tanto
+para te trazer aqui,
 
 207
-00:09:26,484 --> 00:09:28,903
-EU ME ESFORCEI TANTO
-PARA TE TRAZER AQUI,
+00:09:28,987 --> 00:09:32,532
+eu quero aproveitar cada
+último minuto de Jack-nismo.
 
 208
-00:09:28,987 --> 00:09:32,532
-EU QUERO APROVEITAR CADA
-ÚLTIMO MINUTO DE JACK-NISMO.
-
-209
 00:09:32,615 --> 00:09:35,535
 JACK:
-EU REALMENTE SENTI SUA FALTA, MARINO.
+Eu realmente senti sua falta, marino.
 
-210
+209
 00:09:35,618 --> 00:09:38,413
 IMOGEN:
-É. IGUALMENTE.
+É. Igualmente.
 
-211
+210
 00:09:42,375 --> 00:09:47,964
 ♪♪
 
-212
+211
 00:09:48,047 --> 00:09:52,844
 ♪ Devagar ♪
 
-213
+212
 00:09:52,927 --> 00:09:58,725
 ♪ Todo mundo está
 desacelerando ♪
 
-214
+213
 00:09:58,808 --> 00:10:02,103
 ♪ Eu fiquei acordado
 a noite toda ♪
 
-215
+214
 00:10:02,187 --> 00:10:04,731
-PODEMOS CONVERSAR, SABE.
+Podemos conversar, sabe.
+
+215
+00:10:04,814 --> 00:10:06,900
+Já foi difícil o suficiente
+da primeira vez.
 
 216
-00:10:04,814 --> 00:10:06,900
-JÁ FOI DIFÍCIL O SUFICIENTE
-DA PRIMEIRA VEZ.
+00:10:06,983 --> 00:10:08,401
+O quê?
 
 217
-00:10:06,983 --> 00:10:08,401
-O QUÊ?
-
-218
 00:10:08,484 --> 00:10:10,570
 ELI:
-NAMORO À DISTÂNCIA, CLARE.
+Namoro à distância, Clare.
+
+218
+00:10:10,653 --> 00:10:12,822
+Mal conseguimos superar
+esse ano.
 
 219
-00:10:10,653 --> 00:10:12,822
-MAL CONSEGUIMOS SUPERAR
-ESSE ANO.
+00:10:12,906 --> 00:10:16,492
+Eu sei.
 
 220
-00:10:12,906 --> 00:10:16,492
-EU SEI.
+00:10:16,576 --> 00:10:19,913
+E mesmo assim você não vem
+para nova York comigo?
 
 221
-00:10:16,576 --> 00:10:19,913
-E MESMO ASSIM VOCÊ NÃO VEM
-PARA NOVA YORK COMIGO?
+00:10:19,996 --> 00:10:23,124
+Por favor, acredite em mim quando
+EU DIGO: "Não é por sua causa".
 
 222
-00:10:19,996 --> 00:10:23,124
-POR FAVOR, ACREDITE EM MIM QUANDO
-EU DIGO: "NÃO É POR SUA CAUSA".
+00:10:26,794 --> 00:10:29,005
+O que você fará, então?
 
 223
-00:10:26,794 --> 00:10:29,005
-O QUE VOCÊ FARÁ, ENTÃO?
+00:10:29,088 --> 00:10:30,882
+Eu não sei.
 
 224
-00:10:29,088 --> 00:10:30,882
-EU NÃO SEI.
-
-225
 00:10:30,965 --> 00:10:33,092
 ELI:
-ENTÃO VOCÊ LITERALMENTE FARIA
-QUALQUER COISA A NÃO SER FICAR
-COMIGO?
+Então você literalmente faria
+qualquer coisa a não ser ficar
+comigo?
+
+225
+00:10:33,176 --> 00:10:35,094
+Não é sobre isso,
+tá? Eu te amo...
 
 226
-00:10:33,176 --> 00:10:35,094
-NÃO É SOBRE ISSO,
-TÁ? EU TE AMO...
-
-227
 00:10:35,178 --> 00:10:38,389
 ELI:
-EU TE AMO.
+Eu te amo.
+
+227
+00:10:38,473 --> 00:10:42,310
+Mas se você não quer
+ficar comigo...
 
 228
-00:10:38,473 --> 00:10:42,310
-MAS SE VOCÊ NÃO QUER
-FICAR COMIGO...
+00:10:42,393 --> 00:10:44,270
+Então talvez isso signifique
+que você não quer ficar comigo.
 
 229
-00:10:42,393 --> 00:10:44,270
-ENTÃO TALVEZ ISSO SIGNIFIQUE
-QUE VOCÊ NÃO QUER FICAR COMIGO.
+00:10:44,354 --> 00:10:45,939
+Não é tão simples.
 
 230
-00:10:44,354 --> 00:10:45,939
-NÃO É TÃO SIMPLES.
+00:10:46,022 --> 00:10:48,107
+Eu preciso descobrir
+o que eu quero.
 
 231
-00:10:46,022 --> 00:10:48,107
-EU PRECISO DESCOBRIR
-O QUE EU QUERO.
-
-232
 00:10:48,191 --> 00:10:52,278
 ELI:
-É. VOCÊ PRECISA.
-E EU TAMBÉM...
+É. Você precisa.
+E eu também...
+
+232
+00:10:52,362 --> 00:10:54,531
+Boa noite, Clare.
 
 233
-00:10:52,362 --> 00:10:54,531
-BOA NOITE, CLARE.
-
-234
 00:10:54,614 --> 00:10:58,618
 ♪ Você aceitará meu coração?
 Você pode me prometer
 uma vida após a morte? ♪
 
-235
+234
 00:10:58,701 --> 00:11:01,079
 ♪ Oh, quando perdemos nosso tempo ♪
 
-236
+235
 00:11:05,834 --> 00:11:07,752
 (Rindo)
 
-237
+236
 00:11:07,836 --> 00:11:09,337
 ALLI:
-A NOITE PASSADA FOI INCRÍVEL.
+A noite passada foi incrível.
+
+237
+00:11:09,420 --> 00:11:11,339
+Vocês realmente sabem
+como dar uma boa festa.
 
 238
-00:11:09,420 --> 00:11:11,339
-VOCÊS REALMENTE SABEM
-COMO DAR UMA BOA FESTA.
-
-239
 00:11:11,422 --> 00:11:14,133
 DREW:
-BOM, VOCÊ SABE! O PLANEJAMENTO DE
-FESTAS DO DUPLO D SALVA O DIA.
+Bom, você sabe! O planejamento de
+festas do duplo d salva o dia.
+
+239
+00:11:18,263 --> 00:11:21,724
+Vim buscar meu vestido.
+Hum, Drew Torres?
 
 240
-00:11:18,263 --> 00:11:21,724
-VIM BUSCAR MEU VESTIDO.
-HUM, DREW TORRES?
-
-241
 00:11:21,808 --> 00:11:24,561
 SRTA. PILL:
-O JOVEM QUE INVADIU
-A ESCOLA ONTEM À NOITE?
+O jovem que invadiu
+a escola ontem à noite?
 
-242
+241
 00:11:24,644 --> 00:11:26,396
 DREW:
-VOCÊ ACREDITARIA QUE
-É O OUTRO DREW TORRES?
+Você acreditaria que
+é o outro Drew Torres?
+
+242
+00:11:26,479 --> 00:11:29,315
+Você sabe que as senhas
+são personalizadas, certo?
 
 243
-00:11:26,479 --> 00:11:29,315
-VOCÊ SABE QUE AS SENHAS
-SÃO PERSONALIZADAS, CERTO?
+00:11:29,399 --> 00:11:32,527
+A única coisa da qual
+eu não tenho certeza
+é quem foram seus cúmplices.
 
 244
-00:11:29,399 --> 00:11:32,527
-A ÚNICA COISA DA QUAL
-EU NÃO TENHO CERTEZA
-É QUEM FORAM SEUS CÚMPLICES.
+00:11:32,610 --> 00:11:34,445
+Então você tem uma escolha;
 
 245
-00:11:32,610 --> 00:11:34,445
-ENTÃO VOCÊ TEM UMA ESCOLHA;
+00:11:34,529 --> 00:11:36,072
+dedure-os,
+e eu posso pegar leve com você,
 
 246
-00:11:34,529 --> 00:11:36,072
-DEDURE-OS,
-E EU POSSO PEGAR LEVE COM VOCÊ,
+00:11:36,155 --> 00:11:38,157
+ou receber a punição completa
+sozinho.
 
 247
-00:11:36,155 --> 00:11:38,157
-OU RECEBER A PUNIÇÃO COMPLETA
-SOZINHO.
+00:11:41,077 --> 00:11:43,788
+Eu agi sozinho.
 
 248
-00:11:41,077 --> 00:11:43,788
-EU AGI SOZINHO.
-
-249
 00:11:43,872 --> 00:11:45,290
 SRTA. PILL:
-ENTÃO VOCÊ NÃO PRECISARÁ
-DE UM DESTES.
+Então você não precisará
+de um destes.
+
+249
+00:11:45,373 --> 00:11:46,749
+Espere, espere...
+então eu não posso me formar?!
 
 250
-00:11:45,373 --> 00:11:46,749
-ESPERE, ESPERE...
-ENTÃO EU NÃO POSSO ME FORMAR?!
-
-251
 00:11:46,833 --> 00:11:48,042
 SRTA. PILL:
-VOCÊ AINDA SE FORMARÁ,
+Você ainda se formará,
+
+251
+00:11:48,126 --> 00:11:50,420
+você só não subirá ao palco
+com seus colegas de classe.
 
 252
-00:11:48,126 --> 00:11:50,420
-VOCÊ SÓ NÃO SUBIRÁ AO PALCO
-COM SEUS COLEGAS DE CLASSE.
-
-253
 00:11:50,503 --> 00:11:52,422
 DALLAS:
-SRTA. PILL, ISSO NÃO É JUSTO.
+Srta. Pill, isso não é justo.
 
-254
+253
 00:11:52,505 --> 00:11:55,800
 SRTA. PILL:
-VOCÊS TODOS VÃO EMBORA DEPOIS
-DE HOJE. EU AINDA TENHO UMA ESCOLA
-PARA ADMINISTRAR.
+Vocês todos vão embora depois
+de hoje. Eu ainda tenho uma escola
+para administrar.
+
+254
+00:11:55,884 --> 00:11:58,845
+E os alunos do próximo ano
+precisam saber que minhas regras
+são para valer.
 
 255
-00:11:55,884 --> 00:11:58,845
-E OS ALUNOS DO PRÓXIMO ANO
-PRECISAM SABER QUE MINHAS REGRAS
-SÃO PARA VALER.
-
-256
 00:12:09,814 --> 00:12:11,941
 SIMPSON:
-CLARE EDWARDS!
+Clare Edwards!
+
+256
+00:12:12,025 --> 00:12:13,860
+É um grande dia, né?
 
 257
-00:12:12,025 --> 00:12:13,860
-É UM GRANDE DIA, NÉ?
+00:12:13,943 --> 00:12:15,361
+Pronta para ser uma formanda
+do ensino médio?
 
 258
-00:12:13,943 --> 00:12:15,361
-PRONTA PARA SER UMA FORMANDA
-DO ENSINO MÉDIO?
+00:12:15,445 --> 00:12:17,447
+CLARE: Você voltou?
+SIMPSON: Hum, não.
 
 259
-00:12:15,445 --> 00:12:17,447
-CLARE: VOCÊ VOLTOU?
-SIMPSON: HUM, NÃO.
+00:12:17,530 --> 00:12:19,532
+Eu só estou aqui para ver
+vocês se formarem.
 
 260
-00:12:17,530 --> 00:12:19,532
-EU SÓ ESTOU AQUI PARA VER
-VOCÊS SE FORMAREM.
+00:12:21,868 --> 00:12:22,869
+Qual é, você deve estar
+tão orgulhosa de si mesma?
 
 261
-00:12:21,868 --> 00:12:22,869
-QUAL É, VOCÊ DEVE ESTAR
-TÃO ORGULHOSA DE SI MESMA?
-
-262
 00:12:23,328 --> 00:12:26,122
 CLARE:
-EBA EU!
+Eba eu!
 
-263
+262
 00:12:26,206 --> 00:12:29,834
 SIMPSON:
-VOCÊ QUER CONVERSAR SOBRE ISSO?
-OH. DESCULPE. VELHOS HÁBITOS.
+Você quer conversar sobre isso?
+Oh. Desculpe. Velhos hábitos.
+
+263
+00:12:29,918 --> 00:12:31,127
+Você não precisa
+se não quiser, é-
 
 264
-00:12:29,918 --> 00:12:31,127
-VOCÊ NÃO PRECISA
-SE NÃO QUISER, É-
+00:12:31,294 --> 00:12:34,672
+meu cartão está vazio!
 
 265
-00:12:31,294 --> 00:12:34,672
-MEU CARTÃO ESTÁ VAZIO!
+00:12:34,756 --> 00:12:39,552
+Eu poderia ir para nova York
+e ficar com o Eli.
 
 266
-00:12:34,756 --> 00:12:39,552
-EU PODERIA IR PARA NOVA YORK
-E FICAR COM O ELI.
+00:12:39,636 --> 00:12:41,763
+Seria bom.
+Muito, muito bom.
 
 267
-00:12:39,636 --> 00:12:41,763
-SERIA BOM.
-MUITO, MUITO BOM.
+00:12:45,099 --> 00:12:50,438
+Mas acho que se eu fizesse isso
+uma parte de mim se perguntaria
+o que mais existe por aí.
 
 268
-00:12:45,099 --> 00:12:50,438
-MAS ACHO QUE SE EU FIZESSE ISSO
-UMA PARTE DE MIM SE PERGUNTARIA
-O QUE MAIS EXISTE POR AÍ.
+00:12:50,522 --> 00:12:52,148
+Mas seguir em frente
+sem um plano,
 
 269
-00:12:50,522 --> 00:12:52,148
-MAS SEGUIR EM FRENTE
-SEM UM PLANO,
+00:12:52,232 --> 00:12:54,192
+sem saber
+o que vem a seguir, é...
 
 270
-00:12:52,232 --> 00:12:54,192
-SEM SABER
-O QUE VEM A SEGUIR, É...
-
-271
 00:12:54,275 --> 00:12:55,860
 (RESPIRA FUNDO)
-É ATERRORIZANTE.
+É aterrorizante.
+
+271
+00:12:59,531 --> 00:13:03,159
+SIMPSON: Abraçe isso.
+CLARE: O quê?
 
 272
-00:12:59,531 --> 00:13:03,159
-SIMPSON: ABRAÇE ISSO.
-CLARE: O QUÊ?
-
-273
 00:13:03,243 --> 00:13:06,955
 SIMPSON:
-EU REALMENTE PENSEI QUE
-TRABALHARIA AQUI ATÉ ME APOSENTAR
-NA FLÓRIDA COM UMA BOA PENSÃO.
+Eu realmente pensei que
+trabalharia aqui até me aposentar
+na flórida com uma boa pensão.
+
+273
+00:13:07,038 --> 00:13:11,084
+Mas quando me colocaram em
+licença por tempo indeterminado,
+fiquei devastada.
 
 274
-00:13:07,038 --> 00:13:11,084
-MAS QUANDO ME COLOCARAM EM
-LICENÇA POR TEMPO INDETERMINADO,
-FIQUEI DEVASTADA.
-
-275
 00:13:11,167 --> 00:13:13,253
 CLARE:
-VOCÊ PARECE BEM AGORA.
+Você parece bem agora.
+
+275
+00:13:13,336 --> 00:13:16,005
+Bom, na verdade, estou indo
+para o Haiti no verão
+para abrir uma escola.
 
 276
-00:13:13,336 --> 00:13:16,005
-BOM, NA VERDADE, ESTOU INDO
-PARA O HAITI NO VERÃO
-PARA ABRIR UMA ESCOLA.
-
-277
 00:13:16,089 --> 00:13:18,842
 CLARE:
-SÉRIO? ISSO É INCRÍVEL.
+Sério? Isso é incrível.
 
-278
+277
 00:13:18,925 --> 00:13:21,469
 SIMPSON:
-SIM. E ISSO NUNCA TERIA
-ACONTECIDO SE EU NÃO ESTIVESSE
-ABERTA A NOVAS OPORTUNIDADES.
+Sim. E isso nunca teria
+acontecido se eu não estivesse
+aberta a novas oportunidades.
+
+278
+00:13:21,553 --> 00:13:24,973
+Você tem que aprender a dizer "sim".
 
 279
-00:13:21,553 --> 00:13:24,973
-VOCÊ TEM QUE APRENDER A DIZER "SIM".
+00:13:25,056 --> 00:13:27,767
+Abraçe o cartão.
 
 280
-00:13:25,056 --> 00:13:27,767
-ABRAÇE O CARTÃO.
+00:13:27,851 --> 00:13:31,521
+Esse espaço em branco não é
+vazio. É oportunidade!
 
 281
-00:13:27,851 --> 00:13:31,521
-ESSE ESPAÇO EM BRANCO NÃO É
-VAZIO. É OPORTUNIDADE!
+00:13:31,604 --> 00:13:33,398
+Mal posso esperar para ver
+vocês subirem ao palco.
 
 282
-00:13:31,604 --> 00:13:33,398
-MAL POSSO ESPERAR PARA VER
-VOCÊS SUBIREM AO PALCO.
-
-283
 00:13:44,367 --> 00:13:47,036
 (BECKY RI)
 
-284
+283
 00:13:47,120 --> 00:13:49,163
 IMOGEN:
-ESTOU TÃO FELIZ EM TE VER!
+Estou tão feliz em te ver!
 
-285
+284
 00:13:49,247 --> 00:13:51,833
 BECKY:
-VOCÊ ESTÁ SUPERFOFA COM ISSO.
+Você está superfofa com isso.
 
-286
+285
 00:13:51,916 --> 00:13:55,170
 IMOGEN:
-VOCÊ ACHA? NÃO CONSIGO COLOCAR
-MEU CHAPÉU POR CIMA DO MEU COQUE.
+Você acha? Não consigo colocar
+meu chapéu por cima do meu coque.
 
-287
+286
 00:13:55,253 --> 00:13:57,881
 BECKY:
-ENTÃO, QUE TAL UM PENTEADO
-TOTALMENTE NOVO PARA UM CAPÍTULO
-TOTALMENTE NOVO.
+Então, que tal um penteado
+totalmente novo para um capítulo
+totalmente novo.
 
-288
+287
 00:13:57,964 --> 00:13:59,799
 (AMBAS RIM)
 
-289
+288
 00:13:59,883 --> 00:14:01,676
-ENTÃO, COMO FOI A NOITE PASSADA
-COM O JACK?
+Então, como foi a noite passada
+com o jack?
+
+289
+00:14:01,759 --> 00:14:03,094
+Vocês reafirmaram
+o amor de vocês
 
 290
-00:14:01,759 --> 00:14:03,094
-VOCÊS REAFIRMARAM
-O AMOR DE VOCÊS
+00:14:03,178 --> 00:14:05,346
+e tiveram a melhor noite de baile
+digna de filme adolescente de todos
+os tempos?
 
 291
-00:14:03,178 --> 00:14:05,346
-E TIVERAM A MELHOR NOITE DE BAILE
-DIGNA DE FILME ADOLESCENTE DE TODOS
-OS TEMPOS?
+00:14:05,430 --> 00:14:07,765
+Não. Na verdade, foi meio
+que a pior.
 
 292
-00:14:05,430 --> 00:14:07,765
-NÃO. NA VERDADE, FOI MEIO
-QUE A PIOR.
+00:14:07,849 --> 00:14:09,517
+O quê?! Por quê?!
 
 293
-00:14:07,849 --> 00:14:09,517
-O QUÊ?! POR QUÊ?!
+00:14:09,601 --> 00:14:11,352
+O jack não gosta das mesmas
+coisas que eu.
 
 294
-00:14:09,601 --> 00:14:11,352
-O JACK NÃO GOSTA DAS MESMAS
-COISAS QUE EU.
+00:14:11,436 --> 00:14:12,854
+Passei a noite toda com ela
+desejando
 
 295
-00:14:11,436 --> 00:14:12,854
-PASSEI A NOITE TODA COM ELA
-DESEJANDO
+00:14:12,937 --> 00:14:15,106
+estar passando a noite
+com meus amigos.
 
 296
-00:14:12,937 --> 00:14:15,106
-ESTAR PASSANDO A NOITE
-COM MEUS AMIGOS.
+00:14:15,190 --> 00:14:16,191
+Eu nem consegui dançar a conga.
 
 297
-00:14:15,190 --> 00:14:16,191
-EU NEM CONSEGUI DANÇAR A CONGA.
-
-298
 00:14:16,274 --> 00:14:18,026
 BECKY:
-AH, IMMY.
+Ah, Immy.
+
+298
+00:14:18,109 --> 00:14:20,236
+Eu sei o quanto você ama
+danças engraçadas. Me desculpe.
 
 299
-00:14:18,109 --> 00:14:20,236
-EU SEI O QUANTO VOCÊ AMA
-DANÇAS ENGRAÇADAS. ME DESCULPE.
-
-300
 00:14:20,320 --> 00:14:21,487
 IMOGEN:
-NÃO PEÇA DESCULPAS!
+Não peça desculpas!
+
+300
+00:14:21,571 --> 00:14:23,573
+O jack era importante para mim,
 
 301
-00:14:21,571 --> 00:14:23,573
-O JACK ERA IMPORTANTE PARA MIM,
+00:14:23,656 --> 00:14:28,203
+mas esse não foi o melhor
+relacionamento que eu tive
+no Degrassi.
 
 302
-00:14:23,656 --> 00:14:28,203
-MAS ESSE NÃO FOI O MELHOR
-RELACIONAMENTO QUE EU TIVE
-NO DEGRASSI.
+00:14:28,286 --> 00:14:30,955
+Se alguém me dissesse que minha
+melhor amiga no ensino médio
 
 303
-00:14:28,286 --> 00:14:30,955
-SE ALGUÉM ME DISSESSE QUE MINHA
-MELHOR AMIGA NO ENSINO MÉDIO
+00:14:31,039 --> 00:14:35,210
+seria uma garota cristã loira
+impossivelmente alegre da flórida
 
 304
-00:14:31,039 --> 00:14:35,210
-SERIA UMA GAROTA CRISTÃ LOIRA
-IMPOSSIVELMENTE ALEGRE DA FLÓRIDA
+00:14:35,293 --> 00:14:36,711
+eu teria dito a eles
+que estavam loucos.
 
 305
-00:14:35,293 --> 00:14:36,711
-EU TERIA DITO A ELES
-QUE ESTAVAM LOUCOS.
-
-306
 00:14:36,794 --> 00:14:38,880
 BECKY:
-IGUALMENTE,
+Igualmente,
+
+306
+00:14:38,963 --> 00:14:42,133
+exceto trocando loira-cristã
+por lésbica-de-roupas-malucas.
 
 307
-00:14:38,963 --> 00:14:42,133
-EXCETO TROCANDO LOIRA-CRISTÃ
-POR LÉSBICA-DE-ROUPAS-MALUCAS.
-
-308
 00:14:42,217 --> 00:14:45,386
 (RISO SE TRANSFORMA EM LÁGRIMAS)
 
-309
+308
 00:14:45,470 --> 00:14:47,472
-OH, NÃO. MINHA MÁSCARA!
+Oh, não. Minha máscara!
+
+309
+00:14:47,555 --> 00:14:50,391
+Nem começamos
+a tirar fotos ainda!
 
 310
-00:14:47,555 --> 00:14:50,391
-NEM COMEÇAMOS
-A TIRAR FOTOS AINDA!
-
-311
 00:14:50,475 --> 00:14:53,603
 IMOGEN:
-NÃO, NÃO COMEÇA A CHORAR,
-OU VOCÊ VAI ME FAZER CHORAR...
-TIPO, CHORAR MUITO.
+Não, não começa a chorar,
+ou você vai me fazer chorar...
+tipo, chorar muito.
 
-312
+311
 00:14:53,686 --> 00:14:56,397
 DALLAS:
-ESTOU INTERROMPENDO?
+Estou interrompendo?
+
+312
+00:14:56,481 --> 00:14:58,399
+Vocês duas finalmente... ?
 
 313
-00:14:56,481 --> 00:14:58,399
-VOCÊS DUAS FINALMENTE... ?
-
-314
 00:14:58,483 --> 00:15:00,860
 (Rindo)
-EU SEMPRE PENSEI-
+Eu sempre pensei-
+
+314
+00:15:00,944 --> 00:15:03,029
+deixa pra lá.
 
 315
-00:15:00,944 --> 00:15:03,029
-DEIXA PRA LÁ.
+00:15:03,112 --> 00:15:05,073
+A cerimônia está prestes a
+começar, e eu preciso da sua ajuda
+com uma coisa.
 
 316
-00:15:03,112 --> 00:15:05,073
-A CERIMÔNIA ESTÁ PRESTES A
-COMEÇAR, E EU PRECISO DA SUA AJUDA
-COM UMA COISA.
-
-317
 00:15:05,156 --> 00:15:06,491
 IMOGEN:
-TÁ BOM.
+Tá bom.
 
-318
+317
 00:15:06,574 --> 00:15:08,660
 (APLAUSOS)
-WOOO!
+Wooo!
 
-319
+318
 00:15:12,163 --> 00:15:14,874
 CONNOR:
-...ENTÃO, VEJAM, EU APRENDI
-MUITAS COISAS NO DEGRASSI,
+...Então, vejam, eu aprendi
+muitas coisas no Degrassi,
+
+319
+00:15:14,958 --> 00:15:16,292
+mas não nas aulas,
+elas eram muito fáceis.
 
 320
-00:15:14,958 --> 00:15:16,292
-MAS NÃO NAS AULAS,
-ELAS ERAM MUITO FÁCEIS.
-
-321
 00:15:16,376 --> 00:15:18,628
 (A MULTIDÃO RI)
 
-322
+321
 00:15:18,711 --> 00:15:21,172
-DIZEM QUE É A JORNADA
-E NÃO O DESTINO.
+Dizem que é a jornada
+e não o destino.
+
+322
+00:15:21,256 --> 00:15:23,675
+Bom, "eles" estão errados.
 
 323
-00:15:21,256 --> 00:15:23,675
-BOM, "ELES" ESTÃO ERRADOS.
+00:15:23,758 --> 00:15:25,718
+Não são nossos erros ao longo
+da jornada que importam,
 
 324
-00:15:23,758 --> 00:15:25,718
-NÃO SÃO NOSSOS ERROS AO LONGO
-DA JORNADA QUE IMPORTAM,
+00:15:25,802 --> 00:15:28,596
+é onde terminamos
+que conta.
 
 325
-00:15:25,802 --> 00:15:28,596
-É ONDE TERMINAMOS
-QUE CONTA.
+00:15:28,680 --> 00:15:31,933
+CARL SAGAN DISSE: "Em algum lugar,
+algo incrível está esperando
+para ser conhecido."
 
 326
-00:15:28,680 --> 00:15:31,933
-CARL SAGAN DISSE: "EM ALGUM LUGAR,
-ALGO INCRÍVEL ESTÁ ESPERANDO
-PARA SER CONHECIDO."
+00:15:32,016 --> 00:15:34,310
+E eu desejo a todos boa sorte
+em encontrar o destino
 
 327
-00:15:32,016 --> 00:15:34,310
-E EU DESEJO A TODOS BOA SORTE
-EM ENCONTRAR O DESTINO
+00:15:34,394 --> 00:15:35,895
+no qual vocês encontrarão
+o incrível.
 
 328
-00:15:34,394 --> 00:15:35,895
-NO QUAL VOCÊS ENCONTRARÃO
-O INCRÍVEL.
+00:15:35,979 --> 00:15:38,314
+Obrigado.
 
 329
-00:15:35,979 --> 00:15:38,314
-OBRIGADO.
-
-330
 00:15:38,398 --> 00:15:39,983
 (APLAUSOS E ACLAMAÇÕES)
 
-331
+330
 00:15:45,196 --> 00:15:48,283
 SR. ARMSTRONG:
-NOSSA PRIMEIRA FORMANDA,
-BECKY BAKER,
+Nossa primeira formanda,
+Becky Baker,
+
+331
+00:15:48,366 --> 00:15:54,080
+cursará biologia
+na universidade de vermont
+no próximo ano.
 
 332
-00:15:48,366 --> 00:15:54,080
-CURSARÁ BIOLOGIA
-NA UNIVERSIDADE DE VERMONT
-NO PRÓXIMO ANO.
+00:15:54,163 --> 00:15:56,541
+Alli Bhandari, a caminho da
+universidade de Cambridge para
+estudar ciências biológicas.
 
 333
-00:15:54,163 --> 00:15:56,541
-ALLI BHANDARI, A CAMINHO DA
-UNIVERSIDADE DE CAMBRIDGE PARA
-ESTUDAR CIÊNCIAS BIOLÓGICAS.
+00:16:00,044 --> 00:16:04,382
+Mike Dallas, que vai para o Japão
+jogar hóquei profissional
 
 334
-00:16:00,044 --> 00:16:04,382
-MIKE DALLAS, QUE VAI PARA O JAPÃO
-JOGAR HÓQUEI PROFISSIONAL
+00:16:04,465 --> 00:16:06,509
+pelo nippon paper Cranes.
 
 335
-00:16:04,465 --> 00:16:06,509
-PELO NIPPON PAPER CRANES.
+00:16:06,593 --> 00:16:09,637
+Nossa oradora da turma,
+Connor DeLaurier,
 
 336
-00:16:06,593 --> 00:16:09,637
-NOSSA ORADORA DA TURMA,
-CONNOR DELAURIER,
+00:16:09,721 --> 00:16:13,057
+a caminho do Caltech para física
+aplicada e aeroespacial.
 
 337
-00:16:09,721 --> 00:16:13,057
-A CAMINHO DO CALTECH PARA FÍSICA
-APLICADA E AEROESPACIAL.
+00:16:13,141 --> 00:16:15,685
+Clare Edwards...
 
 338
-00:16:13,141 --> 00:16:15,685
-CLARE EDWARDS...
+00:16:15,768 --> 00:16:17,562
+Oh...
 
 339
-00:16:15,768 --> 00:16:17,562
-OH...
-
-340
 00:16:21,524 --> 00:16:23,318
 SR. ARMSTRONG:
-TIRANDO UM ANO SABÁTICO?
+Tirando um ano sabático?
+
+340
+00:16:23,401 --> 00:16:25,653
+Ou como eu prefiro pensar,
 
 341
-00:16:23,401 --> 00:16:25,653
-OU COMO EU PREFIRO PENSAR,
+00:16:25,737 --> 00:16:27,780
+me abrindo
+para tudo.
 
 342
-00:16:25,737 --> 00:16:27,780
-ME ABRINDO
-PARA TUDO.
-
-343
 00:16:27,864 --> 00:16:29,699
 (APLAUSOS)
 
-344
+343
 00:16:33,203 --> 00:16:35,830
 SR. ARMSTRONG:
-JENNA MIDDLETON,
-A CAMINHO DA ESCOLA DE ARTES
-DE GRAVAÇÃO DE LOS ANGELES
+Jenna Middleton,
+a caminho da escola de artes
+de gravação de los Angeles
+
+344
+00:16:35,914 --> 00:16:38,499
+para uma graduação
+em engenharia de som.
 
 345
-00:16:35,914 --> 00:16:38,499
-PARA UMA GRADUAÇÃO
-EM ENGENHARIA DE SOM.
+00:16:38,583 --> 00:16:42,921
+A caminho da faculdade de arte
+da OCAD, Imogen Moreno.
 
 346
-00:16:38,583 --> 00:16:42,921
-A CAMINHO DA FACULDADE DE ARTE
-DA OCAD, IMOGEN MORENO.
+00:16:43,004 --> 00:16:46,007
+E agora, gostaríamos de reservar
+um momento para lembrar de um aluno
 
 347
-00:16:43,004 --> 00:16:46,007
-E AGORA, GOSTARÍAMOS DE
+00:16:46,090 --> 00:16:49,844
+que teria se formado
+este ano, Adam Torres.
 
 348
-00:16:43,004 --> 00:16:46,007
-E AGORA, GOSTARÍAMOS DE RESERVAR
-UM MOMENTO PARA LEMBRAR DE UM ALUNO
-
-349
-00:16:46,090 --> 00:16:49,844
-QUE TERIA SE FORMADO
-ESTE ANO, ADAM TORRES.
-
-350
 00:16:49,928 --> 00:16:52,764
 ♪♪
 
-351
+349
 00:16:52,847 --> 00:16:56,351
 ♪ Me deixe ir ♪
 
-352
+350
 00:16:56,434 --> 00:16:58,937
 ♪ Eu não quero ser seu herói ♪
 
-353
+351
 00:17:04,359 --> 00:17:07,237
-SINTO MUITO QUE VOCÊ NÃO TENHA
-CONSEGUIDO VER PELO MENOS UM
-DOS SEUS FILHOS SUBIR AO PALCO.
+Sinto muito que você não tenha
+conseguido ver pelo menos um
+dos seus filhos subir ao palco.
+
+352
+00:17:07,320 --> 00:17:09,697
+Eu tentei.
+
+353
+00:17:09,781 --> 00:17:13,326
+Você tentou. Estou orgulhosa de
+você por terminar a escola, palco
+ou não.
 
 354
-00:17:07,320 --> 00:17:09,697
-EU TENTEI.
+00:17:15,370 --> 00:17:19,123
+Obrigado, mãe.
 
 355
-00:17:09,781 --> 00:17:13,326
-VOCÊ TENTOU. ESTOU ORGULHOSA DE
-VOCÊ POR TERMINAR A ESCOLA, PALCO
-OU NÃO.
+00:17:19,207 --> 00:17:21,376
+E eu vi as fotos que você tirou
+daquele baile que você fez.
 
 356
-00:17:15,370 --> 00:17:19,123
-OBRIGADO, MÃE.
+00:17:21,459 --> 00:17:23,545
+Valeu totalmente a pena.
 
 357
-00:17:19,207 --> 00:17:21,376
-E EU VI AS FOTOS QUE VOCÊ TIROU
-DAQUELE BAILE QUE VOCÊ FEZ.
-
-358
-00:17:21,459 --> 00:17:23,545
-VALEU TOTALMENTE A PENA.
-
-359
 00:17:23,628 --> 00:17:25,046
 DREW:
-O QUÊ? COMO VOCÊ-
+O quê? Como você-
 
-360
+358
 00:17:25,129 --> 00:17:26,881
 AUDRA:
-EI, EU ESTOU NO FACERANGE!
+Ei, eu estou no Facerange!
 
-361
+359
 00:17:26,965 --> 00:17:30,176
 (RISO BAIXO)
 
-362
+360
 00:17:30,260 --> 00:17:31,845
 SR. ARMSTRONG:
-VAMOS DAR UMA GRANDE RODADA
-DE APLAUSOS
+Vamos dar uma grande rodada
+de aplausos
 
-363
+361
 00:17:31,928 --> 00:17:34,430
-PARA OS FORMANDOS DESTE ANO
-DO DEGRASSI!
+para os formandos deste ano
+do Degrassi!
 
-364
+362
 00:17:34,514 --> 00:17:36,683
 (APLAUSOS, ACLAMAÇÕES)
 
-365
+363
 00:17:36,766 --> 00:17:38,977
-ACHO QUE É AQUI QUE VOCÊS
-JOGAM OS CHAPÉUS.
+Acho que é aqui que vocês
+jogam os chapéus.
 
-366
+364
 00:17:43,106 --> 00:17:44,858
 (ARFANDO)
 
-367
+365
 00:17:44,941 --> 00:17:48,695
 DALLAS:
-EU NÃO SEI, PARECE QUE
-ESTÁ FALTANDO ALGO.
+Eu não sei, parece que
+está faltando algo.
+
+366
+00:17:48,778 --> 00:17:51,155
+Se há uma coisa que eu aprendi
+no meu curto tempo aqui,
+
+367
+00:17:51,239 --> 00:17:53,700
+é que esta turma
+demonstra solidariedade.
 
 368
-00:17:48,778 --> 00:17:51,155
-SE HÁ UMA COISA QUE EU APRENDI
-NO MEU CURTO TEMPO AQUI,
+00:17:56,911 --> 00:17:59,414
+Agora nosso formando final,
 
 369
-00:17:51,239 --> 00:17:53,700
-É QUE ESTA TURMA
-DEMONSTRA SOLIDARIEDADE.
+00:17:59,497 --> 00:18:03,168
+e presidente do conselho estudantil,
+Drew Torres.
 
 370
-00:17:56,911 --> 00:17:59,414
-AGORA NOSSO FORMANDO FINAL,
-
-371
-00:17:59,497 --> 00:18:03,168
-E PRESIDENTE DO CONSELHO ESTUDANTIL,
-DREW TORRES.
-
-372
 00:18:03,251 --> 00:18:06,337
 (APLAUSOS, ACLAMAÇÕES)
-AUDRA: VAI.
+AUDRA: Vai.
 
-373
+371
 00:18:06,421 --> 00:18:08,673
 SR. ARMSTRONG:
-PARABÉNS.
+Parabéns.
 
-374
+372
 00:18:17,265 --> 00:18:18,933
-PODEMOS FAZER ISSO AGORA?
+Podemos fazer isso agora?
 
-375
+373
 00:18:19,017 --> 00:18:20,476
 DREW:
-SIM. PESSOAL, PRONTOS?
+Sim. Pessoal, prontos?
+
+374
+00:18:20,560 --> 00:18:21,936
+TODOS: Sim.
+DREW: Prontos?
+
+375
+00:18:22,020 --> 00:18:24,439
+Três, dois, um!
 
 376
-00:18:20,560 --> 00:18:21,936
-TODOS: SIM.
-DREW: PRONTOS?
-
-377
-00:18:22,020 --> 00:18:24,439
-TRÊS, DOIS, UM!
-
-378
 00:18:24,522 --> 00:18:27,275
 TODOS:
-WOOOOO!
+Wooooo!
 
-379
+377
 00:18:27,358 --> 00:18:28,860
-É ISSO!
+É isso!
 
-380
+378
 00:18:31,237 --> 00:18:33,948
 (APLAUSOS, ACLAMAÇÕES)
 
-381
+379
 00:18:38,786 --> 00:18:41,206
 (RISOS, CLIQUES DE CÂMERA,
-ZUMBIDO DE CONVERSAS ANIMADAS)
+Zumbido de conversas animadas)
 
-382
+380
 00:18:41,289 --> 00:18:42,373
 DREW:
-SEU FILHO TE DEIXOU ORGULHOSA!
+Seu filho te deixou orgulhosa!
 
-383
+381
 00:18:42,457 --> 00:18:45,126
 AUDRA:
-COM CERTEZA. OS DOIS.
+Com certeza. Os dois.
 
-384
+382
 00:18:48,421 --> 00:18:50,215
 DREW:
-EI, CARA, FALANDO SÉRIO, VOCÊ...
-VOCÊ NÃO PRECISAVA FAZER ISSO.
+Ei, cara, falando sério, você...
+você não precisava fazer isso.
 
-385
+383
 00:18:50,298 --> 00:18:52,675
 DALLAS:
-VOCÊ ME APOIOU ONTEM
-E EU TE APOIEI HOJE.
+Você me apoiou ontem
+e eu te apoiei hoje.
+
+384
+00:18:52,759 --> 00:18:56,679
+E é assim
+que sempre será.
+
+385
+00:18:56,763 --> 00:18:58,932
+Não, mas você vai me ligar por
+vídeo todo dia no Japão,
+você sabe, né?
 
 386
-00:18:52,759 --> 00:18:56,679
-E É ASSIM
-QUE SEMPRE SERÁ.
-
-387
-00:18:56,763 --> 00:18:58,932
-NÃO, MAS VOCÊ VAI ME LIGAR POR
-VÍDEO TODO DIA NO JAPÃO,
-VOCÊ SABE, NÉ?
-
-388
 00:18:59,015 --> 00:19:00,767
 ALLI:
-SÓ DEPOIS QUE EU TIVER MINHA
-CHAMADA DE VÍDEO.
+Só depois que eu tiver minha
+chamada de vídeo.
 
-389
+387
 00:19:00,850 --> 00:19:02,060
 DREW:
-AHHHH... TÁÁÁÁÁ BOM.
+Ahhhh... tááááá bom.
 
-390
+388
 00:19:04,354 --> 00:19:06,022
 BECKY:
-EI, IMMY, SEGURA MEU QUADRIL.
+Ei, Immy, segura meu quadril.
 
-391
+389
 00:19:06,105 --> 00:19:07,941
 IMOGEN:
-BECKY BAKER,
-ERA O DALLAS, CERTO?
+Becky Baker,
+era o Dallas, certo?
 
-392
+390
 00:19:08,024 --> 00:19:09,442
-VOCÊ FOI APAIXONADA
-POR MIM ESSE TEMPO TODO!
+Você foi apaixonada
+por mim esse tempo todo!
 
-393
+391
 00:19:09,526 --> 00:19:11,236
 BECKY:
-SÓ FAZ, BOBA.
+Só faz, boba.
 
-394
+392
 00:19:11,319 --> 00:19:13,905
-♪ BA-BA BA-BA BA-EI! ♪
+♪ Ba-ba ba-ba ba-ei! ♪
 
-395
+393
 00:19:13,988 --> 00:19:14,697
 IMOGEN:
-VOCÊ ESTÁ COMEÇANDO
-UMA DANÇA ENGRAÇADA PARA MIM?!
+Você está começando
+uma dança engraçada para mim?!
 
-396
+394
 00:19:14,781 --> 00:19:16,241
 BECKY:
-BOM... SIM!
+Bom... sim!
+
+395
+00:19:16,324 --> 00:19:18,117
+♪ Ba-ba ba-ba ba-ei! ♪
+
+396
+00:19:18,201 --> 00:19:20,119
+♪ Ba-ba ba-ba ba-ei! ♪
 
 397
-00:19:16,324 --> 00:19:18,117
-♪ BA-BA BA-BA BA-EI! ♪
+00:19:20,203 --> 00:19:22,330
+♪ Ba-ba ba-ba ba-ei! ♪
 
 398
-00:19:18,201 --> 00:19:20,119
-♪ BA-BA BA-BA BA-EI! ♪
+00:19:22,413 --> 00:19:25,458
+♪ Ba-ba ba-ba ba-ei! ♪
 
 399
-00:19:20,203 --> 00:19:22,330
-♪ BA-BA BA-BA BA-EI! ♪
+00:19:25,542 --> 00:19:27,752
+Alguém já te disse
+que você tem olhos bonitos?
 
 400
-00:19:22,413 --> 00:19:25,458
-♪ BA-BA BA-BA BA-EI! ♪
+00:19:29,879 --> 00:19:31,673
+Isso parece que foi há
+uma eternidade.
 
 401
-00:19:25,542 --> 00:19:27,752
-ALGUÉM JÁ TE DISSE
-QUE VOCÊ TEM OLHOS BONITOS?
+00:19:31,756 --> 00:19:36,719
+Meio que como ontem.
 
 402
-00:19:29,879 --> 00:19:31,673
-ISSO PARECE QUE FOI HÁ
-UMA ETERNIDADE.
+00:19:36,803 --> 00:19:40,098
+Eli, eu sei quem eu sou com você.
 
 403
-00:19:31,756 --> 00:19:36,719
-MEIO QUE COMO ONTEM.
+00:19:40,181 --> 00:19:43,268
+Mas faz tanto tempo, que eu não
+tenho certeza de quem eu sou
+sozinha.
+ELI: Eu sei.
 
 404
-00:19:36,803 --> 00:19:40,098
-ELI, EU SEI QUEM EU SOU COM VOCÊ.
-
-405
-00:19:40,181 --> 00:19:43,268
-MAS FAZ TANTO TEMPO, QUE EU NÃO
-TENHO CERTEZA DE QUEM EU SOU
-SOZINHA.
-ELI: EU SEI.
-
-406
 00:19:43,351 --> 00:19:44,310
 CLARE:
-E EU PRECISO DE TEMPO
-PARA DESCOBRIR,
+E eu preciso de tempo
+para descobrir,
 
-407
+405
 00:19:44,394 --> 00:19:46,479
-OU ENTÃO VOU ME ARREPENDER.
-ELI: EU SEI.
+ou então vou me arrepender.
+ELI: Eu sei.
 
-408
+406
 00:19:46,563 --> 00:19:48,356
 CLARE:
-EU NÃO SEI QUAL É O PLANO,
-MAS VOU ME DAR UM ANO.
+Eu não sei qual é o plano,
+mas vou me dar um ano.
 
-409
+407
 00:19:48,439 --> 00:19:51,234
-ELI: EU ENTENDO.
-CLARE: VOCÊ ENTENDE?
+ELI: Eu entendo.
+CLARE: Você entende?
 
-410
+408
 00:19:51,317 --> 00:19:54,070
 ELI:
-OLHA, EU VOU SENTIR SUA FALTA,
-MAS SE EU TE AMO AGORA,
+Olha, eu vou sentir sua falta,
+mas se eu te amo agora,
+
+409
+00:19:56,948 --> 00:20:00,493
+imagine o quanto eu vou amar
+a pessoa que você se tornar.
+
+410
+00:20:00,577 --> 00:20:03,037
+Acho que podemos fazer
+o namoro à distância funcionar.
 
 411
-00:19:56,948 --> 00:20:00,493
-IMAGINE O QUANTO EU VOU AMAR
-A PESSOA QUE VOCÊ SE TORNAR.
-
-412
-00:20:00,577 --> 00:20:03,037
-ACHO QUE PODEMOS FAZER
-O NAMORO À DISTÂNCIA FUNCIONAR.
-
-413
 00:20:03,121 --> 00:20:04,539
 (RESPIRA FUNDO)
 
-414
+412
 00:20:04,622 --> 00:20:05,957
-EU SEI QUE PODEMOS.
+Eu sei que podemos.
+
+413
+00:20:09,127 --> 00:20:11,379
+Você quer ir
+com seus amigos.
+
+414
+00:20:11,462 --> 00:20:14,549
+CLARE: Bom...
+ELI: Por favor, vá.
 
 415
-00:20:09,127 --> 00:20:11,379
-VOCÊ QUER IR
-COM SEUS AMIGOS.
+00:20:14,632 --> 00:20:16,801
+Sempre encontraremos
+um caminho de volta um para o outro.
 
 416
-00:20:11,462 --> 00:20:14,549
-CLARE: BOM...
-ELI: POR FAVOR, VÁ.
-
-417
-00:20:14,632 --> 00:20:16,801
-SEMPRE ENCONTRAREMOS
-UM CAMINHO DE VOLTA UM PARA O OUTRO.
-
-418
 00:20:16,885 --> 00:20:19,137
 CLARE:
-TÁ BOM, MAS PRIMEIRO.
+Tá bom, mas primeiro.
 
-419
+417
 00:20:19,220 --> 00:20:20,847
 ♪♪
 
-420
+418
 00:20:25,393 --> 00:20:27,145
 TODOS OS FORMANDOS:
-♪ BA-BA BA-BA BA-EI!
-BA-BA BA-BA BA-EI! ♪
+♪ Ba-ba ba-ba ba-ei!
+Ba-ba ba-ba ba-ei! ♪
+
+419
+00:20:27,228 --> 00:20:30,732
+ELI: Tudo bem. Vá.
+CLARE: (RI) Tá bom.
+
+420
+00:20:30,815 --> 00:20:34,235
+Sentiremos sua falta, Deg-Rass-I!
+Sentiremos sua falta, Deg-Rass-I!
 
 421
-00:20:27,228 --> 00:20:30,732
-ELI: TUDO BEM. VÁ.
-CLARE: (RI) TÁ BOM.
+00:20:34,319 --> 00:20:37,947
+Sentiremos sua falta, Deg-Rass-I!
+Sentiremos sua falta, Deg-Rass-I!
 
 422
-00:20:30,815 --> 00:20:34,235
-SENTIREMOS SUA FALTA, DEG-RASS-I!
-SENTIREMOS SUA FALTA, DEG-RASS-I!
+00:20:38,031 --> 00:20:41,659
+Sentiremos sua falta, Deg-Rass-I!
+Sentiremos sua falta, Deg-Rass-I!
 
 423
-00:20:34,319 --> 00:20:37,947
-SENTIREMOS SUA FALTA, DEG-RASS-I!
-SENTIREMOS SUA FALTA, DEG-RASS-I!
+00:20:41,743 --> 00:20:45,163
+Sentiremos sua falta, Deg-Rass-I!
+Sentiremos sua falta, Deg-Rass-I!
 
 424
-00:20:38,031 --> 00:20:41,659
-SENTIREMOS SUA FALTA, DEG-RASS-I!
-SENTIREMOS SUA FALTA, DEG-RASS-I!
-
-425
-00:20:41,743 --> 00:20:45,163
-SENTIREMOS SUA FALTA, DEG-RASS-I!
-SENTIREMOS SUA FALTA, DEG-RASS-I!
-
-426
 00:20:45,246 --> 00:20:47,081
-SENTIREMOS SUA FALTA, DEG-RASS-I!
-SENTIREMOS SUA FALTA, DEG-RASS-I...
+Sentiremos sua falta, Deg-Rass-I!
+Sentiremos sua falta, Deg-Rass-I...

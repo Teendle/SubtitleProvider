@@ -1886,514 +1886,518 @@ uma vez por dia durante o próximo mês.
 (GOLPE ALTO)
 
 370
+00:16:07,260 --> 00:16:08,803
+(TACO BATE)
+
+371
 00:16:14,100 --> 00:16:15,768
 (GOLPES ALTOS)
 Ai!
 
-371
+372
 00:16:20,773 --> 00:16:23,359
 Ha!
 
-372
+373
 00:16:23,443 --> 00:16:24,861
 (GOLPE ALTO,
 BASTÃO CAI)
 
-373
+374
 00:16:28,031 --> 00:16:30,575
 Vá em frente.
 Eu mereço.
 
-374
+375
 00:16:30,658 --> 00:16:34,996
 HUNTER:
 Não. Eu não sou você.
 Eu não sou um valentão.
 
-375
+376
 00:16:35,079 --> 00:16:36,206
 MILES:
 Eu também não.
 
-376
+377
 00:16:36,289 --> 00:16:37,373
 HUNTER:
 Você está brincando?
 
-377
+378
 00:16:37,457 --> 00:16:38,791
 Você zomba de tudo
 o que eu faço.
 
-378
+379
 00:16:38,875 --> 00:16:40,919
 Você me pressiona a fazer coisas
 que eu não quero fazer.
 
-379
+380
 00:16:41,002 --> 00:16:42,378
 Além disso, você anda por aí com um
 sorriso enorme e estúpido no rosto
 
-380
+381
 00:16:42,462 --> 00:16:43,880
 quando me deixa infeliz!
 
-381
+382
 00:16:43,963 --> 00:16:46,883
 Eu te odeio!
 
-382
+383
 00:16:46,966 --> 00:16:48,551
 MILES:
 Então você prefere morar com ele?
 
-383
+384
 00:16:48,635 --> 00:16:51,054
 HUNTER:
 Pelo menos ele costumava
 interferir.
 
-384
+385
 00:16:51,137 --> 00:16:53,890
 Eu sei que ele não era perfeito.
 Mas eu sinto falta dele.
 
-385
+386
 00:16:53,973 --> 00:16:56,017
 Aquele é o meu pai.
 
-386
+387
 00:16:56,100 --> 00:16:57,143
 MILES:
 Eu entendo que as coisas têm sido
 estranhas para você desde que ele foi embora,
 
-387
+388
 00:16:57,227 --> 00:16:59,604
 mas eu quero melhorar as coisas.
 
-388
+389
 00:16:59,687 --> 00:17:00,897
 HUNTER:
 Me encontre um irmão diferente.
 
-389
+390
 00:17:00,980 --> 00:17:02,815
 MILES:
 Talvez eu possa ser um.
 
-390
+391
 00:17:05,652 --> 00:17:08,696
 Eu sei que não posso tomar o lugar
 do papai, mas eu posso tentar.
 
-391
+392
 00:17:10,865 --> 00:17:12,659
 HUNTER:
 Ok.
 
-392
+393
 00:17:17,330 --> 00:17:19,123
 Você está me abraçando
 agora?
 
-393
+394
 00:17:19,207 --> 00:17:21,125
 MILES:
 Ei, você queria que eu
 fosse diferente.
 
-394
+395
 00:17:21,209 --> 00:17:24,087
 Agora, você pode abaixar
 a espada?
 
-395
+396
 00:17:24,170 --> 00:17:25,630
 (ESPADA CAI)
 
-396
+397
 00:17:31,344 --> 00:17:33,972
 JENNA:
 Oh... onde está o barco?
 
-397
+398
 00:17:34,055 --> 00:17:35,098
 DALLAS:
 Deve chegar a qualquer minuto!
 
-398
+399
 00:17:35,181 --> 00:17:39,185
 Eu tenho um programa
 para te manter ocupada?
 
-399
+400
 00:17:39,269 --> 00:17:42,146
 ALLI:
 Sério? Estou prestes a ter
 200 pessoas que compraram
 ingressos,
 
-400
+401
 00:17:42,230 --> 00:17:43,773
 smokings e vestidos,
 me pressionando
 
-401
+402
 00:17:43,857 --> 00:17:45,608
 e você está me dizendo
 que não há barco?
 
-402
+403
 00:17:45,692 --> 00:17:47,527
 Esta pode ser a última noite
 de algumas pessoas juntas!
 
-403
+404
 00:17:47,610 --> 00:17:49,153
 E eles investiram muito
 para garantir que fosse perfeito!
 
-404
+405
 00:17:49,237 --> 00:17:50,113
 Como você pode não ter
 nossa reserva?
 
-405
+406
 00:17:50,196 --> 00:17:52,991
 Sim, eu espero.
 
-406
+407
 00:17:53,074 --> 00:17:54,409
 Você tem a reserva do barco.
 Certo?
 
-407
+408
 00:17:54,492 --> 00:17:56,911
 DALLAS:
 Sim. Eu tenho um e-mail!
 
-408
+409
 00:17:56,995 --> 00:18:00,790
 Eu sei o quão importante isso
 é para você. Para nós.
 
-409
+410
 00:18:00,874 --> 00:18:03,042
 ALLI:
 Veja, eu tenho o e-mail de
 confirmação seu bem aqui.
 
-410
+411
 00:18:03,126 --> 00:18:07,088
 Diz 27 de junho...
 do ano que vem.
 
-411
+412
 00:18:07,172 --> 00:18:09,340
 DALLAS:
 O quê?!
 
-412
+413
 00:18:09,424 --> 00:18:11,634
 ALLI:
 E não há nada que você possa fazer?
 
-413
+414
 00:18:11,718 --> 00:18:12,802
 Perfeito.
 
-414
+415
 00:18:16,055 --> 00:18:18,474
 Você errou o ano?!
 Como você pôde errar o ano?!
 
-415
+416
 00:18:18,558 --> 00:18:20,977
 DALLAS:
 Por que eles deixariam as pessoas
 reservarem com mais de um ano de antecedência!
 
-416
+417
 00:18:21,060 --> 00:18:22,812
 CLARE:
 Está tudo bem?
 
-417
+418
 00:18:22,896 --> 00:18:25,315
 JENNA:
 É, onde está o barco?
 Minhas pernas do mar estão prontas!
 
-418
+419
 00:18:25,398 --> 00:18:27,358
 CONNOR:
 E alguns de nós estamos com fome.
 
-419
+420
 00:18:27,442 --> 00:18:30,445
 DALLAS:
 Sinto muito.
 
-420
+421
 00:18:30,528 --> 00:18:33,573
 ALLI:
 Por arruinar a noite mais importante
 de nossas vidas!
 
-421
+422
 00:18:33,656 --> 00:18:35,408
 DALLAS:
 Deixe-me compensar você.
 Só me diga o que fazer.
 
-422
+423
 00:18:35,491 --> 00:18:37,660
 ALLI:
 Você pode dizer a todos
 que você arruinou o baile!
 
-423
+424
 00:18:37,744 --> 00:18:39,412
 (RESMUNGANDO)
 
-424
+425
 00:18:39,495 --> 00:18:40,413
 (SUSPIRA)
 
-425
+426
 00:18:43,875 --> 00:18:46,002
 Não há barco nenhum!
 
-426
+427
 00:18:46,085 --> 00:18:47,128
 BECKY:
 Ok. Onde você está indo?
 
-427
+428
 00:18:47,212 --> 00:18:48,588
 Para casa... para comer algumas pizzas!
 
-428
+429
 00:18:48,671 --> 00:18:50,507
 Vamos lá, doidinha.
 
-429
+430
 00:18:50,590 --> 00:18:51,966
 O baile deveria ser a noite mais
 mágica de nossas vidas.
 
-430
+431
 00:18:52,050 --> 00:18:53,885
 Só que não há barco!
 
-431
+432
 00:18:53,968 --> 00:18:55,428
 Então ainda podemos criar nossas próprias
 memórias.
 
-432
+433
 00:18:55,512 --> 00:18:58,848
 Vamos todos nadar pelados
 ou fazer um streaking?
 
-433
+434
 00:18:58,932 --> 00:19:01,142
 Espere? Por que tudo
 o que eles fazem em filmes adolescentes
 envolve ficar pelado?
 
-434
+435
 00:19:01,226 --> 00:19:02,894
 É. Eu realmente não estou a fim
 de fazer nada disso?
 
-435
+436
 00:19:02,977 --> 00:19:04,604
 Ei, tristonha,
 o que houve?
 
-436
+437
 00:19:07,190 --> 00:19:08,816
 Jack e eu terminamos por causa
 do baile, lembra?
 
-437
+438
 00:19:08,900 --> 00:19:10,443
 Tenho certeza de que há algumas
 outras coisas lá também.
 
-438
+439
 00:19:10,527 --> 00:19:13,905
 É, mas agora não há baile
 e nem Jack.
 
-439
+440
 00:19:13,988 --> 00:19:16,407
 E se nós fôssemos feitos um para o outro e
 eu estraguei tudo por causa disso.
 
-440
+441
 00:19:16,491 --> 00:19:18,159
 Ok, vem comigo.
 
-441
+442
 00:19:18,243 --> 00:19:19,619
 Vamos comer pizza
 porque, só para avisar,
 
-442
+443
 00:19:19,702 --> 00:19:21,204
 eu vou pegar aquela com
 batata frita em cima.
 
-443
+444
 00:19:21,287 --> 00:19:22,455
 Não, vamos para a casa do Jack.
 
-444
+445
 00:19:22,539 --> 00:19:24,040
 O quê? Por quê?
 
-445
+446
 00:19:24,123 --> 00:19:26,918
 Para você poder dizer a ela
 como se sente!
 
-446
+447
 00:19:27,001 --> 00:19:28,878
 Vamos lá, Marino, se não vamos
 nadar pelados ou fazer streaking,
 
-447
+448
 00:19:28,962 --> 00:19:30,880
 a próxima coisa mais adolescente
 que podemos fazer
 
-448
+449
 00:19:30,964 --> 00:19:33,716
 é marchar até a casa do ex
 e se declarar.
 
-449
+450
 00:19:33,800 --> 00:19:35,802
 Ok. Vamos fazer isso.
 
-450
+451
 00:19:35,885 --> 00:19:37,637
 (BECKY RI)
 
-451
+452
 00:19:40,515 --> 00:19:43,226
 Cara, eu preciso da sua ajuda.
 O barco não apareceu.
 
-452
+453
 00:19:43,309 --> 00:19:44,310
 DREW:
 (RI) Eu sei.
 Eu sei.
 
-453
+454
 00:19:44,394 --> 00:19:46,229
 Estou acompanhando no Facerange.
 
-454
+455
 00:19:46,312 --> 00:19:48,106
 Escuta isso,
 este é o meu favorito.
 
-455
+456
 00:19:48,106 --> 00:19:52,527
 Este baile me lembra
 um balão murcho.
 (RI)
 
-456
+457
 00:19:52,527 --> 00:19:55,280
 Mas eu tenho uma pergunta para você...
 Ele afundou?
 
-457
+458
 00:19:55,363 --> 00:19:56,865
 Por favor, me diga que o barco afundou.
 
-458
+459
 00:19:57,156 --> 00:19:58,575
 Não, eu confirmei para
 o ano errado.
 
-459
+460
 00:19:58,658 --> 00:20:00,493
 (RI)
 
-460
+461
 00:20:00,577 --> 00:20:02,036
 Você tem que me ajudar a consertar isso.
 
-461
+462
 00:20:02,120 --> 00:20:05,498
 DREW:
 Ah, é?
 
-462
+463
 00:20:05,582 --> 00:20:06,749
 DALLAS:
 Você vai decepcionar a escola inteira
 porque está bravo comigo?
 
-463
+464
 00:20:06,833 --> 00:20:09,210
 Você é o presidente.
 
-464
+465
 00:20:09,294 --> 00:20:10,753
 Você é o rei de sair
 de situações difíceis.
 
-465
+466
 00:20:10,837 --> 00:20:14,215
 Eu não consigo fazer isso sem você.
 
-466
+467
 00:20:14,299 --> 00:20:17,343
 É. Não é tão divertido quando seu
 "irmão" não ajuda, né?
 
-467
+468
 00:20:20,180 --> 00:20:22,807
 Ai! Por que fez isso?!
 
-468
+469
 00:20:22,891 --> 00:20:25,602
 AUDRA:
 Ajude Dallas!
 Ele está indo embora.
 
-469
+470
 00:20:25,685 --> 00:20:27,437
 Bem, ele deixou bem claro
 que não quer ser meu amigo.
 
-470
+471
 00:20:27,520 --> 00:20:30,481
 É, bem, com essa atitude,
 eu também não iria querer ser.
 
-471
+472
 00:20:30,565 --> 00:20:31,900
 Você realmente quer que sua lembrança
 da noite do baile
 
-472
+473
 00:20:31,983 --> 00:20:34,444
 seja um churrasco com sua mãe?
 
-473
+474
 00:20:37,280 --> 00:20:39,157
 (SUSPIRA)
 
-474
+475
 00:20:43,411 --> 00:20:45,038
 Ei, eu posso ter um plano.
