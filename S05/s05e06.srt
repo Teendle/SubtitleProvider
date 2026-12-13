@@ -16,7 +16,7 @@ Volte para cima.
 4
 00:00:07,382 --> 00:00:09,676
 DEREK:
-Ok, vamos lá.
+OK, vamos lá.
 
 5
 00:00:09,760 --> 00:00:10,010
@@ -39,7 +39,7 @@ Então levanta.
 9
 00:00:15,098 --> 00:00:17,434
 DEREK:
-Ok, vamos lá.
+OK, vamos lá.
 
 10
 00:00:19,061 --> 00:00:20,354
@@ -57,7 +57,7 @@ mas...
 
 13
 00:00:29,613 --> 00:00:30,364
-(COMENTÁRIO ABafado)
+(COMENTÁRIO ABAFADO)
 
 14
 00:00:32,074 --> 00:00:33,116
@@ -317,7 +317,7 @@ Toneladas.
 
 72
 00:02:56,844 --> 00:02:57,886
-Ok, estou mentindo.
+OK, estou mentindo.
 
 73
 00:02:57,970 --> 00:02:58,804
@@ -349,7 +349,7 @@ Cuidado!
 
 79
 00:03:08,480 --> 00:03:09,982
-(CHORo de bebê)
+(CHORO DE BEBÊ)
 
 80
 00:03:10,482 --> 00:03:12,192
@@ -502,7 +502,7 @@ que você era um pouco desajeitado.
 
 113
 00:04:57,005 --> 00:04:57,506
-AHHHH!
+Ahhhh!
 
 114
 00:04:58,090 --> 00:04:59,758
@@ -611,11 +611,11 @@ Eu vou conseguir.
 
 137
 00:05:56,440 --> 00:05:57,524
-Ok.
+OK.
 
 138
 00:05:57,608 --> 00:05:59,776
-Ok.
+OK.
 Esse é o meu garoto.
 
 139
@@ -654,7 +654,7 @@ todas as manhãs.
 
 146
 00:06:18,378 --> 00:06:19,379
-(CHORo de bebê)
+(CHORO DE BEBÊ)
 
 147
 00:06:20,547 --> 00:06:22,883
@@ -1150,7 +1150,7 @@ pronto para jogar.
 
 254
 00:11:05,582 --> 00:11:08,293
-Ok, olha,
+OK, olha,
 farei uma exceção para você.
 
 255
@@ -1160,7 +1160,7 @@ Esteja aqui amanhã.
 256
 00:11:10,003 --> 00:11:11,046
 Conseguirei uma vaga para você,
-ok?
+OK?
 
 257
 00:11:11,129 --> 00:11:12,422
@@ -1185,7 +1185,7 @@ Uau.
 
 262
 00:11:39,199 --> 00:11:40,117
-Ok, está vendo?
+OK, está vendo?
 Agora você está me tentando.
 
 263
@@ -1429,7 +1429,7 @@ mas... não.
 
 315
 00:14:02,176 --> 00:14:03,093
-Ok.
+OK.
 
 316
 00:14:07,931 --> 00:14:10,267
@@ -1443,7 +1443,7 @@ a droga da bola.
 
 318
 00:14:14,688 --> 00:14:15,189
-AHHHH!
+Ahhhh!
 
 319
 00:14:16,857 --> 00:14:18,192
@@ -1455,7 +1455,7 @@ Você está bem?!
 
 321
 00:14:21,195 --> 00:14:23,238
-(CHORo de bebês)
+(CHORO DE BEBÊS)
 
 322
 00:14:27,618 --> 00:14:30,454
@@ -1815,7 +1815,7 @@ Devolva o bebê para mim!
 
 400
 00:17:41,728 --> 00:17:42,771
-(CHORo de bebê)
+(CHORO DE BEBÊ)
 
 401
 00:17:47,067 --> 00:17:47,776
@@ -1934,7 +1934,7 @@ sair da sua boca.
 
 427
 00:19:37,094 --> 00:19:38,679
-Ok, eu tenho lidado com isso sozinha,
+OK, eu tenho lidado com isso sozinha,
 
 428
 00:19:38,762 --> 00:19:40,013
@@ -2056,7 +2056,7 @@ Você pode tentar de novo?
 
 454
 00:20:47,331 --> 00:20:50,751
-É essa a questão…
+É essa a questão...
 Eu não quero.
 
 455
@@ -2135,7 +2135,7 @@ Só tente.
 
 471
 00:21:28,622 --> 00:21:29,540
-Ok.
+OK.
 
 472
 00:21:31,166 --> 00:21:31,834

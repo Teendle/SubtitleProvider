@@ -14,19 +14,19 @@ com as doces ♪
 
 4
 00:00:08,309 --> 00:00:10,352
-Bullfrog:
+BULLFROG:
 Você dormir alguma coisa
 essa noite?
 
 5
 00:00:10,436 --> 00:00:11,979
-Eli:
+ELI:
 Fiquei acordado até tarde
 fazendo minhas últimas revisões.
 
 6
 00:00:15,691 --> 00:00:18,777
-Bullfrog:
+BULLFROG:
 E o seu humor?
 Está se sentindo bem?
 
@@ -299,7 +299,7 @@ me segurando aqui.
 
 65
 00:03:22,836 --> 00:03:25,923
-Fiona:
+FIONA:
 Ah, Eli, há mudanças
 em todas as páginas!
 
@@ -315,7 +315,7 @@ o amor verdadeiro triunfa!
 
 68
 00:03:29,677 --> 00:03:31,387
-Imogen:
+IMOGEN:
 Ah! Isso parece perfeito!
 
 69
@@ -415,12 +415,12 @@ Não se preocupe.
 
 89
 00:04:16,724 --> 00:04:18,058
-Ambos:
+AMBOS:
 (Rind0)
 
 90
 00:04:19,393 --> 00:04:22,062
-Anya:
+ANYA:
 Ah, obrigada por me deixar
 dormir no seu sofá
 
@@ -734,7 +734,7 @@ em atuar?
 
 157
 00:07:02,139 --> 00:07:03,307
-Dave:
+DAVE:
 Obrigado.
 
 158
@@ -850,7 +850,7 @@ em um avião;
 
 182
 00:08:05,995 --> 00:08:07,955
-Ou D: Ser um pássaro?
+OU D: Ser um pássaro?
 
 183
 00:08:10,874 --> 00:08:12,376
@@ -864,7 +864,7 @@ inventado a última opção.
 
 185
 00:08:15,170 --> 00:08:19,049
-Anya:
+ANYA:
 Hum, alguma chance de você
 querer dar uma olhada em uma feira de carreiras?
 
@@ -884,7 +884,7 @@ vamos lá!
 
 189
 00:08:25,222 --> 00:08:26,390
-Anya:
+ANYA:
 Hum...
 
 190
@@ -938,8 +938,8 @@ meu certificado de treinador.
 
 200
 00:08:50,414 --> 00:08:51,790
-Anya: O quê?
-Owen: É!
+ANYA: O quê?
+OWEN: É!
 
 201
 00:08:51,874 --> 00:08:52,875
@@ -1090,7 +1090,7 @@ Vamos falar com a Dawes.
 
 232
 00:09:56,730 --> 00:09:58,190
-Imogen:
+IMOGEN:
 Ari, há espaço suficiente
 para você
 
@@ -1123,7 +1123,7 @@ na metade do caminho.
 
 239
 00:10:14,498 --> 00:10:15,958
-Fiona:
+FIONA:
 Srta. Dawes, eles estão
 fazendo um bom trabalho aqui,
 
@@ -1185,7 +1185,7 @@ uma catarse do escritor?
 
 252
 00:10:38,564 --> 00:10:39,898
-Eli:
+ELI:
 Exatamente!
 
 253
@@ -1255,7 +1255,7 @@ o show tem que continuar.
 
 267
 00:11:22,066 --> 00:11:23,859
-Imogen:
+IMOGEN:
 Você ainda não está
 tomando seus remédios, está?
 
@@ -1649,7 +1649,7 @@ Ele parece perfeito.
 
 351
 00:14:44,935 --> 00:14:46,895
-Jenna:
+JENNA:
 Ele é.
 
 352
@@ -1744,7 +1744,7 @@ para vocês dois criarem o Tyson.
 
 371
 00:15:39,657 --> 00:15:40,658
-Ambos:
+AMBOS:
 (Rir)
 
 372
@@ -2065,7 +2065,7 @@ depois disso.
 
 440
 00:18:43,507 --> 00:18:45,342
-Eli:
+ELI:
 Para um encontro?
 
 441
@@ -2129,7 +2129,7 @@ foi uma pergunta estúpida!
 
 454
 00:19:09,825 --> 00:19:11,910
-Jake:
+JAKE:
 Ei, está tudo bem?
 
 455
@@ -2191,7 +2191,7 @@ Hum... minha casa.
 
 468
 00:19:52,201 --> 00:19:54,161
-Bianca:
+BIANCA:
 Você parece um atropelado.
 
 469
@@ -2209,7 +2209,7 @@ um lote ruim.
 
 472
 00:20:01,460 --> 00:20:03,962
-Bianca:
+BIANCA:
 Eu já ouvi dizer que
 ela faz isso.
 
@@ -2232,7 +2232,7 @@ totalmente minha vida!
 
 477
 00:20:11,929 --> 00:20:15,182
-Bianca:
+BIANCA:
 É, cocaína pode
 ter esse efeito.
 

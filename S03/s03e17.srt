@@ -1,6 +1,6 @@
 1
 00:00:01,668 --> 00:00:04,338
-Paige:
+PAIGE:
 Chamem de "a festa da Paige
 sobre rodas".
 
@@ -19,12 +19,12 @@ um segundo disso.
 
 5
 00:00:09,092 --> 00:00:10,135
-Todos:
+TODOS:
 Banco da frente!
 
 6
 00:00:10,844 --> 00:00:12,304
-Spinner:
+SPINNER:
 Eh... Ela é minha namorada.
 
 7
@@ -38,7 +38,7 @@ do que vocês dois, então...
 
 9
 00:00:15,182 --> 00:00:16,308
-Paige:
+PAIGE:
 Sem briga, passageiros.
 
 10
@@ -48,13 +48,13 @@ que organizar os turnos.
 
 11
 00:00:18,268 --> 00:00:20,103
-Terri:
+TERRI:
 Ei, pessoal, o que está
 acontecendo?
 
 12
 00:00:20,187 --> 00:00:20,646
-Paige:
+PAIGE:
 Viagem.
 
 13
@@ -64,12 +64,12 @@ e eu tenho as chaves do carro!
 
 14
 00:00:23,398 --> 00:00:24,107
-Terri:
+TERRI:
 Divirtam-se.
 
 15
 00:00:24,858 --> 00:00:25,526
-Hazel:
+HAZEL:
 O quê?
 
 16
@@ -78,7 +78,7 @@ Ter, você vai, sim.
 
 17
 00:00:27,569 --> 00:00:28,695
-Terri:
+TERRI:
 Você vai ficar com o Jimmy,
 
 18
@@ -98,13 +98,13 @@ a mesma coisa.
 
 21
 00:00:35,953 --> 00:00:38,080
-Paige:
+PAIGE:
 Então, traga alguém.
 Que seja.
 
 22
 00:00:38,163 --> 00:00:38,330
-Spinner:
+SPINNER:
 É.
 
 23
@@ -114,13 +114,13 @@ com o banco da frente?
 
 24
 00:00:40,541 --> 00:00:41,917
-Paige:
+PAIGE:
 Você vai ter que esperar
 a sua vez, tá?
 
 25
 00:00:42,000 --> 00:00:45,003
-Spinner:
+SPINNER:
 Não. Vai, vai.
 
 26
@@ -170,7 +170,7 @@ Nos visite em: Teendle.Win
 
 37
 00:01:38,682 --> 00:01:41,018
-Kwan:
+KWAN:
 Certo, pessoal, ótimo trabalho.
 
 38
@@ -208,7 +208,7 @@ Como vocês quiserem.
 
 45
 00:01:57,367 --> 00:01:59,995
-Kwan:
+KWAN:
 Decidam quem é "a"
 e quem é "b".
 
@@ -219,7 +219,7 @@ Eu serei "a".
 
 47
 00:02:06,084 --> 00:02:09,630
-Kwan:
+KWAN:
 Certo, agora eu quero que os "a"s
 fiquem na frente dos "b"s.
 
@@ -239,12 +239,12 @@ de costas nos braços de vocês.
 
 51
 00:02:21,683 --> 00:02:22,601
-Spin:
+SPIN:
 Vamos de novo.
 
 52
 00:02:22,684 --> 00:02:24,561
-Paige:
+PAIGE:
 Certo.
 
 53
@@ -356,7 +356,7 @@ na aula de biologia, tá?
 
 76
 00:03:43,891 --> 00:03:47,686
-Simpson:
+SIMPSON:
 Ei, antes que vocês
 se espalhem,
 
@@ -367,7 +367,7 @@ vocês.
 
 78
 00:03:49,980 --> 00:03:52,399
-Marco:
+MARCO:
 Hum, só para o Senhor saber,
 sr. Simpson,
 
@@ -397,7 +397,7 @@ alguns por cento.
 
 84
 00:04:06,496 --> 00:04:08,040
-Marco:
+MARCO:
 Então, el, amanhã?
 
 85
@@ -407,35 +407,35 @@ e "parash pathar"?
 
 86
 00:04:10,667 --> 00:04:12,127
-Ashley:
+ASHLEY:
 Vocês vão pedir
 comida indiana?
 
 87
 00:04:12,211 --> 00:04:14,046
-Ellie:
+ELLIE:
 Quase isso. Vamos ver uma
 sessão dupla...
 
 88
 00:04:14,129 --> 00:04:16,089
-Marco:
+MARCO:
 De cinema indiano clássico.
 
 89
 00:04:16,173 --> 00:04:18,759
-Ashley:
+ASHLEY:
 E você realmente acha que o Sean
 vai aguentar ver isso?
 
 90
 00:04:18,842 --> 00:04:20,928
-Ellie:
+ELLIE:
 Por que o Sean iria?
 
 91
 00:04:21,011 --> 00:04:22,763
-Ashley:
+ASHLEY:
 Bem, é sábado,
 certo?
 
@@ -445,7 +445,7 @@ Vocês estão saindo.
 
 93
 00:04:24,431 --> 00:04:25,265
-Ellie:
+ELLIE:
 E daí?
 
 94
@@ -455,7 +455,7 @@ mudam com meus amigos.
 
 95
 00:04:28,727 --> 00:04:32,356
-Ashley:
+ASHLEY:
 Mudança não é
 automaticamente ruim, el.
 
@@ -477,12 +477,12 @@ o estacionamento...
 
 99
 00:04:44,243 --> 00:04:46,495
-Ellie:
+ELLIE:
 É fantástico, Caitlin.
 
 100
 00:04:46,578 --> 00:04:48,455
-Caitlin:
+CAITLIN:
 Eu sempre me encolho
 quando me vejo gravada.
 
@@ -508,13 +508,13 @@ eram a próxima grande novidade.
 
 105
 00:05:02,010 --> 00:05:05,264
-Caitlin:
+CAITLIN:
 Eu acho que ouvi o tomas
 chamando.
 
 106
 00:05:06,223 --> 00:05:08,058
-Ellie:
+ELLIE:
 Visita surpresa?
 
 107
@@ -524,7 +524,7 @@ mas legal.
 
 108
 00:05:10,561 --> 00:05:12,980
-Sean:
+SEAN:
 A Ellie Nash disse
 "legal".
 
@@ -582,25 +582,25 @@ Legal.
 
 121
 00:05:44,803 --> 00:05:48,724
-Spinner:
+SPINNER:
 De qualquer forma, não importa
 o que você faça, não peça chili.
 
 122
 00:05:48,807 --> 00:05:51,768
-Terri:
+TERRI:
 Oi, pessoal.
 Desculpem o atraso.
 
 123
 00:05:52,728 --> 00:05:54,438
-Rick:
+RICK:
 Então, Terri, posso te pagar
 um latte?
 
 124
 00:05:54,521 --> 00:05:58,025
-Terri:
+TERRI:
 Que fofo.
 Já volto.
 
@@ -615,13 +615,13 @@ Eu espero que sim.
 
 127
 00:06:03,280 --> 00:06:05,616
-Paige:
+PAIGE:
 Eu me recuso a passar o dia
 levando esse esquisito por aí.
 
 128
 00:06:05,699 --> 00:06:06,533
-Spinner:
+SPINNER:
 Paige, não...
 
 129
@@ -650,12 +650,12 @@ temporada de caça ao Rick.
 
 134
 00:06:22,841 --> 00:06:23,717
-Ellie:
+ELLIE:
 Marco, vamos.
 
 135
 00:06:23,800 --> 00:06:26,053
-Marco:
+MARCO:
 O quê! Não podemos perder
 um segundo
 
@@ -666,17 +666,17 @@ seja lá o que for.
 
 137
 00:06:30,474 --> 00:06:31,558
-Ellie:
+ELLIE:
 Desculpe.
 
 138
 00:06:32,309 --> 00:06:33,936
-Marco:
+MARCO:
 Olá, Jay.
 
 139
 00:06:34,019 --> 00:06:37,064
-Jay:
+JAY:
 Eh... Oi.
 
 140
@@ -719,7 +719,7 @@ lugares para sentar.
 
 148
 00:07:19,690 --> 00:07:21,692
-Terri:
+TERRI:
 O dia está ótimo.
 
 149
@@ -734,13 +734,13 @@ como uma pessoa?
 
 151
 00:07:31,410 --> 00:07:32,828
-Rick:
+RICK:
 Qual é, ter,
 por que não senta aqui?
 
 152
 00:07:32,911 --> 00:07:33,912
-Paige:
+PAIGE:
 Eh, Rick, eu preferia que você
 
 153
@@ -754,7 +754,7 @@ Eu não estou amassando.
 
 155
 00:07:37,249 --> 00:07:38,625
-Terri:
+TERRI:
 Rick?
 
 156
@@ -778,23 +778,23 @@ Ellie e Marco:
 
 160
 00:08:02,816 --> 00:08:03,817
-Ellie:
+ELLIE:
 Shhh.
 
 161
 00:08:21,251 --> 00:08:22,836
-Rick:
+RICK:
 Eu vou estar ali,
 se você precisar de mim.
 
 162
 00:08:22,920 --> 00:08:23,921
-Terri:
+TERRI:
 Certo.
 
 163
 00:08:28,717 --> 00:08:30,260
-Paige:
+PAIGE:
 Ei, quer jogar
 frisbee com a gente?
 
@@ -855,7 +855,7 @@ chance de te pegar.
 
 176
 00:08:55,452 --> 00:08:56,745
-Rick:
+RICK:
 Primeiro, você não tem o direito
 de ditar
 
@@ -883,886 +883,890 @@ Você se acha tão perfeita.
 
 182
 00:09:05,295 --> 00:09:06,797
-Paige:
+PAIGE:
 O quê?
 
 183
+00:09:06,880 --> 00:09:10,133
+Bem, prefiro ser isso
+a ser uma psicopata.
+
+184
 00:09:17,766 --> 00:09:19,101
 Rick está certo.
 
-184
+185
 00:09:19,184 --> 00:09:20,769
 Eu estou cansada de você
 ficar me mandando,
 
-185
+186
 00:09:20,853 --> 00:09:23,397
 Me dizendo o que fazer.
 Estou farto disso!
 
-186
+187
 00:09:23,480 --> 00:09:24,231
 Certo.
 
-187
+188
 00:09:24,314 --> 00:09:26,817
 Se eu sou uma amiga
 tão ruim, vá atrás dele.
 
-188
+189
 00:09:26,900 --> 00:09:27,651
 Vá!
 
-189
+190
 00:09:47,713 --> 00:09:49,715
 Me desculpe mesmo
 pela Paige.
 
-190
+191
 00:09:49,798 --> 00:09:52,301
 Não importa.
 Ela não importa!
 
-191
+192
 00:09:52,384 --> 00:09:54,887
 Por favor, Rick.
 Se acalme.
 
-192
+193
 00:09:56,138 --> 00:09:58,390
 Me desculpe.
 Me desculpe.
 
-193
+194
 00:09:59,308 --> 00:10:02,019
 Eu só...
 Eu só estou tão feliz.
 
-194
+195
 00:10:03,770 --> 00:10:07,441
 Você sabe, só...
 Estamos juntos de novo.
 
-195
+196
 00:10:14,364 --> 00:10:17,201
 Fomos feitos
 um para o outro.
 
-196
+197
 00:10:18,869 --> 00:10:21,371
 Volta.
 Vamos ignorar a Paige...
 
-197
+198
 00:10:21,455 --> 00:10:22,873
 Não. Não, vamos
 andando.
 
-198
+199
 00:10:22,956 --> 00:10:24,416
 É muito longe.
 
-199
+200
 00:10:24,499 --> 00:10:27,211
 Ela me chamou
 de psicopata.
 
-200
+201
 00:10:27,294 --> 00:10:30,297
 Essa é a Paige
 sendo Paige.
 
-201
+202
 00:10:32,883 --> 00:10:34,968
 Isso faz com que
 esteja tudo bem?
 
-202
+203
 00:10:35,761 --> 00:10:38,722
 Os meus sentimentos
 não significam nada para você?
 
-203
+204
 00:10:38,805 --> 00:10:39,723
 Ei!
 
-204
+205
 00:10:41,767 --> 00:10:42,726
 Rick.
 
-205
+206
 00:10:43,227 --> 00:10:46,063
 Não ouse escolher
 a Paige em vez de mim de novo.
 
-206
+207
 00:10:46,146 --> 00:10:47,564
 Não ouse!
 
-207
+208
 00:10:47,648 --> 00:10:49,399
 Eu vou voltar, certo?
 
-208
+209
 00:10:49,900 --> 00:10:51,818
 Você não pode ir embora,
 você entendeu?
 
-209
+210
 00:10:51,902 --> 00:10:54,321
 Rick,
 você está me machucando!
 
-210
+211
 00:10:54,404 --> 00:10:55,989
 Você não vai!
 Você não vai!
 
-211
+212
 00:10:56,073 --> 00:10:58,492
 Você não vai!
 Você não vai!
 
-212
+213
 00:11:11,713 --> 00:11:15,300
-Hazel:
+HAZEL:
 Esse filme foi ainda mais
 estúpido que o primeiro.
 
-213
+214
 00:11:17,845 --> 00:11:19,596
 Terra chamando Paige.
 
-214
+215
 00:11:20,138 --> 00:11:22,224
 A Terri ainda
 não voltou.
 
-215
+216
 00:11:22,307 --> 00:11:23,141
 Não?
 
-216
+217
 00:11:26,478 --> 00:11:28,146
 Já volto.
 
-217
+218
 00:11:33,777 --> 00:11:37,364
-Spinner:
+SPINNER:
 Ali é o Rick.
 Talvez a Terri esteja...
 
-218
+219
 00:11:38,115 --> 00:11:39,449
-Paige:
+PAIGE:
 Ai, meu Deus!
 
-219
+220
 00:11:39,533 --> 00:11:40,534
 Terri!
 
-220
+221
 00:11:43,287 --> 00:11:43,787
 Terri!
 
-221
+222
 00:11:47,666 --> 00:11:50,294
 Terri!
 Certo, pega o seu celular!
 
-222
+223
 00:11:51,712 --> 00:11:54,173
 Por favor, Terri, acorda.
 Por favor.
 
-223
+224
 00:12:01,180 --> 00:12:03,849
 Ai, meu Deus, Terri!
 Terri, por favor.
 
-224
+225
 00:12:08,353 --> 00:12:09,938
-Raditch:
+RADITCH:
 E, por fim...
 
-225
+226
 00:12:10,022 --> 00:12:11,148
 Como alguns de vocês
 devem saber,
 
-226
+227
 00:12:11,231 --> 00:12:12,816
 A Terri macgregor está
 no hospital
 
-227
+228
 00:12:12,900 --> 00:12:17,571
 Com ferimentos que ela sofreu
 durante o fim de semana.
 
-228
+229
 00:12:18,197 --> 00:12:20,157
 E eu sei que falo
 por toda a Degrassi
 
-229
+230
 00:12:20,240 --> 00:12:23,285
 Quando desejo a ela
 uma boa recuperação.
 
-230
+231
 00:12:23,368 --> 00:12:24,203
 Obrigado.
 
-231
+232
 00:12:25,370 --> 00:12:27,122
-Marco:
+MARCO:
 Eh, Senhor?
 
-232
+233
 00:12:27,664 --> 00:12:30,125
 Foi, tipo,
 um acidente ou...
 
-233
+234
 00:12:30,209 --> 00:12:32,127
-Spinner:
+SPINNER:
 Não foi acidente.
 
-234
+235
 00:12:32,211 --> 00:12:34,838
-Ashley:
+ASHLEY:
 Então, o Rick está
 na cadeia?
 
-235
+236
 00:12:34,922 --> 00:12:36,632
-Simpson:
+SIMPSON:
 Eu sei que todos estão
 chateados,
 
-236
+237
 00:12:36,715 --> 00:12:38,467
 Mas não podemos falar
 sobre os detalhes.
 
-237
+238
 00:12:38,550 --> 00:12:40,469
-Spinner:
+SPINNER:
 É, certo, eu estava lá.
 Eu sei o que aconteceu.
 
-238
+239
 00:12:40,552 --> 00:12:41,053
 Gavin.
 
-239
+240
 00:12:41,845 --> 00:12:43,972
-Spinner:
+SPINNER:
 Se o Rick pisar
 na Degrassi,
 
-240
+241
 00:12:44,056 --> 00:12:45,641
 Ele vai ser o próximo
 na uti.
 
-241
+242
 00:12:45,724 --> 00:12:48,310
-Simpson:
+SIMPSON:
 Os envolvidos eram menores de
 idade, então, mais uma vez,
 
-242
+243
 00:12:48,393 --> 00:12:50,229
 Não podemos falar
 sobre os detalhes.
 
-243
+244
 00:12:51,313 --> 00:12:53,607
 O que podemos fazer é
 conversar sobre nossos sentimentos.
 
-244
+245
 00:12:53,690 --> 00:12:55,234
 Por que devemos proteger
 aquele pedaço de...
 
-245
+246
 00:12:55,317 --> 00:12:59,154
 Podemos pensar juntos no que
 podemos fazer pela Terri.
 
-246
+247
 00:12:59,238 --> 00:13:00,822
 Alguma ideia?
 
-247
+248
 00:13:00,906 --> 00:13:02,741
-Paige:
+PAIGE:
 Nós fizemos um cartão.
 
-248
+249
 00:13:02,824 --> 00:13:04,326
 Pensamos que todo mundo
 poderia assinar.
 
-249
+250
 00:13:04,409 --> 00:13:07,246
-Simpson:
+SIMPSON:
 É uma ótima ideia, Paige.
 Obrigado.
 
-250
+251
 00:13:07,329 --> 00:13:09,748
 Por que você não passa
 ele por aí?
 
-251
+252
 00:13:17,756 --> 00:13:19,633
-Ellie:
+ELLIE:
 Eu poderia ir com a ash,
 
-252
+253
 00:13:19,716 --> 00:13:22,511
 Mas eu não conhecia
 a Terri direito.
 
-253
+254
 00:13:22,594 --> 00:13:24,179
 Parece que ela
 vai morrer.
 
-254
+255
 00:13:24,805 --> 00:13:28,559
-Marco:
+MARCO:
 Bem, podemos ir juntos,
 se você quiser.
 
-255
+256
 00:13:36,775 --> 00:13:38,026
-Sean:
+SEAN:
 Ei.
 
-256
+257
 00:13:38,110 --> 00:13:39,444
-Ellie:
+ELLIE:
 Oi.
 
-257
+258
 00:13:42,281 --> 00:13:42,781
 Marco?
 
-258
+259
 00:13:43,949 --> 00:13:45,450
-Marco:
+MARCO:
 Olha, tudo bem.
 
-259
+260
 00:13:45,534 --> 00:13:47,953
 Eu te vejo
 na aula de inglês.
 
-260
+261
 00:13:50,706 --> 00:13:51,623
-Sean:
+SEAN:
 O quê?
 
-261
+262
 00:13:53,333 --> 00:13:55,169
 Eu só queria ficar
 um tempo sozinho.
 
-262
+263
 00:13:55,252 --> 00:13:56,920
 Seu desejo
 é uma ordem.
 
-263
+264
 00:14:25,741 --> 00:14:28,493
-Sr. Mcgregor:
+SR. MCGREGOR:
 Oi, Paige. Spinner.
 
-264
+265
 00:14:29,286 --> 00:14:30,579
 O que vocês truxeram aí?
 
-265
+266
 00:14:30,662 --> 00:14:34,082
-Paige:
+PAIGE:
 É um cartão para a Terri.
 A escola inteira assinou.
 
-266
+267
 00:14:34,166 --> 00:14:36,084
-Sr. Mcgregor:
+SR. MCGREGOR:
 Ah, que legal.
 
-267
+268
 00:14:36,168 --> 00:14:36,793
 Obrigado.
 
-268
+269
 00:14:37,628 --> 00:14:39,004
 Obrigado por terem vindo.
 
-269
+270
 00:14:39,087 --> 00:14:40,589
-Paige:
+PAIGE:
 Como ela está?
 
-270
+271
 00:14:41,089 --> 00:14:42,174
 Cirurgia hoje à noite.
 
-271
+272
 00:14:42,257 --> 00:14:44,259
 Eles encontraram
 um coágulo.
 
-272
+273
 00:14:47,012 --> 00:14:48,931
 Mas ela vai
 ficar bem?
 
-273
+274
 00:14:49,014 --> 00:14:50,724
 É uma cirurgia grande.
 
-274
+275
 00:14:51,433 --> 00:14:54,686
 Mas, ei, é claro,
 ela vai superar.
 
-275
+276
 00:14:54,770 --> 00:14:57,439
 Ela é uma lutadora,
 minha filhinha.
 
-276
+277
 00:14:58,941 --> 00:15:01,401
 Como alguém pode
 fazer isso com ela?
 
-277
+278
 00:15:01,485 --> 00:15:02,653
-Paige:
+PAIGE:
 Eu sei.
 
-278
+279
 00:15:03,195 --> 00:15:05,113
-Sr. Mcgregor:
+SR. MCGREGOR:
 O Rick.
 
-279
+280
 00:15:05,197 --> 00:15:08,867
 Quer dizer, a Terri estava
 super apaixonada pelo cara.
 
-280
+281
 00:15:11,328 --> 00:15:11,703
 O quê?
 
-281
+282
 00:15:13,539 --> 00:15:15,832
 O Senhor sabia que ele
 era agressivo?
 
-282
+283
 00:15:15,916 --> 00:15:17,960
-Spinner:
+SPINNER:
 Não, sr. Mcgregor...
 
-283
+284
 00:15:18,043 --> 00:15:19,127
 Há quanto tempo?
 
-284
+285
 00:15:20,462 --> 00:15:22,589
 Nós tentamos
 conversar com ela.
 
-285
+286
 00:15:22,673 --> 00:15:23,966
 E comigo?
 
-286
+287
 00:15:24,049 --> 00:15:26,134
 Por que vocês não
 conversaram comigo?
 
-287
+288
 00:15:26,218 --> 00:15:28,887
 Nós achamos que estava
 tudo sob controle.
 
-288
+289
 00:15:29,805 --> 00:15:32,724
 Você ainda acha
 que está tudo sob controle?
 
-289
+290
 00:16:04,214 --> 00:16:06,800
 Ei, ela vai
 ficar bem.
 
-290
+291
 00:16:21,106 --> 00:16:22,482
 O quê? O quê?
 
-291
+292
 00:16:25,027 --> 00:16:26,236
 Eu deveria ir.
 
-292
+293
 00:16:26,320 --> 00:16:27,446
 Não devemos fazer isso.
 
-293
+294
 00:16:27,529 --> 00:16:28,906
 Não... Não hoje à noite.
 
-294
+295
 00:16:28,989 --> 00:16:30,324
 Como é que é?
 
-295
+296
 00:16:31,450 --> 00:16:33,368
 Você está chateada
 por causa da Terri.
 
-296
+297
 00:16:33,452 --> 00:16:37,122
 Isso não tem nada
 a ver com a Terri.
 
-297
+298
 00:16:40,292 --> 00:16:42,586
 Eu não acredito nisso.
 
-298
+299
 00:16:43,462 --> 00:16:44,963
 Nada disso
 teria acontecido
 
-299
+300
 00:16:45,047 --> 00:16:49,301
 Se você tivesse me deixado
 deixar o Rick para trás
 no "the dot".
 
-300
+301
 00:16:52,638 --> 00:16:57,100
 Eu não fui a única que disse
 para ela ir embora com ele.
 
-301
+302
 00:17:10,155 --> 00:17:12,241
-Ellie:
+ELLIE:
 Eu deveria terminar com ele.
 
-302
+303
 00:17:12,324 --> 00:17:13,408
-Marco:
+MARCO:
 O Sean?
 
-303
+304
 00:17:13,492 --> 00:17:15,077
-Ellie:
+ELLIE:
 Você vale seis seans.
 
-304
+305
 00:17:15,160 --> 00:17:16,119
 Ele não pode ser tão grosso
 
-305
+306
 00:17:16,203 --> 00:17:18,747
 E esperar que eu vá
 continuar do lado dele.
 
-306
+307
 00:17:18,830 --> 00:17:20,666
 O Sean é grosso, el?
 
-307
+308
 00:17:21,291 --> 00:17:23,752
 Como você chama levar o Marco,
 o cobertor de segurança humano,
 
-308
+309
 00:17:23,836 --> 00:17:25,420
 Para um encontro duplo?
 
-309
+310
 00:17:25,504 --> 00:17:27,047
 O Marco, o quê?
 
-310
+311
 00:17:27,130 --> 00:17:28,131
 Olha...
 
-311
+312
 00:17:28,215 --> 00:17:31,134
 Eu sei que você quer que tudo
 continue como está.
 
-312
+313
 00:17:31,218 --> 00:17:33,470
 Mas o Sean poderia ser
 ótimo para você...
 
-313
+314
 00:17:33,554 --> 00:17:35,514
 Se você deixasse.
 
-314
+315
 00:18:11,717 --> 00:18:14,011
-Spinner:
+SPINNER:
 O que você está fazendo aqui?
 
-315
+316
 00:18:14,094 --> 00:18:15,095
 A Terri está no hospital
 
-316
+317
 00:18:15,179 --> 00:18:17,431
 E você está só
 sentado aqui?!
 
-317
+318
 00:18:17,514 --> 00:18:19,558
-Rick:
+RICK:
 Spinner, para! Por favor!
 
-318
+319
 00:18:19,641 --> 00:18:20,309
-Spinner:
+SPINNER:
 Ah, a Terri mandou
 você parar?
 
-319
+320
 00:18:20,392 --> 00:18:21,476
 Você deu ouuvidos?
 
-320
+321
 00:18:21,560 --> 00:18:24,479
-Paige:
+PAIGE:
 Spinner! Só...
 Só deixa para lá!
 
-321
+322
 00:18:24,563 --> 00:18:26,273
 Por favor, Spinner.
 
-322
+323
 00:18:26,356 --> 00:18:28,025
 Para com isso!
 Solta ele!
 
-323
+324
 00:18:32,404 --> 00:18:34,406
 Fique longe do meu filho!
 
-324
+325
 00:18:34,489 --> 00:18:35,490
 Vocês dois!
 
-325
+326
 00:18:51,882 --> 00:18:53,592
 Spinner, querido...
 
-326
+327
 00:18:55,886 --> 00:18:58,138
 Eu sou igual a ele...
 Violento.
 
-327
+328
 00:18:58,847 --> 00:19:01,308
-Paige:
+PAIGE:
 Não. Você se controlor.
 
-328
+329
 00:19:01,391 --> 00:19:04,061
 Você é diferente, certo?
 Você é.
 
-329
+330
 00:19:13,612 --> 00:19:15,614
 Raditch no sistema de som:
 A família mcgregor gostaria de
 agradecer a todos os alunos
 
-330
+331
 00:19:15,697 --> 00:19:18,325
 Pelos votos de melhoras
 e pelo apoio.
 
-331
+332
 00:19:18,408 --> 00:19:20,619
 Se algum aluno quiser enviar
 um cartão ao sr. Mcgregor,
 
-332
+333
 00:19:20,702 --> 00:19:22,204
 Deixe-o na secretaria
 
-333
+334
 00:19:22,287 --> 00:19:23,830
 Para ser entregue
 no final da semana.
 
-334
+335
 00:19:23,914 --> 00:19:24,790
-Ellie:
+ELLIE:
 Sean.
 
-335
+336
 00:19:26,291 --> 00:19:27,876
 Escuta... Eu...
 
-336
+337
 00:19:27,960 --> 00:19:30,003
 Não tinha
 acabado entre a gente?
 
-337
+338
 00:19:30,087 --> 00:19:33,257
 Certo, você está, tipo,
 terminando comigo?
 
-338
+339
 00:19:34,258 --> 00:19:35,884
 Você já não tinha
 terminado comigo?
 
-339
+340
 00:19:35,968 --> 00:19:37,719
 Vamos tentar
 de novo.
 
-340
+341
 00:19:38,262 --> 00:19:40,097
 Eu vim aqui para
 me desculpar.
 
-341
+342
 00:19:41,056 --> 00:19:44,560
 Eu não tenho sido
 uma namorada muito boa.
 
-342
+343
 00:19:44,643 --> 00:19:48,230
 Mas você também não tem sido
 esse namorado todo, né?
 
-343
+344
 00:19:48,313 --> 00:19:50,899
 Olha, eu não odeio
 o Marco, tá?
 
-344
+345
 00:19:52,401 --> 00:19:55,070
 É que...
 Bem, eu estou namorando você.
 
-345
+346
 00:19:56,405 --> 00:19:58,740
 Eu nunca fiz
 isso antes.
 
-346
+347
 00:19:59,783 --> 00:20:02,452
 Tipo, uma coisa
 de namoro de verdade.
 
-347
+348
 00:20:03,078 --> 00:20:06,415
 Então, se eu não sei
 exatamente como funciona...
 
-348
+349
 00:20:08,542 --> 00:20:10,210
 Você pode me perguntar.
 
-349
+350
 00:20:30,564 --> 00:20:32,941
-Paige:
+PAIGE:
 Spin, vamos embora,
 certo?
 
-350
+351
 00:20:33,025 --> 00:20:35,527
-Spinner:
+SPINNER:
 Não, vamos ficar.
 
-351
+352
 00:20:36,111 --> 00:20:37,779
 Vai ficar tudo bem.
 
-352
+353
 00:20:41,241 --> 00:20:45,120
-Sr. Mcgregor:
+SR. MCGREGOR:
 Hum, ainda não sabemos
 a extensão dos danos,
 
-353
+354
 00:20:45,204 --> 00:20:47,748
 Mas ela aguentou
 a cirurgia.
 
-354
+355
 00:20:47,831 --> 00:20:49,458
 Esse é um grande passo.
 
-355
+356
 00:20:49,541 --> 00:20:51,877
-Paige:
+PAIGE:
 Bem, nós estamos
 muito felizes.
 
-356
+357
 00:20:53,212 --> 00:20:54,755
 E... Nós sentimos muito.
 
-357
+358
 00:20:57,090 --> 00:21:00,344
 Ah, não. Eu passei
 dos limites ontem.
 
-358
+359
 00:21:01,470 --> 00:21:02,638
-Spinner:
+SPINNER:
 O Senhor estava chateado.
 
-359
+360
 00:21:02,721 --> 00:21:04,765
-Sr. Mcgregor:
+SR. MCGREGOR:
 Com vocês e comigo mesmo.
 
-360
+361
 00:21:04,848 --> 00:21:06,058
 O Rick estava na nossa casa
 o tempo todo.
 
-361
+362
 00:21:06,141 --> 00:21:07,935
 Eu não sei por que
 eu não percebi.
 
-362
+363
 00:21:08,018 --> 00:21:12,314
-Paige:
+PAIGE:
 Mas nós vimos, e nós
 devíamos ter dito algo.
 
-363
+364
 00:21:13,398 --> 00:21:17,402
-Sr. Mcgregor:
+SR. MCGREGOR:
 É melhor eu voltar para lá,
 caso ela acorde.
 
-364
+365
 00:21:17,486 --> 00:21:19,488
 Obrigado por terem vindo,
 pessoal.
-

@@ -1,6 +1,6 @@
 1
 00:00:00,668 --> 00:00:02,295
-Dave:
+DAVE:
 Simplesmente pareceu tão certo,
 colocar as palavras para fora.
 
@@ -209,7 +209,7 @@ nos visite em: teendle.win
 
 48
 00:01:51,279 --> 00:01:53,948
-Zane:
+ZANE:
 Sim, ótimo, ótimo.
 Então você sabe o que fazer, OK?
 
@@ -270,7 +270,7 @@ Você realmente acha isso?
 
 61
 00:02:25,522 --> 00:02:26,773
-Alli:
+ALLI:
 Você está bem?
 
 62
@@ -325,7 +325,7 @@ se eu pudesse apenas...
 
 72
 00:02:43,540 --> 00:02:45,250
-Alli:
+ALLI:
 Conter seu entusiasmo?
 
 73
@@ -446,7 +446,7 @@ o programa?
 
 98
 00:03:33,882 --> 00:03:35,508
-Sav:
+SAV:
 Não.
 
 99
@@ -482,7 +482,7 @@ Dave.
 
 106
 00:03:54,903 --> 00:03:58,406
-Fiona:
+FIONA:
 Então minha mãe pirou
 completamente comigo por ter matado aula.
 
@@ -570,7 +570,7 @@ com ela pessoalmente!
 
 125
 00:04:30,104 --> 00:04:32,565
-Holly J:
+HOLLY J:
 Não foi para aí que eu
 estava indo com isso!
 
@@ -580,7 +580,7 @@ estava indo com isso!
 
 127
 00:04:34,317 --> 00:04:35,652
-Dave:
+DAVE:
 Ei, obrigado por virem!
 
 128
@@ -602,7 +602,7 @@ Connor, espere um segundo!
 
 132
 00:04:45,995 --> 00:04:46,996
-Dave:
+DAVE:
 Não, vista!
 
 133
@@ -640,7 +640,7 @@ Depressa!
 
 140
 00:04:59,759 --> 00:05:01,094
-Connor:
+CONNOR:
 Preciso de um tamanho diferente.
 
 141
@@ -762,7 +762,7 @@ Você está me ignorando?
 
 168
 00:06:21,174 --> 00:06:23,009
-Katie:
+KATIE:
 Não, estou ocupada.
 
 169
@@ -786,7 +786,7 @@ estar no jornal?
 
 173
 00:06:32,894 --> 00:06:37,148
-Clare:
+CLARE:
 O semestre passado foi um
 completo desastre para mim.
 
@@ -909,7 +909,7 @@ só algumas coisas pessoais.
 
 200
 00:07:45,300 --> 00:07:46,467
-Fiona:
+FIONA:
 Quer conversar
 sobre isso?
 
@@ -924,7 +924,7 @@ eu pago.
 
 203
 00:07:51,347 --> 00:07:53,224
-Charlie:
+CHARLIE:
 Eu não posso
 
 204
@@ -991,11 +991,11 @@ assim que estiver no ar sozinho.
 217
 00:08:22,086 --> 00:08:23,630
 (Garotas gritam)
-Garota: Dave, saia!
+GAROTA: Dave, saia!
 
 218
 00:08:23,713 --> 00:08:24,631
-Dave:
+DAVE:
 Então lembre-se,
 se eu estiver vestido como vocês,
 
@@ -1009,7 +1009,7 @@ se eu estiver vestido como vocês,
 
 221
 00:08:27,091 --> 00:08:29,928
-Adam:
+ADAM:
 O que você está tentando
 provar?
 
@@ -1064,7 +1064,7 @@ que você não é um cara, Adam.
 
 232
 00:08:53,910 --> 00:08:54,911
-Dave:
+DAVE:
 Oof!
 
 233
@@ -1073,7 +1073,7 @@ Hã? O quê?
 
 234
 00:08:57,539 --> 00:09:00,124
-Cara:
+CARA:
 Ei! Ei! Ei!
 
 235
@@ -1082,7 +1082,7 @@ Ei! Ei! Ei!
 
 236
 00:09:01,584 --> 00:09:04,546
-Estudantes:
+ESTUDANTES:
 (Murmúrios surpresos)
 Ei, pessoal! Uau!
 
@@ -1092,7 +1092,7 @@ Ei, pessoal! Uau!
 
 238
 00:09:06,756 --> 00:09:08,216
-Eli:
+ELI:
 Pessoal! Simpson!
 
 239
@@ -1124,7 +1124,7 @@ se juntar a nós.
 
 245
 00:09:20,770 --> 00:09:23,106
-Sr. Simpson:
+SR. SIMPSON:
 Minha decisão sobre
 o banheiro permanece.
 
@@ -1139,7 +1139,7 @@ nos vemos depois da aula.
 
 248
 00:09:26,442 --> 00:09:28,611
-Adam:
+ADAM:
 OK. Obrigado, Senhor.
 
 249
@@ -1205,7 +1205,7 @@ certo?
 
 262
 00:10:04,272 --> 00:10:05,190
-Sr. Simpson:
+SR. SIMPSON:
 Você tem o direito
 à liberdade de expressão,
 
@@ -1299,7 +1299,7 @@ Eu perco de novo.
 
 282
 00:10:40,016 --> 00:10:42,268
-Katie: (No alto-falante)
+KATIE: (No alto-falante)
 O Degrassi Daily está
 procurando fotógrafos.
 
@@ -1432,7 +1432,7 @@ Muito obrigado.
 
 311
 00:11:40,618 --> 00:11:41,786
-Dave:
+DAVE:
 Ops! Vida difícil.
 
 312
@@ -1450,7 +1450,7 @@ exceto você?
 
 315
 00:11:47,500 --> 00:11:49,752
-Dave:
+DAVE:
 Porque por que você tem
 privilégios especiais?
 
@@ -1461,7 +1461,7 @@ você corta o cabelo-
 
 317
 00:11:50,837 --> 00:11:52,172
-Adam:
+ADAM:
 Se você quer que eu entre
 nos detalhes chatos
 
@@ -1544,7 +1544,7 @@ Isso é racismo.
 
 335
 00:12:30,752 --> 00:12:33,046
-Adam:
+ADAM:
 OK, talvez não seja
 exatamente a mesma coisa,
 
@@ -1581,7 +1581,7 @@ se você está bem com isso.
 
 343
 00:13:00,323 --> 00:13:02,367
-Katie: (No alto-falante)
+KATIE: (No alto-falante)
 A última edição
 do Degrassi Daily saiu.
 
@@ -1591,7 +1591,7 @@ Pegue a sua hoje.
 
 345
 00:13:03,535 --> 00:13:04,452
-Alli:
+ALLI:
 Então é isso?
 
 346
@@ -1752,7 +1752,7 @@ uma porcaria.
 
 380
 00:14:06,222 --> 00:14:07,140
-Sra. Dawes:
+SRA. DAWES:
 OK...
 
 381
@@ -1835,12 +1835,12 @@ da turma.
 
 399
 00:14:52,519 --> 00:14:54,562
-Imogen:
+IMOGEN:
 Obviamente!
 
 400
 00:14:54,646 --> 00:14:56,147
-Fiona:
+FIONA:
 E eu acho que devemos
 dar a ele uma chance
 
@@ -1854,13 +1854,13 @@ Eu topo.
 
 403
 00:15:00,818 --> 00:15:02,904
-Sra. Dawes:
+SRA. DAWES:
 Acho que encontramos
 nossa diretora.
 
 404
 00:15:02,987 --> 00:15:04,364
-Fiona:
+FIONA:
 Eu?
 
 405
@@ -1870,7 +1870,7 @@ Eu não sou meu irmão.
 
 406
 00:15:07,242 --> 00:15:08,701
-Sra. Dawes:
+SRA. DAWES:
 Então esta é a oportunidade
 perfeita para nos mostrar
 
@@ -1889,12 +1889,12 @@ Fiona, a diretora?
 
 410
 00:15:15,542 --> 00:15:17,544
-Estudantes:
+ESTUDANTES:
 Sim. Com certeza! Tudo bem.
 
 411
 00:15:17,627 --> 00:15:18,878
-Cara:
+CARA:
 Sim.
 
 412
@@ -2104,7 +2104,7 @@ muito tempo com o Eli.
 
 458
 00:17:14,619 --> 00:17:17,455
-Fiona:
+FIONA:
 Wicked é uma fantasia,
 mas ainda assim tão identificável.
 
@@ -2124,7 +2124,7 @@ que nós temos.
 
 462
 00:17:21,626 --> 00:17:22,585
-Eli:
+ELI:
 Talvez esse possa ser nosso tema.
 
 463
@@ -2142,7 +2142,7 @@ amanhã, OK?
 
 466
 00:17:28,132 --> 00:17:29,634
-Eli:
+ELI:
 Entendido.
 
 467
@@ -2299,7 +2299,7 @@ Sou eu!
 
 501
 00:18:54,552 --> 00:18:57,347
-Sav: (Da cabine de controle)
+SAV: (Da cabine de controle)
 Dave! Você não pode estar aí!
 
 502
@@ -2325,7 +2325,7 @@ Eu tenho...
 
 507
 00:19:09,692 --> 00:19:12,320
-Sr. Simpson:
+SR. SIMPSON:
 Dave? Dave! Abra a porta!
 
 508
@@ -2335,7 +2335,7 @@ que vocês vão querer ouvir.
 
 509
 00:19:20,620 --> 00:19:22,413
-Fiona:
+FIONA:
 Ainda vamos tomar café
 antes da minha aula?
 
@@ -2345,17 +2345,17 @@ Que tal um passeio de scooter antes?
 
 511
 00:19:24,165 --> 00:19:25,500
-Charlie:
+CHARLIE:
 Claro, eu te pego.
 
 512
 00:19:25,583 --> 00:19:26,835
-Fiona:
+FIONA:
 Tchau, Charlie.
 
 513
 00:19:26,918 --> 00:19:28,294
-Charlie:
+CHARLIE:
 Tchau, Fi.
 
 514
@@ -2379,7 +2379,7 @@ dirigir a peça!
 
 518
 00:19:37,595 --> 00:19:38,513
-Fiona:
+FIONA:
 Ah, é, isso também!
 
 519
@@ -2524,12 +2524,12 @@ iniciado um diálogo.
 
 549
 00:20:40,325 --> 00:20:42,202
-Adam:
+ADAM:
 Senhor? Deixe-o terminar.
 
 550
 00:20:42,285 --> 00:20:44,621
-Dave:
+DAVE:
 E se vocês me deixarem
 continuar fazendo o programa,
 
@@ -2570,7 +2570,7 @@ do meu armário?
 
 559
 00:21:04,057 --> 00:21:06,935
-Dave:
+DAVE:
 Não, só quero uma conversa honesta.
 
 560
@@ -2616,7 +2616,7 @@ Mas eu tenho o equipamento errado.
 
 570
 00:21:27,664 --> 00:21:28,873
-Dave:
+DAVE:
 O quê, você não pode trocar?
 
 571
@@ -2634,7 +2634,7 @@ o povo quer música!
 
 574
 00:21:35,547 --> 00:21:37,298
-Dave:
+DAVE:
 Certo.
 
 575

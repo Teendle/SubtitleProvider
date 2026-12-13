@@ -1,22 +1,22 @@
 1
 00:00:03,712 --> 00:00:05,380
-Marco:
+MARCO:
 Mal posso esperar.
 
 2
 00:00:06,423 --> 00:00:08,008
-Rick:
+RICK:
 Seu lugar, madame.
 
 3
 00:00:08,091 --> 00:00:11,386
-Terri:
+TERRI:
 Ah, obrigada.
 Você é tão fofo.
 
 4
 00:00:12,930 --> 00:00:15,182
-Kwan:
+KWAN:
 Psiu. Muito bem, turma,
 
 5
@@ -44,7 +44,7 @@ Então, vamos começar os ensaios.
 
 10
 00:00:29,279 --> 00:00:31,657
-Marco:
+MARCO:
 Certo, pessoal, já que eu escrevi isso,
 
 11
@@ -54,7 +54,7 @@ de dirigir.
 
 12
 00:00:33,825 --> 00:00:34,535
-Jimmy:
+JIMMY:
 E eu não quero atuar.
 
 13
@@ -110,7 +110,7 @@ Eu? Sério?
 
 24
 00:01:05,607 --> 00:01:09,027
-Jimmy:
+JIMMY:
 Legal, então vamos começar.
 
 25
@@ -187,12 +187,12 @@ Mamãe?
 
 42
 00:02:17,012 --> 00:02:19,264
-Terri:
+TERRI:
 Sim, filho? Estou aqui.
 
 43
 00:02:20,224 --> 00:02:21,350
-Jimmy:
+JIMMY:
 Corta!
 
 44
@@ -211,7 +211,7 @@ Desculpa.
 
 47
 00:02:28,732 --> 00:02:29,816
-Jimmy:
+JIMMY:
 Tudo bem, sem problemas.
 
 48
@@ -224,7 +224,7 @@ Respirar. Sempre respirando.
 
 50
 00:02:42,037 --> 00:02:45,415
-Jimmy:
+JIMMY:
 Ótimo, obrigado. Do topo.
 
 51
@@ -233,7 +233,7 @@ Mamãe?
 
 52
 00:02:51,296 --> 00:02:53,131
-Terri:
+TERRI:
 Sim, filho...
 
 53
@@ -248,7 +248,7 @@ muito trabalho a fazer.
 55
 00:03:06,186 --> 00:03:10,107
 Então, reunião no the dot
-depois da aula, ok?
+depois da aula, OK?
 
 56
 00:03:12,025 --> 00:03:13,694
@@ -261,7 +261,7 @@ Mas você vai chegar lá.
 
 58
 00:03:19,825 --> 00:03:22,619
-Spinner:
+SPINNER:
 Então, meu chefe me colocou em liberdade condicional
 para ver se eu sirvo
 
@@ -272,7 +272,7 @@ vai lá e reclama.
 
 60
 00:03:24,538 --> 00:03:26,707
-Craig:
+CRAIG:
 Spin, ele pediu um sanduíche de presunto
 
 61
@@ -282,7 +282,7 @@ hambúrguer.
 
 62
 00:03:28,375 --> 00:03:29,710
-Spinner:
+SPINNER:
 É, mas ele comeu mesmo assim,
 
 63
@@ -292,7 +292,7 @@ gorjeta, tipo...
 
 64
 00:03:32,671 --> 00:03:36,049
-Jt:
+JT:
 O cachorro estava
 deitado ali.
 
@@ -320,7 +320,7 @@ Então ela sente que lhe deve algo.
 
 70
 00:03:50,772 --> 00:03:51,565
-Craig:
+CRAIG:
 Mas você não deve.
 
 71
@@ -329,18 +329,18 @@ Manda ele se perder.
 
 72
 00:03:55,861 --> 00:03:59,823
-Jt:
+JT:
 Aí eu disse pro gavin:
 "De quem é o cachorro mesmo?"
 
 73
 00:04:00,574 --> 00:04:01,742
-Paige:
+PAIGE:
 Oi, querido.
 
 74
 00:04:01,825 --> 00:04:02,242
-Spinner:
+SPINNER:
 Oi, Paige.
 
 75
@@ -350,29 +350,29 @@ com as outras crianças.
 
 76
 00:04:05,120 --> 00:04:07,581
-Spinner:
+SPINNER:
 Cara, não faz isso.
 Eu odeio isso.
 
 77
 00:04:07,664 --> 00:04:09,333
-Spinner:
+SPINNER:
 Cara, para com isso.
 Eu odeio isso.
 
 78
 00:04:09,416 --> 00:04:11,835
-Spinner:
+SPINNER:
 Isso me deixa louco.
 
 79
 00:04:11,919 --> 00:04:13,086
-Spinner:
+SPINNER:
 Isso me deixa louco.
 
 80
 00:04:13,170 --> 00:04:14,630
-Spinner:
+SPINNER:
 Jt, cala a boca ou eu vou...
 
 81
@@ -395,7 +395,7 @@ esse cachorrinho de estimação da coleira?
 
 85
 00:04:32,397 --> 00:04:34,441
-Spin, só dá uma chance pra ele, ok?
+Spin, só dá uma chance pra ele, OK?
 
 86
 00:04:34,525 --> 00:04:36,360
@@ -403,7 +403,7 @@ Tenta criar um laço masculino.
 
 87
 00:04:43,408 --> 00:04:45,327
-Rick:
+RICK:
 Então, há quanto tempo
 você conhece o Jimmy?
 
@@ -436,7 +436,7 @@ Tem certeza?
 
 94
 00:04:56,755 --> 00:04:58,382
-Terri:
+TERRI:
 Absoluta.
 
 95
@@ -459,7 +459,7 @@ Qual é, eles são fofos.
 
 99
 00:05:14,439 --> 00:05:15,566
-Jimmy:
+JIMMY:
 Eles são nauseantes.
 
 100
@@ -477,7 +477,7 @@ arrepios?
 
 103
 00:05:20,153 --> 00:05:21,488
-Hazel:
+HAZEL:
 É, ele é meio estranho,
 
 104
@@ -491,11 +491,11 @@ da Terri.
 
 106
 00:05:24,575 --> 00:05:25,742
-Então, deixa rolar, ok?
+Então, deixa rolar, OK?
 
 107
 00:05:26,869 --> 00:05:28,787
-Simpson:
+SIMPSON:
 Bom dia a todos.
 
 108
@@ -510,7 +510,7 @@ com o método tradicional.
 
 110
 00:05:37,045 --> 00:05:38,505
-Rick:
+RICK:
 A primeira coisa que ensinam
 aos atores
 
@@ -548,7 +548,7 @@ Obrigada pela dica.
 
 118
 00:05:54,771 --> 00:05:56,815
-Spinner:
+SPINNER:
 Certo, estão todos prontos?
 
 119
@@ -589,7 +589,7 @@ do menu.
 
 127
 00:06:12,456 --> 00:06:14,208
-Terri:
+TERRI:
 Parece perfeito.
 
 128
@@ -613,7 +613,7 @@ linda como sempre.
 
 132
 00:06:35,395 --> 00:06:36,980
-Raditch:
+RADITCH:
 Sr. Yorke.
 
 133
@@ -677,7 +677,7 @@ Está perfeitamente bem.
 
 146
 00:07:20,649 --> 00:07:22,150
-Spinner:
+SPINNER:
 
 147
 00:07:22,234 --> 00:07:27,072
@@ -695,7 +695,7 @@ Estou criando um laço masculino.
 150
 00:07:30,742 --> 00:07:32,744
 Me faz um favor,
-não crie mais laços, ok?
+não crie mais laços, OK?
 
 151
 00:07:32,828 --> 00:07:35,372
@@ -725,7 +725,7 @@ Ray, você não pode perder as esperanças!
 
 157
 00:07:56,435 --> 00:07:57,853
-Jimmy:
+JIMMY:
 Corta!
 
 158
@@ -755,7 +755,7 @@ Por você, eu tenho cinco.
 
 164
 00:08:13,452 --> 00:08:15,913
-Jimmy:
+JIMMY:
 Olha, eu realmente aprecio
 sua ajuda.
 
@@ -801,7 +801,7 @@ então eu vou...
 
 174
 00:08:40,604 --> 00:08:42,356
-Paige:
+PAIGE:
 As rosas são vermelhas,
 as violetas são azuis,
 
@@ -821,22 +821,22 @@ Jovens:
 
 178
 00:08:54,159 --> 00:08:55,160
-Jt:
+JT:
 Ah, é!
 
 179
 00:08:56,453 --> 00:08:58,247
-Spinner:
+SPINNER:
 Bem, chega!
 
 180
 00:08:58,330 --> 00:08:59,081
-Jt:
+JT:
 É!
 
 181
 00:09:01,375 --> 00:09:02,543
-Rick:
+RICK:
 Porque eu sou o diretor.
 
 182
@@ -901,13 +901,13 @@ para você.
 
 195
 00:09:31,655 --> 00:09:34,116
-Terri:
+TERRI:
 Quero que meu filho veja
 o nascer do sol.
 
 196
 00:09:34,199 --> 00:09:36,535
-Hazel:
+HAZEL:
 Receio que isso não vá acontecer.
 
 197
@@ -927,7 +927,7 @@ nem sempre é o que queremos, não é?
 
 200
 00:09:49,965 --> 00:09:50,966
-Marco:
+MARCO:
 Mamãe?
 
 201
@@ -949,7 +949,7 @@ Eu sou sua rocha...
 
 205
 00:10:12,821 --> 00:10:14,198
-Turma:
+TURMA:
 
 206
 00:10:14,823 --> 00:10:17,326
@@ -958,7 +958,7 @@ na tempestade.
 
 207
 00:10:41,934 --> 00:10:43,143
-Rick:
+RICK:
 Então, que filme vamos ver?
 
 208
@@ -968,12 +968,12 @@ críticas fabulosas no...
 
 209
 00:10:45,479 --> 00:10:47,397
-Terri:
+TERRI:
 Vamos conversar sobre isso?
 
 210
 00:10:47,481 --> 00:10:48,815
-Rick:
+RICK:
 Sobre o quê?
 
 211
@@ -1009,7 +1009,7 @@ O quê?
 
 218
 00:11:00,744 --> 00:11:02,204
-Rick:
+RICK:
 Deixa eu esclarecer uma coisa.
 
 219
@@ -1024,7 +1024,7 @@ está bem?
 
 221
 00:11:05,707 --> 00:11:07,876
-Ok, desculpa.
+OK, desculpa.
 Rick, me solta.
 
 222
@@ -1033,7 +1033,7 @@ Por favor.
 
 223
 00:11:33,360 --> 00:11:33,944
-Rick:
+RICK:
 Terri?
 
 224
@@ -1060,7 +1060,7 @@ Você fez muito mais do que isso.
 
 229
 00:11:44,496 --> 00:11:47,624
-Rick:
+RICK:
 Você me deixa pedir desculpas?
 Por favor.
 
@@ -1083,7 +1083,7 @@ Nós somos amigos.
 
 234
 00:11:53,547 --> 00:11:54,590
-Rick:
+RICK:
 E ele está solteiro.
 
 235
@@ -1174,7 +1174,7 @@ com seu braço?
 
 253
 00:13:06,995 --> 00:13:10,082
-Terri:
+TERRI:
 Ah, hã, saque de vôlei.
 
 254
@@ -1183,7 +1183,7 @@ Mais um motivo para odiar educação física.
 
 255
 00:13:21,343 --> 00:13:23,095
-Spinner:
+SPINNER:
 Hã, j.T.?
 
 256
@@ -1209,12 +1209,12 @@ Então, acabou.
 
 261
 00:13:37,192 --> 00:13:39,361
-Ok,
+OK,
 me desculpa por ter te deixado de cueca.
 
 262
 00:13:39,444 --> 00:13:42,197
-Spinner:
+SPINNER:
 Ei, tanto faz, já superei.
 
 263
@@ -1223,8 +1223,8 @@ Coisa do passado.
 
 264
 00:13:43,365 --> 00:13:44,783
-Jt:
-Certo, ok.
+JT:
+Certo, OK.
 
 265
 00:13:44,867 --> 00:13:45,909
@@ -1237,7 +1237,7 @@ Estamos bem.
 267
 00:13:46,827 --> 00:13:48,453
 Estamos de boa.
-É, ok.
+É, OK.
 
 268
 00:13:48,537 --> 00:13:49,830
@@ -1245,12 +1245,12 @@ Certo. Tchau.
 
 269
 00:13:50,539 --> 00:13:51,623
-Spinner:
+SPINNER:
 Tchau.
 
 270
 00:13:54,084 --> 00:13:55,085
-Jt:
+JT:
 Ei, Manny!
 
 271
@@ -1260,7 +1260,7 @@ linda hoje?
 
 272
 00:13:57,296 --> 00:13:58,672
-Manny:
+MANNY:
 Obrigada.
 
 273
@@ -1284,7 +1284,7 @@ Jt, que nojo!
 
 277
 00:14:08,515 --> 00:14:09,850
-Jt:
+JT:
 Não fui eu!
 
 278
@@ -1294,22 +1294,22 @@ não fui eu!
 
 279
 00:14:11,310 --> 00:14:13,896
-Manny:
+MANNY:
 Que nojento.
 
 280
 00:14:14,813 --> 00:14:16,481
-Jt:
+JT:
 Mas não fui eu!
 
 281
 00:14:29,453 --> 00:14:31,622
-Craig:
+CRAIG:
 Ah, Manny! Ah, Manny!
 
 282
 00:14:37,461 --> 00:14:38,212
-Rick:
+RICK:
 Desmontar o cenário,
 
 283
@@ -1371,7 +1371,7 @@ Não!
 
 295
 00:15:11,662 --> 00:15:12,704
-Rick:
+RICK:
 Então por que eu não posso ir?
 
 296
@@ -1394,7 +1394,7 @@ Terri, me desculpa.
 
 300
 00:15:42,484 --> 00:15:44,778
-Spinner:
+SPINNER:
 Aqui está.
 
 301
@@ -1408,7 +1408,7 @@ certo?
 
 303
 00:15:54,037 --> 00:15:55,247
-Jt:
+JT:
 Com certeza.
 
 304
@@ -1447,7 +1447,7 @@ E claro que eu quero queijo.
 
 311
 00:16:15,893 --> 00:16:16,643
-Terri:
+TERRI:
 Foi incrível.
 
 312
@@ -1570,7 +1570,7 @@ Com ciúmes?
 
 339
 00:17:24,545 --> 00:17:26,088
-Terri:
+TERRI:
 Ninguém gosta de você
 e ele gosta de mim.
 
@@ -1580,7 +1580,7 @@ E você quer tirar isso de mim?
 
 341
 00:17:27,798 --> 00:17:28,882
-Paige:
+PAIGE:
 Terri?
 
 342
@@ -1622,7 +1622,7 @@ antes que eu fique brava.
 
 350
 00:18:04,501 --> 00:18:07,629
-Spinner:
+SPINNER:
 Jt, vai para casa
 antes que eu fique brava.
 
@@ -1633,18 +1633,18 @@ Isso me deixa louco!
 
 352
 00:18:09,965 --> 00:18:11,842
-Spinner:
+SPINNER:
 Não faz isso.
 Isso me deixa louco!
 
 353
 00:18:11,925 --> 00:18:12,926
-Spinner:
+SPINNER:
 Jt!
 
 354
 00:18:21,101 --> 00:18:23,854
-Gerente:
+GERENTE:
 Gavin, na minha sala agora!
 
 355
@@ -1688,7 +1688,7 @@ Eu e a Hazel brigamos.
 
 364
 00:18:56,428 --> 00:18:58,096
-Rick:
+RICK:
 Bem, primeiro,
 não estou surpreso.
 
@@ -1780,7 +1780,7 @@ a mim e à Paige, o tempo todo.
 
 383
 00:20:03,120 --> 00:20:07,875
-Ok, se você parar de me tratar
+OK, se você parar de me tratar
 como se eu fosse uma praga humana.
 
 384
@@ -1832,12 +1832,13 @@ Deixe-me ver isso.
 Estou falando sério, Terri.
 
 395
+00:20:43,702 --> 00:20:44,661
 Se esse cara te incomodar
-De novo,
+de novo,
 
 396
 00:20:44,745 --> 00:20:45,913
-Me avisa, ok?
+Me avisa, OK?
 
 397
 00:20:45,996 --> 00:20:47,581

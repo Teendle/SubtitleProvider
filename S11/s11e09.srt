@@ -325,7 +325,7 @@ certo?
 
 72
 00:03:02,274 --> 00:03:03,692
-Sra. Dawes:
+SRA. DAWES:
 E, senhoras e senhores,
 
 73
@@ -379,7 +379,7 @@ Estou tentando uma nova abordagem.
 
 84
 00:03:27,925 --> 00:03:29,385
-Sra. Dawes:
+SRA. DAWES:
 Muito bom!
 Você encontrou alguém
 
@@ -720,7 +720,7 @@ estão garantidos para a vida.
 
 159
 00:07:01,221 --> 00:07:02,765
-Todos:
+TODOS:
 (Riem)
 
 160
@@ -865,7 +865,7 @@ Venha comigo.
 
 191
 00:08:47,494 --> 00:08:48,412
-Marisol:
+MARISOL:
 Olá,
 
 192
@@ -1061,7 +1061,7 @@ e escreva uma peça.
 
 233
 00:11:16,143 --> 00:11:17,227
-Ambos:
+AMBOS:
 (Riem)
 
 234
@@ -1208,7 +1208,7 @@ eu finalmente estou livre.
 
 265
 00:12:31,760 --> 00:12:33,178
-Clare:
+CLARE:
 Eli?
 
 266
@@ -1288,7 +1288,7 @@ corporativa.
 
 283
 00:13:21,060 --> 00:13:21,644
-Ambos:
+AMBOS:
 (Riem)
 
 284
@@ -1673,7 +1673,7 @@ Tem que ser.
 
 367
 00:18:28,909 --> 00:18:30,995
-Eli:
+ELI:
 E então... Bam!
 
 368
@@ -1731,7 +1731,7 @@ Deixe isso comigo.
 
 380
 00:19:05,738 --> 00:19:08,032
-Imogen:
+IMOGEN:
 Bra-vo. Bra-vi-ssi-Mo!
 
 381

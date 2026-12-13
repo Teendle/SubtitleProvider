@@ -30,7 +30,7 @@ ao sol?
 
 7
 00:00:16,767 --> 00:00:19,019
-Spinner:
+SPINNER:
 Acho que isso deixa o banco
 da frente para o del studly,
 
@@ -48,7 +48,7 @@ pra mim.
 
 10
 00:00:27,778 --> 00:00:29,196
-Paige:
+PAIGE:
 Ah, é... Marco,
 
 11
@@ -58,7 +58,7 @@ nosso motorista por hoje.
 
 12
 00:00:33,784 --> 00:00:34,535
-Dylan:
+DYLAN:
 E aí, Marco.
 
 13
@@ -116,7 +116,7 @@ Nos visite em: Teendle.Win
 
 26
 00:01:33,969 --> 00:01:35,554
-Jimmy:
+JIMMY:
 Dylan,
 valeu pela carona, cara.
 
@@ -126,7 +126,7 @@ Tragam os biquínis!
 
 28
 00:01:36,680 --> 00:01:38,849
-Spinner:
+SPINNER:
 Uhuu! Praia!
 
 29
@@ -140,19 +140,19 @@ divertir muito!
 
 31
 00:01:44,062 --> 00:01:45,856
-Marco:
+MARCO:
 Qual é, el,
 anima aí.
 
 32
 00:01:45,939 --> 00:01:47,441
-Paige:
+PAIGE:
 Hazel, não esqueça
 os guardas-sóis.
 
 33
 00:01:47,524 --> 00:01:48,942
-Hazel:
+HAZEL:
 Tá bom.
 
 34
@@ -197,7 +197,7 @@ hoje.
 
 42
 00:02:09,046 --> 00:02:09,796
-Jimmy:
+JIMMY:
 Pessoal, vamos logo.
 
 43
@@ -207,18 +207,18 @@ a arma de água?
 
 44
 00:02:11,924 --> 00:02:13,509
-Marco:
+MARCO:
 Aqui.
 
 45
 00:02:13,592 --> 00:02:14,885
-Spinner:
+SPINNER:
 Espera, cade
 os marshmallows?
 
 46
 00:02:15,969 --> 00:02:17,137
-Spinner:
+SPINNER:
 Que foi?
 
 47
@@ -235,7 +235,7 @@ Quando você deu à luz, ele-
 
 50
 00:02:29,900 --> 00:02:31,026
-Spike:
+SPIKE:
 Shh!
 
 51
@@ -331,7 +331,7 @@ Estou falando sério.
 
 72
 00:03:12,234 --> 00:03:14,528
-Emma:
+EMMA:
 Mãe, o jack não está numa
 bolha.
 
@@ -346,7 +346,7 @@ ele estiver com febre?
 
 75
 00:03:17,614 --> 00:03:20,033
-Simpson:
+SIMPSON:
 Não, e nem você.
 
 76
@@ -363,7 +363,7 @@ Isso mesmo, bom garoto.
 
 79
 00:03:29,459 --> 00:03:30,878
-Simpson:
+SIMPSON:
 Jeremiah?
 
 80
@@ -374,23 +374,23 @@ fim de semana?
 
 81
 00:03:34,798 --> 00:03:36,633
-Spike:
+SPIKE:
 Shh! Shh!
 
 82
 00:03:38,177 --> 00:03:39,887
-Dylan:
+DYLAN:
 Que tal jogarmos
 vôlei, cara?
 
 83
 00:03:39,970 --> 00:03:40,721
-Spinner:
+SPINNER:
 O que você quiser.
 
 84
 00:03:44,600 --> 00:03:47,603
-Ok, talvez tenha sido um erro
+OK, talvez tenha sido um erro
 ter te convidado hoje.
 
 85
@@ -425,7 +425,7 @@ Eu não sou seu namorado.
 91
 00:04:02,367 --> 00:04:05,537
 Tá bom, então tudo bem.
-Chega de mentiras, ok?
+Chega de mentiras, OK?
 
 92
 00:04:05,621 --> 00:04:07,748
@@ -447,20 +447,20 @@ Vão vocês. Eu vou ler.
 
 96
 00:04:52,251 --> 00:04:53,961
-Spinner:
+SPINNER:
 Pensei que a gente ia
 acabar com elas,
 meninos contra meninas.
 
 97
 00:04:54,044 --> 00:04:56,338
-Jimmy:
+JIMMY:
 É, ainda mais com um grande
 craque de hóquei júnior.
 
 98
 00:04:56,421 --> 00:04:57,422
-Dylan:
+DYLAN:
 Pessoal, eu tenho quatro
 ingressos
 
@@ -471,13 +471,13 @@ amistoso na terça. Querem?
 
 100
 00:05:01,385 --> 00:05:04,263
-Jimmy:
+JIMMY:
 Sim, claro.
 Obrigado, a gente vai lá.
 
 101
 00:05:04,346 --> 00:05:05,597
-Paige:
+PAIGE:
 Vamos.
 
 102
@@ -525,7 +525,7 @@ Obrigado.
 
 112
 00:05:47,973 --> 00:05:50,434
-Ok, então eu estava pensando...
+OK, então eu estava pensando...
 É...
 
 113
@@ -550,7 +550,7 @@ Não é tão ruim assim, afinal.
 
 117
 00:06:07,576 --> 00:06:08,952
-Joey:
+JOEY:
 Ainda bem que chegaram.
 
 118
@@ -564,7 +564,7 @@ Jeremiah.
 
 120
 00:06:16,210 --> 00:06:17,920
-Angela:
+ANGELA:
 O tio Archie está aqui! Eba!
 
 121
@@ -573,7 +573,7 @@ Oi!
 
 122
 00:06:18,962 --> 00:06:20,464
-Craig:
+CRAIG:
 É... Joey?
 
 123
@@ -592,7 +592,7 @@ O quê?
 
 126
 00:06:24,134 --> 00:06:26,303
-Simpson:
+SIMPSON:
 É, eu peguei um resfriado.
 É...
 
@@ -613,13 +613,13 @@ e infectar a gente.
 
 130
 00:06:33,352 --> 00:06:36,438
-Joey:
+JOEY:
 Não, ele vai nos ajudar a
 cuidar do bebê, tá?
 
 131
 00:06:36,522 --> 00:06:37,731
-Ok, eu tenho que ir,
+OK, eu tenho que ir,
 estou atrasado.
 
 132
@@ -646,7 +646,7 @@ Não, não mesmo.
 
 137
 00:06:54,039 --> 00:06:56,375
-Dylan:
+DYLAN:
 Parece que os garotos
 estão se divertindo.
 
@@ -656,7 +656,7 @@ Olha só para eles.
 
 139
 00:06:57,459 --> 00:06:58,377
-Paige:
+PAIGE:
 Aé.
 
 140
@@ -701,7 +701,7 @@ Quem é gay?
 
 149
 00:07:19,147 --> 00:07:20,190
-Paige:
+PAIGE:
 O dylan acha que o Marco é,
 
 150
@@ -752,7 +752,7 @@ E aí?
 
 160
 00:07:40,210 --> 00:07:41,420
-Paige:
+PAIGE:
 Olá!
 
 161
@@ -761,12 +761,12 @@ Olha eles suando.
 
 162
 00:07:42,212 --> 00:07:44,214
-Paige:
+PAIGE:
 Uhuu!
 
 163
 00:07:44,298 --> 00:07:46,049
-Dylan:
+DYLAN:
 Isso aí!
 
 164
@@ -808,7 +808,7 @@ Não sei.
 
 172
 00:08:09,323 --> 00:08:10,991
-Jimmy:
+JIMMY:
 Isso, isso,
 porque, você sabe,
 
@@ -818,17 +818,17 @@ Essa é a solução, né?
 
 174
 00:08:15,078 --> 00:08:15,579
-Simpson:
+SIMPSON:
 Engula a poeira, manning.
 
 175
 00:08:15,662 --> 00:08:16,496
-Craig:
+CRAIG:
 Ah, não vai não.
 
 176
 00:08:16,580 --> 00:08:18,165
-Simpson:
+SIMPSON:
 Ah, é? Aí vou eu.
 
 177
@@ -837,37 +837,37 @@ Aí vou eu!
 
 178
 00:08:19,082 --> 00:08:20,834
-Craig:
+CRAIG:
 Não, espera-
 
 179
 00:08:22,002 --> 00:08:22,336
-Craig: Qual é.
+CRAIG: Qual é.
 
 180
 00:08:22,419 --> 00:08:23,128
-Simpson:
+SIMPSON:
 Vou com tudo nessa.
 
 181
 00:08:23,212 --> 00:08:23,837
-Craig:
+CRAIG:
 Não, você vai cair, Simpson!
 
 182
 00:08:23,921 --> 00:08:25,339
-Simpson:
+SIMPSON:
 Não, não, não, não, não! Lá
 vou eu.
 
 183
 00:08:25,422 --> 00:08:25,964
-Craig:
+CRAIG:
 Ah, não!
 
 184
 00:08:26,048 --> 00:08:26,715
-Simpson:
+SIMPSON:
 Isso, isso, isso...
 
 185
@@ -926,7 +926,7 @@ Tem certeza?
 
 197
 00:09:01,750 --> 00:09:03,794
-Simpson:
+SIMPSON:
 Sim, eu estou bem.
 
 198
@@ -953,7 +953,7 @@ Eu vou te destruir.
 
 203
 00:09:36,869 --> 00:09:37,828
-Jimmy:
+JIMMY:
 Quer dividir esse?
 
 204
@@ -1019,7 +1019,7 @@ Marco!
 
 217
 00:10:32,257 --> 00:10:35,385
-Paige:
+PAIGE:
 Hum, querido, tudo bem,
 ele é seu namorado.
 
@@ -1042,13 +1042,13 @@ Você está bem?
 
 222
 00:11:30,691 --> 00:11:32,067
-Spinner:
+SPINNER:
 Não acredito que eles
 terminaram.
 
 223
 00:11:32,150 --> 00:11:34,027
-Paige:
+PAIGE:
 Que pena, mas não estou
 surpresa.
 
@@ -1059,13 +1059,13 @@ uma máquina de sexo.
 
 225
 00:11:36,154 --> 00:11:37,739
-Spinner:
+SPINNER:
 É, mas por que ele
 não me contou?
 
 226
 00:11:37,823 --> 00:11:40,075
-Paige:
+PAIGE:
 Porque talvez não fosse
 da sua conta?
 
@@ -1123,7 +1123,7 @@ partido e tanto.
 
 238
 00:12:02,264 --> 00:12:03,265
-Spinner:
+SPINNER:
 Para com isso.
 
 239
@@ -1138,7 +1138,7 @@ ele marca!
 
 241
 00:12:22,284 --> 00:12:24,077
-Craig:
+CRAIG:
 Pegou sol demais
 no fim de semana, Marco?
 
@@ -1149,7 +1149,7 @@ vestindo?
 
 243
 00:12:25,704 --> 00:12:26,538
-Jimmy:
+JIMMY:
 Primeiro o mistério do
 término
 
@@ -1160,7 +1160,7 @@ interessado em hóquei?
 
 245
 00:12:28,665 --> 00:12:30,459
-Marco:
+MARCO:
 Ei, eu gosto de hóquei.
 
 246
@@ -1219,7 +1219,7 @@ O quê?
 
 257
 00:12:56,652 --> 00:12:57,986
-Spinner:
+SPINNER:
 Redskins é futebol americano.
 
 258
@@ -1229,7 +1229,7 @@ que está falando.
 
 259
 00:13:01,573 --> 00:13:03,158
-Craig:
+CRAIG:
 Tá bom.
 
 260
@@ -1300,12 +1300,12 @@ De nada.
 
 275
 00:14:27,075 --> 00:14:27,910
-Craig:
+CRAIG:
 Oi, Emma.
 
 276
 00:14:27,993 --> 00:14:29,077
-Emma:
+EMMA:
 Oi.
 
 277
@@ -1315,12 +1315,12 @@ totalmente seu fim de semana?
 
 278
 00:14:31,914 --> 00:14:35,167
-Craig:
+CRAIG:
 Não, ele... Ele foi bem legal.
 
 279
 00:14:35,250 --> 00:14:36,043
-Emma:
+EMMA:
 Desde que o jack nasceu,
 
 280
@@ -1345,18 +1345,18 @@ errado.
 
 284
 00:14:50,516 --> 00:14:51,808
-Marco:
+MARCO:
 E aí, pessoal? Kelly,
 e aí? Tudo bem?
 
 285
 00:14:51,892 --> 00:14:52,893
-Garota:
+GAROTA:
 Oi, tudo bem?
 
 286
 00:14:52,976 --> 00:14:53,936
-Marco:
+MARCO:
 Tudo bem.
 
 287
@@ -1367,12 +1367,12 @@ ontem à noite?
 
 288
 00:14:56,355 --> 00:14:57,272
-Garota:
+GAROTA:
 Muito tarde.
 
 289
 00:14:57,356 --> 00:14:59,024
-Marco:
+MARCO:
 É? Enfim,
 eu tenho que ir, tchau.
 
@@ -1382,13 +1382,13 @@ eu tenho que ir, tchau.
 
 291
 00:14:59,399 --> 00:15:01,360
-Garota:
+GAROTA:
 Até mais, querido. Tchau.
 
 292
 00:15:08,408 --> 00:15:10,786
-Hatzilakos:
-Ok, o primeiro passo,
+HATZILAKOS:
+OK, o primeiro passo,
 vocês vão adicionar duas gotas
 
 293
@@ -1484,7 +1484,7 @@ Pra hoje à noite.
 
 312
 00:16:12,097 --> 00:16:13,223
-Manny:
+MANNY:
 É um leilão silencioso.
 
 313
@@ -1614,11 +1614,11 @@ Quatro e meia? Hoje à tarde,
 
 339
 00:17:42,396 --> 00:17:43,480
-Ok, obrigado.
+OK, obrigado.
 
 340
 00:17:49,778 --> 00:17:52,406
-Marco:
+MARCO:
 E esse filme é sobre
 essa mulher em coma, né?
 
@@ -1638,7 +1638,7 @@ Foi o que eu disse,
 
 344
 00:18:03,375 --> 00:18:06,086
-Hazel:
+HAZEL:
 Parece ser hilário.
 
 345
@@ -1663,7 +1663,7 @@ Eu pago.
 
 349
 00:18:20,809 --> 00:18:21,852
-Ok.
+OK.
 
 350
 00:18:25,939 --> 00:18:27,024
@@ -1671,228 +1671,223 @@ Ele é tão fofo.
 
 351
 00:18:28,901 --> 00:18:30,986
-Spinner:
-
-352
-00:18:28,901 --> 00:18:30,986
-Spinner:
+SPINNER:
 Talvez ele precise de um
 pouquinho de... Ajuda.
 
-353
+352
 00:18:31,069 --> 00:18:31,904
-Hazel:
+HAZEL:
 Ah.
 
-354
+353
 00:18:38,952 --> 00:18:43,707
 Achei que você precisasse de
 ajuda com essas bebidas.
 
-355
+354
 00:18:48,921 --> 00:18:49,922
 Marco?
 
-356
+355
 00:18:51,590 --> 00:18:52,591
 Desculpe.
 
-357
+356
 00:19:14,196 --> 00:19:16,240
 Cara, só ignora ela.
 
-358
+357
 00:19:16,323 --> 00:19:17,658
 Totalmente.
 
-359
+358
 00:19:17,741 --> 00:19:19,034
 A gente deveria ir todos
 a esse filme.
 
-360
+359
 00:19:19,117 --> 00:19:21,078
 Você não gosta de legendas,
 spin, mas...
 
-361
+360
 00:19:21,161 --> 00:19:23,580
-Paige: É, elas envolvem leitura.
+PAIGE: É, elas envolvem leitura.
 
-362
+361
 00:19:23,664 --> 00:19:29,795
-Hazel:
+HAZEL:
 Mas poderia ser legal,
 sabem? Todos nós, uma
 história maluca de coma.
 
-363
+362
 00:19:29,878 --> 00:19:30,796
 Eu tenho que ir.
 
-364
+363
 00:19:33,549 --> 00:19:37,511
 Minha mãe está fazendo
 molho marinara, e eu sempre
 a ajudo.
 
-365
+364
 00:19:37,594 --> 00:19:41,974
 É... Obrigado, Hazel.
 É que está ficando
 tarde.
 
-366
+365
 00:19:51,817 --> 00:19:53,402
 Eu fiz alguma coisa?
 
-367
+366
 00:20:11,044 --> 00:20:12,087
 Então, doutora, desde quando
 sangria
 
-368
+367
 00:20:12,171 --> 00:20:15,299
 Virou a cura para o
 resfriado comum?
 
-369
+368
 00:20:15,382 --> 00:20:17,092
-Dra. Moragoda:
+DRA. MORAGODA:
 Quem me dera fosse
 tão simples.
 
-370
+369
 00:20:17,176 --> 00:20:19,219
 Ah, mas não há nada
 de simples num resfriado.
 
-371
+370
 00:20:19,303 --> 00:20:20,929
 Espirros, coriza...
 
-372
+371
 00:20:21,013 --> 00:20:25,976
 Eu preciso fazer mais
 testes e... É... Uma biópsia
 de medula óssea.
 
-373
+372
 00:20:27,477 --> 00:20:28,896
 Medula óssea? Por quê?
 
-374
+373
 00:20:30,439 --> 00:20:34,735
 Porque os seus sintomas
 apontam para leucemia
 mieloide aguda.
 
-375
+374
 00:20:34,818 --> 00:20:36,486
 Câncer no sangue.
 
-376
+375
 00:20:38,238 --> 00:20:39,907
 Câncer? Mas... É...
 
-377
+376
 00:20:39,990 --> 00:20:42,576
-Dra. Moragodo:
+DRA. MORAGODO:
 É uma palavra assustadora,
 eu sei,
 
-378
+377
 00:20:42,659 --> 00:20:45,704
 Mas, como eu disse, temos
 que fazer mais testes.
 
-379
+378
 00:20:45,787 --> 00:20:48,665
 O importante é que,
 se for câncer,
 
-380
+379
 00:20:48,749 --> 00:20:53,253
 Nós o detectamos cedo,
 e podemos vencê-lo, tá?
 
-381
+380
 00:20:57,257 --> 00:20:58,842
-Spinner:
+SPINNER:
 O que você está fazendo?
 
-382
+381
 00:20:58,926 --> 00:21:00,385
 Me deixa em paz, spin.
 
-383
+382
 00:21:00,469 --> 00:21:02,471
 Você acabou de abandonar
 seu encontro com a Hazel.
 
-384
+383
 00:21:02,554 --> 00:21:02,763
 Ela está sentada
 lá...
 
-385
+384
 00:21:02,846 --> 00:21:04,515
 Eu estou falando sério,
 spin! Por favor, me deixa!
 
-386
+385
 00:21:04,598 --> 00:21:05,724
 O que está acontecendo?!
 Qual é o seu...
 
-387
+386
 00:21:05,807 --> 00:21:06,975
 Você não vai entender.
 
-388
+387
 00:21:07,059 --> 00:21:09,019
 O quê? Que você é psicopata?
 
-389
+388
 00:21:09,102 --> 00:21:10,020
 Você acabou de abandonar
 um encontro
 
-390
+389
 00:21:10,103 --> 00:21:11,605
 Com uma das garotas mais
 legais da Degrassi
 
-391
+390
 00:21:11,688 --> 00:21:14,066
 Por causa do molho de
 tomate da sua mãe?
 Não faz sentido.
 
-392
+391
 00:21:14,149 --> 00:21:15,275
 Faz, sim.
 
-393
+392
 00:21:15,359 --> 00:21:17,653
-Spinner:
+SPINNER:
 Ah, é? Então para de chorar
 e me explica,
 
-394
+393
 00:21:17,736 --> 00:21:18,820
 Porque eu sou obviamente
 um imbecil e não entendo.
 
-395
+394
 00:21:18,904 --> 00:21:20,489
 Porque sim, spin.
 
-396
+395
 00:21:20,572 --> 00:21:21,448
 Por que, o quê?!
 
-397
+396
 00:21:21,532 --> 00:21:23,367
 Porque eu sou gay.
-

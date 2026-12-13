@@ -1,10 +1,11 @@
 1
 00:00:01,293 --> 00:00:03,921
-Estudantes:
+ESTUDANTES:
+(CONVERSAS DE COMEMORAÇÃO)
 
 2
 00:00:04,671 --> 00:00:06,673
-Paige:
+PAIGE:
 Não acredito que ganhamos deles
 de seis a dois.
 
@@ -19,7 +20,7 @@ Antes de ele marcar?!
 
 5
 00:00:10,177 --> 00:00:11,136
-Sully:
+SULLY:
 Pam! Espera.
 
 6
@@ -137,7 +138,7 @@ Nos visite em: Teendle.Win
 
 32
 00:01:37,681 --> 00:01:39,808
-Emma:
+EMMA:
 Esse clube será minha missão
 do ano.
 
@@ -152,12 +153,12 @@ o meio ambiente".
 
 35
 00:01:43,061 --> 00:01:43,729
-Manny:
+MANNY:
 Legal.
 
 36
 00:01:43,812 --> 00:01:44,938
-Emma:
+EMMA:
 Teremos campanhas de cartas,
 
 37
@@ -184,7 +185,7 @@ Uau.
 
 42
 00:01:56,325 --> 00:01:59,411
-Manny:
+MANNY:
 De jeito nenhum vou levar um fora
 este ano
 
@@ -202,12 +203,12 @@ Oof!
 
 46
 00:02:23,727 --> 00:02:24,895
-Angela:
+ANGELA:
 Cadê meu suco?
 
 47
 00:02:24,978 --> 00:02:26,271
-Joey:
+JOEY:
 Ah, droga, papai sempre
 esquece alguma coisa.
 
@@ -231,7 +232,7 @@ Aqui está.
 
 52
 00:02:32,277 --> 00:02:35,822
-Joey:
+JOEY:
 Então, pronta para comemorar
 hoje à noite?
 
@@ -277,7 +278,7 @@ Tipo, um milhão de vezes.
 
 62
 00:02:52,923 --> 00:02:54,842
-Joey:
+JOEY:
 Ei, uh, vocês...
 E os ensaios?
 
@@ -297,7 +298,7 @@ Sua garagem?
 
 66
 00:02:58,846 --> 00:03:01,849
-Joey:
+JOEY:
 É. A hora que quiserem,
 certo?
 
@@ -307,7 +308,7 @@ Manda ver, caras!
 
 68
 00:03:05,769 --> 00:03:10,357
-Joey: ♪ Everybody wants something
+JOEY: ♪ Everybody wants something
 they will never give up... ♪
 
 69
@@ -414,7 +415,7 @@ Você de avental.
 
 92
 00:04:21,428 --> 00:04:22,596
-Joey:
+JOEY:
 
 93
 00:04:24,014 --> 00:04:25,766
@@ -529,7 +530,7 @@ devia entrar para a banda?
 
 118
 00:06:07,743 --> 00:06:11,205
-Joey:
+JOEY:
 Uh, não, eu ia só, uh...
 
 119
@@ -565,7 +566,7 @@ Certo.
 
 126
 00:06:21,965 --> 00:06:23,008
-Jimmy:
+JIMMY:
 Joey?
 
 127
@@ -613,12 +614,12 @@ Vamos lá!
 
 137
 00:07:00,295 --> 00:07:01,463
-Emma:
+EMMA:
 Interpretação de rabiscos?!
 
 138
 00:07:01,547 --> 00:07:03,966
-Manny:
+MANNY:
 Eu sei! Ele estava
 totalmente paquerando!
 
@@ -784,7 +785,7 @@ O que eu visto não
 
 173
 00:09:03,126 --> 00:09:04,169
-Liberty:
+LIBERTY:
 Ótimo.
 
 174
@@ -804,7 +805,7 @@ que é da conta dele.
 
 177
 00:09:14,805 --> 00:09:16,139
-Manny:
+MANNY:
 Oi.
 
 178
@@ -844,7 +845,7 @@ quando ele te convidar para sair?
 
 186
 00:09:29,820 --> 00:09:31,697
-Liberty:
+LIBERTY:
 Quando quem convidar a Manny
 para sair?
 
@@ -886,7 +887,7 @@ Manny-
 
 196
 00:09:51,133 --> 00:09:54,595
-Emma:
+EMMA:
 A gente tem que ir para uma
 reunião. Então, tchau!
 
@@ -912,7 +913,7 @@ mais sério.
 
 201
 00:10:07,941 --> 00:10:08,692
-Jt:
+JT:
 Bom, quer dizer, uh...
 
 202
@@ -926,7 +927,7 @@ Não sei, você que me diga.
 
 204
 00:10:20,037 --> 00:10:21,079
-Sully:
+SULLY:
 E aí.
 
 205
@@ -945,7 +946,7 @@ está organizando, então...
 
 208
 00:10:30,547 --> 00:10:31,882
-Sully:
+SULLY:
 Ótimo. Bom, uh...
 
 209
@@ -954,7 +955,7 @@ Talvez eu apareça por lá.
 
 210
 00:10:36,136 --> 00:10:37,471
-Jt:
+JT:
 Manny?
 
 211
@@ -981,7 +982,7 @@ Manny? Está aí?
 
 216
 00:10:55,531 --> 00:10:57,324
-Emma:
+EMMA:
 O que eu estou dizendo é...
 
 217
@@ -1033,7 +1034,7 @@ De que nome é apelido?
 
 227
 00:11:20,097 --> 00:11:23,725
-Manny:
+MANNY:
 Manny? Uh... Manuella,
 na verdade.
 
@@ -1047,7 +1048,7 @@ Bonito.
 
 230
 00:11:28,605 --> 00:11:30,148
-Emma:
+EMMA:
 Então, se os seus pais
 ainda insistirem
 
@@ -1071,7 +1072,7 @@ Os pulmões do nosso planeta.
 
 235
 00:11:43,787 --> 00:11:44,746
-Joey:
+JOEY:
 Caitlin!
 
 236
@@ -1137,17 +1138,17 @@ Totalmente.
 
 249
 00:12:07,686 --> 00:12:09,229
-Caitlin:
+CAITLIN:
 Uh... Tocando?
 
 250
 00:12:09,313 --> 00:12:09,938
-Joey:
+JOEY:
 É.
 
 251
 00:12:10,022 --> 00:12:12,900
-Caitlin: Joey, você não é um adolescente.
+CAITLIN: Joey, você não é um adolescente.
 
 252
 00:12:12,983 --> 00:12:14,484
@@ -1325,7 +1326,7 @@ a engatinhar antes de andar.
 
 290
 00:13:46,118 --> 00:13:47,995
-Marco:
+MARCO:
 Olha, desculpa, tá?
 É engraçado,
 
@@ -1429,7 +1430,7 @@ Eles só queriam...
 
 313
 00:14:32,831 --> 00:14:35,000
-Manny:
+MANNY:
 Ei, em! Ei, Sean!
 
 314
@@ -1462,7 +1463,7 @@ eles voltarem.
 
 320
 00:14:51,975 --> 00:14:54,686
-Emma:
+EMMA:
 E então... O que está
 rolando com o j.T.?
 
@@ -1491,7 +1492,7 @@ Disse, mas não era nada.
 
 326
 00:15:12,037 --> 00:15:13,163
-Raditch:
+RADITCH:
 Manny, eu queria falar
 com você
 
@@ -1511,7 +1512,7 @@ top cropped.
 
 330
 00:15:18,168 --> 00:15:19,920
-Raditch:
+RADITCH:
 Não é pelo top cropped.
 
 331
@@ -1569,12 +1570,12 @@ Ih, adiantei demais.
 
 342
 00:15:54,580 --> 00:15:57,457
-Spinner: Tem que aprender
+SPINNER: Tem que aprender
 a engatinhar antes de andar.
 
 343
 00:15:59,042 --> 00:16:01,128
-Marco:
+MARCO:
 Olha, desculpa, tá?
 É engraçado,
 
@@ -1585,7 +1586,7 @@ triste e patético.
 
 345
 00:16:02,796 --> 00:16:06,341
-Spinner:
+SPINNER:
 Cara, você precisa
 mesmo falar com ele.
 
@@ -1595,12 +1596,12 @@ George michael?
 
 347
 00:16:07,467 --> 00:16:08,844
-Jimmy:
+JIMMY:
 É, "faith"?
 
 348
 00:16:08,927 --> 00:16:10,679
-Craig:
+CRAIG:
 Ei, cala a boca!
 
 349
@@ -1618,7 +1619,7 @@ Acho que eu vou...
 
 352
 00:16:15,726 --> 00:16:18,270
-Craig:
+CRAIG:
 Ele está passando vergonha
 e nem sabe.
 
@@ -1684,7 +1685,7 @@ Não, mas...
 
 365
 00:16:56,683 --> 00:16:57,601
-Manny:
+MANNY:
 Isso mesmo.
 
 366
@@ -1694,7 +1695,7 @@ usando nenhuma.
 
 367
 00:17:07,611 --> 00:17:09,530
-Sra. Hatzilakos:
+SRA. HATZILAKOS:
 Então, sapos... São anfíbios.
 
 368
@@ -1736,7 +1737,7 @@ Uh, parem!
 
 376
 00:17:48,360 --> 00:17:53,115
-Jt:
+JT:
 Hum, por que a Manny pode dar
 comida para os sapos e eu não?
 
@@ -1797,7 +1798,7 @@ Tchau-tchau.
 
 389
 00:18:36,200 --> 00:18:37,784
-Manny:
+MANNY:
 Na verdade, j.T....
 
 390
@@ -1916,7 +1917,7 @@ Esquece isso.
 
 415
 00:19:39,304 --> 00:19:40,556
-Manny:
+MANNY:
 Ótimo!
 
 416
@@ -1934,7 +1935,7 @@ Então não fale comigo.
 
 419
 00:19:56,405 --> 00:19:57,698
-Joey:
+JOEY:
 Ei.
 
 420
@@ -1944,7 +1945,7 @@ nunca mais ia voltar.
 
 421
 00:20:00,284 --> 00:20:04,580
-Craig:
+CRAIG:
 Uh... Eu tive ensaio
 no porão do Marco, e...
 
@@ -1958,7 +1959,7 @@ Joey, desculpa mesmo.
 
 424
 00:20:14,256 --> 00:20:15,924
-Joey:
+JOEY:
 Eu devia ter me controlado.
 
 425
@@ -1968,7 +1969,7 @@ tentando ajudar.
 
 426
 00:20:17,843 --> 00:20:19,595
-Joey:
+JOEY:
 Eu estava, eu...
 
 427

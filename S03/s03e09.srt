@@ -1,11 +1,11 @@
 1
 00:00:02,753 --> 00:00:03,754
-Sean:
+SEAN:
 Não tô nem aí.
 
 2
 00:00:13,388 --> 00:00:14,848
-Kwan:
+KWAN:
 Hoje começamos a discutir
 
 3
@@ -63,7 +63,7 @@ Nada.
 
 15
 00:00:39,957 --> 00:00:41,333
-Kwan:
+KWAN:
 Certo.
 
 16
@@ -76,7 +76,7 @@ Chris.
 
 18
 00:00:44,545 --> 00:00:45,879
-Chris:
+CHRIS:
 Eu adorei.
 
 19
@@ -89,12 +89,12 @@ Lealdade, poder, ciúmes.
 
 21
 00:00:50,467 --> 00:00:51,677
-Kwan:
+KWAN:
 Temas fortes.
 
 22
 00:00:51,760 --> 00:00:52,970
-Chris:
+CHRIS:
 É.
 
 23
@@ -164,7 +164,7 @@ este fim de semana.
 38
 00:01:55,115 --> 00:01:58,285
 Nada de flertar com, você sabe,
-garotos de montreal, ok?
+garotos de montreal, OK?
 
 39
 00:01:58,368 --> 00:02:00,287
@@ -192,7 +192,7 @@ o mais fofo que existe.
 
 44
 00:02:07,503 --> 00:02:08,712
-Ellie:
+ELLIE:
 Eu trouxe coisas demais.
 
 45
@@ -209,12 +209,12 @@ Te vejo na sala de aula.
 
 48
 00:02:13,717 --> 00:02:15,093
-Craig:
+CRAIG:
 Sim.
 
 49
 00:02:18,222 --> 00:02:19,431
-Manny:
+MANNY:
 Craig.
 
 50
@@ -251,11 +251,11 @@ Apenas vir.
 
 57
 00:02:44,206 --> 00:02:46,124
-Sem compromisso, ok?
+Sem compromisso, OK?
 
 58
 00:02:49,670 --> 00:02:52,381
-Chris: Damas e cavalheiros...
+CHRIS: Damas e cavalheiros...
 Chris sharpe,
 
 59
@@ -308,7 +308,7 @@ Ajuda a gente a estudar?
 
 69
 00:03:35,132 --> 00:03:36,383
-Marco:
+MARCO:
 Ah, sim, claro.
 
 70
@@ -345,12 +345,12 @@ Um imbecil, se preferir.
 
 77
 00:03:51,732 --> 00:03:54,359
-Você é um imbecil, ok,
+Você é um imbecil, OK,
 e ele vai vir.
 
 78
 00:03:54,443 --> 00:03:56,528
-Ok, o Marco pode ser
+OK, o Marco pode ser
 inteligente.
 
 79
@@ -363,7 +363,7 @@ Dormir aqui?
 
 81
 00:04:00,657 --> 00:04:01,950
-Jimmy:
+JIMMY:
 Seu amigo é gay.
 
 82
@@ -377,7 +377,7 @@ Eu aceito.
 
 84
 00:04:05,287 --> 00:04:08,123
-Ok, eu estou totalmente de boa
+OK, eu estou totalmente de boa
 com a "viadice" do Marco.
 
 85
@@ -386,7 +386,7 @@ Bom.
 
 86
 00:04:09,333 --> 00:04:10,918
-Ok, porque eu esqueci
+OK, porque eu esqueci
 de te dizer?
 
 87
@@ -396,7 +396,7 @@ quarto, namoradinho.
 
 88
 00:04:17,216 --> 00:04:19,510
-Chris:
+CHRIS:
 Emma, e aí?
 
 89
@@ -460,7 +460,7 @@ o Chris tocar um set.
 
 102
 00:04:53,502 --> 00:04:54,962
-Emma:
+EMMA:
 Eu não tenho chance com o Chris.
 
 103
@@ -487,7 +487,7 @@ Você está gostosa.
 
 108
 00:05:03,971 --> 00:05:05,180
-Emma:
+EMMA:
 Eu não posso usar isso.
 
 109
@@ -497,7 +497,7 @@ ficar me olhando.
 
 110
 00:05:06,473 --> 00:05:08,892
-Manny:
+MANNY:
 Incluindo ele,
 e isso é bom.
 
@@ -513,7 +513,7 @@ especialista nisso?
 
 113
 00:05:13,397 --> 00:05:14,648
-Manny:
+MANNY:
 Não sou especialista.
 
 114
@@ -526,7 +526,7 @@ Fazer o que for preciso?
 
 116
 00:05:17,234 --> 00:05:18,068
-Manny:
+MANNY:
 Sim.
 
 117
@@ -537,7 +537,7 @@ nos seus dentes.
 
 118
 00:05:22,531 --> 00:05:23,866
-Ok, espalha.
+OK, espalha.
 
 119
 00:05:24,658 --> 00:05:25,993
@@ -545,7 +545,7 @@ Isso.
 
 120
 00:05:27,995 --> 00:05:29,746
-Ok. Vamos.
+OK. Vamos.
 
 121
 00:05:30,372 --> 00:05:31,707
@@ -570,7 +570,7 @@ Por mim tudo bem.
 
 126
 00:05:49,766 --> 00:05:50,601
-Spinner:
+SPINNER:
 Jimmy.
 
 127
@@ -588,7 +588,7 @@ Ah, cara, você pegou meu lugar.
 
 130
 00:06:00,736 --> 00:06:03,071
-Marco:
+MARCO:
 Ah, spin, a almofada do meio
 não tem dentes, amigo.
 
@@ -598,13 +598,13 @@ Ela não vai morder.
 
 132
 00:06:05,782 --> 00:06:06,950
-Spinner:
+SPINNER:
 É.
 
 133
 00:06:09,786 --> 00:06:11,788
-Marco:
-Ok, então onde estávamos?
+MARCO:
+OK, então onde estávamos?
 
 134
 00:06:11,872 --> 00:06:13,457
@@ -612,7 +612,7 @@ Polinômios, certo?
 
 135
 00:06:14,208 --> 00:06:15,834
-Jimmy:
+JIMMY:
 Vocês se importam
 se eu ligar a tv?
 
@@ -654,7 +654,7 @@ Entende o que eu estou dizendo?
 
 144
 00:06:44,821 --> 00:06:45,864
-Marco:
+MARCO:
 Não, não.
 
 145
@@ -688,7 +688,7 @@ Ai.
 
 151
 00:07:11,181 --> 00:07:12,975
-Ok, podemos
+OK, podemos
 voltar ao trabalho?
 
 152
@@ -702,7 +702,7 @@ com meus estudos.
 
 154
 00:07:32,870 --> 00:07:34,955
-Ok, mais uma coisa...
+OK, mais uma coisa...
 
 155
 00:07:35,038 --> 00:07:37,249
@@ -720,11 +720,11 @@ Não fale sobre isso.
 
 158
 00:07:40,919 --> 00:07:42,212
-Ok, entendi.
+OK, entendi.
 
 159
 00:07:43,839 --> 00:07:46,550
-Manny:
+MANNY:
 Ele está aqui
 e está te olhando.
 
@@ -734,7 +734,7 @@ Vai! Não seja franga.
 
 161
 00:08:08,238 --> 00:08:09,239
-Joey:
+JOEY:
 Craig.
 
 162
@@ -747,7 +747,7 @@ Hm? Desculpe?
 
 164
 00:08:14,328 --> 00:08:16,914
-Sydney:
+SYDNEY:
 Se este filme está te
 aborrecendo, podemos trocar.
 
@@ -791,7 +791,7 @@ Se você quiser.
 
 173
 00:08:38,685 --> 00:08:40,270
-Ok, ok.
+OK, OK.
 Casa do Jimmy.
 
 174
@@ -805,7 +805,7 @@ só para nós.
 
 176
 00:08:55,494 --> 00:08:57,788
-Ok,
+OK,
 então x é a variável?
 
 177
@@ -815,7 +815,7 @@ Spinner, sim.
 
 178
 00:09:02,459 --> 00:09:02,876
-Ok?
+OK?
 
 179
 00:09:07,464 --> 00:09:10,092
@@ -832,22 +832,22 @@ Estou estudando ela.
 
 182
 00:09:15,013 --> 00:09:16,223
-Marco:
-Ok, olha.
+MARCO:
+OK, olha.
 
 183
 00:09:16,306 --> 00:09:20,143
 Spin, você se esforçou,
-ok? Então relaxe.
+OK? Então relaxe.
 
 184
 00:09:24,857 --> 00:09:27,609
-Spinner:
+SPINNER:
 Ah, alguém quer queijo spray?
 
 185
 00:09:29,736 --> 00:09:30,153
-Jimmy:
+JIMMY:
 Cavalheiros,
 
 186
@@ -865,7 +865,7 @@ Ela é totalmente falsa.
 
 189
 00:09:37,995 --> 00:09:39,746
-Ok, agora olhe para ele
+OK, agora olhe para ele
 ali.
 
 190
@@ -882,17 +882,17 @@ Eu acho que ele está engasgando.
 
 193
 00:09:51,175 --> 00:09:51,925
-Marco:
-Cara, ok.
+MARCO:
+Cara, OK.
 
 194
 00:09:52,009 --> 00:09:53,468
-Ok, eu te ajudo.
+OK, eu te ajudo.
 Vem cá.
 
 195
 00:09:53,552 --> 00:09:54,595
-Ok, fica parado.
+OK, fica parado.
 
 196
 00:09:54,678 --> 00:09:55,429
@@ -919,16 +919,17 @@ Só fica parado.
 
 201
 00:10:02,144 --> 00:10:04,146
-Vem cá. Ok.
+Vem cá. OK.
 Eu te pego...
 
 202
 00:10:06,440 --> 00:10:06,857
-Ok.
+OK.
 
 203
 00:10:07,733 --> 00:10:10,027
-Spinner:
+SPINNER:
+(CUSPE E TOSSE)
 
 204
 00:10:11,737 --> 00:10:13,405
@@ -936,7 +937,7 @@ Isso era carpete novo.
 
 205
 00:10:28,879 --> 00:10:30,714
-Chris:
+CHRIS:
 Emma, não sabia
 que você vinha.
 
@@ -956,7 +957,7 @@ de ser tão egoísta.
 
 209
 00:10:38,597 --> 00:10:40,265
-Jacob:
+JACOB:
 Egoísta?
 
 210
@@ -1001,7 +1002,7 @@ Não se preocupe.
 
 219
 00:11:41,952 --> 00:11:43,704
-Melanda:
+MELANDA:
 Chris!
 
 220
@@ -1023,22 +1024,22 @@ Minha namorada.
 
 224
 00:12:03,974 --> 00:12:05,184
-Emma:
+EMMA:
 Manny, eu quero ir embora agora!
 
 225
 00:12:05,267 --> 00:12:06,518
-Manny:
+MANNY:
 O quê?
 
 226
 00:12:06,602 --> 00:12:07,561
-Emma:
+EMMA:
 Olha!
 
 227
 00:12:09,813 --> 00:12:11,064
-Manny:
+MANNY:
 Eu não sabia
 que ele tinha namorada.
 
@@ -1072,7 +1073,7 @@ Aqui está você.
 
 234
 00:12:22,326 --> 00:12:24,369
-Ok, isso é muito maldoso.
+OK, isso é muito maldoso.
 
 235
 00:12:24,453 --> 00:12:27,080
@@ -1121,7 +1122,7 @@ Por que não?
 
 245
 00:13:07,788 --> 00:13:10,874
-Marco:
+MARCO:
 Certo, pessoal, estou morto.
 
 246
@@ -1130,7 +1131,7 @@ Vou escovar os dentes.
 
 247
 00:13:15,170 --> 00:13:18,924
-Jimmy:
+JIMMY:
 Acho que vou pegar
 os sacos de dormir.
 
@@ -1147,7 +1148,7 @@ mas não desse jeito.
 250
 00:13:27,599 --> 00:13:29,184
 Para, eu não estou brincando,
-ok?
+OK?
 
 251
 00:13:29,268 --> 00:13:31,937
@@ -1287,7 +1288,7 @@ Eu tenho namorada.
 
 281
 00:16:08,177 --> 00:16:10,387
-Manny:
+MANNY:
 Tudo bem.
 
 282
@@ -1316,7 +1317,7 @@ mas...
 
 287
 00:17:23,001 --> 00:17:23,752
-Spinner:
+SPINNER:
 Eu sabia!
 
 288
@@ -1349,7 +1350,7 @@ Se chama manobra de heimlich?
 
 294
 00:17:35,222 --> 00:17:37,099
-Spinner:
+SPINNER:
 Não, se chama você tentando
 se aproveitar.
 
@@ -1408,12 +1409,12 @@ lembrada?
 
 307
 00:18:56,678 --> 00:18:57,763
-Craig:
+CRAIG:
 Eu tenho que ir.
 
 308
 00:18:57,846 --> 00:19:00,057
-Emma:
+EMMA:
 É, eu acho que é melhor.
 
 309
@@ -1427,7 +1428,7 @@ com o Craig e...
 
 311
 00:19:03,101 --> 00:19:04,436
-Me desculpe, ok?
+Me desculpe, OK?
 
 312
 00:19:11,318 --> 00:19:11,818
@@ -1435,7 +1436,7 @@ Emma...
 
 313
 00:19:13,320 --> 00:19:14,863
-Eu disse que sentia muito, ok?
+Eu disse que sentia muito, OK?
 
 314
 00:19:14,947 --> 00:19:17,658
@@ -1444,12 +1445,12 @@ os meus pais.
 
 315
 00:19:36,552 --> 00:19:37,719
-Spinner:
+SPINNER:
 Ei.
 
 316
 00:19:37,803 --> 00:19:38,762
-Marco:
+MARCO:
 Oi.
 
 317
@@ -1475,7 +1476,7 @@ Obrigado pela ajuda.
 
 322
 00:20:01,034 --> 00:20:03,245
-Ok, spin, olha...
+OK, spin, olha...
 
 323
 00:20:03,328 --> 00:20:04,162
@@ -1514,7 +1515,7 @@ em discordar.
 
 330
 00:20:21,180 --> 00:20:25,601
-Armstrong:
+ARMSTRONG:
 Cavalheiros. A prova começa
 em alguns minutos...
 
@@ -1539,7 +1540,7 @@ Eu realmente sinto.
 
 335
 00:20:43,785 --> 00:20:45,287
-Manny:
+MANNY:
 Emma.
 
 336

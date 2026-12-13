@@ -319,7 +319,7 @@ lembra?
 71
 00:03:00,013 --> 00:03:02,432
 (INSTRUMENTOS DE CORDAS
-SENDO AFINADOS)
+Sendo afinados)
 
 72
 00:03:02,516 --> 00:03:05,352
@@ -1507,7 +1507,7 @@ Caso contrário,
 328
 00:14:48,472 --> 00:14:50,724
 (ALUNOS RINDO E
-DANDO RISADINHAS)
+Dando risadinhas)
 
 329
 00:14:51,266 --> 00:14:53,977
@@ -1527,7 +1527,7 @@ muito persuasiva.
 332
 00:14:58,899 --> 00:15:01,860
 (SAXOFONE TOCA SOBRE
-UMA BATIDA DE REGGAE)
+Uma batida de reggae)
 
 333
 00:15:07,407 --> 00:15:11,119
@@ -1864,7 +1864,7 @@ sem tempo a perder ♪
 405
 00:18:00,163 --> 00:18:03,125
 (TRANSMISSÃO EM ALTO-FALANTE
-CORTADA)
+Cortada)
 
 406
 00:18:03,917 --> 00:18:07,838
@@ -1969,7 +1969,7 @@ ALUNOS:
 427
 00:19:09,816 --> 00:19:12,694
 (MÚSICA TOCANDO ALTO
-NO RÁDIO DO CARRO)
+No rádio do carro)
 
 428
 00:19:20,452 --> 00:19:21,828
@@ -2078,7 +2078,7 @@ blá, blá, blá..."
 
 451
 00:20:08,834 --> 00:20:10,169
-E...?
+e...?
 
 452
 00:20:10,252 --> 00:20:12,588

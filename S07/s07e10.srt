@@ -1,7 +1,7 @@
 1
 00:00:01,418 --> 00:00:04,338
 (SOM DE ROCK ALTO
-ENQUANTO AS BOLAS RICOCHETAM)
+Enquanto as bolas ricochetam)
 
 2
 00:00:04,421 --> 00:00:06,423
@@ -125,7 +125,7 @@ eu posso facilitar.
 28
 00:00:57,140 --> 00:00:59,977
 (MÚSICA TOCA SOBRE O
-BAIXO ZUMBIDO DE CONVERSAS)
+Baixo zumbido de conversas)
 
 29
 00:01:02,688 --> 00:01:04,815
@@ -581,7 +581,7 @@ de lidar com isso, tá?
 129
 00:05:38,338 --> 00:05:41,175
 (CELULAR LIGA,
-TECLAS DIGITADAS BAIXINHO)
+Teclas digitadas baixinho)
 
 130
 00:05:46,597 --> 00:05:48,390
@@ -1034,7 +1034,7 @@ embora daqui.
 229
 00:09:30,654 --> 00:09:33,282
 (SALTOS DE PAIGE BATEM FORTE
-ENQUANTO ELA SAI)
+Enquanto ela sai)
 
 230
 00:09:35,325 --> 00:09:36,910
@@ -1245,7 +1245,7 @@ Onde você está, Spin?
 277
 00:11:22,391 --> 00:11:24,476
 (COMIDA CHIA, PRATOS BATEM
-E TALHERES FAZEM BARULHO)
+E talheres fazem barulho)
 
 278
 00:11:24,852 --> 00:11:26,395
@@ -1270,7 +1270,7 @@ Você não vai trabalhar?
 282
 00:11:33,026 --> 00:11:34,444
 Eu decidi
-tirar
+me dar
 
 283
 00:11:34,528 --> 00:11:35,612

@@ -1,6 +1,6 @@
 1
 00:00:10,928 --> 00:00:12,596
-Emma:
+EMMA:
 Aqui é da residência Simpson-Nelson,
 
 2
@@ -63,7 +63,7 @@ O padrasto dela está doente.
 
 15
 00:00:53,136 --> 00:00:56,181
-Tracker:
+TRACKER:
 É, que pena.
 
 16
@@ -81,7 +81,7 @@ Ah!
 
 19
 00:01:19,454 --> 00:01:21,081
-Emma:
+EMMA:
 Aqui é da residência Simpson-Nelson,
 
 20
@@ -135,7 +135,7 @@ Nos visite em: Teendle.Win
 
 32
 00:02:11,882 --> 00:02:13,300
-Toby:
+TOBY:
 Meus avós deviam comprar ações
 
 33
@@ -153,7 +153,7 @@ Eles são cegos?
 
 36
 00:02:24,937 --> 00:02:29,024
-Jt:
+JT:
 Tá vendo aquele cara, Jay?
 Psicopata 100% puro.
 
@@ -168,7 +168,7 @@ Ooh, uma multa, não!
 
 39
 00:02:36,573 --> 00:02:39,326
-Toby:
+TOBY:
 Ei! Devolva isso!
 
 40
@@ -186,7 +186,7 @@ Bom trabalho.
 
 43
 00:03:03,100 --> 00:03:06,770
-Simpson:
+SIMPSON:
 Corretor ortográfico.
 Experimente usar um dia.
 
@@ -205,7 +205,7 @@ Ah, desculpe.
 
 47
 00:03:17,990 --> 00:03:19,825
-Emma:
+EMMA:
 Tudo bem.
 
 48
@@ -265,17 +265,17 @@ Como eu poderia resistir?
 
 60
 00:04:15,380 --> 00:04:17,007
-Jay:
+JAY:
 E aí, como estão as coisas?
 
 61
 00:04:25,098 --> 00:04:26,850
-Jay:
+JAY:
 Cai fora daqui.
 
 62
 00:04:40,989 --> 00:04:42,574
-Raditch:
+RADITCH:
 Lembrem-se de entregar
 os formulários para a foto da turma
 
@@ -291,7 +291,7 @@ preenchidos e o pagamento...
 
 65
 00:04:47,204 --> 00:04:48,038
-Sean:
+SEAN:
 Ei.
 
 66
@@ -382,7 +382,7 @@ Do humilde peão.
 
 85
 00:05:35,669 --> 00:05:39,047
-Nadia:
+NADIA:
 Toby? Está tudo bem?
 
 86
@@ -414,7 +414,7 @@ Ei, j.T.! Aqui!
 
 92
 00:06:02,029 --> 00:06:02,446
-Toby:
+TOBY:
 Espero que ele não tenha esquecido
 
 93
@@ -424,16 +424,16 @@ lá em casa hoje à noite.
 
 94
 00:06:06,491 --> 00:06:08,702
-Kendra:
+KENDRA:
 Xeque-mate em quatro.
 
 95
 00:06:08,785 --> 00:06:10,662
-Liberty:
+LIBERTY:
 
 96
 00:06:10,746 --> 00:06:12,122
-Craig:
+CRAIG:
 Hmm...
 
 97
@@ -475,7 +475,7 @@ uma transmissão.
 
 105
 00:06:27,429 --> 00:06:28,597
-Ehl:
+EHL:
 Ah...
 
 106
@@ -520,7 +520,7 @@ Cameron.
 
 115
 00:07:15,310 --> 00:07:17,104
-Armstrong:
+ARMSTRONG:
 Agora, em um triângulo obtusângulo,
 
 116
@@ -540,12 +540,12 @@ o Sean Cameron, por favor?
 
 119
 00:07:27,781 --> 00:07:30,117
-Armstrong:
+ARMSTRONG:
 Claro, Sean?
 
 120
 00:07:41,670 --> 00:07:43,839
-Raditch:
+RADITCH:
 Alguém arrombou uma máquina
 de doces perto do seu armário.
 
@@ -631,12 +631,12 @@ maldita máquina de doces.
 
 139
 00:08:21,460 --> 00:08:22,377
-Jay:
+JAY:
 Você contou alguma coisa pra ele?
 
 140
 00:08:22,461 --> 00:08:23,337
-Sean:
+SEAN:
 Não.
 
 141
@@ -659,7 +659,7 @@ Eu disse para ir com calma!
 
 145
 00:09:04,878 --> 00:09:07,798
-Jay:
+JAY:
 Tecnicamente,
 a calçada é propriedade da cidade.
 
@@ -674,7 +674,7 @@ Só vamos receber um aviso.
 
 148
 00:09:11,134 --> 00:09:13,095
-Sean:
+SEAN:
 Não fala comigo.
 
 149
@@ -753,7 +753,7 @@ Me avisa.
 
 165
 00:10:01,018 --> 00:10:03,312
-Raditch:
+RADITCH:
 Jason, você primeiro.
 
 166
@@ -787,7 +787,7 @@ Liberty.
 
 173
 00:10:47,940 --> 00:10:51,610
-Toby:
+TOBY:
 Jt, levanta,
 vamos nos atrasar.
 
@@ -827,7 +827,7 @@ Com a sua mãe.
 
 182
 00:11:12,422 --> 00:11:14,591
-Toby:
+TOBY:
 Era a Liberty, não era?
 
 183
@@ -861,767 +861,772 @@ a galera maneira para o almoço?
 Almoço?
 
 190
+00:11:30,232 --> 00:11:31,275
+Não, você não vai almoçar
+com a gente, tá?
+
+191
 00:11:31,358 --> 00:11:33,110
 Ah, sim, eu vou,
 
-191
+192
 00:11:33,193 --> 00:11:36,029
 A menos que você queira que todo
 mundo saiba sobre sua, uh...
 
-192
+193
 00:11:36,113 --> 00:11:38,031
 Situação pegajosa.
 
-193
+194
 00:11:48,292 --> 00:11:50,127
-Sean:
+SEAN:
 Admissão de ar frio.
 
-194
+195
 00:11:50,210 --> 00:11:52,796
-Jay:
+JAY:
 É. Como você sabe?
 
-195
+196
 00:11:52,880 --> 00:11:54,089
-Sean:
+SEAN:
 É uma modificação simples.
 
-196
+197
 00:11:54,173 --> 00:11:58,051
 Suga ar para dentro do motor,
 acrescenta uns cinco cavalos.
 
-197
+198
 00:11:58,135 --> 00:12:00,012
-Jay:
+JAY:
 Você entende de carros.
 
-198
+199
 00:12:00,095 --> 00:12:01,305
-Sean:
+SEAN:
 Você, não.
 
-199
+200
 00:12:01,388 --> 00:12:02,347
 Está solto.
 
-200
+201
 00:12:09,396 --> 00:12:11,315
 Então, uma admissão
 de ar frio é um começo,
 
-201
+202
 00:12:11,398 --> 00:12:12,983
 Mas se você realmente
 quiser dar um upgrade nisso,
 
-202
+203
 00:12:13,066 --> 00:12:15,819
 Coloque um sistema
 cat-back completo.
 
-203
+204
 00:12:16,528 --> 00:12:17,321
 É um cano que vai
 
-204
+205
 00:12:17,404 --> 00:12:19,072
 Do conversor catalítico
 até o escapamento.
 
-205
+206
 00:12:19,156 --> 00:12:21,867
 Adiciona uns 15 cavalos de potência.
 
-206
+207
 00:12:21,950 --> 00:12:22,451
 Maneiro.
 
-207
+208
 00:12:23,452 --> 00:12:24,536
 Quanto custa?
 
-208
+209
 00:12:24,620 --> 00:12:27,331
 Só as peças, umas centenas.
 
-209
-00:12:27,414 --> 00:12:28,457
-Garoto:
-
 210
+00:12:27,414 --> 00:12:28,457
+GAROTO:
+
+211
 00:12:28,540 --> 00:12:30,209
-Sean:
+SEAN:
 As peças não são baratas,
 mas se você quiser,
 
-211
+212
 00:12:30,292 --> 00:12:32,711
 Eu posso fazer o serviço de graça.
 
-212
+213
 00:12:46,225 --> 00:12:47,726
-Paige:
+PAIGE:
 Ah, pode ser um trunfo nove,
 
-213
+214
 00:12:47,809 --> 00:12:50,270
 Mas não ganha
 da carta mais alta.
 
-214
+215
 00:12:50,354 --> 00:12:52,356
 Eu... Eu não entendi.
 Tipo, trunfo?
 
-215
+216
 00:12:52,439 --> 00:12:55,025
 Carta mais alta? Euchre?
 Isso é inglês?
 
-216
+217
 00:12:55,108 --> 00:12:57,152
-Toby:
+TOBY:
 Na verdade, "euchre"
 é uma palavra inglesa,
 
-217
+218
 00:12:57,236 --> 00:12:59,947
 Mas sua origem
 é desconhecida.
 
-218
+219
 00:13:00,531 --> 00:13:02,783
 Eu adoro euchre.
 Eu sempre jogo com a minha avó.
 
-219
+220
 00:13:02,866 --> 00:13:04,284
 Me coloca no jogo.
 
-220
+221
 00:13:04,993 --> 00:13:07,871
 Eu sou Toby Isaacs,
 eu sei de tudo.
 
-221
+222
 00:13:07,955 --> 00:13:09,873
 Eu só estava fazendo
 uma observação.
 
-222
+223
 00:13:09,957 --> 00:13:10,791
-Jt:
+JT:
 Sério?
 
-223
+224
 00:13:10,874 --> 00:13:13,460
 Você gostaria de ouvir
 a minha observação, Toby?
 
-224
+225
 00:13:13,544 --> 00:13:15,128
 Ninguém se importa.
 
-225
+226
 00:13:19,299 --> 00:13:19,883
 Bem, eu sei de uma coisa
 
-226
+227
 00:13:19,967 --> 00:13:22,386
 Com a qual todo mundo aqui
 pode se importar.
 
-227
+228
 00:13:22,469 --> 00:13:23,428
 Toby...
 
-228
+229
 00:13:25,472 --> 00:13:30,727
 A emissão noturna,
 mais conhecida como sonho molhado.
 
-229
+230
 00:13:30,811 --> 00:13:33,230
 Eu já tive,
 Spinner já teve,
 
-230
+231
 00:13:33,313 --> 00:13:36,650
 Até o, uh, sr. Raditch
 já teve.
 
-231
+232
 00:13:38,652 --> 00:13:42,990
 Tá bom, eu não precisava
 dessa imagem mental.
 
-232
+233
 00:13:43,073 --> 00:13:44,491
 Sabe quem mais
 já teve?
 
-233
+234
 00:13:44,575 --> 00:13:47,202
 Ei, pessoal,
 vamos voltar para as cartas.
 
-234
+235
 00:13:47,286 --> 00:13:47,995
 Jt Yorke.
 
-235
+236
 00:13:49,162 --> 00:13:51,415
 Certo, você quer chegar
 a algum lugar com isso?
 
-236
+237
 00:13:51,498 --> 00:13:54,168
 Ah, eu quero chegar sim.
 Bem ali.
 
-237
+238
 00:13:57,880 --> 00:13:59,548
-Garota:
+GAROTA:
 Liberty!
 
-238
+239
 00:14:00,716 --> 00:14:02,259
 Certo, isso pode até
 fazer sentido em iídiche,
 
-239
+240
 00:14:02,342 --> 00:14:03,927
 Mas eu ainda
 estou perdida.
 
-240
+241
 00:14:04,011 --> 00:14:06,054
 Assim como o Jt, hoje de manhã...
 
-241
+242
 00:14:06,138 --> 00:14:08,390
 Sonhando com a Liberty.
 
-242
+243
 00:14:10,434 --> 00:14:12,019
-Hazel:
+HAZEL:
 Que nojo. Podemos mudar
 de assunto?
 
-243
+244
 00:14:12,102 --> 00:14:14,771
-Paige:
+PAIGE:
 De jeito nenhum, essa fofoca
 está muito boa.
 
-244
+245
 00:14:14,855 --> 00:14:16,106
 Ah, perdão pelo trocadilho.
 
-245
-00:14:16,190 --> 00:14:17,941
-Garotas:
-
 246
+00:14:16,190 --> 00:14:17,941
+GAROTAS:
+
+247
 00:14:21,028 --> 00:14:22,196
 Temos uma hora
 para catar
 
-247
+248
 00:14:22,279 --> 00:14:24,573
 Cada pedacinho
 de lixo.
 
-248
+249
 00:14:24,656 --> 00:14:26,533
 Lembrem-se, pessoal,
 hoje nós vamos...?
 
-249
+250
 00:14:26,617 --> 00:14:27,784
 Limpar a ravina!
 
-250
+251
 00:14:27,868 --> 00:14:28,535
 Uhuu!
 
-251
+252
 00:14:31,205 --> 00:14:32,873
 É assim que você vai
 passar o seu almoço?
 
-252
+253
 00:14:32,956 --> 00:14:35,042
 Catando lixo?
 
-253
+254
 00:14:36,210 --> 00:14:37,294
 Eu prometi
 que ia ajudar.
 
-254
+255
 00:14:37,377 --> 00:14:40,964
 Ótimo, ajuda.
 Nós vamos dar uma volta.
 
-255
+256
 00:14:41,048 --> 00:14:44,134
-Emma:
+EMMA:
 Eu encontro vocês
 lá, tá bom?
 
-256
+257
 00:14:45,385 --> 00:14:46,303
 Sean? Eu estava pensando
 que você e eu
 
-257
+258
 00:14:46,386 --> 00:14:48,764
 Poderíamos começar
 pela encosta nordeste.
 
-258
+259
 00:14:48,847 --> 00:14:51,433
 Uh-oh, vazamento químico.
 
-259
+260
 00:14:54,186 --> 00:14:55,812
 Bem, eu vou começar.
 
-260
+261
 00:14:55,896 --> 00:14:58,232
-Jay:
+JAY:
 Que senso de humor fantástico.
 
-261
+262
 00:14:58,315 --> 00:15:00,984
 Olha, cara, a escolha é sua.
 
-262
+263
 00:15:01,068 --> 00:15:04,988
 Você pode dar uma volta
 com a gente ou "limpar a ravina".
 
-263
+264
 00:15:20,963 --> 00:15:22,589
 Quer beber alguma coisa?
 
-264
+265
 00:15:29,304 --> 00:15:30,764
 Obrigada por ajudar.
 
-265
+266
 00:15:30,848 --> 00:15:34,935
 Eu sei que isso não é
 exatamente a sua ideia de diversão.
 
-266
+267
 00:15:36,603 --> 00:15:39,356
 Só falta meia hora, então...
 
-267
+268
 00:15:40,274 --> 00:15:41,316
 Sean!
 
-268
+269
 00:15:41,400 --> 00:15:42,401
 Nós temos que...
 
-269
+270
 00:15:42,484 --> 00:15:45,779
 O lixo não vai
 a lugar nenhum.
 
-270
+271
 00:16:06,758 --> 00:16:10,095
 Uh, muito, muito lixo.
 
-271
+272
 00:16:12,306 --> 00:16:13,015
 Emma!
 
-272
+273
 00:16:13,098 --> 00:16:14,183
 Qualquer um pode passar por aqui.
 
-273
+274
 00:16:14,266 --> 00:16:15,058
 Quem se importa?
 
-274
+275
 00:16:15,142 --> 00:16:15,517
 Eu me importo.
 
-275
+276
 00:16:23,984 --> 00:16:25,903
 Te vejo na aula.
 
-276
+277
 00:16:27,154 --> 00:16:28,614
 Ótimo, fica assim então.
 
-277
+278
 00:16:28,697 --> 00:16:30,115
 Assim como?
 
-278
+279
 00:16:30,199 --> 00:16:31,241
 Emburrado.
 
-279
+280
 00:16:31,325 --> 00:16:32,534
 Você é tão certinha.
 
-280
+281
 00:16:32,618 --> 00:16:33,869
 Por quê? Porque eu não quis,
 tipo,
 
-281
+282
 00:16:33,952 --> 00:16:35,329
 Ficar de amasso
 na frente dos outros?
 
-282
+283
 00:16:35,412 --> 00:16:38,165
 Não, porque você nunca
 quer fazer nada.
 
-283
+284
 00:16:38,248 --> 00:16:39,124
 Comigo.
 
-284
+285
 00:16:39,208 --> 00:16:41,543
 Eu acabei de passar
 o almoço inteiro com você.
 
-285
+286
 00:16:41,627 --> 00:16:44,087
 É,
 limpando a ravina.
 
-286
+287
 00:16:44,171 --> 00:16:45,464
 Bem, desculpa se eu me importo
 com
 
-287
+288
 00:16:45,547 --> 00:16:47,883
 Coisas idiotas e sem importância
 como o meio ambiente.
 
-288
+289
 00:16:47,966 --> 00:16:50,302
-Sean:
+SEAN:
 É a única coisa
 com a qual você se importa.
 
-289
+290
 00:16:50,385 --> 00:16:53,180
 Emma Nelson,
 a defensora do meio ambiente,
 
-290
+291
 00:16:53,263 --> 00:16:55,516
 A babá,
 a enfermeira!
 
-291
+292
 00:16:56,266 --> 00:16:58,185
 O Snake está com câncer, Sean.
 
-292
+293
 00:16:58,268 --> 00:16:59,937
-Sean:
+SEAN:
 É, eu soube.
 
-293
+294
 00:17:01,730 --> 00:17:04,775
 Ótimo. Amanhã você passa
 o almoço com aqueles perdedores.
 
-294
+295
 00:17:04,858 --> 00:17:07,611
 Sabe de uma coisa? Eu vou.
 Porque pelo menos eles são divertidos.
 
-295
+296
 00:17:07,694 --> 00:17:08,779
 Divertidos? E você?
 
-296
+297
 00:17:10,989 --> 00:17:12,699
 Você é simplesmente patética.
 
-297
+298
 00:17:20,874 --> 00:17:23,669
-Ehl:
+EHL:
 Aqui não é uma fazenda,
 eu não sou sua mãe.
 
-298
+299
 00:17:23,752 --> 00:17:25,254
 Então, limpem isso, certo?
 
-299
+300
 00:17:25,921 --> 00:17:27,965
 Todos que já terminaram
 de limpar,
 
-300
+301
 00:17:28,048 --> 00:17:29,299
 Podem ir!
 
-301
+302
 00:17:30,509 --> 00:17:33,762
 Para a direita aperta,
 para a esquerda solta, né?
 
-302
+303
 00:17:35,180 --> 00:17:38,851
 Ei, lembra do
 sistema cat-back?
 
-303
+304
 00:17:38,934 --> 00:17:41,645
 Eu estou bolando um plano
 para conseguir a grana.
 
-304
+305
 00:17:41,728 --> 00:17:42,938
 É?
 
-305
+306
 00:17:43,021 --> 00:17:44,273
 É muito bom.
 
-306
+307
 00:17:44,356 --> 00:17:46,358
 Legal, vamos fazer isso.
 
-307
+308
 00:17:47,109 --> 00:17:49,278
 Você não precisa de permissão
 da chefe?
 
-308
+309
 00:17:49,361 --> 00:17:51,363
 Ela não é minha chefe.
 
-309
+310
 00:17:52,281 --> 00:17:53,282
 Vamos.
 
-310
+311
 00:17:53,365 --> 00:17:54,491
 Certo.
 
-311
+312
 00:18:06,295 --> 00:18:07,504
 Certo, eu dou um jeito nisso,
 
-312
+313
 00:18:07,588 --> 00:18:11,842
 Vocês se certificam de que
 os zeladores estejam ocupados.
 
-313
+314
 00:18:21,435 --> 00:18:22,186
 E aí?
 
-314
+315
 00:18:24,062 --> 00:18:27,149
 O teclado vai te render
 50 pratas, com sorte.
 
-315
+316
 00:18:27,232 --> 00:18:28,483
 Agora, isso...
 
-316
+317
 00:18:33,363 --> 00:18:35,282
 Isso te paga
 um sistema cat-back.
 
-317
+318
 00:18:35,365 --> 00:18:37,784
 Já que a ideia
 foi sua...
 
-318
+319
 00:19:22,329 --> 00:19:24,706
-Sean:
+SEAN:
 Certo, sai de ré.
 Eu cuido disso.
 
-319
+320
 00:19:24,790 --> 00:19:26,291
 Só o que você tem que fazer
 é prender aqui.
 
-320
+321
 00:19:26,375 --> 00:19:27,251
-Garoto:
+GAROTO:
 Na frente?
 
-321
+322
 00:19:27,334 --> 00:19:28,669
-Sean:
+SEAN:
 E outro no catalisador,
 deve ser na parte de trás.
 
-322
+323
 00:19:28,752 --> 00:19:29,670
-Emma:
+EMMA:
 Sean?
 
-323
+324
 00:19:31,964 --> 00:19:34,091
 Posso falar com você
 um minuto?
 
-324
+325
 00:19:34,174 --> 00:19:34,675
 Sozinhos?
 
-325
+326
 00:19:36,677 --> 00:19:37,386
 Não.
 
-326
+327
 00:19:38,720 --> 00:19:40,514
-Jay:
+JAY:
 Fala aí.
 
-327
+328
 00:19:40,597 --> 00:19:42,850
 Estamos todos
 interessados.
 
-328
+329
 00:19:44,810 --> 00:19:47,771
 É sobre ontem.
 Nós dois dissemos
 muita coisa...
 
-329
+330
 00:19:47,855 --> 00:19:53,151
 Eu queria que a gente pudesse
 conversar, conversar de verdade
 sobre tudo.
 
-330
+331
 00:19:55,737 --> 00:19:57,823
 Não tenho nada para dizer.
 
-331
+332
 00:20:05,163 --> 00:20:07,332
 Ela é realmente
 uma tábua, né?
 
-332
+333
 00:20:17,801 --> 00:20:19,595
 Como você pôde fazer isso?
 
-333
+334
 00:20:19,678 --> 00:20:20,679
 Eu?
 
-334
+335
 00:20:20,762 --> 00:20:23,432
 E o seu jeito de agir?
 
-335
+336
 00:20:23,515 --> 00:20:25,934
 Você contou para eles que eu
 tive um sonho molhado com a Liberty.
 
-336
+337
 00:20:26,018 --> 00:20:29,021
 Você me tratou mal
 sem motivo nenhum.
 
-337
+338
 00:20:29,104 --> 00:20:31,023
 Você me deu um bolo
 na hora do almoço,
 
-338
+339
 00:20:31,106 --> 00:20:34,276
 Você age como se eu fosse
 um grande perdedor.
 
-339
+340
 00:20:34,902 --> 00:20:37,112
 O que eu te fiz?
 
-340
+341
 00:20:37,196 --> 00:20:38,113
 Olha...
 
-341
+342
 00:20:39,198 --> 00:20:42,784
 Eles são meus amigos,
 você é meu amigo.
 
-342
+343
 00:20:44,453 --> 00:20:46,413
 Mas você e eles...
 
-343
+344
 00:20:47,497 --> 00:20:49,583
 Nunca vai acontecer.
 
-344
+345
 00:20:50,125 --> 00:20:50,876
 Não.
 
-345
+346
 00:20:57,925 --> 00:20:58,425
 Tobes...
 
-346
+347
 00:20:59,426 --> 00:21:01,178
 Tobes! Tobes! Espera!
 
-347
+348
 00:21:01,261 --> 00:21:04,431
 Vamos almoçar
 juntos hoje, tá?
 
-348
+349
 00:21:07,476 --> 00:21:09,019
 O que foi?
 
-349
+350
 00:21:09,102 --> 00:21:09,811
 Meu...
 
-350
+351
 00:21:11,063 --> 00:21:12,981
 Meu novo laptop, eu...
 
-351
+352
 00:21:13,774 --> 00:21:17,569
 Eu achei que tinha deixado
 ele trancado aqui ontem à noite...
 
-352
+353
 00:21:17,653 --> 00:21:21,907
 Quer dizer, eu sei que a quimio
 está me deixando burro, mas...
 
-353
+354
 00:21:21,990 --> 00:21:25,410
 Eu não acredito
 que eu realmente o perdi.
 
-354
+355
 00:21:28,830 --> 00:21:32,000
-Emma:
+EMMA:
 Talvez não tenha sido
 a quimioterapia.

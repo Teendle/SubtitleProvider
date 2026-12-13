@@ -21,13 +21,13 @@ que esperaria para sempre ♪
 
 5
 00:00:15,482 --> 00:00:18,485
-Adam:
+ADAM:
 ♪ Oh, e quando você segurou
 minha mão ♪
 
 6
 00:00:18,569 --> 00:00:21,488
-Drew:
+DREW:
 ♪ Eu soube que era agora
 ou nunca... ♪
 
@@ -42,7 +42,7 @@ você está dirigindo!
 
 9
 00:00:24,783 --> 00:00:25,951
-Dave:
+DAVE:
 Desculpa,
 
 10
@@ -388,7 +388,7 @@ e suspira melancolicamente)
 
 87
 00:03:09,490 --> 00:03:10,699
-Perino:
+PERINO:
 Graças ao trabalho duro da Alli,
 
 88
@@ -411,7 +411,7 @@ Então, vamos ouvir a Alli.
 
 92
 00:03:17,915 --> 00:03:18,874
-Alli:
+ALLI:
 Bem, em primeiro lugar,
 muito obrigada
 
@@ -513,7 +513,7 @@ Sim, Senhor.
 
 114
 00:04:08,716 --> 00:04:09,925
-Perino:
+PERINO:
 Tudo bem, Dave,
 
 115
@@ -536,30 +536,30 @@ Hum, não.
 
 119
 00:04:20,102 --> 00:04:21,979
-Dave:
+DAVE:
 Oh, OK.
 Que tal apenas conversarmos?
 
 120
 00:04:22,062 --> 00:04:22,980
-Alli:
+ALLI:
 Não.
 
 121
 00:04:23,063 --> 00:04:23,981
-Dave:
+DAVE:
 Alli, por favor.
 Me dê cinco minutos.
 
 122
 00:04:24,064 --> 00:04:24,982
-Alli: Não.
-Dave: Um minuto?
+ALLI: Não.
+DAVE: Um minuto?
 
 123
 00:04:25,065 --> 00:04:25,983
-Alli: Não.
-Dave: Uma palavra...
+ALLI: Não.
+DAVE: Uma palavra...
 
 124
 00:04:26,066 --> 00:04:27,943
@@ -567,12 +567,12 @@ uma única, mísera palavra?
 
 125
 00:04:28,027 --> 00:04:28,944
-Alli:
+ALLI:
 Não.
 
 126
 00:04:29,028 --> 00:04:30,237
-Dave:
+DAVE:
 Alli...
 
 127
@@ -585,7 +585,7 @@ Sim.
 
 129
 00:04:50,758 --> 00:04:52,676
-Adam:
+ADAM:
 "Foi o som mais alto
 que eu já ouvi.
 
@@ -640,7 +640,7 @@ parecer um piquenique de domingo.
 
 141
 00:05:17,493 --> 00:05:19,036
-Adam:
+ADAM:
 Isso é estranho.
 
 142
@@ -654,7 +654,7 @@ de um admirador secreto.
 
 144
 00:05:25,084 --> 00:05:26,543
-Clare:
+CLARE:
 Ooooooh.
 
 145
@@ -729,7 +729,7 @@ Obrigado.
 
 161
 00:06:03,664 --> 00:06:05,749
-Perino:
+PERINO:
 Um banho romano não era
 usado apenas para banho,
 
@@ -753,7 +753,7 @@ Então, tipo o Facerange?
 
 166
 00:06:13,173 --> 00:06:15,634
-Perino:
+PERINO:
 Ha, obrigado, Mo.
 Sim, como o Facerange.
 
@@ -768,8 +768,8 @@ doze e treze!
 
 169
 00:06:21,181 --> 00:06:22,349
-Marisol: Sr. Perino?
-Perino: Sim?
+MARISOL: Sr. Perino?
+PERINO: Sim?
 
 170
 00:06:22,433 --> 00:06:24,143
@@ -827,7 +827,7 @@ Marisol?
 
 182
 00:06:41,702 --> 00:06:43,120
-Perino:
+PERINO:
 Sim.
 
 183
@@ -860,13 +860,13 @@ Eu te mando mensagem mais tarde.
 
 189
 00:07:09,938 --> 00:07:11,482
-Tori:
+TORI:
 Eu não sabia
 que você andava de skate!
 
 190
 00:07:11,565 --> 00:07:12,816
-Adam:
+ADAM:
 Uh, sou novo nisso.
 
 191
@@ -1242,7 +1242,7 @@ Sério.
 
 273
 00:10:54,955 --> 00:10:56,749
-Drew:
+DREW:
 Olá, Jacinta.
 
 274
@@ -1312,18 +1312,18 @@ e tornar minhas contas privadas.
 
 288
 00:11:22,399 --> 00:11:24,693
-Drew:
+DREW:
 Uh, mude seu nome,
 faça um transplante de rosto.
 
 289
 00:11:24,777 --> 00:11:27,279
 Sim, bloqueie-a no Gchat,
-WhatsApp e Ping.
+Whatsapp e Ping.
 
 290
 00:11:29,698 --> 00:11:31,867
-Drew:
+DREW:
 Você está realmente determinado
 a fazer esta Jacinta desaparecer.
 
@@ -1367,8 +1367,8 @@ do que eu e o Dave nos beijando.
 
 299
 00:11:47,925 --> 00:11:49,301
-Jenna: Vocês se beijaram?!
-Alli: Shhhhhhhh!
+JENNA: Vocês se beijaram?!
+ALLI: Shhhhhhhh!
 
 300
 00:11:49,385 --> 00:11:50,302
@@ -1525,7 +1525,7 @@ Estou seguro.
 
 333
 00:12:52,948 --> 00:12:53,866
-Drew:
+DREW:
 OK.
 
 334
@@ -1539,7 +1539,7 @@ O que eu faço?
 
 336
 00:12:57,619 --> 00:12:59,038
-Drew:
+DREW:
 Uh, atende.
 
 337
@@ -1601,7 +1601,7 @@ Tenho um encontro para planejar.
 
 350
 00:13:28,859 --> 00:13:29,777
-Perino:
+PERINO:
 Delegados!
 
 351
@@ -1648,7 +1648,7 @@ EUA.
 
 360
 00:13:54,093 --> 00:13:55,886
-Mo:
+MO:
 Bem, depois de analisar
 a política somali,
 
@@ -1687,7 +1687,7 @@ Então, quais são seus pensamentos?
 
 368
 00:14:10,609 --> 00:14:13,278
-Marisol:
+MARISOL:
 Uh, eu estava pensando em um show,
 
 369
@@ -1697,7 +1697,8 @@ para arrecadar dinheiro...
 
 370
 00:14:14,989 --> 00:14:18,033
-Coldplay, Beyoncé... transmitido em todos os canais.
+Coldplay, Beyoncé...
+transmitido em todos os canais.
 
 371
 00:14:18,117 --> 00:14:19,952
@@ -1728,7 +1729,7 @@ Eles são pobres!
 
 377
 00:14:27,209 --> 00:14:28,544
-Mo:
+MO:
 Sabe de uma coisa? Você é o
 problema do mundo, tá,
 
@@ -1749,7 +1750,7 @@ um pouco de dinheiro em você."
 
 381
 00:14:33,549 --> 00:14:35,884
-Perino:
+PERINO:
 OK, chega, Mo.
 
 382
@@ -1843,12 +1844,12 @@ Sem chance...
 
 402
 00:15:44,370 --> 00:15:45,704
-Clare:
+CLARE:
 Ela é muito bonita.
 
 403
 00:15:45,788 --> 00:15:47,748
-Adam:
+ADAM:
 Sim, mas com base em
 alguma pesquisa no Facerange...
 
@@ -1998,7 +1999,7 @@ o melhor de todos!
 
 435
 00:16:59,361 --> 00:17:01,905
-Clare:
+CLARE:
 Até parece que não tem expectativas.
 
 436
@@ -2222,7 +2223,7 @@ Tudo está perfeito.
 
 484
 00:19:14,663 --> 00:19:16,790
-Marisol:
+MARISOL:
 Já que você não pode estar
 no Modelo ONU hoje,
 
@@ -2404,8 +2405,8 @@ Podemos ir agora?
 
 524
 00:20:29,321 --> 00:20:31,490
-Enfermeira: Aqui está.
-Katie: Obrigada.
+ENFERMEIRA: Aqui está.
+KATIE: Obrigada.
 
 525
 00:20:33,450 --> 00:20:34,576
@@ -2433,7 +2434,7 @@ Divirtam-se!
 
 531
 00:20:45,546 --> 00:20:48,465
-Dave:
+DAVE:
 Olá a todos! Bem-vindos
 ao 14º Modelo ONU anual.
 
@@ -2444,13 +2445,13 @@ e entrar por aqui!
 
 533
 00:20:51,343 --> 00:20:53,721
-Drew:
+DREW:
 Bone-jury.
 Estou atrasado?
 
 534
 00:20:53,804 --> 00:20:56,307
-Dave:
+DAVE:
 Seu francês é terrível.
 
 535
@@ -2468,7 +2469,7 @@ Caramba.
 
 538
 00:21:08,944 --> 00:21:09,862
-Jacinta:
+JACINTA:
 Oi.
 
 539

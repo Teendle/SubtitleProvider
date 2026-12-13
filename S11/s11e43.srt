@@ -119,7 +119,7 @@ O quê?
 
 27
 00:00:59,902 --> 00:01:01,403
-Maya:
+MAYA:
 Eles tiveram que fazer
 uma lavagem estomacal nela!
 
@@ -213,7 +213,7 @@ nos visite em: teendle.win
 
 49
 00:01:56,458 --> 00:01:57,710
-Mo:
+MO:
 Bom dia, Jake.
 
 50
@@ -335,7 +335,7 @@ Você é o melhor!
 
 75
 00:02:46,925 --> 00:02:49,511
-Jake:
+JAKE:
 Mo... Quer dizer,
 as pessoas estão meio que olhando.
 
@@ -349,8 +349,8 @@ Mo! Eu não consigo respirar!
 
 78
 00:02:51,639 --> 00:02:54,224
-Mo: Entendi.
-Jake: Certo.
+MO: Entendi.
+JAKE: Certo.
 
 79
 00:02:54,308 --> 00:02:56,560
@@ -359,7 +359,7 @@ Oh!
 
 80
 00:02:58,646 --> 00:02:59,772
-Maya:
+MAYA:
 Desde a cirurgia no joelho dela,
 
 81
@@ -373,7 +373,7 @@ do que deveria.
 
 83
 00:03:02,816 --> 00:03:04,068
-Bianca:
+BIANCA:
 É, sem brincadeira.
 
 84
@@ -387,7 +387,7 @@ Ela tem um problema.
 
 86
 00:03:07,821 --> 00:03:08,989
-Drew:
+DREW:
 Então, você acha
 que ela é viciada?
 
@@ -448,7 +448,7 @@ Vamos.
 
 99
 00:03:41,021 --> 00:03:43,607
-Mo:
+MO:
 Ah! Vejo que você recebeu
 meu convite.
 
@@ -571,7 +571,7 @@ me deu.
 
 126
 00:04:55,179 --> 00:04:56,263
-Bianca:
+BIANCA:
 Espera aí.
 
 127
@@ -656,7 +656,7 @@ passos se aproximando)
 
 145
 00:05:43,686 --> 00:05:45,771
-Alli:
+ALLI:
 Oi. Posso sentar?
 
 146
@@ -725,7 +725,7 @@ Eu não sei.
 
 160
 00:06:15,676 --> 00:06:17,511
-Alli:
+ALLI:
 Por favor. Vamos só tentar ignorar
 o elefante na sala
 
@@ -779,7 +779,7 @@ minhas entrevistas de pais e mestres.
 
 172
 00:06:44,288 --> 00:06:47,624
-Juliana:
+JULIANA:
 Acho que não.
 Eu tenho trabalho.
 
@@ -897,7 +897,7 @@ Eba.
 
 197
 00:07:42,721 --> 00:07:44,723
-Jake:
+JAKE:
 Uh-oh! O que houve?
 
 198
@@ -921,7 +921,7 @@ que ela não dispensaria?
 
 202
 00:07:53,023 --> 00:07:54,483
-Jake:
+JAKE:
 Sinto muito, amigo.
 
 203
@@ -936,7 +936,7 @@ uns trocados,
 
 205
 00:08:00,906 --> 00:08:01,907
-Jake:
+JAKE:
 Esse é o espírito!
 
 206
@@ -946,7 +946,7 @@ lugar inteiro de preto sozinho.
 
 207
 00:08:04,118 --> 00:08:06,996
-Mo:
+MO:
 Espera. Por que tudo
 tem que ser pintado de preto?
 
@@ -960,7 +960,7 @@ Cara, cara, cara, cara!
 
 210
 00:08:20,009 --> 00:08:21,010
-Jake:
+JAKE:
 O quê?
 
 211
@@ -978,7 +978,7 @@ Elas são strippers!
 
 214
 00:08:33,772 --> 00:08:34,690
-Garotas:
+GAROTAS:
 Ei!
 
 215
@@ -991,7 +991,7 @@ Oi.
 
 217
 00:08:42,156 --> 00:08:43,157
-Audra:
+AUDRA:
 Oi.
 
 218
@@ -1213,7 +1213,7 @@ que você já está tentando.
 
 265
 00:11:04,673 --> 00:11:07,760
-Cara:
+CARA:
 Obrigado, pessoal!
 A seguir, Aziz!
 
@@ -1223,7 +1223,7 @@ A seguir, Aziz!
 
 267
 00:11:10,054 --> 00:11:11,597
-Aziz:
+AZIZ:
 Certo! Obrigado!
 Muito obrigado!
 
@@ -1299,7 +1299,7 @@ Me dá seu celular!
 
 283
 00:11:42,211 --> 00:11:43,587
-Dave: (Alto)
+DAVE: (Alto)
 Olha, eu não posso fingir
 que o que aconteceu não aconteceu.
 
@@ -1309,19 +1309,19 @@ Isso nunca vai desaparecer!
 
 285
 00:11:45,422 --> 00:11:48,509
-Aziz:
+AZIZ:
 Nossa, cara! Cara!
 Só dá o celular para ela!
 
 286
 00:11:48,592 --> 00:11:51,178
-Alli:
+ALLI:
 (Envergonhada)
 Hum... Desculpa.
 
 287
 00:11:51,261 --> 00:11:52,638
-Aziz:
+AZIZ:
 Querida, você não precisa
 se desculpar;
 
@@ -1341,12 +1341,12 @@ por ser um idiota.
 
 291
 00:11:57,059 --> 00:11:59,228
-Dave:
+DAVE:
 OK, você provou seu ponto.
 
 292
 00:11:59,311 --> 00:12:00,813
-Aziz:
+AZIZ:
 Como você pode sair
 com uma garota legal como essa
 
@@ -1361,7 +1361,7 @@ Ele só está brincando.
 
 295
 00:12:04,858 --> 00:12:05,985
-Aziz:
+AZIZ:
 Pessoas do mundo,
 
 296
@@ -1376,7 +1376,7 @@ bem aqui!
 
 298
 00:12:08,570 --> 00:12:10,197
-Dave:
+DAVE:
 OK, o quê! Você vai fazer
 mais alguma piada ou não?!
 
@@ -1386,7 +1386,7 @@ O quê?! O quê?!
 
 300
 00:12:11,281 --> 00:12:12,199
-Aziz:
+AZIZ:
 Ei, querida, querida!
 
 301
@@ -1401,7 +1401,7 @@ se colocar entre nós.
 
 303
 00:12:14,910 --> 00:12:15,911
-Dave:
+DAVE:
 Olha! Chega!
 
 304
@@ -1437,7 +1437,7 @@ ou é só eu?
 
 311
 00:12:35,597 --> 00:12:37,683
-Bella:
+BELLA:
 Então, deixa eu adivinhar,
 
 312
@@ -1446,7 +1446,7 @@ você é jogador de futebol americano?
 
 313
 00:12:40,311 --> 00:12:41,562
-Mo:
+MO:
 É, eu gosto de futebol americano,
 não me leve a mal,
 
@@ -1503,7 +1503,7 @@ lembra?
 
 325
 00:13:01,957 --> 00:13:05,169
-Mo:
+MO:
 Claro, chefe.
 Eu vou fazer isso agora mesmo.
 
@@ -1514,7 +1514,7 @@ pequeno pedido.
 
 327
 00:13:07,254 --> 00:13:08,172
-Jake:
+JAKE:
 O quê?
 
 328
@@ -1604,7 +1604,7 @@ não entende as garotas.
 
 347
 00:13:54,969 --> 00:13:56,053
-Bianca:
+BIANCA:
 Oi.
 
 348
@@ -1613,7 +1613,7 @@ Como você está se sentindo?
 
 349
 00:13:59,556 --> 00:14:00,641
-Katie:
+KATIE:
 Horrível.
 
 350
@@ -1662,7 +1662,7 @@ garantiu que você chegasse em casa em segurança!
 
 360
 00:14:22,621 --> 00:14:23,914
-Katie:
+KATIE:
 Eu sei.
 
 361
@@ -1863,507 +1863,503 @@ e amante de strippers!
 403
 00:16:30,416 --> 00:16:32,167
 Espera!
-
-404
-00:16:30,416 --> 00:16:32,167
-Espera!
 Eu não amo strippers!
 
-405
+404
 00:16:32,251 --> 00:16:33,669
 (Sinal toca)
 
-406
+405
 00:16:42,386 --> 00:16:43,387
 Oi.
 
-407
+406
 00:16:44,972 --> 00:16:46,265
 O que os amigos da Jacinta
 disseram sobre mim é verdade.
 
-408
+407
 00:16:46,348 --> 00:16:47,558
 Eu sou um cara mau.
 
-409
+408
 00:16:47,641 --> 00:16:50,102
 Caras maus não se sentem culpados
 pelos erros que cometem.
 
-410
+409
 00:16:50,185 --> 00:16:51,228
 Você está se torturando.
 
-411
+410
 00:16:51,312 --> 00:16:52,896
 Isso só prova
 que você não é um cara mau!
 
-412
+411
 00:16:52,980 --> 00:16:55,024
 Bem, você merece
 alguém melhor do que eu.
 
-413
+412
 00:16:55,107 --> 00:16:56,108
 Não diga isso.
 
-414
+413
 00:16:56,191 --> 00:16:57,109
 Se você quiser
 terminar...
 
-415
+414
 00:16:57,192 --> 00:16:58,777
 Você quer terminar?
 
-416
+415
 00:16:58,861 --> 00:17:01,280
 Não, eu...eu não quero.
 Mas...
 
-417
+416
 00:17:01,363 --> 00:17:02,614
 Todo mundo fica dizendo
 
-418
+417
 00:17:02,698 --> 00:17:04,283
 que a única coisa
 que vai melhorar isso
 
-419
+418
 00:17:04,366 --> 00:17:05,743
 é o tempo...
 
-420
+419
 00:17:05,826 --> 00:17:07,828
 e talvez espaço.
 
-421
+420
 00:17:07,911 --> 00:17:11,749
 E se isso for verdade,
 então a gente deveria terminar.
 
-422
+421
 00:17:13,876 --> 00:17:17,046
 Só que a gente pode...
 não fazer isso?
 
-423
+422
 00:17:19,465 --> 00:17:23,427
 Podemos continuar tendo encontros dramáticos,
 porém memoráveis?
 
-424
+423
 00:17:23,510 --> 00:17:25,804
 Alli, eu não sei quando
 eu vou superar isso.
 
-425
+424
 00:17:27,014 --> 00:17:28,974
 Eu também não.
 
-426
+425
 00:17:29,058 --> 00:17:32,061
 Mas eu quero estar ao seu lado
 quando esse dia chegar.
 
-427
+426
 00:17:34,188 --> 00:17:36,523
 Eu também quero você lá.
 
-428
+427
 00:17:39,068 --> 00:17:41,987
 ♪ Às vezes tudo que temos
 são as linhas na estrada ♪
 
-429
+428
 00:17:42,071 --> 00:17:43,864
 ♪ Para nos guiar ♪
 
-430
+429
 00:17:46,075 --> 00:17:49,495
 ♪ Às vezes tudo que temos
 são as estrelas no céu ♪
 
-431
+430
 00:17:49,578 --> 00:17:52,081
 ♪ Para brilhar como luzes ♪
 
-432
+431
 00:17:53,707 --> 00:17:55,125
 Precisamos conversar.
 
-433
+432
 00:17:56,126 --> 00:17:57,544
 Assim que sua mãe
 terminar com o Adam,
 
-434
+433
 00:17:57,628 --> 00:17:59,296
 nós vamos entrar
 para ver o Perino.
 
-435
+434
 00:17:59,380 --> 00:18:01,340
 Então eu serei rápido.
 
-436
+435
 00:18:04,134 --> 00:18:05,052
 Por que você disse para a Katie
 
-437
+436
 00:18:05,135 --> 00:18:07,137
 que eu estaria lá
 para ela?
 
-438
+437
 00:18:07,221 --> 00:18:09,181
 Ela está arrasada.
 
-439
+438
 00:18:09,264 --> 00:18:10,182
 Você a deixa agora
 
-440
+439
 00:18:10,265 --> 00:18:12,184
 e isso pode empurrá-la
 para o limite.
 
-441
+440
 00:18:12,267 --> 00:18:15,187
 Tudo que você fez
 por mim,
 
-442
+441
 00:18:15,270 --> 00:18:18,232
 o quanto você trabalhou duro
 para mudar de vida,
 
-443
+442
 00:18:18,315 --> 00:18:20,109
 o quão forte você é...
 
-444
+443
 00:18:21,110 --> 00:18:24,113
 Bianca,
 eu quero ficar com você.
 
-445
+444
 00:18:26,198 --> 00:18:27,616
 Eu te amo.
 
-446
+445
 00:18:31,453 --> 00:18:34,873
 Mas nós não podemos
 ficar juntos agora.
 
-447
+446
 00:18:36,458 --> 00:18:37,501
 Bianca...
 
-448
+447
 00:18:46,093 --> 00:18:47,886
 (Suspiro)
 
-449
+448
 00:18:47,970 --> 00:18:50,264
 Isso vai ser um inferno.
 
-450
+449
 00:18:51,181 --> 00:18:53,142
 Nós já sobrevivemos a coisas piores.
 
-451
+450
 00:18:54,143 --> 00:18:55,060
 É...
 
-452
+451
 00:18:55,144 --> 00:18:58,480
 ♪ Às vezes tudo o que temos
 são as estrelas ♪
 
-453
+452
 00:18:59,481 --> 00:19:00,816
 ♪ No céu ♪
 
-454
+453
 00:19:05,112 --> 00:19:07,114
 (Música toca no The Dot)
 
-455
+454
 00:19:13,329 --> 00:19:14,788
 Eu te procurei
 o dia todo.
 
-456
+455
 00:19:14,872 --> 00:19:18,667
 Suas habilidades de evitar idiotas
 são sólidas.
 
-457
+456
 00:19:18,751 --> 00:19:20,711
 Eu tenho que estudar.
 
-458
+457
 00:19:20,794 --> 00:19:22,546
 Se eu não tirar um "B"
 nesse semestre em matemática,
 
-459
+458
 00:19:22,629 --> 00:19:24,590
 meus pais vão tirar
 meu carro.
 
-460
+459
 00:19:24,673 --> 00:19:26,467
 Então o que você quer?
 
-461
+460
 00:19:26,550 --> 00:19:29,178
 Eu, uh,
 eu posso ser bem lerdo.
 
-462
+461
 00:19:29,261 --> 00:19:33,641
 Minha "tatah" diz que eu tenho
 uma placa de aço no lugar do crânio.
 
-463
+462
 00:19:35,142 --> 00:19:36,060
 A questão é,
 
-464
+463
 00:19:36,143 --> 00:19:37,645
 eu nem sei por que
 você gosta de mim, OK?
 
-465
+464
 00:19:37,728 --> 00:19:39,772
 E isso me fez agir como um louco.
 
-466
+465
 00:19:39,855 --> 00:19:40,981
 Me desculpa.
 
-467
+466
 00:19:41,065 --> 00:19:42,399
 Tudo bem.
 
-468
+467
 00:19:43,651 --> 00:19:45,152
 Como está a Katie?
 
-469
+468
 00:19:47,154 --> 00:19:49,907
 Eu não deveria
 falar sobre isso,
 
-470
+469
 00:19:49,990 --> 00:19:52,910
 mas os pais dela a colocaram
 em um programa de aconselhamento
 
-471
+470
 00:19:52,993 --> 00:19:54,995
 para viciados em drogas.
 
-472
+471
 00:19:55,079 --> 00:19:56,997
 Katie? Katie Matlin.
 
-473
+472
 00:19:57,998 --> 00:20:00,501
 Você está olhando para
 a presidente interina da escola.
 
-474
+473
 00:20:00,584 --> 00:20:02,586
 Bem, isso é bom, não?
 
-475
+474
 00:20:02,670 --> 00:20:04,922
 Eu só quero que a Katie
 melhore.
 
-476
+475
 00:20:05,005 --> 00:20:06,173
 Sendo presidente,
 
-477
+476
 00:20:06,256 --> 00:20:10,552
 a Katie fazia todo o trabalho,
 eu fazia toda a animação.
 
-478
+477
 00:20:10,636 --> 00:20:13,681
 Nós éramos uma equipe;
 agora sou só eu.
 
-479
+478
 00:20:17,184 --> 00:20:18,686
 Não exatamente.
 
-480
+479
 00:20:22,439 --> 00:20:24,608
 É por isso que eu gosto de você.
 
-481
+480
 00:20:24,692 --> 00:20:27,695
 Você só quer segurar
 minha mão.
 
-482
+481
 00:20:34,868 --> 00:20:36,954
-Sr. Perino:
+SR. PERINO:
 As habilidades de debate da Bianca
 melhoraram também.
 
-483
+482
 00:20:37,037 --> 00:20:38,122
 Principalmente desde que ela parou
 
-484
+483
 00:20:38,205 --> 00:20:39,707
 de tentar provar seu ponto de vista
 com tanta força
 
-485
+484
 00:20:39,790 --> 00:20:41,917
 gritando obscenidades
 para seus oponentes.
 
-486
+485
 00:20:42,001 --> 00:20:43,460
 Agora, se o seu trabalho final
 for parecido
 
-487
+486
 00:20:43,544 --> 00:20:44,586
 com os dois primeiros
 que você escreveu,
 
-488
+487
 00:20:44,670 --> 00:20:46,130
 você deve tirar um "A".
 
-489
+488
 00:20:46,213 --> 00:20:47,548
 Obrigado.
 De nada.
 
-490
+489
 00:20:47,631 --> 00:20:50,009
 Obrigada.
 De nada.
 
-491
+490
 00:20:50,092 --> 00:20:52,344
-Audra:
+AUDRA:
 Muito impressionante.
 
-492
+491
 00:20:52,428 --> 00:20:53,971
 Bem, parece que vocês três
 
-493
+492
 00:20:54,054 --> 00:20:55,723
 estão indo muito bem
 nas suas aulas,
 
-494
+493
 00:20:55,806 --> 00:20:57,808
 apesar de vocês mesmos.
 
-495
+494
 00:20:57,891 --> 00:20:58,892
-Todos:
+TODOS:
 O quê?
 
-496
+495
 00:20:59,893 --> 00:21:03,897
 Bem, eu quero dizer que vocês três
 são meio duvidosos às vezes.
 
-497
+496
 00:21:03,981 --> 00:21:05,441
 OK. Deixa pra lá.
 
-498
+497
 00:21:05,524 --> 00:21:06,442
 Eu acho que está na hora
 
-499
+498
 00:21:06,525 --> 00:21:09,194
 de um sorvete comemorativo
 em família.
 
-500
+499
 00:21:09,278 --> 00:21:10,487
 Sim!
 
-501
+500
 00:21:10,571 --> 00:21:12,823
 Obrigado, Sra. Torres,
 a gente se vê depois.
 
-502
+501
 00:21:12,906 --> 00:21:15,326
 Não, você vem com a gente.
 
-503
+502
 00:21:15,409 --> 00:21:16,827
 Ah, olha só isso,
 mãe.
 
-504
+503
 00:21:16,910 --> 00:21:19,121
 Você finalmente conseguiu a filha
 que sempre quis.
 
-505
+504
 00:21:19,204 --> 00:21:20,164
 (Rido)
 
-506
+505
 00:21:20,247 --> 00:21:21,498
-Audra:
+AUDRA:
 Não tem graça.
 
-507
+506
 00:21:21,582 --> 00:21:22,333
 Eu acho que tem.
 
-508
+507
 00:21:22,416 --> 00:21:23,334
 É,
 é bem engraçado.
 
-509
+508
 00:21:23,417 --> 00:21:26,337
 OK, vamos comer a sobremesa.
 Adam paga.
 
-510
+509
 00:21:26,420 --> 00:21:27,755
-Adam:
+ADAM:
 Espera, eu não tenho
 dinheiro suficiente.
 
-511
+510
 00:21:27,838 --> 00:21:29,590
 Mãe?
 
-512
+511
 00:21:29,673 --> 00:21:31,008
 Andem logo, nerds!
 
-513
+512
 00:21:34,595 --> 00:21:37,556
 Você vem?
 Você merece uma recompensa.
 
-514
+513
 00:21:39,224 --> 00:21:41,143
 É, eu mereço.

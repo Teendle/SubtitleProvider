@@ -1,12 +1,12 @@
 1
 00:00:01,585 --> 00:00:05,047
-VELOCIDADE É IGUAL A
-DISTÂNCIA SOBRE TEMPO -
+Velocidade é igual a
+distância sobre tempo -
 
 2
 00:00:05,130 --> 00:00:09,718
-DO QUAL VOCÊ TEM MUITO POUCO
-ANTES DA PROVA DE SEXTA.
+do qual você tem muito pouco
+antes da prova de sexta.
 
 3
 00:00:09,801 --> 00:00:11,261
@@ -1260,7 +1260,7 @@ com isso.
 276
 00:11:30,190 --> 00:11:32,609
 (PRATOS BATEM,
-BATERIA TOCA)
+Bateria toca)
 
 277
 00:11:32,693 --> 00:11:34,444
@@ -1291,7 +1291,7 @@ DOUG:
 283
 00:11:43,078 --> 00:11:45,038
 (GRITO ALTO)
-♪ AAAHHH!! ♪
+♪ Aaahhh!! ♪
 
 284
 00:11:47,291 --> 00:11:50,878
@@ -1371,12 +1371,12 @@ Presentes em dobro ♪
 300
 00:12:29,708 --> 00:12:32,836
 (MICROFONIA CHIA SOBRE
-LETRA EMBORRADA)
+Letra emborrada)
 
 301
 00:12:32,920 --> 00:12:34,129
 (AMPLIFICADORES E ALTO-FALANTES
-SÃO DESLIGADOS)
+São desligados)
 
 302
 00:12:34,213 --> 00:12:36,215
@@ -1386,7 +1386,7 @@ JOHNNY E AMIGOS:
 303
 00:12:36,298 --> 00:12:37,841
 (BATERIA CONTINUA
-E PARA DE REPENTE)
+E para de repente)
 
 304
 00:12:37,925 --> 00:12:39,760
@@ -1585,7 +1585,7 @@ em Smithdale.
 345
 00:14:22,196 --> 00:14:25,115
 (TRÂNSITO ZUMBE,
-CONVERSA BAIXA DE BAR)
+Conversa baixa de bar)
 
 346
 00:14:25,199 --> 00:14:26,116
@@ -2023,12 +2023,12 @@ Obrigado!
 441
 00:19:18,784 --> 00:19:21,286
 (ÁGUA JORRA,
-ALUNOS GRITAM)
+Alunos gritam)
 
 442
 00:19:27,459 --> 00:19:30,379
 (ALARME DE INCÊNDIO TOCA
-ENQUANTO ÁGUA JORRA)
+Enquanto água jorra)
 
 443
 00:19:32,172 --> 00:19:33,507

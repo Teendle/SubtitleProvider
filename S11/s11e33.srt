@@ -37,12 +37,12 @@ por hoje.
 
 9
 00:00:15,816 --> 00:00:17,901
-Fiona:
+FIONA:
 Simpson parece furioso.
 
 10
 00:00:17,985 --> 00:00:19,862
-Marisol:
+MARISOL:
 Ótimo. Irritamos
 o diretor
 
@@ -70,7 +70,7 @@ nos dedurado.
 
 16
 00:00:28,662 --> 00:00:29,413
-Simpson:
+SIMPSON:
 Quando eu descobrir
 quem é o responsável
 
@@ -80,7 +80,7 @@ haverá consequências.
 
 18
 00:00:31,707 --> 00:00:35,836
-Marisol:
+MARISOL:
 Katie e eu podemos perder nossos
 cargos no Conselho Estudantil.
 
@@ -128,7 +128,7 @@ alguma coisa?
 
 28
 00:00:51,018 --> 00:00:51,935
-Marisol:
+MARISOL:
 Então negaremos.
 
 29
@@ -200,7 +200,7 @@ Convencê-la a ficar calada.
 
 44
 00:01:22,257 --> 00:01:23,467
-Katie:
+KATIE:
 A única maneira
 de sobrevivermos a isso
 
@@ -347,7 +347,7 @@ a única que foi pega.
 
 77
 00:02:43,130 --> 00:02:45,215
-Imogen:
+IMOGEN:
 Não foi minha culpa!
 
 78
@@ -446,7 +446,7 @@ uma plateia.
 
 98
 00:03:33,722 --> 00:03:35,265
-Maya:
+MAYA:
 Eca.
 
 99
@@ -532,7 +532,7 @@ do que cem!
 
 117
 00:04:11,176 --> 00:04:12,469
-Maya:
+MAYA:
 Talvez seja hora de aceitar
 
 118
@@ -558,7 +558,7 @@ Agh! Ahhhh!
 
 123
 00:04:35,075 --> 00:04:36,994
-Srta. Oh:
+SRTA. OH:
 Meninas! Parem com isso!
 
 124
@@ -571,7 +571,7 @@ Para minha sala! Agora!
 
 126
 00:04:45,461 --> 00:04:46,462
-Jake:
+JAKE:
 Oi.
 
 127
@@ -699,7 +699,7 @@ deixado ir junto.
 
 154
 00:06:00,786 --> 00:06:03,580
-Katie:
+KATIE:
 Você descobriu para onde
 ela fugiu ontem à noite?
 
@@ -715,7 +715,7 @@ a trancou lá dentro.
 
 157
 00:06:10,796 --> 00:06:12,381
-Katie:
+KATIE:
 Oh não, Mare.
 
 158
@@ -769,7 +769,7 @@ levar a culpa.
 
 169
 00:06:42,828 --> 00:06:43,704
-Marisol:
+MARISOL:
 Por que não?
 
 170
@@ -783,7 +783,7 @@ Uma semana no máximo.
 
 172
 00:06:48,709 --> 00:06:51,086
-Katie:
+KATIE:
 Eu não queria entrar escondida
 na escola, para começo de conversa.
 
@@ -817,7 +817,7 @@ começou?
 
 179
 00:07:11,065 --> 00:07:12,149
-Tori:
+TORI:
 Bem, Senhor,
 
 180
@@ -840,7 +840,7 @@ Isso é mentira.
 
 184
 00:07:20,157 --> 00:07:21,158
-Maya:
+MAYA:
 Diretor Simpson,
 
 185
@@ -893,7 +893,7 @@ Entenderam?
 
 195
 00:07:42,513 --> 00:07:43,472
-Ambas:
+AMBAS:
 Sim, Senhor.
 
 196
@@ -957,7 +957,7 @@ de ranho.
 
 209
 00:08:23,470 --> 00:08:24,555
-Perino:
+PERINO:
 Na aula de história do último ano,
 
 210
@@ -972,7 +972,8 @@ Pesquisamos fontes primárias
 
 212
 00:08:29,643 --> 00:08:33,105
-e as analisamos... estou te entediando, Sr. Martin?
+e as analisamos...
+estou te entediando, Sr. Martin?
 
 213
 00:08:33,188 --> 00:08:34,231
@@ -980,7 +981,7 @@ Uh, não, Senhor.
 
 214
 00:08:34,315 --> 00:08:37,401
-Perino:
+PERINO:
 Então por que você está lendo
 a Sizzle Teen, hmm?
 
@@ -1027,7 +1028,7 @@ Uma fonte primária.
 
 224
 00:08:59,381 --> 00:09:00,507
-Perino:
+PERINO:
 Exatamente.
 
 225
@@ -1036,7 +1037,7 @@ Mas nós acreditamos na história dela?
 
 226
 00:09:03,510 --> 00:09:05,095
-Bianca:
+BIANCA:
 Acontece o tempo todo.
 
 227
@@ -1063,7 +1064,7 @@ Porque o cara deixou.
 
 232
 00:09:14,730 --> 00:09:16,857
-Perino:
+PERINO:
 Certo. Obrigado.
 Chega, Srta. DeSousa.
 
@@ -1095,7 +1096,7 @@ para a cama com ela.
 
 239
 00:09:33,290 --> 00:09:36,210
-Simpson:
+SIMPSON:
 Eu não consigo entender por que você faria
 algo tão idiota!
 
@@ -1146,7 +1147,7 @@ Por cobrir o café com papel alumínio?
 
 250
 00:09:56,522 --> 00:09:57,523
-Imogen:
+IMOGEN:
 Por invadir a escola após o expediente,
 
 251
@@ -1306,7 +1307,7 @@ com o Simpson depois da aula.
 
 285
 00:11:13,098 --> 00:11:15,100
-Marisol:
+MARISOL:
 Estaremos lá!
 
 286
@@ -1411,7 +1412,7 @@ que eu pudesse pedir.
 
 308
 00:12:21,250 --> 00:12:24,128
-Zig:
+ZIG:
 Enviado para a diretoria na primeira
 semana do ensino médio?
 
@@ -1523,7 +1524,7 @@ Obrigado.
 
 332
 00:13:22,728 --> 00:13:24,271
-Simpson:
+SIMPSON:
 Hm, Katie,
 
 333
@@ -1563,7 +1564,7 @@ Ela teve ajuda.
 
 340
 00:13:39,953 --> 00:13:41,997
-Marisol:
+MARISOL:
 Quando Fiona nos contou
 que ela também estava lá,
 
@@ -1687,7 +1688,7 @@ Tori teve seu,
 
 366
 00:14:55,237 --> 00:14:56,196
-Zig:
+ZIG:
 Mais ou menos.
 
 367
@@ -1737,7 +1738,7 @@ Isso é hilário!
 
 377
 00:15:20,554 --> 00:15:21,555
-Tori:
+TORI:
 Maya!
 
 378
@@ -1905,12 +1906,12 @@ no carro da Marisol, OK?
 
 415
 00:17:27,806 --> 00:17:29,224
-Maya:
+MAYA:
 OK.
 
 416
 00:17:30,476 --> 00:17:32,186
-Fiona:
+FIONA:
 Estou suspensa por uma semana.
 
 417
@@ -2071,7 +2072,7 @@ para que esperar, certo?
 
 451
 00:19:05,821 --> 00:19:07,489
-Helen:
+HELEN:
 Oi, pessoal.
 
 452
@@ -2081,7 +2082,7 @@ na feira de produtores.
 
 453
 00:19:11,076 --> 00:19:12,119
-Glenn:
+GLENN:
 É, nós pensamos que vocês poderiam
 querer ir com a gente.
 
@@ -2092,7 +2093,7 @@ em família.
 
 455
 00:19:27,801 --> 00:19:30,471
-Helen:
+HELEN:
 Ei, você vem, Clare?
 
 456
@@ -2105,7 +2106,7 @@ Ei, você vem, Clare?
 
 458
 00:19:42,900 --> 00:19:45,069
-Fiona:
+FIONA:
 Trouxe um café para você.
 
 459

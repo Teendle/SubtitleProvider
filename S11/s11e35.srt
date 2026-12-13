@@ -51,7 +51,7 @@ com a codeína da mamãe?
 
 12
 00:00:29,405 --> 00:00:30,740
-Katie:
+KATIE:
 Estou separando os remédios da mamãe!
 
 13
@@ -223,7 +223,7 @@ nos visite em: teendle.win
 
 51
 00:02:03,458 --> 00:02:05,793
-Jenna: (Cantando)
+JENNA: (Cantando)
 ♪ Há razões para eu não
 me lembrar de você ♪
 
@@ -341,7 +341,7 @@ certo?
 
 76
 00:03:08,398 --> 00:03:10,275
-Jenna:
+JENNA:
 É sobre lidar
 com um término.
 
@@ -398,7 +398,7 @@ de um coração ♪
 
 88
 00:03:36,009 --> 00:03:37,719
-Tori:
+TORI:
 ♪ E você tem metade de um coração ♪
 
 89
@@ -605,13 +605,13 @@ Cavalinho até a aula?
 
 133
 00:05:29,873 --> 00:05:31,207
-Drew:
+DREW:
 Com licença! Estrela do futebol
 passando! Obrigado!
 
 134
 00:05:32,834 --> 00:05:34,377
-Alli:
+ALLI:
 Essa música é ótima.
 
 135
@@ -640,7 +640,7 @@ não se contêm.
 
 140
 00:05:44,429 --> 00:05:45,638
-Sra. Robin:
+SRA. ROBIN:
 OK, alunos,
 
 141
@@ -718,7 +718,7 @@ Ai meu Deus! Desculpe.
 
 157
 00:06:42,028 --> 00:06:43,738
-Fiona:
+FIONA:
 Que diabos, Katie?
 
 158
@@ -758,7 +758,7 @@ Tanto faz, velha!
 
 166
 00:06:58,127 --> 00:07:00,547
-Katie:
+KATIE:
 OK, eu sei que começamos
 com o pé esquerdo,
 
@@ -936,7 +936,7 @@ engraçado!
 
 205
 00:08:31,221 --> 00:08:33,681
-Zig:
+ZIG:
 B-bem, as pessoas vão
 rir de qualquer jeito, certo?
 
@@ -1028,7 +1028,7 @@ por gasolina ♪
 
 225
 00:09:20,395 --> 00:09:22,814
-Jake:
+JAKE:
 Ótimo! Finalmente, eu tenho
 alguma ajuda!
 
@@ -1099,7 +1099,7 @@ para fazer as coisas!
 
 240
 00:09:52,635 --> 00:09:54,179
-Jake:
+JAKE:
 Acho que você precisa de
 treinamento para isso.
 
@@ -1119,7 +1119,7 @@ tem que mudar ♪
 
 244
 00:10:02,478 --> 00:10:04,898
-Katie:
+KATIE:
 Tudo bem. OK.
 
 245
@@ -1128,7 +1128,7 @@ Eu estou bem!
 
 246
 00:10:07,358 --> 00:10:08,651
-Jake:
+JAKE:
 Ei! Ei! Ei! Ei!
 
 247
@@ -1151,8 +1151,8 @@ Katie! Katie! Cuidado!
 
 251
 00:10:16,117 --> 00:10:18,828
-Katie: Jake!
-Jake: OK, OK!
+KATIE: Jake!
+JAKE: OK, OK!
 
 252
 00:10:18,912 --> 00:10:20,580
@@ -1168,7 +1168,7 @@ Você está bem lá em cima?
 
 255
 00:10:23,958 --> 00:10:25,418
-Katie:
+KATIE:
 Ai meu Deus!
 
 256
@@ -1177,7 +1177,7 @@ Ai meu Deus! Jake!
 
 257
 00:10:27,086 --> 00:10:29,088
-Jake:
+JAKE:
 Tudo bem, tudo bem,
 aperte a, ah, aperte a alavanca!
 
@@ -1295,7 +1295,7 @@ Eu preciso tocar isso... por mim.
 
 283
 00:11:21,391 --> 00:11:22,308
-Jake:
+JAKE:
 Bem, desde que
 você esteja preparada
 
@@ -1475,13 +1475,13 @@ para cadeiras de rodas!
 
 321
 00:12:42,222 --> 00:12:43,681
-Owen:
+OWEN:
 Eu vou bombardear sobre
 sua cabeça!
 
 322
 00:12:43,765 --> 00:12:45,141
-Drew:
+DREW:
 Bem, eu sou o zagueiro,
 e eu nem posso fazer isso!
 
@@ -1496,7 +1496,7 @@ em um minuto, OK?
 
 325
 00:12:48,728 --> 00:12:50,647
-Drew:
+DREW:
 Certo, cara.
 
 326
@@ -1675,7 +1675,7 @@ ah! Agora o quê?
 
 365
 00:14:58,816 --> 00:15:00,860
-Jake:
+JAKE:
 Ei! Ah, você viu a Marisol?
 
 366
@@ -1725,7 +1725,7 @@ uma música feliz sobre ninguém!
 
 376
 00:15:28,680 --> 00:15:32,934
-Jenna:
+JENNA:
 Oi, hum, eu escrevi essa música
 sobre tentar seguir em frente,
 
@@ -1824,7 +1824,7 @@ eu não venho em primeiro lugar mais.
 
 396
 00:16:28,448 --> 00:16:30,575
-Jenna:
+JENNA:
 ♪ É claro ♪
 
 397
@@ -1838,7 +1838,7 @@ Jenna:
 
 399
 00:16:34,996 --> 00:16:35,997
-Alunos:
+ALUNOS:
 Corre! Chuta! Chuta! Passa!
 
 400
@@ -1866,7 +1866,7 @@ um pouco discretos.
 
 405
 00:16:45,757 --> 00:16:48,092
-Marisol:
+MARISOL:
 E nós queríamos te mostrar
 o quanto acreditamos em você!
 
@@ -1913,7 +1913,7 @@ Claro. Sobe.
 
 415
 00:17:12,367 --> 00:17:15,703
-Jenna:
+JENNA:
 ♪ Então me tire da sua cabeça! ♪
 
 416
@@ -1935,7 +1935,7 @@ Tristan Milligan.
 
 420
 00:17:36,015 --> 00:17:39,644
-Tristan:
+TRISTAN:
 ♪ Minha caneca está meio vazia,
 meu bolo está meio assado ♪
 
@@ -1963,7 +1963,7 @@ até estar com você ♪
 
 426
 00:17:55,660 --> 00:17:59,080
-Tori:
+TORI:
 ♪ Eu ando, mas sem rumo
 eu canto, mas fora do tom ♪
 
@@ -1984,13 +1984,13 @@ até estar com você ♪
 
 430
 00:18:12,969 --> 00:18:15,889
-Tristan:
+TRISTAN:
 Parece que Zig
 tem uma rima para cuspir!
 
 431
 00:18:18,558 --> 00:18:20,351
-Zig: (Rapando)
+ZIG: (Rapando)
 ♪ Você tem certeza que é ele,
 eu sou um cara legal! ♪
 
@@ -2046,7 +2046,7 @@ até estar com você! ♪
 
 442
 00:18:44,375 --> 00:18:47,045
-Plateia:
+PLATEIA:
 É isso aí! Woo!
 (Aplausos)
 
@@ -2056,13 +2056,13 @@ Plateia:
 
 444
 00:18:55,011 --> 00:18:57,639
-Marisol:
+MARISOL:
 Ooh! Isso ainda parece
 feio.
 
 445
 00:18:57,722 --> 00:18:59,224
-Katie:
+KATIE:
 Eu estou bem.
 
 446
@@ -2136,8 +2136,8 @@ Viu? Sem problemas.
 
 462
 00:19:31,965 --> 00:19:34,175
-Katie: Ai!
-Drew: Ai meu Deus!
+KATIE: Ai!
+DREW: Ai meu Deus!
 
 463
 00:19:34,259 --> 00:19:35,677
@@ -2145,7 +2145,7 @@ O-o que aconteceu?
 
 464
 00:19:35,760 --> 00:19:37,011
-Katie:
+KATIE:
 Ai! Eu ouvi algo estalar!
 Ai! Ai! Ai!
 
@@ -2165,7 +2165,7 @@ Vamos!
 
 468
 00:19:41,599 --> 00:19:43,685
-Katie:
+KATIE:
 (Chora) Acabou, não é?
 
 469
@@ -2280,7 +2280,7 @@ a gente se vê por aí?
 
 493
 00:20:52,128 --> 00:20:53,880
-Jake:
+JAKE:
 Isso foi estranho.
 
 494
@@ -2331,7 +2331,7 @@ tão longe.
 
 504
 00:21:16,819 --> 00:21:18,780
-Maggie:
+MAGGIE:
 Considere isso um parabéns
 pelo início da sua recuperação
 
@@ -2382,7 +2382,7 @@ Depois da operação.
 
 515
 00:21:38,925 --> 00:21:39,884
-Maggie:
+MAGGIE:
 E enquanto isso,
 
 516

@@ -1,12 +1,12 @@
 1
 00:00:01,719 --> 00:00:03,595
-Holly J:
+HOLLY J:
 Não acredito que o baile
 é só daqui a uns dias.
 
 2
 00:00:03,679 --> 00:00:04,888
-Anya:
+ANYA:
 Logo depois da formatura!
 
 3
@@ -16,7 +16,7 @@ A maioria de nós se forma.
 
 4
 00:00:07,725 --> 00:00:09,143
-Fiona:
+FIONA:
 Tudo bem.
 Já fiz as pazes com isso.
 
@@ -32,7 +32,7 @@ de Degrassi.
 
 7
 00:00:12,521 --> 00:00:13,439
-Holly J:
+HOLLY J:
 Agora, se ao menos
 pudéssemos encontrar
 
@@ -47,7 +47,7 @@ Meu Deus, Charlie.
 
 10
 00:00:16,525 --> 00:00:17,568
-Anya:
+ANYA:
 Aquilo é uma loja de sapatos?
 
 11
@@ -62,7 +62,7 @@ Onde?
 
 13
 00:00:20,029 --> 00:00:23,115
-Fiona:
+FIONA:
 Ali!
 Não chamem atenção.
 
@@ -80,7 +80,7 @@ Ei!
 
 17
 00:00:29,246 --> 00:00:30,873
-Charlie:
+CHARLIE:
 Achei que era você!
 
 18
@@ -89,7 +89,7 @@ Como você está?
 
 19
 00:00:31,999 --> 00:00:33,334
-Charlie:
+CHARLIE:
 Ótima!
 
 20
@@ -120,7 +120,7 @@ Tchau.
 
 26
 00:00:49,475 --> 00:00:52,519
-Anya:
+ANYA:
 Então, parece que ela superou
 qualquer constrangimento.
 
@@ -343,7 +343,7 @@ não parece tão assustadora.
 
 76
 00:02:53,140 --> 00:02:55,309
-Holly J:
+HOLLY J:
 OK, então a limusine vai nos
 custar quarenta dólares cada,
 
@@ -367,7 +367,7 @@ indo bem ontem, né?
 
 81
 00:03:03,901 --> 00:03:04,818
-Fiona:
+FIONA:
 Você está tendo
 segundas intenções
 
@@ -378,24 +378,24 @@ de arte dela?
 
 83
 00:03:05,903 --> 00:03:08,447
-Charlie:
+CHARLIE:
 Não! Só estou feliz
 que ela esteja feliz.
 
 84
 00:03:08,530 --> 00:03:10,574
-Anya:
+ANYA:
 Meninas, temos espaço
 para mais uma na limusine?
 
 85
 00:03:10,658 --> 00:03:12,201
-Fiona:
+FIONA:
 Outra garota sem par?
 
 86
 00:03:12,284 --> 00:03:14,244
-Anya:
+ANYA:
 Ah, não. Um cara, na verdade.
 
 87
@@ -405,7 +405,7 @@ para ir com ele.
 
 88
 00:03:16,038 --> 00:03:17,331
-Fiona:
+FIONA:
 (Suspira) OK, tudo bem.
 
 89
@@ -482,7 +482,7 @@ As provas estão em suas mesas.
 
 105
 00:04:01,875 --> 00:04:03,669
-Marisol:
+MARISOL:
 (Suspira) Três a menos,
 falta uma!
 
@@ -796,7 +796,7 @@ que eu deveria ser ♪
 173
 00:06:52,880 --> 00:06:54,381
 Talvez você devesse tentar
-JazzERCISE.
+JAZZERCISE.
 
 174
 00:06:57,343 --> 00:06:58,427
@@ -957,7 +957,7 @@ Então, divirta-se no baile!
 
 208
 00:08:18,340 --> 00:08:19,425
-Ambas:
+AMBAS:
 (Gritam e riem)
 
 209
@@ -1211,7 +1211,7 @@ minha inspiração.
 
 262
 00:10:08,617 --> 00:10:09,702
-Ambas:
+AMBAS:
 (Riem)
 
 263
@@ -1256,12 +1256,12 @@ na galeria.
 
 272
 00:10:26,802 --> 00:10:28,595
-Fiona:
+FIONA:
 Aww! Pobrezinho!
 
 273
 00:10:28,679 --> 00:10:29,847
-Charlie:
+CHARLIE:
 É.
 
 274
@@ -1336,7 +1336,7 @@ Acho que isso é um sim.
 
 289
 00:10:59,126 --> 00:11:00,294
-Ambas:
+AMBAS:
 (Riem)
 
 290
@@ -1355,7 +1355,7 @@ então vou festejar... ♪
 
 293
 00:11:12,931 --> 00:11:15,059
-Holly J!  Justamente a pessoa
+Holly J! Justamente a pessoa
 que eu queria ver.
 
 294
@@ -1525,7 +1525,7 @@ eu cancelo.
 
 329
 00:12:12,282 --> 00:12:14,785
-Holly J:
+HOLLY J:
 Meu Deus!
 Aquele é o gato dela?!
 
@@ -1562,7 +1562,7 @@ Hã?
 
 337
 00:12:29,425 --> 00:12:30,926
-Anya:
+ANYA:
 (Ofegante)
 
 338
@@ -1693,17 +1693,17 @@ Eu te odeio.
 
 366
 00:13:16,180 --> 00:13:17,181
-Owen:
+OWEN:
 Três.
 
 367
 00:13:23,395 --> 00:13:26,148
-Convidados:
+CONVIDADOS:
 (Conversa baixa)
 
 368
 00:13:26,231 --> 00:13:28,984
-Charlie:
+CHARLIE:
 ...especificamente a iluminação
 para tê-la de um lado
 
@@ -1721,7 +1721,7 @@ Você veio!
 
 372
 00:13:38,535 --> 00:13:40,371
-Ambas:
+AMBAS:
 (Gritam, riem)
 
 373
@@ -1761,7 +1761,7 @@ OK! (Ri)
 
 381
 00:13:56,011 --> 00:13:58,180
-Charlie:
+CHARLIE:
 (Suspira) Então,
 o que você achou?
 
@@ -1772,7 +1772,7 @@ A artista fez jus
 
 383
 00:14:00,641 --> 00:14:04,186
-Fiona:
+FIONA:
 Charlie, é...
 é de tirar o fôlego.
 
@@ -1921,7 +1921,7 @@ Hã?
 
 415
 00:15:13,005 --> 00:15:14,256
-DSTs: clamídia,
+DSTS: clamídia,
 gonorreia...
 
 416
@@ -2059,7 +2059,7 @@ no céu... ♪
 
 445
 00:16:14,566 --> 00:16:16,068
-Owen:
+OWEN:
 Treze...
 
 446
@@ -2284,7 +2284,7 @@ Sim...
 
 494
 00:18:29,702 --> 00:18:31,537
-Meredith:
+MEREDITH:
 Talvez você possa pegar
 algo meu emprestado?
 
@@ -2336,7 +2336,7 @@ uma ótima amiga.
 
 505
 00:18:53,058 --> 00:18:54,435
-Meredith:
+MEREDITH:
 Eu gostaria de fazer um brinde
 
 506
@@ -2346,7 +2346,7 @@ talentosa Charlie...
 
 507
 00:19:00,065 --> 00:19:01,817
-Convidados:
+CONVIDADOS:
 (Aplaudindo)
 
 508
@@ -2355,7 +2355,7 @@ Convidados:
 
 509
 00:19:07,114 --> 00:19:08,615
-Anya:
+ANYA:
 Pronta?
 
 510

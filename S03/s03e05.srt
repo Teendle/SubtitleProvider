@@ -116,7 +116,7 @@ Nos visite em: Teendle.Win
 
 28
 00:01:51,528 --> 00:01:52,946
-Ellie:
+ELLIE:
 Tenho certeza de que ele
 não contou a ninguém.
 
@@ -126,13 +126,13 @@ Por que ele contaria?
 
 30
 00:01:53,739 --> 00:01:54,907
-Marco:
+MARCO:
 Para tornar a minha vida
 um inferno?
 
 31
 00:01:54,990 --> 00:01:56,450
-Craig:
+CRAIG:
 Certo, o spin pediu para
 mantermos segredo,
 
@@ -148,7 +148,7 @@ a ninguém, certo?
 
 34
 00:01:58,827 --> 00:01:59,453
-Jimmy:
+JIMMY:
 Prometo.
 
 35
@@ -176,7 +176,7 @@ uma festa surpresa.
 
 40
 00:02:11,590 --> 00:02:15,844
-Craig:
+CRAIG:
 É, o que significa que vocês
 dois não podem contar a ninguém.
 
@@ -285,7 +285,7 @@ Careca, careca, careca.
 
 63
 00:03:43,724 --> 00:03:45,809
-Craig:
+CRAIG:
 Por que estão nos ensinando
 sobre erosão do solo?
 
@@ -300,7 +300,7 @@ ser fazendeiro.
 
 66
 00:03:49,354 --> 00:03:50,731
-Dylan:
+DYLAN:
 Aqui estão os ingressos
 junior "a" que eu prometi.
 
@@ -310,18 +310,18 @@ Ei, legal!
 
 68
 00:03:51,648 --> 00:03:52,608
-Dylan:
+DYLAN:
 Vocês ainda vão
 me ver jogar?
 
 69
 00:03:52,691 --> 00:03:53,275
-Jimmy:
+JIMMY:
 Eu não perderia por nada.
 
 70
 00:03:53,358 --> 00:03:54,610
-Dylan:
+DYLAN:
 Certo,
 vejo vocês hoje à noite.
 
@@ -355,7 +355,7 @@ mais bichas?
 
 77
 00:04:05,996 --> 00:04:08,248
-Jimmy:
+JIMMY:
 Certo, agora não sei
 quem é o mais estranho hoje,
 
@@ -380,7 +380,7 @@ artística gay com a Ellie.
 
 82
 00:04:17,591 --> 00:04:19,676
-Jimmy:
+JIMMY:
 É, eles terminaram.
 
 83
@@ -393,7 +393,7 @@ Engraçado.
 
 85
 00:04:26,225 --> 00:04:27,476
-Jimmy:
+JIMMY:
 Marco.
 
 86
@@ -403,7 +403,7 @@ de você nos dando um fora esta noite?
 
 87
 00:04:29,686 --> 00:04:30,604
-Marco:
+MARCO:
 Dando um fora?
 
 88
@@ -421,7 +421,7 @@ Que pena, cara.
 
 91
 00:04:33,398 --> 00:04:34,441
-Armstrong:
+ARMSTRONG:
 Certo, pessoal, em seus times,
 
 92
@@ -449,7 +449,7 @@ Vamos começar.
 
 97
 00:04:45,035 --> 00:04:46,078
-Marco:
+MARCO:
 Então, e agora, hein?
 
 98
@@ -482,7 +482,7 @@ A sua paixão gayzinha.
 
 104
 00:05:00,217 --> 00:05:03,554
-Armstrong:
+ARMSTRONG:
 Vocês vão ficar de fofoca
 ou vão jogar?
 
@@ -502,7 +502,7 @@ o Spike?
 
 108
 00:05:22,239 --> 00:05:23,156
-Todos:
+TODOS:
 Uhu.
 
 109
@@ -530,7 +530,7 @@ saca como uma garota.
 
 114
 00:05:53,604 --> 00:05:56,106
-Simpson:
+SIMPSON:
 Liberty, vamos lá,
 dois dólares?
 
@@ -551,7 +551,7 @@ para arrecadar muita grana.
 
 118
 00:06:01,820 --> 00:06:04,448
-Manny:
+MANNY:
 Até cinquenta dólares
 seria bom.
 
@@ -607,7 +607,8 @@ bem aqui no saguão.
 
 130
 00:06:35,896 --> 00:06:38,815
-Todos:
+TODOS:
+(CONVERSAS ANIMADAS E APLAUSOS)
 
 131
 00:06:40,359 --> 00:06:42,194
@@ -643,7 +644,7 @@ que você também é.
 
 138
 00:07:05,342 --> 00:07:07,427
-Jimmy:
+JIMMY:
 Então, o que você
 vai escrever agora?
 
@@ -654,7 +655,7 @@ ser preto?
 
 140
 00:07:18,146 --> 00:07:21,400
-Ellie:
+ELLIE:
 Ei, eu fiquei sabendo
 da aula de educação física.
 
@@ -692,7 +693,7 @@ Por quê?
 
 148
 00:07:34,079 --> 00:07:35,622
-Ellie:
+ELLIE:
 Marco, vamos lá.
 
 149
@@ -720,7 +721,7 @@ Mas o spin...
 
 154
 00:07:44,548 --> 00:07:45,632
-Jimmy:
+JIMMY:
 O spin é um idiota.
 
 155
@@ -743,23 +744,23 @@ Certo, vejo você lá.
 
 159
 00:08:06,820 --> 00:08:07,738
-Craig:
+CRAIG:
 De jeito nenhum.
 
 160
 00:08:07,821 --> 00:08:08,780
-Jimmy:
+JIMMY:
 Então eu disse a ele, eu disse...
 
 161
 00:08:08,864 --> 00:08:12,201
-Spinner:
+SPINNER:
 Jimmy, o que
 significa "durão" ainda?
 
 162
 00:08:12,284 --> 00:08:13,327
-Jimmy:
+JIMMY:
 "Durão" ainda?
 
 163
@@ -795,7 +796,7 @@ Spinner?
 
 170
 00:08:26,590 --> 00:08:29,384
-Jimmy:
+JIMMY:
 Hum, na verdade, ele vai
 nos encontrar na arena.
 
@@ -815,13 +816,13 @@ Paige...
 
 174
 00:08:38,310 --> 00:08:40,729
-Paige:
+PAIGE:
 Eu já passei por isso com o dylan,
 e é difícil, eu sei.
 
 175
 00:08:40,812 --> 00:08:43,190
-Spinner:
+SPINNER:
 É, mas o dylan é seu irmão,
 você tinha que lidar com isso.
 
@@ -837,7 +838,7 @@ eu não tenho.
 
 178
 00:08:52,574 --> 00:08:54,785
-Joey:
+JOEY:
 Certo, acho que é
 só isso.
 
@@ -848,7 +849,7 @@ do mar da Sydney...
 
 180
 00:08:57,246 --> 00:08:58,539
-Sydney:
+SYDNEY:
 Eu sei, parece suspeito,
 
 181
@@ -867,7 +868,7 @@ Legal.
 
 184
 00:09:02,376 --> 00:09:04,127
-Joey:
+JOEY:
 Salada, pão e sobremesa.
 
 185
@@ -906,7 +907,7 @@ um dia difícil...
 
 192
 00:09:17,808 --> 00:09:18,600
-Simpson:
+SIMPSON:
 O quê? Não. O que é isso?
 
 193
@@ -989,7 +990,7 @@ A comida está cheirosa.
 
 210
 00:09:58,098 --> 00:10:01,602
-Marco: Oi, jim, é o Marco.
+MARCO: Oi, jim, é o Marco.
 
 211
 00:10:01,685 --> 00:10:03,145
@@ -1011,7 +1012,7 @@ Ah, está perdido?
 
 215
 00:10:35,761 --> 00:10:37,930
-Marco:
+MARCO:
 É, não, na verdade,
 estou encontrando uns amigos
 
@@ -1027,7 +1028,7 @@ na cidade dos garotos, é?
 
 218
 00:10:44,019 --> 00:10:45,354
-Marco:
+MARCO:
 É...
 
 219
@@ -1056,7 +1057,7 @@ Hein?!
 
 224
 00:11:03,330 --> 00:11:05,666
-Paige:
+PAIGE:
 Dylan! Dylan!
 Uhu, vamos lá!
 
@@ -1067,32 +1068,32 @@ no hóquei! Uhu! Uhu!
 
 226
 00:11:09,086 --> 00:11:11,839
-Spinner:
+SPINNER:
 Você é muito líder de torcida.
 
 227
 00:11:11,922 --> 00:11:12,881
-Jimmy:
+JIMMY:
 Abra seus olhos.
 
 228
 00:11:12,965 --> 00:11:14,591
-Spinner:
+SPINNER:
 Cara, foi um acidente.
 
 229
 00:11:14,675 --> 00:11:16,093
-Jimmy:
+JIMMY:
 Não, foi você sendo um perdedor.
 
 230
 00:11:16,176 --> 00:11:16,844
-Spinner:
+SPINNER:
 O quê?
 
 231
 00:11:16,927 --> 00:11:17,886
-Jimmy:
+JIMMY:
 Se o Marco chegar aqui
 antes de mim,
 
@@ -1103,13 +1104,13 @@ certo?
 
 233
 00:11:19,513 --> 00:11:22,182
-Spinner:
+SPINNER:
 Ah, sim, mãe, eu vou ser legal
 com a sua namorada.
 
 234
 00:11:22,266 --> 00:11:24,726
-Paige:
+PAIGE:
 Uhu! Vamos lá, garotos!
 Vamos lá!
 
@@ -1148,7 +1149,7 @@ Atenda, vamos lá.
 
 242
 00:11:45,622 --> 00:11:46,665
-Marco:
+MARCO:
 Pessoal, me ajudem,
 estou no parque!
 
@@ -1167,11 +1168,13 @@ Marco?!
 
 246
 00:11:57,009 --> 00:11:59,136
-Marco:
+MARCO:
+(GEME DE DOR)
 
 247
 00:11:59,219 --> 00:12:00,762
-Valentões:
+VALENTÕES:
+(GRITAM PROVOCAÇÕES)
 
 248
 00:12:05,225 --> 00:12:06,518
@@ -1179,12 +1182,12 @@ Sai de cima de mim!
 
 249
 00:12:06,602 --> 00:12:08,353
-Valentão:
+VALENTÃO:
 Vamos lá!
 
 250
 00:12:08,437 --> 00:12:10,147
-Marco:
+MARCO:
 Parem!
 
 251
@@ -1193,26 +1196,26 @@ Vão embora.
 
 252
 00:12:14,484 --> 00:12:15,986
-Valentão:
+VALENTÃO:
 Levanta!
 
 253
 00:12:17,696 --> 00:12:18,822
-Marco:
+MARCO:
 Sai de cima de mim!
 
 254
 00:12:25,996 --> 00:12:28,790
-Policial:
+POLICIAL:
 Parem aí! Fiquem onde estão!
 
 255
 00:12:28,874 --> 00:12:30,042
-Marco:
+MARCO:
 
 256
 00:12:31,585 --> 00:12:33,212
-Policial:
+POLICIAL:
 Você vai ficar bem.
 Você vai ficar bem, certo?
 
@@ -1236,13 +1239,13 @@ Você vai ficar bem.
 
 261
 00:12:41,094 --> 00:12:46,266
-Marco:
+MARCO:
 Ei, aqui é do celular do Marco.
 Faça o seu trabalho. Tchau.
 
 262
 00:12:50,979 --> 00:12:53,899
-Policial:
+POLICIAL:
 Parece que está tudo bem.
 Você vai ficar bem.
 
@@ -1253,22 +1256,22 @@ Você vai ficar bem,
 
 264
 00:12:55,567 --> 00:12:56,443
-Jimmy:
+JIMMY:
 Marco!
 
 265
 00:12:56,527 --> 00:12:57,277
-Policial:
+POLICIAL:
 Ei, ei, ei, ei.
 
 266
 00:12:57,361 --> 00:12:59,655
-Jimmy:
+JIMMY:
 Marco... Sou amigo seu.
 
 267
 00:12:59,738 --> 00:13:00,572
-Policial:
+POLICIAL:
 Não se preocupe,
 seu amigo vai ficar
 
@@ -1456,7 +1459,7 @@ Então apenas me deixa em paz.
 
 309
 00:14:48,180 --> 00:14:51,934
-Aluno:
+ALUNO:
 Raspa a cabeça do Snake!
 Raspa a cabeça do Snake!
 
@@ -1480,7 +1483,8 @@ sortudo?
 
 314
 00:15:01,527 --> 00:15:03,654
-Alunos:
+ALUNOS:
+(RIEM E COMEMORAM)
 
 315
 00:15:03,737 --> 00:15:05,739
@@ -1564,7 +1568,7 @@ Nada.
 
 333
 00:16:48,634 --> 00:16:51,303
-Manny:
+MANNY:
 Então por que você parece
 que vai chorar?
 
@@ -1575,7 +1579,7 @@ em casa agora, certo?
 
 335
 00:16:57,226 --> 00:16:58,477
-Manny:
+MANNY:
 É o bebê?
 
 336
@@ -1662,7 +1666,7 @@ O que está te incomodando agora?
 
 354
 00:17:57,286 --> 00:17:58,787
-Spinner:
+SPINNER:
 O que é que-
 
 355
@@ -1698,7 +1702,7 @@ Você é muito perdedor.
 
 362
 00:18:16,305 --> 00:18:17,764
-Spinner:
+SPINNER:
 Por quê? Porque não estou
 todo arrasado
 
@@ -1809,7 +1813,7 @@ Sim.
 
 386
 00:19:47,771 --> 00:19:49,481
-Jay:
+JAY:
 Ei, Marco.
 
 387
@@ -1841,7 +1845,7 @@ foi te contar a verdade.
 
 393
 00:20:18,844 --> 00:20:20,053
-Spinner:
+SPINNER:
 Eu nunca te pedi para fazer isso.
 
 394
@@ -1895,7 +1899,7 @@ Spin.
 
 405
 00:20:46,788 --> 00:20:48,415
-Spinner:
+SPINNER:
 E ninguém mais precisa
 saber também.
 

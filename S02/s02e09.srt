@@ -1,6 +1,7 @@
 1
 00:00:01,950 --> 00:00:05,020
-Bom dia, Degrassi. Aqui é Liberty Van Zandt.
+Bom dia, Degrassi.
+Aqui é Liberty Van Zandt.
 
 2
 00:00:05,053 --> 00:00:06,855
@@ -12,7 +13,8 @@ e seu time de programação.
 
 4
 00:00:08,357 --> 00:00:12,027
-Graças a eles, Degrassi ficou em terceiro lugar nas regionais!
+Graças a eles, Degrassi ficou em
+terceiro lugar nas regionais!
 
 5
 00:00:12,060 --> 00:00:13,362
@@ -20,15 +22,18 @@ Bom trabalho, Toby.
 
 6
 00:00:13,395 --> 00:00:14,396
-O clube de xadrez também está em uma sequencia de vitórias.
+O clube de xadrez também está
+em uma sequencia de vitórias.
 
 7
 00:00:14,429 --> 00:00:16,698
-Eles ficaram em segundo lugar nas finais da cidade
+Eles ficaram em segundo
+lugar nas finais da cidade
 
 8
 00:00:16,732 --> 00:00:19,368
-que foram transmitidas simultaneamente na internet...
+que foram transmitidas
+simultaneamente na internet...
 
 9
 00:00:19,401 --> 00:00:20,235
@@ -40,15 +45,18 @@ NASCAR é emocionante.
 
 11
 00:00:22,271 --> 00:00:24,306
-Britney em uma banheira de hidromassagem? Isso é emocionante.
+Britney em uma banheira de
+hidromassagem? Isso é emocionante.
 
 12
 00:00:24,339 --> 00:00:27,809
-Terceiro lugar em algum concurso de nerds... não.
+Terceiro lugar em algum
+concurso de nerds... não.
 
 13
 00:00:31,947 --> 00:00:33,982
-Em esportes, para todos os garotos interessados
+Em esportes, para todos os
+garotos interessados
 
 14
 00:00:34,016 --> 00:00:34,950
@@ -56,11 +64,13 @@ no time de luta livre,
 
 15
 00:00:34,983 --> 00:00:37,152
-haverá uma reunião depois da aula no ginásio.
+haverá uma reunião
+depois da aula no ginásio.
 
 16
 00:00:37,185 --> 00:00:39,821
-Falando em luta livre, o campeão do ano passado, Sean Cameron,
+Falando em luta livre, o campeão do
+ano passado, Sean Cameron,
 
 17
 00:00:39,855 --> 00:00:42,925
@@ -173,7 +183,8 @@ Como o quê?
 
 44
 00:02:01,903 --> 00:02:06,375
-"Ah, Toby, eu amo um homem que sabe escrever código binário."
+"Ah, Toby, eu amo um homem que
+sabe escrever código binário."
 
 45
 00:02:06,408 --> 00:02:07,976
@@ -185,7 +196,8 @@ Gostariam de compartilhar com a turma?
 
 47
 00:02:09,344 --> 00:02:11,046
-Eu só estava me perguntando se tudo sobre nós
+Eu só estava me
+perguntando se tudo sobre nós
 
 48
 00:02:11,079 --> 00:02:13,315
@@ -205,7 +217,8 @@ que temos o poder de mudar.
 
 52
 00:02:21,757 --> 00:02:23,291
-Ok, pessoal, lembrem-se de trazer de volta esses diagramas
+OK, pessoal, lembrem-se de
+trazer de volta esses diagramas
 
 53
 00:02:23,325 --> 00:02:25,794
@@ -221,7 +234,8 @@ Claro que notam.
 
 56
 00:02:33,035 --> 00:02:34,836
-Você é o adorável, embora levemente invisível,
+Você é o adorável,
+embora levemente invisível,
 
 57
 00:02:34,870 --> 00:02:36,838
@@ -237,11 +251,13 @@ Bem. É.
 
 60
 00:02:40,542 --> 00:02:43,445
-Sem problemas. Você poderia mudar seu visual.
+Sem problemas.
+Você poderia mudar seu visual.
 
 61
 00:02:43,478 --> 00:02:45,514
-Você poderia mostrar a bunda no refeitório.
+Você poderia mostrar a
+bunda no refeitório.
 
 62
 00:02:45,547 --> 00:02:46,481
@@ -253,7 +269,8 @@ Você poderia começar a praticar snowboard.
 
 64
 00:02:49,084 --> 00:02:51,386
-Eu poderia fazer um teste para o time de luta livre.
+Eu poderia fazer um teste
+para o time de luta livre.
 
 65
 00:02:52,821 --> 00:02:54,923
@@ -289,7 +306,7 @@ Ter!
 
 73
 00:03:15,077 --> 00:03:17,312
-Ok, querida. Já chega desses joguinhos.
+OK, querida. Já chega desses joguinhos.
 
 74
 00:03:17,345 --> 00:03:18,246
@@ -329,7 +346,8 @@ Paige, pare de incomodá-la.
 
 83
 00:03:30,826 --> 00:03:33,962
-Eu paro. Quando ela me disser de onde está vindo esse dinheiro.
+Eu paro. Quando ela me disser de
+onde está vindo esse dinheiro.
 
 84
 00:03:33,995 --> 00:03:36,798
@@ -341,11 +359,12 @@ Dá para acreditar nela?
 
 86
 00:03:44,973 --> 00:03:47,042
-Ok, me chame de louca, mas...
+OK, me chame de louca, mas...
 
 87
 00:03:48,977 --> 00:03:53,081
-você acha que a Terri está com um caso grave de dedos fáceis?
+você acha que a Terri está com um
+caso grave de dedos fáceis?
 
 88
 00:03:53,115 --> 00:03:55,317
@@ -369,11 +388,13 @@ Só estou sendo realista.
 
 93
 00:04:08,029 --> 00:04:09,898
-Lembra o que aconteceu na aula de educação física ontem?
+Lembra o que aconteceu na
+aula de educação física ontem?
 
 94
 00:04:09,931 --> 00:04:12,901
-Isso é porque tudo que eu faço é ficar sentado em frente a um computador.
+Isso é porque tudo que eu faço é ficar
+sentado em frente a um computador.
 
 95
 00:04:12,934 --> 00:04:13,802
@@ -397,7 +418,8 @@ Toby...
 
 100
 00:04:20,442 --> 00:04:22,844
-Você está com suas chaves? Não vou estar em casa depois da aula.
+Você está com suas chaves?
+Não vou estar em casa depois da aula.
 
 101
 00:04:22,878 --> 00:04:25,013
@@ -405,7 +427,8 @@ Para sua informação, vampiro,
 
 102
 00:04:25,046 --> 00:04:27,415
-eu tenho treino de luta livre depois da aula.
+eu tenho treino de luta
+livre depois da aula.
 
 103
 00:04:27,449 --> 00:04:29,284
@@ -433,7 +456,7 @@ Só o agente de liberdade condicional dela.
 
 109
 00:04:46,001 --> 00:04:48,003
-Ok, Ter. Por que você não nos contou?
+OK, Ter. Por que você não nos contou?
 
 110
 00:04:48,036 --> 00:04:49,037
@@ -445,7 +468,8 @@ Você não sabe?
 
 112
 00:04:50,172 --> 00:04:52,974
-Ok, venham comigo. Tenho que mostrar uma coisa para vocês.
+OK, venham comigo. Tenho que
+mostrar uma coisa para vocês.
 
 113
 00:04:53,008 --> 00:04:53,875
@@ -497,7 +521,8 @@ Ei, cala a boca, idiota.
 
 125
 00:05:25,273 --> 00:05:29,177
-Ei, o fotógrafo usou uma lente grande angular ou o quê?
+Ei, o fotógrafo usou uma lente
+grande angular ou o quê?
 
 126
 00:05:29,211 --> 00:05:30,178
@@ -505,7 +530,8 @@ Sim, perdedor.
 
 127
 00:05:30,212 --> 00:05:32,948
-Assim como você precisa de um microscópio para encontrar seu...
+Assim como você precisa de um
+microscópio para encontrar seu...
 
 128
 00:05:32,981 --> 00:05:35,250
@@ -529,7 +555,7 @@ Não. Não, estou aqui para a luta livre.
 
 133
 00:05:56,371 --> 00:05:57,472
-Ok, pessoal, escutem.
+OK, pessoal, escutem.
 
 134
 00:05:57,505 --> 00:05:58,607
@@ -537,7 +563,8 @@ Os testes são na próxima semana.
 
 135
 00:05:58,640 --> 00:06:00,508
-E como vocês sabem, só temos vaga para um lutador
+E como vocês sabem,
+só temos vaga para um lutador
 
 136
 00:06:00,542 --> 00:06:02,611
@@ -565,11 +592,13 @@ Eu e o Toby podemos começar?
 
 142
 00:06:20,795 --> 00:06:23,064
-Não. Vocês estão em categorias de peso diferentes.
+Não. Vocês estão em
+categorias de peso diferentes.
 
 143
 00:06:23,098 --> 00:06:25,967
-Na verdade, Isaacs, você está na categoria de 54 a 57 quilos e meio.
+Na verdade, Isaacs, você está na
+categoria de 54 a 57 quilos e meio.
 
 144
 00:06:26,001 --> 00:06:27,335
@@ -577,7 +606,8 @@ Contra... Sean.
 
 145
 00:06:46,655 --> 00:06:51,493
-Dez minutos restantes. Então, usem esse tempo para pesquisar na internet.
+Dez minutos restantes. Então,
+usem esse tempo para pesquisar na internet.
 
 146
 00:06:53,795 --> 00:06:57,065
@@ -585,7 +615,8 @@ Ei, encontrei o melhor site de luta livre.
 
 147
 00:07:01,603 --> 00:07:04,005
-Talvez em alguns anos eu possa ser como esse cara.
+Talvez em alguns anos eu
+possa ser como esse cara.
 
 148
 00:07:04,039 --> 00:07:05,206
@@ -593,7 +624,8 @@ Ah, Terra chamando Toby.
 
 149
 00:07:05,240 --> 00:07:08,743
-Vamos nos concentrar em fazer você entrar no time primeiro.
+Vamos nos concentrar em fazer
+você entrar no time primeiro.
 
 150
 00:07:08,777 --> 00:07:10,645
@@ -601,7 +633,8 @@ Entendido.
 
 151
 00:07:10,679 --> 00:07:13,715
-Ei, parabéns pelo terceiro lugar nas finais.
+Ei, parabéns pelo terceiro
+lugar nas finais.
 
 152
 00:07:13,748 --> 00:07:15,750
@@ -609,11 +642,13 @@ Estou orgulhosa de você, Toby.
 
 153
 00:07:15,784 --> 00:07:17,786
-Esse é um tema de pesquisa interessante, pessoal.
+Esse é um tema de pesquisa
+interessante, pessoal.
 
 154
 00:07:17,819 --> 00:07:19,788
-Vocês sabem que "perder peso" é um problema bastante sério.
+Vocês sabem que "perder peso"
+é um problema bastante sério.
 
 155
 00:07:19,821 --> 00:07:22,023
@@ -621,7 +656,8 @@ Muitas crianças acabam no hospital.
 
 156
 00:07:22,057 --> 00:07:25,160
-Bem, na equipe de computação não "perdemos peso",
+Bem, na equipe de computação
+não "perdemos peso",
 
 157
 00:07:25,193 --> 00:07:26,795
@@ -637,7 +673,8 @@ Não é mesmo, Toby?
 
 160
 00:07:31,466 --> 00:07:34,302
-Eu tenho que entrar para o time de luta livre.
+Eu tenho que entrar para o
+time de luta livre.
 
 161
 00:08:09,571 --> 00:08:10,472
@@ -661,11 +698,12 @@ Ai! Tio!
 
 166
 00:08:19,647 --> 00:08:22,150
-Ok, vamos tomar um drink primeiro.
+OK, vamos tomar um drink primeiro.
 
 167
 00:08:28,223 --> 00:08:30,458
-Aceite isso de alguém que aprendeu da maneira mais difícil:
+Aceite isso de alguém que
+aprendeu da maneira mais difícil:
 
 168
 00:08:30,492 --> 00:08:32,827
@@ -681,7 +719,8 @@ Eu só quero uma boa barra de energia.
 
 171
 00:08:38,633 --> 00:08:43,138
-Ah, laxantes... tão gostosos na ida, tão ruins na volta.
+Ah, laxantes... tão gostosos na ida,
+tão ruins na volta.
 
 172
 00:09:17,839 --> 00:09:18,706
@@ -709,7 +748,8 @@ Estou treinando bastante, técnico.
 
 178
 00:09:42,831 --> 00:09:46,401
-Você sabe que qualquer jogador flagrado "cortando peso" será expulso.
+Você sabe que qualquer jogador
+flagrado "cortando peso" será expulso.
 
 179
 00:09:46,434 --> 00:09:48,837
@@ -749,11 +789,13 @@ Alguém está de bom humor.
 
 188
 00:10:48,396 --> 00:10:51,966
-Hoje é um novo capítulo no livro de Toby Isaacs.
+Hoje é um novo capítulo no
+livro de Toby Isaacs.
 
 189
 00:10:52,000 --> 00:10:54,969
-Entrar para o time de luta livre é tão importante assim para você?
+Entrar para o time de luta livre
+é tão importante assim para você?
 
 190
 00:10:55,003 --> 00:10:57,505
@@ -765,7 +807,8 @@ O Toby nerd não existe mais.
 
 192
 00:11:00,842 --> 00:11:03,645
-Bem, atleta... têm dois daqueles muffins gigantes
+Bem, atleta... têm dois
+daqueles muffins gigantes
 
 193
 00:11:03,678 --> 00:11:06,848
@@ -777,7 +820,8 @@ Não estou com fome.
 
 195
 00:11:09,350 --> 00:11:12,353
-Foi o que você disse ontem. E antes de ontem.
+Foi o que você disse
+ontem. E antes de ontem.
 
 196
 00:11:12,387 --> 00:11:13,655
@@ -789,11 +833,13 @@ Então você não vai tomar café da manhã.
 
 198
 00:11:18,960 --> 00:11:23,798
-Não. Agora, volte a beber seu sangue e me deixe em paz.
+Não. Agora, volte a beber seu
+sangue e me deixe em paz.
 
 199
 00:11:28,469 --> 00:11:31,639
-Você entra no time... você ganha uma jaqueta.
+Você entra no time...
+você ganha uma jaqueta.
 
 200
 00:11:31,673 --> 00:11:33,875
@@ -817,11 +863,12 @@ Para o anuário?
 
 205
 00:11:51,926 --> 00:11:52,927
-Ok, agora, Kendra...
+OK, agora, Kendra...
 
 206
 00:11:52,961 --> 00:11:56,764
-agora, fique aqui, finja que está impressionada comigo.
+agora, fique aqui, finja que
+está impressionada comigo.
 
 207
 00:11:56,798 --> 00:11:58,933
@@ -841,7 +888,8 @@ Nós vamos estar lá para te apoiar.
 
 211
 00:12:07,675 --> 00:12:11,713
-Meu próprio fã-clube. Legal. Até mais tarde.
+Meu próprio fã-clube.
+Legal. Até mais tarde.
 
 212
 00:12:15,450 --> 00:12:19,020
@@ -853,7 +901,8 @@ Legal, né?
 
 214
 00:12:20,121 --> 00:12:23,391
-Ganhou uma nova personalidade para combinar com ela?
+Ganhou uma nova personalidade
+para combinar com ela?
 
 215
 00:12:23,424 --> 00:12:24,926
@@ -869,7 +918,8 @@ Legal... não.
 
 218
 00:12:31,532 --> 00:12:32,900
-O que foi? Com ciúmes porque estou em um time,
+O que foi? Com ciúmes
+porque estou em um time,
 
 219
 00:12:32,934 --> 00:12:35,003
@@ -901,7 +951,8 @@ Hoje. Mas meu agente ligou e cancelou.
 
 226
 00:12:50,551 --> 00:12:53,121
-Que legal, outra mentira da Srta. McGregor.
+Que legal,
+outra mentira da Srta. McGregor.
 
 227
 00:12:53,154 --> 00:12:54,622
@@ -909,15 +960,17 @@ Não é mentira.
 
 228
 00:12:55,623 --> 00:12:57,692
-Eu não quero ir, ok?
+Eu não quero ir, OK?
 
 229
 00:12:58,126 --> 00:13:01,696
-Não está ok. Você está em uma campanha nacional.
+Não está OK. Você está em
+uma campanha nacional.
 
 230
 00:13:01,729 --> 00:13:03,865
-Não era nacional quando eu concordei em fazer.
+Não era nacional quando
+eu concordei em fazer.
 
 231
 00:13:03,898 --> 00:13:04,966
@@ -933,11 +986,13 @@ E o que o Mohammed disse.
 
 234
 00:13:09,871 --> 00:13:14,008
-Bom dia, turma. Cinco segundos para a decolagem da sala de aula.
+Bom dia, turma. Cinco segundos para a
+decolagem da sala de aula.
 
 235
 00:13:14,042 --> 00:13:16,744
-Ter, quem se importa com o que o Mohammed disse?
+Ter, quem se importa com
+o que o Mohammed disse?
 
 236
 00:13:16,778 --> 00:13:18,980
@@ -977,7 +1032,8 @@ Lá vamos nós de novo.
 
 245
 00:13:48,876 --> 00:13:51,012
-Toby, você normalmente é um triturador de comida.
+Toby, você normalmente
+é um triturador de comida.
 
 246
 00:13:51,045 --> 00:13:53,848
@@ -985,11 +1041,13 @@ Eu só não estou com fome esses dias.
 
 247
 00:13:54,849 --> 00:13:59,053
-Certo. Vou ter que conversar com a mamãe e o Jeff.
+Certo. Vou ter que
+conversar com a mamãe e o Jeff.
 
 248
 00:14:00,988 --> 00:14:02,990
-X-burguer de chilli com bacon supremo com batatas fritas rústicas.
+X-burguer de chilli com bacon
+supremo com batatas fritas rústicas.
 
 249
 00:14:03,024 --> 00:14:05,159
@@ -997,7 +1055,8 @@ Molho especial Sheila.
 
 250
 00:14:05,193 --> 00:14:09,397
-Ei, calma, grandão, eu tenho que alimentar a escola inteira.
+Ei, calma, grandão, eu tenho que
+alimentar a escola inteira.
 
 251
 00:14:13,568 --> 00:14:15,636
@@ -1025,7 +1084,8 @@ Toby? É você?
 
 257
 00:15:01,015 --> 00:15:04,585
-O molho especial da Sheila não é tão especial assim.
+O molho especial da Sheila
+não é tão especial assim.
 
 258
 00:15:04,619 --> 00:15:06,587
@@ -1033,7 +1093,8 @@ Você pode me deixar em paz?
 
 259
 00:15:06,621 --> 00:15:09,624
-Bem, você quer ver a enfermeira ou algo assim?
+Bem, você quer ver a
+enfermeira ou algo assim?
 
 260
 00:15:09,657 --> 00:15:12,593
@@ -1057,7 +1118,8 @@ Ah, oi, Ashley.
 
 265
 00:15:27,909 --> 00:15:31,045
-Eu estava me perguntando quando você iria entrar na minha vibração de amor.
+Eu estava me perguntando quando você
+iria entrar na minha vibração de amor.
 
 266
 00:15:31,078 --> 00:15:33,047
@@ -1065,7 +1127,7 @@ Vamos esquecer sua fantasiazinha.
 
 267
 00:15:33,080 --> 00:15:34,949
-Ok. Vamos falar sobre as suas.
+OK. Vamos falar sobre as suas.
 
 268
 00:15:34,982 --> 00:15:36,884
@@ -1077,7 +1139,8 @@ Estou preocupada com o Toby.
 
 270
 00:15:39,987 --> 00:15:43,825
-Eu sei. Ele está tão estranho e mal-humorado ultimamente.
+Eu sei. Ele está tão estranho e
+mal-humorado ultimamente.
 
 271
 00:15:44,225 --> 00:15:46,160
@@ -1097,7 +1160,8 @@ Sim, estou.
 
 275
 00:15:55,203 --> 00:15:56,137
-Eu tenho quase certeza de que o Toby é um garoto.
+Eu tenho quase certeza de
+que o Toby é um garoto.
 
 276
 00:15:56,170 --> 00:15:58,840
@@ -1117,7 +1181,7 @@ Eu quero saber.
 
 280
 00:16:15,089 --> 00:16:16,891
-Ok... teste surpresa.
+OK... teste surpresa.
 
 281
 00:16:16,924 --> 00:16:18,025
@@ -1157,7 +1221,8 @@ vão apoiar os lutadores de Degrassi,
 
 290
 00:16:46,087 --> 00:16:49,724
-enquanto eles enfrentam o time de Bardell esta tarde.
+enquanto eles enfrentam o
+time de Bardell esta tarde.
 
 291
 00:16:49,757 --> 00:16:51,893
@@ -1185,7 +1250,7 @@ Por quê?
 
 297
 00:17:06,240 --> 00:17:08,042
-Ok, não é da minha conta.
+OK, não é da minha conta.
 
 298
 00:17:08,075 --> 00:17:11,646
@@ -1201,11 +1266,12 @@ Mas não "tamanho grande". Não...
 
 301
 00:17:18,953 --> 00:17:20,221
-Ok, então você não é uma vara.
+OK, então você não é uma vara.
 
 302
 00:17:20,254 --> 00:17:22,023
-Você acha que os garotos realmente gostam disso?
+Você acha que os garotos
+realmente gostam disso?
 
 303
 00:17:22,056 --> 00:17:23,090
@@ -1217,7 +1283,8 @@ Você não gosta?
 
 305
 00:17:25,126 --> 00:17:28,062
-Mas muitas vezes os garotos gostam de garotas como você.
+Mas muitas vezes os garotos
+gostam de garotas como você.
 
 306
 00:17:28,095 --> 00:17:29,063
@@ -1249,7 +1316,8 @@ Ter, você é muito bonita.
 
 313
 00:17:39,941 --> 00:17:43,010
-E qualquer um que te disser o contrário é cego.
+E qualquer um que te
+disser o contrário é cego.
 
 314
 00:17:43,044 --> 00:17:43,844
@@ -1257,7 +1325,8 @@ Ou está com ciúmes.
 
 315
 00:17:43,878 --> 00:17:46,714
-Então você só precisa mandar eles calarem a boca.
+Então você só precisa
+mandar eles calarem a boca.
 
 316
 00:18:03,965 --> 00:18:04,298
@@ -1285,7 +1354,8 @@ Eu e a Ash estamos preocupados.
 
 322
 00:18:22,049 --> 00:18:24,185
-Vocês estão falando com ela? Pelas minhas costas?
+Vocês estão falando com ela?
+Pelas minhas costas?
 
 323
 00:18:24,218 --> 00:18:26,153
@@ -1301,7 +1371,8 @@ Não lute.
 
 326
 00:18:29,290 --> 00:18:31,859
-Tem um ginásio cheio de gente me esperando lá.
+Tem um ginásio cheio de
+gente me esperando lá.
 
 327
 00:18:31,892 --> 00:18:34,195
@@ -1309,7 +1380,8 @@ A mim. E eu vou entrar lá e vou vencer.
 
 328
 00:18:34,228 --> 00:18:37,064
-E não o terceiro lugar em algum "concurso de nerds".
+E não o terceiro lugar em
+algum "concurso de nerds".
 
 329
 00:18:37,098 --> 00:18:39,367
@@ -1317,11 +1389,13 @@ Isaacs? Pesagem! Vamos lá!
 
 330
 00:18:54,048 --> 00:18:57,918
-Campeão de 54 a 57 quilos... Redgate, Colégio Bardell!
+Campeão de 54 a 57 quilos...
+Redgate, Colégio Bardell!
 
 331
 00:18:57,952 --> 00:19:01,822
-Em seguida. Representando Bardell, Brad Theriault.
+Em seguida. Representando
+Bardell, Brad Theriault.
 
 332
 00:19:01,856 --> 00:19:04,025
@@ -1381,11 +1455,13 @@ Sabe de uma coisa?
 
 346
 00:20:04,018 --> 00:20:08,089
-Eu acho que você deveria entrar para nosso time de sumô. Sério.
+Eu acho que você deveria entrar
+para nosso time de sumô. Sério.
 
 347
 00:20:12,893 --> 00:20:16,030
-Ei! A maioria das garotas no planeta se parece comigo,
+Ei! A maioria das garotas no
+planeta se parece comigo,
 
 348
 00:20:16,063 --> 00:20:17,398
@@ -1397,7 +1473,8 @@ Está brincando.
 
 350
 00:20:18,632 --> 00:20:21,936
-Eu ganhei 500 dólares hoje como modelo tamanho grande,
+Eu ganhei 500 dólares hoje
+como modelo tamanho grande,
 
 351
 00:20:21,969 --> 00:20:23,104
@@ -1433,7 +1510,8 @@ Armstrong me deu uma bronca.
 
 359
 00:20:52,266 --> 00:20:55,202
-Ele disse que eu estava brincando com a minha vida.
+Ele disse que eu estava
+brincando com a minha vida.
 
 360
 00:20:55,970 --> 00:20:57,538
@@ -1445,7 +1523,8 @@ Mas não vou te dar um abraço.
 
 362
 00:21:03,310 --> 00:21:06,413
-Pelo menos eu fiz todo mundo dar boas risadas.
+Pelo menos eu fiz todo
+mundo dar boas risadas.
 
 363
 00:21:06,447 --> 00:21:07,915
@@ -1469,8 +1548,10 @@ Eu tive uma boa conversa com a Kendra.
 
 368
 00:21:21,562 --> 00:21:26,033
-Ela disse: "Ah, eu espero que ele esteja bem. Estou tão preocupada!"
+Ela disse: "Ah, eu espero que ele
+esteja bem. Estou tão preocupada!"
 
 369
 00:21:31,272 --> 00:21:35,009
-Então, você ainda acha que é invisível, Tobes?
+Então, você ainda acha que
+é invisível, Tobes?

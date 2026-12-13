@@ -1,6 +1,6 @@
 1
 00:00:04,838 --> 00:00:06,381
-Sean:
+SEAN:
 Você viu isso?
 Esse é o mc terminal.
 
@@ -55,7 +55,7 @@ Bem, nós íamos-
 
 13
 00:00:41,208 --> 00:00:41,875
-Jay:
+JAY:
 Corre!
 
 14
@@ -115,7 +115,7 @@ Nos visite em: Teendle.Win
 
 27
 00:01:56,241 --> 00:01:57,784
-Sean:
+SEAN:
 Então um segurança idiota
 me baniu do shopping.
 
@@ -125,7 +125,7 @@ Quem se importa?
 
 29
 00:01:59,703 --> 00:02:00,787
-Tracker:
+TRACKER:
 É sério, Sean,
 
 30
@@ -135,12 +135,12 @@ a polícia de verdade.
 
 31
 00:02:04,333 --> 00:02:07,002
-Sean:
+SEAN:
 Eu sei. Dei sorte.
 
 32
 00:02:08,337 --> 00:02:11,757
-Tracker:
+TRACKER:
 Você está fora da condicional há,
 quanto, um mês?
 
@@ -178,7 +178,7 @@ Ele é meu melhor amigo, tá legal? Pai.
 
 40
 00:02:38,951 --> 00:02:40,410
-Tracker:
+TRACKER:
 Alô?
 
 41
@@ -232,7 +232,7 @@ Estou muito bem acompanhada.
 
 52
 00:03:17,030 --> 00:03:19,366
-Jt:
+JT:
 Nossa. Que bom.
 
 53
@@ -256,12 +256,12 @@ Ah, isso vai ser bom.
 
 57
 00:03:32,421 --> 00:03:34,423
-Liberty: Chama a Manny
+LIBERTY: Chama a Manny
 pro baile.
 
 58
 00:03:34,506 --> 00:03:35,549
-Jt:
+JT:
 É, tá bom.
 
 59
@@ -322,7 +322,8 @@ Ei.
 
 72
 00:04:13,879 --> 00:04:17,049
-Outros alunos:
+OUTROS ALUNOS:
+(ZOMBAM: "OOOH")
 
 73
 00:04:19,593 --> 00:04:22,387
@@ -346,7 +347,7 @@ favor comparacer à secretaria.
 
 77
 00:04:33,982 --> 00:04:35,234
-Jt:
+JT:
 Duas, por favor.
 
 78
@@ -434,7 +435,7 @@ por um motivo.
 
 96
 00:05:43,302 --> 00:05:45,304
-Tracker:
+TRACKER:
 Isso é demais!
 
 97
@@ -443,7 +444,7 @@ Ei, sou o Sean, moro aqui.
 
 98
 00:05:49,892 --> 00:05:52,686
-Tracker:
+TRACKER:
 E aí, mano, vem cá!
 
 99
@@ -467,13 +468,13 @@ no último segundo.
 
 103
 00:05:59,526 --> 00:06:01,528
-Wendy:
+WENDY:
 Aí o tracker ficou com a vaga!
 Não é demais?
 
 104
 00:06:01,612 --> 00:06:02,863
-Tracker:
+TRACKER:
 Paga muito bem!
 
 105
@@ -504,7 +505,7 @@ Eu perderia o ano.
 
 111
 00:06:14,708 --> 00:06:15,918
-Tracker:
+TRACKER:
 É, eu sei.
 
 112
@@ -541,13 +542,13 @@ Ou eu te deixo em wasaga.
 
 119
 00:06:30,015 --> 00:06:34,019
-Sean:
+SEAN:
 Não! Não vou morar
 com a mamãe e o papai!
 
 120
 00:06:34,102 --> 00:06:35,729
-Tracker:
+TRACKER:
 E eu não vou ficar aqui sentado
 esperando você ir parar na cadeia
 
@@ -586,7 +587,7 @@ Eu estou mudando amanhã para alberta.
 
 129
 00:07:01,588 --> 00:07:03,090
-Ellie:
+ELLIE:
 O quê?
 
 130
@@ -647,7 +648,7 @@ E daí? Acha que eu me importo?
 
 143
 00:08:13,202 --> 00:08:14,536
-Ehl:
+EHL:
 Sim.
 
 144
@@ -682,7 +683,7 @@ pra dar dinheiro pra caras como eu.
 
 151
 00:08:31,136 --> 00:08:33,138
-Ehl:
+EHL:
 Se você tiver notas boas
 
 152
@@ -705,7 +706,7 @@ Sr. Ehl, o Senhor mal me conhece.
 
 156
 00:08:52,699 --> 00:08:54,201
-Ehl:
+EHL:
 Sean.
 
 157
@@ -719,7 +720,7 @@ Eu sei mais do que você pensa.
 
 159
 00:09:04,378 --> 00:09:08,006
-Tracker:
+TRACKER:
 Vamos lá, mano,
 me dá uma mão aqui.
 
@@ -758,7 +759,7 @@ Sinto muito, mas você não pode.
 
 167
 00:09:28,318 --> 00:09:29,695
-Sean:
+SEAN:
 Na verdade, eu posso.
 
 168
@@ -775,7 +776,7 @@ Eu não preciso de você.
 
 171
 00:09:40,956 --> 00:09:42,624
-Tracker:
+TRACKER:
 Certo.
 
 172
@@ -848,7 +849,7 @@ Sim!
 
 187
 00:10:28,086 --> 00:10:29,004
-Ellie:
+ELLIE:
 Eba!
 
 188
@@ -937,13 +938,13 @@ Isso parece nada?
 
 207
 00:12:08,145 --> 00:12:11,148
-Jay:
+JAY:
 Ah, coitadinho do Sean.
 A vida é tão difícil pra ele.
 
 208
 00:12:11,857 --> 00:12:14,693
-Amy:
+AMY:
 Então, posso ir aí algum dia?
 
 209
@@ -995,7 +996,7 @@ eu faço ela dormindo.
 
 220
 00:13:40,320 --> 00:13:42,364
-Ehl:
+EHL:
 Não é sobre a minha prova.
 
 221
@@ -1021,7 +1022,7 @@ Você reembolsa esses ingressos?
 
 226
 00:14:29,203 --> 00:14:30,162
-Vendedor:
+VENDEDOR:
 Não. Acho que não.
 
 227
@@ -1106,7 +1107,7 @@ por aí.
 
 245
 00:15:21,463 --> 00:15:23,090
-Jay:
+JAY:
 E aí, Sean.
 
 246
@@ -1115,7 +1116,7 @@ Esses são os caras de montreal.
 
 247
 00:15:24,258 --> 00:15:26,426
-Garoto:
+GAROTO:
 E aí, cara?
 
 248
@@ -1155,7 +1156,7 @@ Amy, você que terminou comigo.
 
 256
 00:16:08,468 --> 00:16:11,096
-Ellie:
+ELLIE:
 E ele tem namorada.
 
 257
@@ -1174,7 +1175,7 @@ namorado pra você ver.
 
 260
 00:16:36,330 --> 00:16:38,248
-Alex:
+ALEX:
 Ei, ei, ei.
 
 261
@@ -1189,7 +1190,7 @@ Não, qual é o seu problema?
 
 263
 00:16:43,795 --> 00:16:44,588
-Sean:
+SEAN:
 Ei!
 
 264
@@ -1202,12 +1203,12 @@ Jay!
 
 266
 00:16:47,508 --> 00:16:49,885
-Jay:
+JAY:
 Ei, ei, vocês ouviram ele.
 
 267
 00:16:50,928 --> 00:16:51,637
-Sean:
+SEAN:
 Muito obrigado, Jay.
 
 268
@@ -1220,11 +1221,11 @@ Eu vou acabar com ele-
 
 270
 00:16:55,933 --> 00:16:56,975
-Alex:
+ALEX:
 
 271
 00:16:57,059 --> 00:16:57,809
-Garotos:
+GAROTOS:
 Ai, meu Deus! O que foi isso?
 
 272
@@ -1243,7 +1244,7 @@ uma ambulância!
 
 275
 00:17:19,206 --> 00:17:20,207
-Garoto:
+GAROTO:
 Já estou chamando.
 
 276
@@ -1258,7 +1259,7 @@ intoxicação alcoólica.
 
 278
 00:17:24,670 --> 00:17:28,215
-Jay:
+JAY:
 Olha, talvez você nunca
 tenha ido a uma festa,
 
@@ -1272,7 +1273,7 @@ Ela vai ficar bem.
 
 281
 00:17:33,554 --> 00:17:37,599
-Sean:
+SEAN:
 Cara, olha pra ela!
 Ela não vai ficar bem!
 
@@ -1339,7 +1340,7 @@ Eu te entendo.
 
 296
 00:18:31,153 --> 00:18:31,987
-Jt:
+JT:
 Manny!
 
 297
@@ -1358,7 +1359,7 @@ Jt, deixa pra lá.
 
 300
 00:18:39,161 --> 00:18:39,953
-Jt:
+JT:
 Quando eu te vi com o Craig,
 
 301
@@ -1441,7 +1442,7 @@ Jt, você é tão idiota.
 
 318
 00:19:25,999 --> 00:19:28,919
-Jt:
+JT:
 Mas você diz isso da maneira
 mais carinhosa possível, né?
 
@@ -1462,7 +1463,7 @@ deste ano será realizado...
 
 322
 00:19:40,389 --> 00:19:41,640
-Jay:
+JAY:
 A amy está bem?
 
 323

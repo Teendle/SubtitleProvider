@@ -82,13 +82,13 @@ a mesma coisa!
 
 19
 00:00:54,021 --> 00:00:56,607
-Jacinta:
+JACINTA:
 Como nos velhos tempos.
 Certo, Dave?
 
 20
 00:00:56,690 --> 00:00:59,109
-Alli:
+ALLI:
 Ah! Vocês se conhecem?
 
 21
@@ -449,7 +449,7 @@ receber sua ex-ficante.
 
 99
 00:04:06,505 --> 00:04:08,048
-Mo:
+MO:
 Eu tenho algo para confessar.
 
 100
@@ -784,7 +784,7 @@ Ei! Cheguei cedo?
 
 173
 00:07:16,236 --> 00:07:17,154
-Tori:
+TORI:
 Não.
 
 174
@@ -826,18 +826,18 @@ Oi.
 
 182
 00:07:34,546 --> 00:07:37,174
-Tristan:
+TRISTAN:
 O prazer é todo meu.
 
 183
 00:07:37,257 --> 00:07:38,592
-Adam:
+ADAM:
 Então, quando meu encontro
 vai aparecer?
 
 184
 00:07:38,676 --> 00:07:40,302
-Tori:
+TORI:
 (Risadinhas)
 
 185
@@ -855,7 +855,7 @@ Ai Deus.
 
 188
 00:07:48,018 --> 00:07:50,145
-Tori:
+TORI:
 O Tristan normalmente
 não é tão tímido.
 
@@ -901,7 +901,7 @@ Eu gosto de garotas.
 
 198
 00:08:07,246 --> 00:08:09,623
-Tori:
+TORI:
 Mas e o botton de arco-íris
 na sua bolsa?
 
@@ -965,7 +965,7 @@ Isso é ilegal, você sabe.
 
 212
 00:08:55,794 --> 00:08:56,587
-Dave:
+DAVE:
 Sim, meu pai é policial.
 
 213
@@ -1074,7 +1074,7 @@ Agora eu vou arruinar a sua.
 
 236
 00:10:01,735 --> 00:10:03,737
-Mulher:
+MULHER:
 Sinal verde, amigo!
 
 237
@@ -1083,7 +1083,7 @@ Sinal verde, amigo!
 
 238
 00:10:14,581 --> 00:10:17,001
-Alli:
+ALLI:
 France, onde está o Dave?
 
 239
@@ -1130,7 +1130,7 @@ consciência.
 
 248
 00:10:40,482 --> 00:10:42,401
-Marisol:
+MARISOL:
 Nós propomos
 um show cheio de estrelas,
 
@@ -1160,7 +1160,7 @@ China?
 
 254
 00:11:00,210 --> 00:11:02,588
-Jenna:
+JENNA:
 Esta mocão não atravessa
 todas as fronteiras e culturas.
 
@@ -1241,17 +1241,17 @@ o banheiro.
 
 272
 00:11:54,598 --> 00:11:55,933
-Alli:
+ALLI:
 Eu não estou pirando.
 
 273
 00:11:56,016 --> 00:11:57,434
-Jenna:
+JENNA:
 Eu nunca disse que você estava!
 
 274
 00:11:57,518 --> 00:11:58,644
-Alli:
+ALLI:
 OK, talvez eu esteja pirando
 um pouquinho.
 
@@ -1280,7 +1280,7 @@ Ele está com ela.
 
 280
 00:12:07,236 --> 00:12:08,487
-Diz:
+DIZ:
 "Eu conversei com a Jacinta
 
 281
@@ -1391,7 +1391,7 @@ pneus chiam)
 
 304
 00:13:16,555 --> 00:13:17,973
-Jacinta:
+JACINTA:
 Aaaiii!
 
 305
@@ -1427,7 +1427,8 @@ e presumiu.
 
 311
 00:13:31,153 --> 00:13:34,615
-Telefone sem fio lgbt quebrado... Sempre um jogo divertido.
+Telefone sem fio lgbt quebrado...
+Sempre um jogo divertido.
 
 312
 00:13:34,698 --> 00:13:36,283
@@ -1444,7 +1445,7 @@ Adam.
 
 315
 00:13:41,830 --> 00:13:42,915
-Adam:
+ADAM:
 Eu deveria ter ignorado
 o bilhete estúpido
 
@@ -1508,7 +1509,7 @@ Tristan.
 
 329
 00:14:08,399 --> 00:14:09,316
-Adam:
+ADAM:
 Tristan.
 
 330
@@ -1532,7 +1533,7 @@ eu deveria conversar com ele.
 
 334
 00:14:18,033 --> 00:14:20,744
-Jenna:
+JENNA:
 Simplesmente enviar dinheiro
 não ajuda em uma tirania.
 
@@ -1669,7 +1670,7 @@ vamos votar em breve.
 
 363
 00:15:19,178 --> 00:15:20,179
-Marisol:
+MARISOL:
 Eu me abstenho.
 
 364
@@ -1909,7 +1910,7 @@ Oi, garota.
 
 417
 00:18:23,070 --> 00:18:24,321
-Katie:
+KATIE:
 Por que você não está delegando?
 
 418
@@ -1968,13 +1969,13 @@ Posso te ligar de volta?
 
 430
 00:18:49,054 --> 00:18:51,515
-Katie:
+KATIE:
 É ele? Marisol-
 (Desliga o telefone)
 
 431
 00:18:53,225 --> 00:18:55,853
-Mo:
+MO:
 Você perdeu a cerimônia de premiação.
 
 432
@@ -2093,12 +2094,12 @@ pode realmente vencer com amor, ♪
 
 457
 00:20:06,423 --> 00:20:07,341
-Jenna:
+JENNA:
 Você quer que eu fique?
 
 458
 00:20:07,424 --> 00:20:09,343
-Alli:
+ALLI:
 Não. Isto pode ficar feio.
 (Chora)
 

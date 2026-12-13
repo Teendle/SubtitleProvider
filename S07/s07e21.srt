@@ -40,7 +40,7 @@ Só para casais.
 10
 00:00:20,562 --> 00:00:23,565
 (ANÚNCIO ININTELIGÍVEL
-NO ALTO-FALANTE)
+No alto-falante)
 
 11
 00:00:23,649 --> 00:00:24,650
@@ -591,7 +591,7 @@ começa?
 
 129
 00:05:33,417 --> 00:05:35,127
-Ok, eu entendi.
+OK, eu entendi.
 
 130
 00:05:36,420 --> 00:05:40,424
@@ -605,7 +605,7 @@ Ei, vem cá.
 132
 00:05:43,260 --> 00:05:44,511
 Eu sempre tenho tempo
-para você, ok?
+para você, OK?
 
 133
 00:05:44,595 --> 00:05:45,512
@@ -711,7 +711,7 @@ Bem... hum...
 
 155
 00:06:40,943 --> 00:06:42,528
-Ok. Obrigada.
+OK. Obrigada.
 
 156
 00:06:43,320 --> 00:06:46,156
@@ -902,7 +902,7 @@ Te vejo amanhã
 
 197
 00:08:19,750 --> 00:08:22,753
-Ok. (SURPRESA)
+OK. (SURPRESA)
 Sr. Cameron.
 
 198
@@ -993,7 +993,7 @@ Quer dizer, Jane...
 216
 00:09:08,257 --> 00:09:10,926
 Jane?
-(SUSPIRO INCréDULO)
+(SUSPIRO INCRÉDULO)
 
 217
 00:09:11,426 --> 00:09:14,638
@@ -1231,7 +1231,7 @@ Bom.
 269
 00:11:23,934 --> 00:11:25,894
 SIMPSON:
-Ok. Ok.
+OK. OK.
 
 270
 00:11:25,978 --> 00:11:26,895
@@ -1316,7 +1316,7 @@ Dezesseis,
 288
 00:11:58,510 --> 00:12:00,137
 dezessete...
-Ok, dezessete.
+OK, dezessete.
 
 289
 00:12:00,220 --> 00:12:02,598
@@ -1365,7 +1365,7 @@ Vai-vai-vai-vai-vai-vai!
 299
 00:12:19,656 --> 00:12:22,993
 (MÚSICA ALTA,
-CONVIDADOS CONVERSAM)
+Convidados conversam)
 
 300
 00:12:27,706 --> 00:12:29,291
@@ -1392,7 +1392,7 @@ como astros do rock.
 
 305
 00:12:38,592 --> 00:12:39,551
-Ok, não.
+OK, não.
 
 306
 00:12:39,635 --> 00:12:41,470
@@ -1480,7 +1480,7 @@ Bom. Continue.
 
 325
 00:13:39,570 --> 00:13:40,654
-(OFEGA) Ok.
+(OFEGA) OK.
 
 326
 00:13:41,989 --> 00:13:44,867
@@ -1499,7 +1499,7 @@ dormindo.
 329
 00:13:47,536 --> 00:13:49,246
 SIMPSON:
-(RISO SARCáSTICO)
+(RISO SARCÁSTICO)
 Se eu conseguir dormir hoje à noite.
 
 330
@@ -1510,7 +1510,7 @@ alívio de estresse suficiente
 331
 00:13:51,748 --> 00:13:53,125
 para um professor aguentar,
-ok?
+OK?
 
 332
 00:13:53,208 --> 00:13:54,001
@@ -1777,7 +1777,7 @@ limpar tudo!
 390
 00:16:46,715 --> 00:16:49,384
 JANE:
-Ok, vamos só para o meu quarto.
+OK, vamos só para o meu quarto.
 
 391
 00:16:50,844 --> 00:16:51,970
@@ -1796,7 +1796,7 @@ Magnífico.
 394
 00:16:55,807 --> 00:16:59,228
 (MÚSICA ALTA,
-CONVIDADOS CONVERSAM)
+Convidados conversam)
 
 395
 00:17:00,896 --> 00:17:02,356
@@ -1878,7 +1878,7 @@ um minuto.
 411
 00:17:39,685 --> 00:17:42,437
 (MÚSICA TOCA,
-CONVIDADOS CONVERSAM)
+Convidados conversam)
 
 412
 00:17:45,482 --> 00:17:46,400
@@ -1891,7 +1891,7 @@ De nada.
 
 414
 00:17:49,278 --> 00:17:51,363
-(MÚSICA E CONVERSAS ABafADAS)
+(MÚSICA E CONVERSAS ABAFADAS)
 
 415
 00:17:53,574 --> 00:17:55,117
@@ -2033,7 +2033,7 @@ Eu dou um jeito, Jane.
 
 445
 00:19:03,519 --> 00:19:06,021
-Ok?
+OK?
 Vamos, querida.
 
 446

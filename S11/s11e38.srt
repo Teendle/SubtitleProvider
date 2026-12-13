@@ -143,7 +143,7 @@ você deveria dormir.
 
 32
 00:01:13,540 --> 00:01:14,958
-Eli:
+ELI:
 Estou bem.
 
 33
@@ -162,7 +162,7 @@ seus remédios?
 
 36
 00:01:19,088 --> 00:01:19,922
-Eli:
+ELI:
 Sapão.
 
 37
@@ -285,7 +285,7 @@ minha autorização?!
 
 64
 00:02:36,248 --> 00:02:39,626
-Lisa:
+LISA:
 Tente no balcão
 perto do telefone.
 
@@ -366,7 +366,7 @@ você é a sombra de um fantasma ♪
 
 81
 00:03:32,346 --> 00:03:34,223
-Eli:
+ELI:
 Por quanto tempo você vai deixar
 esse violão no banco de trás?
 
@@ -526,7 +526,7 @@ Ela seria louca se não desse.
 
 115
 00:04:41,415 --> 00:04:43,292
-Marisol:
+MARISOL:
 Eu tomei minha decisão.
 
 116
@@ -674,7 +674,7 @@ até depois da aula.
 
 147
 00:05:48,816 --> 00:05:49,733
-Connor:
+CONNOR:
 Ei, então, ah...
 
 148
@@ -873,7 +873,7 @@ que eu quero te mostrar.
 
 191
 00:07:49,812 --> 00:07:51,021
-Marisol: (No alto-falante)
+MARISOL: (No alto-falante)
 lembrete, power squad,
 
 192
@@ -883,7 +883,7 @@ o treino de hoje começa
 
 193
 00:07:54,024 --> 00:07:56,360
-Tori:
+TORI:
 Eu não consigo comer,
 estou muito deprimida.
 
@@ -951,7 +951,7 @@ da escola.
 
 207
 00:08:17,423 --> 00:08:19,800
-Zig:
+ZIG:
 Além disso, você ficaria muito fofa
 no uniforme.
 
@@ -999,7 +999,7 @@ para fazer.
 
 217
 00:08:44,783 --> 00:08:46,201
-Marisol:
+MARISOL:
 Garota de concurso,
 
 218
@@ -1047,7 +1047,7 @@ para a brooke.
 
 227
 00:09:13,520 --> 00:09:15,022
-Eli:
+ELI:
 Imogen?
 
 228
@@ -1069,7 +1069,7 @@ O que você está fazendo?
 
 232
 00:09:38,545 --> 00:09:40,464
-Imogen:
+IMOGEN:
 Espere...
 
 233
@@ -1086,7 +1086,7 @@ Sou eu.
 
 236
 00:09:51,350 --> 00:09:52,977
-Imogen:
+IMOGEN:
 Você gostou?
 
 237
@@ -1100,7 +1100,7 @@ Eu adorei.
 
 239
 00:09:56,981 --> 00:09:59,483
-Imogen:
+IMOGEN:
 É meu projeto de arte
 do terceiro ano.
 
@@ -1177,7 +1177,7 @@ não seu caso de caridade.
 
 255
 00:10:30,431 --> 00:10:31,807
-Eli:
+ELI:
 Me desculpe,
 me desculpe.
 
@@ -1228,7 +1228,7 @@ e estou esperando ♪
 
 266
 00:11:04,465 --> 00:11:06,300
-Tori:
+TORI:
 Eba! Isso foi ótimo!
 Você é o melhor!
 
@@ -1312,7 +1312,7 @@ Eli ofega)
 
 284
 00:11:43,420 --> 00:11:46,215
-Fiona:
+FIONA:
 O homem que eu
 estava procurando.
 
@@ -1428,7 +1428,7 @@ entrar para um mosteiro.
 
 308
 00:12:28,799 --> 00:12:31,010
-Marisol:
+MARISOL:
 OK, vamos tentar aquela
 rotina novamente.
 
@@ -1529,7 +1529,7 @@ algo que eu possa fazer.
 
 330
 00:13:21,060 --> 00:13:22,019
-Marisol:
+MARISOL:
 Do início, garotas!
 
 331
@@ -1578,7 +1578,7 @@ do início, garotas!
 
 341
 00:13:46,085 --> 00:13:47,586
-Imogen:
+IMOGEN:
 Oi.
 
 342
@@ -1706,7 +1706,7 @@ Ta bom!
 
 368
 00:14:58,615 --> 00:15:01,118
-Os Powells:
+OS POWELLS:
 Obrigado. Tchau.
 
 369
@@ -1781,7 +1781,7 @@ em nossas mãos.
 
 385
 00:15:39,323 --> 00:15:40,240
-Cathy:
+CATHY:
 Eu acho que ele só
 está nessa idade
 
@@ -1824,12 +1824,12 @@ Claro.
 
 394
 00:16:01,220 --> 00:16:02,471
-Adam:
+ADAM:
 Boom!
 
 395
 00:16:02,554 --> 00:16:04,098
-Eli:
+ELI:
 Quando você se tornou
 um mestre do atari?
 
@@ -1862,13 +1862,13 @@ Oi, sapão.
 
 402
 00:16:16,402 --> 00:16:17,736
-Eli:
+ELI:
 Se esta for outra
 palestra sobre relacionamentos-
 
 403
 00:16:17,820 --> 00:16:18,821
-Sapão:
+SAPÃO:
 Não é.
 
 404
@@ -1937,7 +1937,7 @@ Seu bairro é tão tranquilo.
 
 418
 00:16:55,649 --> 00:16:56,567
-Cathy:
+CATHY:
 Nem sempre.
 
 419
@@ -1947,7 +1947,7 @@ há crianças em todos os lugares.
 
 420
 00:16:58,152 --> 00:17:00,863
-Ed:
+ED:
 Sim. As crianças montam
 redes de hóquei na rua.
 
@@ -1995,7 +1995,7 @@ Ferber...?
 
 430
 00:17:26,138 --> 00:17:28,724
-Cathy:
+CATHY:
 Ah, uma técnica
 para fazê-lo dormir.
 
@@ -2010,7 +2010,7 @@ você começa do zero.
 
 433
 00:17:31,894 --> 00:17:33,771
-Ed:
+ED:
 Foi bom te ver, KC.
 
 434
@@ -2092,18 +2092,18 @@ que foi romântico.
 
 451
 00:18:27,533 --> 00:18:28,951
-Sr. Moreno:
+SR. MORENO:
 Oh! Olá.
 
 452
 00:18:29,034 --> 00:18:32,204
-Eli:
+ELI:
 Oi, eu sou o Eli,
 ah, amigo da Imogen.
 
 453
 00:18:32,287 --> 00:18:33,914
-Sr. Moreno:
+SR. MORENO:
 Oh, prazer em conhecê-lo.
 
 454
@@ -2149,12 +2149,12 @@ telefone celular dela.
 
 463
 00:18:51,223 --> 00:18:52,057
-Eli:
+ELI:
 Sim. Obrigado.
 
 464
 00:18:52,141 --> 00:18:53,892
-Sr. Moreno:
+SR. MORENO:
 Adeus!
 
 465
@@ -2177,7 +2177,7 @@ Onde ela está?
 
 469
 00:19:15,122 --> 00:19:16,707
-Lisa:
+LISA:
 O batizado terminou tarde.
 
 470
@@ -2373,7 +2373,7 @@ uma explicação.
 510
 00:20:56,223 --> 00:20:57,975
 Ela ainda está brava comigo
-POR EU TER PIRADO COM A COlagem DELA.
+POR EU TER PIRADO COM A COLAGEM DELA.
 
 511
 00:20:58,058 --> 00:21:00,269
@@ -2396,7 +2396,7 @@ Você parece chateado.
 
 515
 00:21:06,400 --> 00:21:08,944
-Eli:
+ELI:
 Sim, porque minha namorada
 está mentindo para mim!
 
@@ -2449,7 +2449,7 @@ mas você é, não é? ♪
 
 526
 00:21:32,551 --> 00:21:34,970
-Eli:
+ELI:
 Ah... oi, Imogen.
 Ah, eu de novo.
 

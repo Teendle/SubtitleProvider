@@ -1,6 +1,6 @@
 1
 00:00:14,516 --> 00:00:15,600
-Perino:
+PERINO:
 (Sussurrando)
 Já terminou?
 
@@ -38,7 +38,7 @@ Obrigada.
 
 9
 00:00:40,792 --> 00:00:42,460
-Simpson: (No alto-falante)
+SIMPSON: (No alto-falante)
 Bianca DeSousa,
 à diretoria.
 
@@ -48,17 +48,17 @@ Bianca DeSousa.
 
 11
 00:00:45,129 --> 00:00:46,047
-Simpson:
+SIMPSON:
 É tudo que encontrei.
 
 12
 00:00:46,130 --> 00:00:47,340
-Mulher:
+MULHER:
 Obrigada.
 
 13
 00:00:48,967 --> 00:00:50,927
-Simpson:
+SIMPSON:
 (Suspira) Hora de outra
 reunião aleatória.
 
@@ -86,7 +86,7 @@ eu tenho que fazer isso?
 
 19
 00:00:57,892 --> 00:00:59,978
-Sra. Clarke:
+SRA. CLARKE:
 O tempo que for necessário para
 você cumprir
 
@@ -208,7 +208,7 @@ nos visite em: teendle.win
 
 47
 00:02:10,924 --> 00:02:13,885
-Mo:
+MO:
 Oh! Cuidado!
 Com licença!
 
@@ -223,25 +223,25 @@ Com licença, cabeça de cone.
 
 50
 00:02:17,597 --> 00:02:19,349
-Connor:
+CONNOR:
 Então vocês dois estão
 de mãos dadas agora?
 
 51
 00:02:19,432 --> 00:02:20,683
-Mo:
+MO:
 Ah, sim.
 
 52
 00:02:20,767 --> 00:02:23,228
-Connor:
+CONNOR:
 Bem, estou feliz que você
 finalmente encontrou o amor, Mo.
 
 53
 00:02:23,311 --> 00:02:25,480
-Mo: Obrigado, cara.
-Connor: De nada.
+MO: Obrigado, cara.
+CONNOR: De nada.
 
 54
 00:02:25,563 --> 00:02:26,898
@@ -288,7 +288,7 @@ Claro.
 
 63
 00:02:58,763 --> 00:03:03,017
-Bianca:
+BIANCA:
 Que bom que eu já bebi meus oito
 copos de água diários.
 
@@ -323,7 +323,7 @@ da Bianca.
 
 70
 00:03:15,154 --> 00:03:17,699
-Sra. Clarke:
+SRA. CLARKE:
 Estou tentando agendar
 uma visita domiciliar, srta. DeSousa,
 
@@ -372,7 +372,7 @@ certa idade avançada,
 80
 00:03:37,218 --> 00:03:39,721
 a senhora prefere suas pulseiras
-COM FECHO LAGOStim OU COM FECHO DE MOLA?
+COM FECHO LAGOSTIM OU COM FECHO DE MOLA?
 
 81
 00:03:39,804 --> 00:03:41,055
@@ -462,7 +462,7 @@ bilhete de atraso para você.
 
 100
 00:04:24,015 --> 00:04:26,476
-Alli:
+ALLI:
 Está tudo bem?
 
 101
@@ -556,7 +556,7 @@ em outra ocasião.
 
 120
 00:05:17,151 --> 00:05:18,152
-Drew:
+DREW:
 Ei.
 
 121
@@ -581,7 +581,7 @@ ele ainda lateja às vezes.
 
 125
 00:05:29,372 --> 00:05:30,874
-Drew:
+DREW:
 Ei, Bianca,
 está tudo bem?
 
@@ -662,7 +662,7 @@ Legal. Obrigada.
 
 142
 00:06:10,580 --> 00:06:12,248
-Jake:
+JAKE:
 OK, a diferença
 entre endomísio,
 
@@ -785,7 +785,7 @@ ou a perca.
 
 169
 00:07:07,929 --> 00:07:09,180
-Katie:
+KATIE:
 OK, você vai precisar
 de históricos escolares,
 
@@ -1106,7 +1106,7 @@ Certo.
 
 238
 00:09:49,382 --> 00:09:52,594
-Alli:
+ALLI:
 Jenna, exatamente quando minha vida
 se tornou uma novela?
 
@@ -1183,7 +1183,7 @@ Estava na lista do modelo onu?
 
 255
 00:10:19,996 --> 00:10:21,289
-Alli:
+ALLI:
 Certo!
 
 256
@@ -1202,7 +1202,7 @@ que o google possa resolver.
 
 259
 00:10:29,881 --> 00:10:32,258
-Jenna:
+JENNA:
 Bem, parece que alguém
 postou
 
@@ -1240,7 +1240,7 @@ conversas de festa)
 
 267
 00:10:58,618 --> 00:11:00,495
-Katie:
+KATIE:
 Você acha que essas identidades falsas
 vão enganar aquele cara?
 
@@ -1324,8 +1324,8 @@ na universidade.
 
 285
 00:11:41,452 --> 00:11:42,954
-Bianca: Acha?
-Katie: Sim.
+BIANCA: Acha?
+KATIE: Sim.
 
 286
 00:11:43,037 --> 00:11:45,081
@@ -1338,12 +1338,12 @@ Quem é sua amiga?
 
 288
 00:11:46,457 --> 00:11:48,334
-Bianca:
+BIANCA:
 Cai fora, nojento.
 
 289
 00:11:48,418 --> 00:11:50,170
-Katie:
+KATIE:
 Quem era aquele?
 
 290
@@ -1418,12 +1418,12 @@ não vai ajudar.
 
 305
 00:12:24,954 --> 00:12:26,706
-Dave:
+DAVE:
 Alli?
 
 306
 00:12:26,789 --> 00:12:28,041
-Alli:
+ALLI:
 Oi.
 
 307
@@ -1447,7 +1447,7 @@ lavar meu cabelo.
 
 311
 00:12:44,265 --> 00:12:46,267
-Alli:
+ALLI:
 Ah... (riso sem graça)
 
 312
@@ -1607,12 +1607,12 @@ uma chata.
 
 346
 00:14:22,405 --> 00:14:23,323
-Homem:
+HOMEM:
 Aqui está.
 
 347
 00:14:23,406 --> 00:14:25,200
-Mo:
+MO:
 Ah-ah-ah.
 
 348
@@ -1630,7 +1630,7 @@ Senhorita.
 
 351
 00:14:32,790 --> 00:14:34,626
-Marisol:
+MARISOL:
 Ooh, obrigada.
 
 352
@@ -1785,12 +1785,12 @@ Está esfriando.
 
 385
 00:16:17,812 --> 00:16:19,063
-Bianca:
+BIANCA:
 Eca! Sai de cima dela!
 
 386
 00:16:20,732 --> 00:16:23,985
-Katie:
+KATIE:
 Estou me divertindo muito, muito!
 
 387
@@ -1870,17 +1870,17 @@ Relaxa!
 
 404
 00:17:10,281 --> 00:17:11,699
-Katie:
+KATIE:
 Cheguei!
 
 405
 00:17:11,783 --> 00:17:12,951
-Bianca:
+BIANCA:
 Shhhhh!
 
 406
 00:17:17,413 --> 00:17:19,332
-Katie:
+KATIE:
 Não consigo sentir minhas mãos.
 
 407
@@ -1889,7 +1889,7 @@ Fica parada, tá?
 
 408
 00:17:22,877 --> 00:17:25,046
-Katie:
+KATIE:
 Oh, não consigo sentir minhas mãos...
 
 409
@@ -1962,13 +1962,13 @@ eu já tenho amigas.
 
 424
 00:18:10,008 --> 00:18:11,718
-Katie:
+KATIE:
 (Grita) Ai meu Deus!
 Para!
 
 425
 00:18:13,344 --> 00:18:14,345
-Maya:
+MAYA:
 Mas o que-?!
 
 426
@@ -1977,7 +1977,7 @@ O que está acontecendo?
 
 427
 00:18:16,806 --> 00:18:18,725
-Bianca:
+BIANCA:
 Sua irmã tomou
 um monte de oxicodona,
 
@@ -1997,7 +1997,7 @@ da TV)
 
 431
 00:18:36,534 --> 00:18:39,829
-Alli:
+ALLI:
 OK. Aquele foi apenas
 cinco de dez.
 
@@ -2040,7 +2040,7 @@ me pressionando.
 
 440
 00:19:06,147 --> 00:19:07,315
-Alli:
+ALLI:
 Espere!
 
 441
@@ -2105,7 +2105,7 @@ Nós conversamos.
 
 454
 00:19:46,479 --> 00:19:47,480
-Bianca:
+BIANCA:
 Ei.
 
 455
@@ -2120,7 +2120,7 @@ pessoalmente.
 
 457
 00:19:51,734 --> 00:19:52,777
-Drew:
+DREW:
 Parece ruim.
 
 458
@@ -2251,7 +2251,7 @@ Essa coisa de boa menina
 
 486
 00:20:59,093 --> 00:21:00,929
-Audra:
+AUDRA:
 Ei, Drew,
 você está aí?
 
@@ -2280,7 +2280,7 @@ Cala a boca.
 
 492
 00:21:16,736 --> 00:21:17,737
-Audra:
+AUDRA:
 Ei...
 
 493

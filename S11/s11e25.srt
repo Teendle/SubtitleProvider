@@ -4,7 +4,7 @@
 
 2
 00:00:09,677 --> 00:00:12,222
-Anúncio:
+ANÚNCIO:
 É dia de eleição, Degrassi.
 Não se esqueçam de votar!
 
@@ -70,7 +70,7 @@ a semana que vem.
 
 16
 00:00:39,666 --> 00:00:40,917
-Anúncio:
+ANÚNCIO:
 Mo Mashkour é o único candidato
 
 17
@@ -263,7 +263,7 @@ nos visite em: teendle.win
 
 59
 00:02:20,141 --> 00:02:22,477
-Eli:
+ELI:
 Aposto que este projeto vai
 impressionar o Perino.
 
@@ -424,7 +424,7 @@ calar a boca.
 
 93
 00:03:32,505 --> 00:03:33,423
-Dave:
+DAVE:
 Bom dia, Degrassi.
 
 94
@@ -504,12 +504,12 @@ Destruidora de lares.
 
 110
 00:04:00,033 --> 00:04:01,951
-Katie:
+KATIE:
 Me sinto péssima por isso.
 
 111
 00:04:02,035 --> 00:04:02,952
-Adam:
+ADAM:
 Bem, você não deveria
 
 112
@@ -541,7 +541,7 @@ Uh, o que é isso?
 
 118
 00:04:12,962 --> 00:04:15,048
-Dave:
+DAVE:
 É um aplicativo de detector de mentiras.
 Está pronta?
 
@@ -551,7 +551,7 @@ Claro.
 
 120
 00:04:16,132 --> 00:04:17,050
-Dave:
+DAVE:
 OK.
 
 121
@@ -564,7 +564,7 @@ Sim.
 
 123
 00:04:19,427 --> 00:04:21,012
-Adam:
+ADAM:
 (Aplicativo apita)
 Verdade.
 
@@ -661,35 +661,35 @@ Teve beijo?!
 
 144
 00:05:15,358 --> 00:05:17,694
-Sra. Oh:
+SRA. OH:
 Turma, vamos começar.
 Preciso da atenção de todos.
 
 145
 00:05:17,777 --> 00:05:19,112
-Turma:
+TURMA:
 (Murmúrios)
 
 146
 00:05:20,822 --> 00:05:24,492
-Sra. Oh:
+SRA. OH:
 Vamos lá, pessoal!
 Calem a boca!
 
 147
 00:05:25,535 --> 00:05:27,829
-Sav:
+SAV:
 Ei, vocês ouviram a Sra. Oh!
 Calem a boca!
 
 148
 00:05:28,830 --> 00:05:30,248
-Owen:
+OWEN:
 Cara, arrumem um quarto!
 
 149
 00:05:30,331 --> 00:05:31,666
-Turma:
+TURMA:
 (Risos)
 
 150
@@ -1027,7 +1027,7 @@ vamos correr ♪
 
 221
 00:09:12,220 --> 00:09:14,556
-Katie:
+KATIE:
 (Soluçando)
 
 222
@@ -1207,7 +1207,7 @@ não é?
 
 260
 00:10:38,056 --> 00:10:39,974
-Katie:
+KATIE:
 Só que meu corpo ansiava por carboidratos.
 
 261
@@ -1298,7 +1298,7 @@ Agora, essa é sua decisão.
 
 280
 00:11:37,073 --> 00:11:38,575
-Jake:
+JAKE:
 Estamos todos prontos
 para a apresentação.
 
@@ -1340,7 +1340,7 @@ Nada.
 
 289
 00:11:55,300 --> 00:11:56,968
-Clare:
+CLARE:
 Jake, você está bem?
 
 290
@@ -1381,7 +1381,7 @@ Nem eu.
 
 298
 00:12:12,150 --> 00:12:13,902
-Eli:
+ELI:
 OK, bem, os nativos
 usavam saunas indígenas
 
@@ -1402,7 +1402,7 @@ O que vocês precisam agora
 
 302
 00:12:22,577 --> 00:12:23,494
-Clare:
+CLARE:
 Bem, eu adoraria ficar,
 
 303
@@ -1416,7 +1416,7 @@ Então eu vou indo.
 
 305
 00:12:25,914 --> 00:12:27,999
-Fiona:
+FIONA:
 Desculpe! Não posso deixar vocês saírem!
 
 306
@@ -1431,13 +1431,13 @@ vocês resolverem as coisas.
 
 308
 00:12:36,758 --> 00:12:39,761
-Katie:
+KATIE:
 Desculpe a demora,
 Sr. Simpson.
 
 309
 00:12:39,844 --> 00:12:41,596
-Simpson:
+SIMPSON:
 OK, então vamos
 começar.
 
@@ -1457,7 +1457,7 @@ Mais bailes.
 
 313
 00:12:47,727 --> 00:12:49,270
-Alunos:
+ALUNOS:
 (Aplausos)
 
 314
@@ -1466,7 +1466,7 @@ Mais opções no refeitório!
 
 315
 00:12:50,980 --> 00:12:52,232
-Alunos:
+ALUNOS:
 (Risos e aplau
 
 316
@@ -1480,7 +1480,7 @@ aumentam a autoestima.
 
 318
 00:12:56,819 --> 00:12:57,779
-Público:
+PÚBLICO:
 (Aplaude)
 
 319
@@ -1494,7 +1494,7 @@ subir na corda na aula de ginástica.
 
 321
 00:13:00,615 --> 00:13:02,325
-Alunos:
+ALUNOS:
 (Risos)
 
 322
@@ -1516,7 +1516,7 @@ Com muita pizza!
 
 326
 00:13:10,542 --> 00:13:11,793
-Alunos:
+ALUNOS:
 (Risos)
 
 327
@@ -1550,7 +1550,7 @@ eu tenho muita experiência-
 
 333
 00:13:23,221 --> 00:13:24,722
-Aluna:
+ALUNA:
 Devolvendo o almoço!
 
 334
@@ -1602,7 +1602,7 @@ estou desistindo.
 
 344
 00:13:48,621 --> 00:13:50,748
-Alunos:
+ALUNOS:
 (Aplaudindo)
 
 345
@@ -1786,7 +1786,7 @@ com a música dele.
 
 384
 00:15:55,331 --> 00:15:57,417
-Simpson:
+SIMPSON:
 Sozinhos?
 
 385
@@ -1825,7 +1825,7 @@ em sérios problemas.
 
 392
 00:16:16,394 --> 00:16:18,146
-Sav:
+SAV:
 Eu sei.
 Sinto muito mesmo.
 
@@ -1880,12 +1880,12 @@ chamam de sauna indígena.
 
 404
 00:16:41,878 --> 00:16:43,505
-Clare:
+CLARE:
 Oi. Nós estávamos, hum...
 
 405
 00:16:43,588 --> 00:16:46,132
-Jake:
+JAKE:
 Verificando a estrutura.
 Verificando a estrutura.
 
@@ -2021,7 +2021,7 @@ Claro. Tanto faz.
 
 434
 00:18:19,559 --> 00:18:20,602
-Dave:
+DAVE:
 Certo,
 senhoras e senhores,
 
@@ -2032,7 +2032,7 @@ que todos esperavam.
 
 436
 00:18:25,023 --> 00:18:27,901
-Adam:
+ADAM:
 E o presidente do próximo ano é...
 
 437
@@ -2046,12 +2046,12 @@ Aplausos!
 
 439
 00:18:31,946 --> 00:18:32,864
-Alunos:
+ALUNOS:
 (Rind
 
 440
 00:18:32,947 --> 00:18:36,117
-Adam:
+ADAM:
 Estou brincando, pessoal.
 (Ri)
 
@@ -2070,7 +2070,7 @@ Sim!
 
 444
 00:18:42,874 --> 00:18:43,791
-Alunos:
+ALUNOS:
 (Aplaudindo)
 
 445
@@ -2079,7 +2079,7 @@ Discurso!
 
 446
 00:18:47,420 --> 00:18:50,381
-Alunos:
+ALUNOS:
 (Aplaudindo e assobiando)
 
 447
@@ -2107,7 +2107,7 @@ então, quero dizer, se você...?
 
 452
 00:19:02,852 --> 00:19:04,854
-Alunos:
+ALUNOS:
 (Rindem)
 
 453
@@ -2121,7 +2121,7 @@ Hum, minha melhor amiga, Marisol,
 
 455
 00:19:12,737 --> 00:19:15,698
-Alunos:
+ALUNOS:
 (Aplaudindo e vibrando)
 
 456
@@ -2135,12 +2135,12 @@ a escola!
 
 458
 00:19:22,830 --> 00:19:25,834
-Alunos:
+ALUNOS:
 (Aplaudindo e vibrando)
 
 459
 00:19:32,757 --> 00:19:34,175
-Fiona:
+FIONA:
 Então, o plano funcionou?
 
 460
@@ -2190,7 +2190,7 @@ Imogen... eu fui horrível com ela.
 
 470
 00:19:48,273 --> 00:19:51,109
-Fiona:
+FIONA:
 Acho que você deveria se ajoelhar
 para essa.
 

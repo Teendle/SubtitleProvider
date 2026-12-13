@@ -1,6 +1,6 @@
 1
 00:00:04,638 --> 00:00:05,556
-Julian:
+JULIAN:
 Desistindo?
 
 2
@@ -13,7 +13,7 @@ Desistindo?
 
 4
 00:00:23,782 --> 00:00:24,700
-Julian:
+JULIAN:
 (Grunhe de dor)
 
 5
@@ -26,7 +26,7 @@ Uhu!
 
 7
 00:00:27,411 --> 00:00:29,413
-Owen:
+OWEN:
 E o aluno
 vence o mestre!
 
@@ -187,7 +187,7 @@ nos visite em: teendle.win
 
 44
 00:02:08,095 --> 00:02:09,013
-Owen:
+OWEN:
 Assim que mandei
 aquelas garotas embora,
 
@@ -198,18 +198,18 @@ contar tudo.
 
 46
 00:02:10,764 --> 00:02:11,682
-Julian:
+JULIAN:
 Precisamos ser mais cuidadosos.
 
 47
 00:02:11,765 --> 00:02:14,268
-Drew:
+DREW:
 É, tipo, colocar alguém
 com cérebro de vigia.
 
 48
 00:02:16,186 --> 00:02:17,521
-Julian:
+JULIAN:
 Temos que nos manter discretos.
 
 49
@@ -260,7 +260,7 @@ isso é ridículo!
 
 59
 00:02:31,785 --> 00:02:33,037
-Owen:
+OWEN:
 Uau!
 
 60
@@ -273,7 +273,7 @@ Faz birra!
 
 62
 00:02:35,998 --> 00:02:37,708
-Betenkamp:
+BETENKAMP:
 Boa tarde, turma.
 
 63
@@ -310,7 +310,7 @@ Sabe que estou com saudades!
 
 70
 00:03:03,317 --> 00:03:04,401
-Dave:
+DAVE:
 Almoçamos juntos.
 
 71
@@ -320,7 +320,7 @@ tipo, cinco horas atrás!
 
 72
 00:03:06,654 --> 00:03:07,571
-Dave:
+DAVE:
 OK, tudo bem,
 
 73
@@ -330,7 +330,7 @@ vai fazer depois do jantar?
 
 74
 00:03:09,323 --> 00:03:10,366
-Alli:
+ALLI:
 O de sempre:
 
 75
@@ -363,7 +363,7 @@ não vão me deixar.
 
 81
 00:03:22,169 --> 00:03:24,630
-Dave:
+DAVE:
 Você já perguntou?
 
 82
@@ -518,7 +518,7 @@ Darei o recado.
 
 116
 00:04:36,243 --> 00:04:38,162
-Holly J:
+HOLLY J:
 (Riso) Não.
 
 117
@@ -690,7 +690,7 @@ por um rim
 
 154
 00:06:00,661 --> 00:06:02,037
-Adam:
+ADAM:
 Ei, onde estão
 os controles de videogame?
 
@@ -843,12 +843,12 @@ Vitória para Mo.
 
 188
 00:07:14,902 --> 00:07:16,320
-Espectadores:
+ESPECTADORES:
 (Aplaudem)
 
 189
 00:07:16,403 --> 00:07:17,655
-Mo:
+MO:
 Vamos lá, treinador.
 De novo?
 
@@ -858,7 +858,7 @@ Me dê um desafio!
 
 191
 00:07:18,947 --> 00:07:22,493
-Armstrong:
+ARMSTRONG:
 Vamos continuar
 até que alguém te derrote.
 
@@ -989,7 +989,7 @@ nada de Alli e sorvete.
 
 220
 00:08:36,108 --> 00:08:37,234
-Sr. Betenkamp:
+SR. BETENKAMP:
 Dave T.
 
 221
@@ -1040,7 +1040,7 @@ eu estava com você ontem à noite.
 
 231
 00:08:57,963 --> 00:09:01,342
-Hashtag: dilemas-de-filha-de-
+HASHTAG: dilemas-de-filha-de-
 pais-rígidos.
 
 232
@@ -1116,13 +1116,13 @@ que vale a pena tentar.
 
 247
 00:09:33,165 --> 00:09:35,959
-Mo:
+MO:
 Tem certeza de que sabe no que
 está se metendo?
 
 248
 00:09:36,043 --> 00:09:37,586
-Drew:
+DREW:
 Eu poderia dizer o mesmo
 de você.
 
@@ -1133,7 +1133,7 @@ das mãos.
 
 250
 00:09:46,345 --> 00:09:47,972
-Mo:
+MO:
 Ah, você quer jogar
 desse jeito, é?
 
@@ -1151,7 +1151,7 @@ desse jeito, é?
 
 254
 00:09:59,566 --> 00:10:01,777
-Mo:
+MO:
 Arrgh!
 Certo! Chega!
 
@@ -1438,7 +1438,7 @@ as pessoas ou algo assim?
 
 317
 00:12:28,674 --> 00:12:30,426
-Drew:
+DREW:
 Não se trata de
 machucar ninguém.
 
@@ -1633,7 +1633,7 @@ Eu não estava preocupado...
 
 359
 00:14:05,980 --> 00:14:07,231
-Julian:
+JULIAN:
 Psiu!
 
 360
@@ -1729,7 +1729,7 @@ e trabalhar na técnica.
 
 380
 00:14:45,060 --> 00:14:46,562
-Betenkamp:
+BETENKAMP:
 Rapazes!
 
 381
@@ -1739,7 +1739,7 @@ este composto químico?
 
 382
 00:14:49,231 --> 00:14:50,316
-Drew:
+DREW:
 Sim, Senhor.
 
 383
@@ -1753,7 +1753,7 @@ e nos explica isso.
 
 385
 00:14:52,860 --> 00:14:55,821
-Drew:
+DREW:
 (Suspiro) O-k.
 
 386
@@ -1767,13 +1767,13 @@ Nunca estive melhor, Senhor.
 
 388
 00:15:09,585 --> 00:15:11,170
-Alli:
+ALLI:
 Então não diga nada
 sobre rap.
 
 389
 00:15:11,253 --> 00:15:12,171
-Dave:
+DAVE:
 E aí!
 
 390
@@ -1923,7 +1923,7 @@ Uh...
 
 422
 00:16:05,766 --> 00:16:06,767
-Holly J:
+HOLLY J:
 Deus.
 
 423
@@ -2010,8 +2010,8 @@ desistiu?
 
 441
 00:16:54,356 --> 00:16:55,858
-Alli: Oi.
-Dave: Oi.
+ALLI: Oi.
+DAVE: Oi.
 
 442
 00:16:55,941 --> 00:16:58,444
@@ -2019,7 +2019,7 @@ Dave: Oi.
 
 443
 00:17:01,238 --> 00:17:05,826
-Alli:
+ALLI:
 Então este é meu amigo Davi.
 
 444
@@ -2056,7 +2056,7 @@ Obrigado.
 
 451
 00:17:35,564 --> 00:17:36,940
-Alli:
+ALLI:
 Dave e eu...
 
 452
@@ -2094,7 +2094,7 @@ Ele é detetive.
 
 459
 00:17:53,332 --> 00:17:55,000
-Sra. Bhandari:
+SRA. BHANDARI:
 Oh, isso é muito interessante!
 
 460
@@ -2149,7 +2149,7 @@ Sehwag.
 
 471
 00:18:22,319 --> 00:18:23,612
-Dave:
+DAVE:
 Ufa!
 
 472
@@ -2172,7 +2172,7 @@ Tudo bem.
 
 476
 00:18:29,952 --> 00:18:31,954
-Drew:
+DREW:
 Então, estou pensando em ver se o Mo
 consegue recrutar mais alguns caras
 
@@ -2182,13 +2182,13 @@ do time de luta livre.
 
 478
 00:18:33,288 --> 00:18:34,999
-Julian:
+JULIAN:
 Juntar alguns caras,
 e na próxima semana...
 
 479
 00:18:35,082 --> 00:18:36,875
-Owen:
+OWEN:
 Sim! E teremos
 um torneio de MMA!
 
@@ -2439,7 +2439,7 @@ no jardim.
 
 534
 00:20:32,449 --> 00:20:34,118
-Sra. Bhandari:
+SRA. BHANDARI:
 Claro.
 
 535
@@ -2458,7 +2458,7 @@ porta abre)
 
 538
 00:20:43,043 --> 00:20:44,753
-Drew:
+DREW:
 Você mentiu para mim.
 
 539

@@ -5,24 +5,24 @@ trovões)
 
 2
 00:00:03,804 --> 00:00:05,681
-Clare:
+CLARE:
 Ahhhhh!
 
 3
 00:00:05,764 --> 00:00:07,891
-Alli:
+ALLI:
 Ah, qual é,
 o vestido não é tão ruim.
 
 4
 00:00:07,975 --> 00:00:10,394
-Clare:
+CLARE:
 Não é o vestido,
 é para o que ele serve.
 
 5
 00:00:10,477 --> 00:00:11,395
-Alli:
+ALLI:
 Goste você ou não,
 
 6
@@ -138,7 +138,7 @@ Relaxe. Provavelmente
 
 31
 00:01:14,667 --> 00:01:15,793
-Alli:
+ALLI:
 É.
 
 32
@@ -326,7 +326,7 @@ nos visite em: teendle.win
 
 74
 00:03:15,329 --> 00:03:18,040
-Katie:
+KATIE:
 Tente cortar em linha reta.
 
 75
@@ -392,13 +392,13 @@ o cara mais gato.
 
 88
 00:03:45,192 --> 00:03:47,236
-Adam:
+ADAM:
 Você não disse isso
 em voz alta.
 
 89
 00:03:47,319 --> 00:03:48,821
-Katie:
+KATIE:
 Ah, ele disse.
 
 90
@@ -420,7 +420,7 @@ Agora corte.
 
 94
 00:03:54,785 --> 00:03:56,870
-Bianca:
+BIANCA:
 Vou precisar dessa mesa.
 
 95
@@ -456,7 +456,7 @@ com esses dois cabeças-ocas.
 
 102
 00:04:10,467 --> 00:04:11,844
-Adam:
+ADAM:
 Você devolveu
 "A Última Casa à Esquerda"?
 
@@ -512,7 +512,7 @@ almoçar... por minha conta.
 
 114
 00:04:40,914 --> 00:04:42,291
-Drew:
+DREW:
 Okay.
 
 115
@@ -587,7 +587,7 @@ Sobre o quê?
 
 130
 00:05:18,994 --> 00:05:22,581
-Alli:
+ALLI:
 O conflito Palestina-Israel,
 Clare.
 
@@ -677,7 +677,7 @@ toca)
 
 150
 00:06:10,838 --> 00:06:13,799
-Glenn:
+GLENN:
 Ela está linda,
 não está?
 
@@ -688,7 +688,7 @@ ela está mesmo.
 
 152
 00:06:19,179 --> 00:06:21,098
-Pastor Fred:
+PASTOR FRED:
 Estamos reunidos aqui hoje
 
 153
@@ -779,7 +779,7 @@ com ela?
 
 172
 00:07:12,566 --> 00:07:15,527
-Dave:
+DAVE:
 Olha, quero dizer,
 você e eu estávamos dando um tempo.
 
@@ -841,7 +841,7 @@ Me desculpe, okay?
 
 185
 00:07:43,806 --> 00:07:44,890
-Drew:
+DREW:
 Ei, Dave.
 O que está acontecendo, cara?
 
@@ -861,7 +861,7 @@ como foi seu verão?
 
 189
 00:07:53,565 --> 00:07:55,567
-Marisol:
+MARISOL:
 Hum... Você está bem?
 
 190
@@ -874,7 +874,7 @@ Hum... Você está bem?
 
 192
 00:08:00,739 --> 00:08:02,992
-Todos:
+TODOS:
 Saúde!
 (Tinido de copos)
 
@@ -998,7 +998,7 @@ que já acabou!
 
 219
 00:09:03,218 --> 00:09:05,262
-Helen:
+HELEN:
 Ei! Quem quer bolo?
 
 220
@@ -1042,12 +1042,12 @@ Está ótimo!
 
 228
 00:09:36,627 --> 00:09:37,586
-Drew:
+DREW:
 Senta aí.
 
 229
 00:09:37,670 --> 00:09:38,879
-Alli:
+ALLI:
 O casamento acabou?
 
 230
@@ -1061,7 +1061,7 @@ Está animada?
 
 232
 00:09:44,301 --> 00:09:45,719
-Jake:
+JAKE:
 É, eu acho.
 
 233
@@ -1089,7 +1089,7 @@ Não é nada demais.
 
 238
 00:09:54,937 --> 00:09:56,355
-Alli:
+ALLI:
 Deve ser legal, sabe,
 
 239
@@ -1113,12 +1113,12 @@ Estou dentro.
 
 243
 00:10:10,536 --> 00:10:11,620
-Eli:
+ELI:
 Saudações, degrassianos.
 
 244
 00:10:11,704 --> 00:10:12,746
-Jake:
+JAKE:
 Eli.
 
 245
@@ -1137,7 +1137,7 @@ na cabana do Jake!
 
 248
 00:10:20,254 --> 00:10:23,340
-Jake:
+JAKE:
 Então, em quanto tempo vocês
 podem estar prontos?
 
@@ -1152,7 +1152,7 @@ Okay.
 
 251
 00:10:27,261 --> 00:10:28,262
-Alli:
+ALLI:
 Certo.
 
 252
@@ -1186,7 +1186,7 @@ Bianca DeSousa.
 
 259
 00:10:46,655 --> 00:10:48,032
-Clare:
+CLARE:
 Acho que você ligou
 para o número errado.
 
@@ -1221,7 +1221,7 @@ na cabana do Jake.
 
 266
 00:11:02,421 --> 00:11:04,590
-Bianca:
+BIANCA:
 Ooh... Desculpe.
 
 267
@@ -1313,7 +1313,7 @@ Esteja pronta.
 
 286
 00:11:45,798 --> 00:11:48,634
-Clare:
+CLARE:
 Oh, não. Não, Bianca.
 Isso é- (TELEFONE DESLIGA)
 
@@ -1335,7 +1335,7 @@ Tudo bem.
 
 291
 00:12:08,570 --> 00:12:10,614
-Alli:
+ALLI:
 Espere.
 Deixe-me testar...
 
@@ -1354,7 +1354,7 @@ Com cheiro de pinho.
 
 295
 00:12:18,539 --> 00:12:19,665
-Jake:
+JAKE:
 Estou feliz que seus pais
 deixaram você vir.
 
@@ -1398,13 +1398,13 @@ aquela-que-não-deve-ser-nomeada.
 
 304
 00:12:36,098 --> 00:12:39,518
-Marisol:
+MARISOL:
 Ahh! Isso é tão legal!
 (Ri)
 
 305
 00:12:39,601 --> 00:12:41,687
-Jake:
+JAKE:
 Tragam suas coisas
 por aqui, pessoal.
 
@@ -1414,18 +1414,18 @@ Posso?
 
 307
 00:12:43,439 --> 00:12:46,567
-Drew:
+DREW:
 Jake Martin,
 você é o cara!
 
 308
 00:12:46,650 --> 00:12:48,152
-Jake:
+JAKE:
 Certo...
 
 309
 00:12:52,948 --> 00:12:53,949
-Marisol:
+MARISOL:
 Okay, primeiro,
 
 310
@@ -1440,7 +1440,7 @@ que você tem repelente de insetos.
 
 312
 00:13:00,164 --> 00:13:02,207
-Jake:
+JAKE:
 Olhe na gaveta de cima
 na cozinha.
 
@@ -1451,7 +1451,7 @@ Se eu pegar o vírus do Nilo Ocidental...
 
 314
 00:13:06,045 --> 00:13:08,464
-Alli:
+ALLI:
 Nós temos um...
 
 315
@@ -1478,7 +1478,7 @@ Ugh! Me mate agora.
 
 320
 00:13:21,894 --> 00:13:22,895
-Drew:
+DREW:
 Ei, não me importo se eu fizer isso.
 
 321
@@ -1764,7 +1764,7 @@ Vai escurecer logo.
 
 383
 00:16:18,654 --> 00:16:20,280
-Bianca:
+BIANCA:
 Então devemos andar rápido.
 
 384
@@ -1778,7 +1778,7 @@ nos fones de ouvido)
 
 386
 00:16:32,501 --> 00:16:33,961
-Marisol:
+MARISOL:
 ♪ É, baby, rebola ♪
 
 387
@@ -1842,22 +1842,22 @@ Figura encapuzada:
 
 400
 00:17:30,559 --> 00:17:32,936
-Marisol:
+MARISOL:
 (Gritos aterrorizados)
 
 401
 00:17:33,020 --> 00:17:35,773
-Katie:
+KATIE:
 Mare! Mare, é só o Drew.
 
 402
 00:17:35,856 --> 00:17:37,149
-Drew:
+DREW:
 Te peguei! (RI)
 
 403
 00:17:37,232 --> 00:17:38,317
-Marisol:
+MARISOL:
 Dane-se!
 
 404
@@ -1948,7 +1948,7 @@ coruja pia)
 
 423
 00:18:13,143 --> 00:18:14,269
-Alli:
+ALLI:
 (Suspiro)
 
 424
@@ -1963,13 +1963,13 @@ Jake e Alli:
 
 426
 00:18:22,569 --> 00:18:24,738
-Jake:
+JAKE:
 Então, o que você achou
 da minha cabana?
 
 427
 00:18:24,822 --> 00:18:26,573
-Alli:
+ALLI:
 É silenciosa.
 
 428
@@ -1979,7 +1979,7 @@ pensando-no-Dave.
 
 429
 00:18:30,619 --> 00:18:32,204
-Jake:
+JAKE:
 Sabe, é engraçado.
 
 430
@@ -2187,7 +2187,7 @@ de tudo.
 
 476
 00:20:31,365 --> 00:20:32,366
-Clare:
+CLARE:
 Jake?
 
 477
@@ -2196,27 +2196,27 @@ Alli.
 
 478
 00:20:39,957 --> 00:20:42,459
-Bianca:
+BIANCA:
 Isso é errado.
 
 479
 00:20:44,211 --> 00:20:45,212
-Katie:
+KATIE:
 G-6.
 
 480
 00:20:46,505 --> 00:20:48,298
-Marisol:
+MARISOL:
 Heh! Errou.
 
 481
 00:20:48,382 --> 00:20:50,592
-Bianca:
+BIANCA:
 A festa do pijama acabou, crianças?
 
 482
 00:20:50,676 --> 00:20:51,635
-Marisol:
+MARISOL:
 Por que ela está aqui?
 
 483
@@ -2225,7 +2225,7 @@ Boa pergunta.
 
 484
 00:20:52,886 --> 00:20:54,138
-Jake:
+JAKE:
 Você não tem o direito
 de estar brava.
 
@@ -2246,23 +2246,23 @@ Marisol grita)
 
 488
 00:20:59,184 --> 00:21:00,102
-Alli: Uh, Jake?
-Marisol: O que está acontecendo?!
+ALLI: Uh, Jake?
+MARISOL: O que está acontecendo?!
 
 489
 00:21:00,185 --> 00:21:01,103
-Drew:
+DREW:
 Ei, Jake,
 o que está acontecendo, cara?
 
 490
 00:21:01,186 --> 00:21:02,646
-Jake:
+JAKE:
 Fiquem calmos, todos.
 
 491
 00:21:02,730 --> 00:21:03,731
-Katie:
+KATIE:
 Drew?
 
 492

@@ -333,7 +333,7 @@ Mentora?
 
 75
 00:03:00,189 --> 00:03:01,857
-Anúncio:
+ANÚNCIO:
 Os ingressos estão à venda agora
 para a produção teatral original
 
@@ -659,7 +659,7 @@ Mo Mashkoooouuuur!
 
 145
 00:05:46,855 --> 00:05:49,066
-Sra. Oh:
+SRA. OH:
 OK, obrigada
 a todos por terem vindo.
 
@@ -722,7 +722,7 @@ coceira na garganta.
 
 158
 00:06:12,506 --> 00:06:15,467
-Sra. Oh:
+SRA. OH:
 Agora, algumas diretrizes:
 
 159
@@ -1245,7 +1245,7 @@ qualquer outra coisa? Qualquer coisa!?
 
 274
 00:11:35,204 --> 00:11:36,330
-Perino:
+PERINO:
 Bom dia, pessoal.
 
 275
@@ -1357,7 +1357,7 @@ A Suíte Tão Doce.
 
 299
 00:12:56,243 --> 00:12:57,703
-Sra. Oh:
+SRA. OH:
 Muito bom, Mo.
 
 300
@@ -1400,7 +1400,7 @@ devem evocar a faca de Fritz.
 
 309
 00:13:29,485 --> 00:13:30,569
-Sra. Oh:
+SRA. OH:
 Isso é simplesmente...
 
 310
@@ -1409,12 +1409,12 @@ Uau.
 
 311
 00:13:31,654 --> 00:13:33,530
-Mo:
+MO:
 (Tosse) Esforce-se.
 
 312
 00:13:33,614 --> 00:13:36,075
-Sra. Oh:
+SRA. OH:
 Mo, você precisa de uma pastilha?
 
 313
@@ -1473,7 +1473,7 @@ Ei, onde está todo mundo?
 
 325
 00:14:09,108 --> 00:14:10,567
-Alli:
+ALLI:
 No ginásio assistindo
 a queimada.
 
@@ -1866,7 +1866,7 @@ eu só não tenho nenhuma prova.
 
 412
 00:17:50,245 --> 00:17:52,039
-Adam:
+ADAM:
 Bem, se você está tão preocupada,
 fale com a Dawes ou algo assim.
 
@@ -1890,7 +1890,7 @@ a louca.
 
 417
 00:17:59,755 --> 00:18:01,340
-Jake:
+JAKE:
 Oi, Clare!
 
 418
@@ -1932,7 +1932,7 @@ paranoica agora?
 
 426
 00:18:26,198 --> 00:18:29,535
-Jenna:
+JENNA:
 (Cantaola) ♪ Os corredores
 do meu coração... ♪
 
@@ -2223,7 +2223,7 @@ Oh, graças a Deus.
 
 488
 00:21:16,994 --> 00:21:18,412
-Enfermeira:
+ENFERMEIRA:
 Ele passou em todos os testes,
 
 489

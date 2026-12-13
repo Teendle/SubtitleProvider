@@ -1,6 +1,6 @@
 1
 00:00:01,835 --> 00:00:03,921
-Simpson:
+SIMPSON:
 Meus diligentes zeladores de armários,
 
 2
@@ -18,7 +18,7 @@ Olá, verão!
 
 5
 00:00:12,346 --> 00:00:15,349
-Jimmy:
+JIMMY:
 Vinte e três horas
 e dez minutos
 
@@ -54,7 +54,7 @@ em dezembro -
 12
 00:00:24,900 --> 00:00:26,902
 É.
-Ok, era legal,
+OK, era legal,
 
 13
 00:00:27,361 --> 00:00:28,362
@@ -63,7 +63,7 @@ antes de você.
 
 14
 00:00:30,656 --> 00:00:32,824
-Paige:
+PAIGE:
 E o sacrifício final -
 
 15
@@ -73,7 +73,7 @@ e brilho labial.
 
 16
 00:00:36,411 --> 00:00:41,166
-Spinner:
+SPINNER:
 E o exílio de abelhinha para a
 terra devastada está oficialmente encerrado.
 
@@ -84,7 +84,7 @@ uma comemoração.
 
 18
 00:00:43,001 --> 00:00:44,294
-Jimmy:
+JIMMY:
 Merece.
 
 19
@@ -98,12 +98,12 @@ nunca esquecerá.
 
 21
 00:00:48,382 --> 00:00:49,842
-Hazel:
+HAZEL:
 Você arrumou uma limusine?
 
 22
 00:00:49,842 --> 00:00:50,884
-Jimmy:
+JIMMY:
 Bem, precisamos de algo
 para nos levar
 
@@ -198,7 +198,7 @@ Pensei que a escola tinha acabado.
 
 44
 00:02:08,462 --> 00:02:10,547
-Simpson:
+SIMPSON:
 Você começou o ano bem,
 
 45
@@ -213,7 +213,7 @@ no auxílio a estudantes-
 
 47
 00:02:15,177 --> 00:02:16,470
-Sean:
+SEAN:
 Estava.
 
 48
@@ -227,7 +227,7 @@ Muito obrigado, sr. Simpson.
 
 50
 00:02:23,352 --> 00:02:25,771
-Simpson:
+SIMPSON:
 Crie um banco de dados de peças
 para a oficina mecânica
 
@@ -246,8 +246,8 @@ O tempo está passando.
 
 54
 00:02:49,503 --> 00:02:51,880
-Joey:
-Ok. Relatórios de crédito,
+JOEY:
+OK. Relatórios de crédito,
 relatórios de crédito...
 
 55
@@ -283,7 +283,7 @@ de eficiência.
 
 62
 00:03:06,979 --> 00:03:07,980
-Joey:
+JOEY:
 É. Se eu fosse,
 
 63
@@ -293,7 +293,7 @@ vinte minutos atrás.
 
 64
 00:03:11,233 --> 00:03:13,026
-Caitlin:
+CAITLIN:
 Somos como duas ervilhas em uma vagem.
 
 65
@@ -345,7 +345,7 @@ para esta reunião.
 75
 00:03:40,179 --> 00:03:43,390
 A... Conversamos no jantar,
-ok?
+OK?
 
 76
 00:03:43,390 --> 00:03:44,016
@@ -357,7 +357,7 @@ Tchau.
 
 78
 00:03:50,647 --> 00:03:52,316
-Spinner:
+SPINNER:
 Ah, Jimmy...
 
 79
@@ -367,7 +367,7 @@ do banheiro?
 
 80
 00:03:55,360 --> 00:03:57,988
-Jimmy:
+JIMMY:
 É que esta coisa não
 está servindo direito.
 
@@ -387,7 +387,7 @@ O que os homens indianos usam.
 
 84
 00:04:03,160 --> 00:04:04,244
-Jimmy:
+JIMMY:
 Não, não.
 
 85
@@ -411,12 +411,12 @@ Trabalho desleixado, cara.
 
 89
 00:04:25,849 --> 00:04:28,227
-Jimmy:
+JIMMY:
 Então eu estou bem, certo?
 
 90
 00:04:28,227 --> 00:04:29,853
-Spinner: É, cara,
+SPINNER: É, cara,
 você está ótimo.
 
 91
@@ -440,7 +440,7 @@ Espero que sim.
 
 95
 00:04:58,882 --> 00:05:00,217
-Duke:
+DUKE:
 Olá, garotas.
 
 96
@@ -481,7 +481,7 @@ Cuidado com o vestido.
 
 104
 00:05:45,679 --> 00:05:47,347
-Tomas:
+TOMAS:
 Toalhas dele e dela?
 
 105
@@ -594,7 +594,7 @@ nem por nada.
 
 129
 00:06:55,123 --> 00:06:58,752
-Simpson:
+SIMPSON:
 O banco de dados
 parece estar funcionando.
 
@@ -673,7 +673,7 @@ Sr. Simpson...
 
 146
 00:07:41,044 --> 00:07:41,879
-Simpson:
+SIMPSON:
 Você costumava vir a mim
 com problemas,
 
@@ -758,7 +758,7 @@ incrível.
 
 165
 00:08:55,202 --> 00:08:56,411
-Paige:
+PAIGE:
 Mais como incrivelmente medíocre,
 
 166
@@ -767,12 +767,12 @@ Então vamos embora.
 
 167
 00:08:58,789 --> 00:09:01,291
-Jimmy:
+JIMMY:
 Qual é o problema de vocês duas?
 
 168
 00:09:01,291 --> 00:09:02,417
-Ok, hum...
+OK, hum...
 
 169
 00:09:02,417 --> 00:09:03,418
@@ -785,7 +785,7 @@ para trás.
 
 171
 00:09:08,423 --> 00:09:09,550
-Jimmy:
+JIMMY:
 A... Garçom?
 
 172
@@ -795,7 +795,7 @@ no nome de Brooks.
 
 173
 00:09:15,514 --> 00:09:18,725
-Garçom:
+GARÇOM:
 Mesa para quatro.
 Por aqui.
 
@@ -912,7 +912,7 @@ Joey, eu recusei.
 
 199
 00:10:28,462 --> 00:10:29,505
-Joey:
+JOEY:
 O quê?
 
 200
@@ -961,28 +961,28 @@ eu tenho que ir.
 
 210
 00:11:23,809 --> 00:11:26,019
-Dylan:
+DYLAN:
 Eu acho perfeito, Marco.
 
 211
 00:11:26,019 --> 00:11:28,355
-Marco:
+MARCO:
 É, quase perfeito.
 
 212
 00:11:40,033 --> 00:11:42,369
-Emma:
+EMMA:
 Não acredito que isso
 é o nosso ginásio.
 
 213
 00:11:42,369 --> 00:11:44,872
-Manny:
+MANNY:
 Eu sei. Eles fizeram um trabalho incrível.
 
 214
 00:11:44,872 --> 00:11:45,747
-Jt:
+JT:
 Mas eles não estão se saindo
 muito bem
 
@@ -1006,12 +1006,12 @@ Vou até a loja.
 
 219
 00:12:03,348 --> 00:12:04,349
-Sean:
+SEAN:
 Sr. Simpson...
 
 220
 00:12:13,442 --> 00:12:15,485
-Ok, em uma escala de um a dez,
+OK, em uma escala de um a dez,
 
 221
 00:12:15,485 --> 00:12:17,404
@@ -1045,17 +1045,17 @@ Paige?
 
 228
 00:12:54,650 --> 00:12:56,235
-Jimmy:
+JIMMY:
 Hazel, eu te pago depois.
 
 229
 00:12:56,235 --> 00:12:57,861
-Hazel:
+HAZEL:
 Sem problemas, a sério.
 
 230
 00:12:57,861 --> 00:12:59,821
-Duke:
+DUKE:
 Eu juro que paguei
 aquelas multas de estacionamento -
 
@@ -1069,7 +1069,7 @@ Fui enrolado!
 
 233
 00:13:04,451 --> 00:13:07,120
-Paige:
+PAIGE:
 Bem, vamos começar a andar.
 
 234
@@ -1170,7 +1170,7 @@ Tomas. Sim.
 
 255
 00:14:20,903 --> 00:14:22,654
-Tomas:
+TOMAS:
 Esta tarde você tinha quase
 certeza de que não queria.
 
@@ -1337,7 +1337,7 @@ do que eu disse?
 
 292
 00:16:15,851 --> 00:16:19,188
-Sean:
+SEAN:
 A cabeça pode até estar trincada.
 
 293
@@ -1364,7 +1364,7 @@ Então?
 
 298
 00:16:34,870 --> 00:16:37,039
-Sean:
+SEAN:
 Então eu lhe devo uma.
 
 299
@@ -1428,7 +1428,7 @@ Acho que sim.
 
 312
 00:17:36,723 --> 00:17:39,768
-Marco:
+MARCO:
 Isso aí!
 Shubha raatri, Degrassi,
 
@@ -1463,12 +1463,12 @@ urnas de votação-
 
 319
 00:17:52,823 --> 00:17:53,907
-Liberty:
+LIBERTY:
 Fogo!
 
 320
 00:17:57,953 --> 00:18:00,414
-Simpson:
+SIMPSON:
 Certo, pessoal,
 vocês conhecem o procedimento.
 
@@ -1492,7 +1492,7 @@ as pessoas estão gritando)
 
 325
 00:18:32,779 --> 00:18:33,989
-Simpson:
+SIMPSON:
 Pessoal, continuem andando, por favor.
 
 326
@@ -1538,7 +1538,7 @@ Por enquanto.
 
 335
 00:20:25,142 --> 00:20:26,518
-Marco:
+MARCO:
 Olha, isso é ótimo
 e tudo,
 
@@ -1588,7 +1588,7 @@ Eu quis dizer com você.
 
 345
 00:20:48,415 --> 00:20:50,125
-Jimmy:
+JIMMY:
 Esta noite era para eu te mostrar
 
 346

@@ -6,34 +6,34 @@ ALUNOS:
 2
 00:00:06,173 --> 00:00:07,341
 SPINNER:
-VAMOS LÁ, DEGRASSI,
+Vamos lá, Degrassi,
 
 3
 00:00:07,424 --> 00:00:08,926
-MERGULHEM O IDIOTA!
+mergulhem o idiota!
 
 4
 00:00:10,177 --> 00:00:11,011
 LINUS:
-EI...
+Ei...
 
 5
 00:00:11,094 --> 00:00:12,513
-QUER TENTAR A SORTE?
+Quer tentar a sorte?
 
 6
 00:00:12,596 --> 00:00:14,598
-É SÓ UM DÓLAR
-POR BOLA.
+É só um dólar
+por bola.
 
 7
 00:00:14,681 --> 00:00:16,266
-VOCÊ ESTÁ ME DIZENDO QUE EU POSSO
-JOGAR BOLAS NELE
+Você está me dizendo que eu posso
+jogar bolas nele
 
 8
 00:00:16,350 --> 00:00:17,434
-PARA CARIDADE?
+para caridade?
 
 9
 00:00:17,518 --> 00:00:18,435
@@ -41,20 +41,20 @@ PARA CARIDADE?
 
 10
 00:00:18,519 --> 00:00:19,311
-VAMOS LÁ, POR QUE NÃO?
+Vamos lá, por que não?
 
 11
 00:00:21,522 --> 00:00:23,941
 OK.
-VOU TENTAR MINHA SORTE.
+Vou tentar minha sorte.
 
 12
 00:00:24,733 --> 00:00:26,235
-AQUI ESTÃO CINCO.
+Aqui estão cinco.
 
 13
 00:00:27,903 --> 00:00:28,529
-OBRIGADO.
+Obrigado.
 
 14
 00:00:28,612 --> 00:00:29,029
@@ -63,72 +63,72 @@ OBRIGADO.
 15
 00:00:30,072 --> 00:00:31,448
 SPINNER:
-MOSTRE O QUE VOCÊ TEM, JIMMY!
+Mostre o que você tem, Jimmy!
 
 16
 00:00:38,622 --> 00:00:40,457
-SIM!
-PRIMEIRA VEZ HOJE!
+Sim!
+Primeira vez hoje!
 
 17
 00:00:42,084 --> 00:00:43,585
-NÃO SERÁ A ÚLTIMA.
+Não será a última.
 
 18
 00:00:58,267 --> 00:01:00,185
-BEM, ISSO FOI DIVERTIDO.
+Bem, isso foi divertido.
 
 19
 00:01:00,269 --> 00:01:01,854
-ESTOU COM VONTADE DE AJUDAR,
-ENTÃO QUE TAL MAIS DEZ?
+Estou com vontade de ajudar,
+então que tal mais dez?
 
 20
 00:01:02,646 --> 00:01:04,022
-ACHO QUE O SPINNER
-PRECISA DE UMA PAUSA.
+Acho que o Spinner
+precisa de uma pausa.
 
 21
 00:01:04,106 --> 00:01:05,399
-ACHO QUE O GAVIN
-ESTÁ BEM.
+Acho que o gavin
+está bem.
 
 22
 00:01:05,482 --> 00:01:06,441
 OK.
-ESTOU SÓ AQUECENDO.
+Estou só aquecendo.
 
 23
 00:01:06,525 --> 00:01:08,944
-NÃO, JIM, OLHA.
-ELE ESTÁ CONGELANDO.
+Não, jim, olha.
+Ele está congelando.
 
 24
 00:01:09,653 --> 00:01:10,821
-EU SEI QUE VOCÊ ODEIA O CARA,
+Eu sei que você odeia o cara,
 OK?
 
 25
 00:01:10,904 --> 00:01:12,197
-MAS HOJE,
-DÉ UMA FOLGA PARA ELE.
+Mas hoje,
+dé uma folga para ele.
 
 26
 00:01:13,448 --> 00:01:14,408
-TÁ BOM.
-TANTO FAZ.
+Tá bom.
+Tanto faz.
 
 27
 00:01:20,163 --> 00:01:21,582
-VALEU, CARA, NÉ?
+Valeu, cara, né?
 
 28
 00:01:21,665 --> 00:01:22,916
-VOCÊ SALVOU MINHA PELE.
+Você salvou minha pele.
 
 29
 00:01:23,000 --> 00:01:24,334
-ATÉ MAIS, SPINNER.
+Até mais, Spinner.
 
 30
 00:01:32,342 --> 00:01:33,844
@@ -182,47 +182,47 @@ nos visite em: teendle.win
 42
 00:02:17,554 --> 00:02:19,097
 SPINNER:
-GAROTAS, POSSO INTERESSÁ-LAS
+Garotas, posso interessá-las
 
 43
 00:02:19,181 --> 00:02:21,350
-NESTE INTERESSANTE PANFLETO
-SOBRE JESUS?
+neste interessante panfleto
+sobre Jesus?
 
 44
 00:02:21,391 --> 00:02:22,976
 PAIGE:
-HUM... SPINNER?
+Hum... Spinner?
 
 45
 00:02:23,060 --> 00:02:24,478
-POSSO SUGERIR METADONA
+Posso sugerir metadona
 
 46
 00:02:24,561 --> 00:02:27,564
-PARA, AH... CHUTAR
-O VÍCIO CRISTÃO?
+para, ah... chutar
+o vício cristão?
 
 47
 00:02:27,648 --> 00:02:29,358
-NÃO É UM VÍCIO,
-PAIGE.
+Não é um vício,
+Paige.
 
 48
 00:02:29,441 --> 00:02:32,277
-ISTO É PARA A VIDA TODA
-E ALÉM.
+Isto é para a vida toda
+e além.
 
 49
 00:02:33,570 --> 00:02:35,822
 DANNY:
-SEM SEUS SAPATOS
-E SUA BOLSA?
+Sem seus sapatos
+e sua bolsa?
 
 50
 00:02:35,906 --> 00:02:37,908
-EU DIRIA...
-MMMM....
+Eu diria...
+mmmm....
 
 51
 00:02:38,742 --> 00:02:39,576
@@ -230,234 +230,234 @@ MMMM....
 
 52
 00:02:41,245 --> 00:02:43,413
-TALVEZ SE EU ESTIVESSE CARREGANDO
-UMA CRIANÇA DE 8 ANOS INTEIRA!
+Talvez se eu estivesse carregando
+uma criança de 8 anos inteira!
 
 53
 00:02:44,665 --> 00:02:46,500
-A PLACA DIZ "ADIVINHE".
+A placa diz "adivinhe".
 
 54
 00:02:46,583 --> 00:02:47,626
-EU ADIVINHEI.
+Eu adivinhei.
 
 55
 00:02:48,210 --> 00:02:49,711
-DEREK,
-SEU AMIGO É UM IDIOTA.
+Derek,
+seu amigo é um idiota.
 
 56
 00:02:49,795 --> 00:02:51,129
-EU SEI.
+Eu sei.
 
 57
 00:02:51,672 --> 00:02:52,673
-ENTÃO, QUÃO MINÚSCULA
-VOCÊ É?
+Então, quão minúscula
+você é?
 
 58
 00:02:52,756 --> 00:02:53,131
-NEM PERGUNTE.
+Nem pergunte.
 
 59
 00:02:53,215 --> 00:02:54,216
-EI!
+Ei!
 
 60
 00:02:54,299 --> 00:02:55,759
-ESTAS SÃO PARA A MAMÃE.
+Estas são para a mamãe.
 
 61
 00:02:55,843 --> 00:02:56,510
-DROGA,
+Droga,
 
 62
 00:02:56,593 --> 00:02:58,846
-E TODA A SUA CAMPANHA
-"FAÇA A SPIKE SE SENTIR MELHOR".
+e toda a sua campanha
+"faça a Spike se sentir melhor".
 
 63
 00:02:58,929 --> 00:03:01,056
-HOJE, EU PRECISO DE TODA AJUDA
-QUE EU PUDER CONSEGUIR.
+Hoje, eu preciso de toda ajuda
+que eu puder conseguir.
 
 64
 00:03:01,139 --> 00:03:04,226
-ERA PARA SER O TERCEIRO
-ANIVERSÁRIO DE CASAMENTO DELA.
+Era para ser o terceiro
+aniversário de casamento dela.
 
 65
 00:03:04,309 --> 00:03:05,394
-MAS EU TENHO
-UMA SURPRESA MAIS TARDE
+Mas eu tenho
+uma surpresa mais tarde
 
 66
 00:03:05,477 --> 00:03:07,020
-QUE REALMENTE VAI
-DEIXÁ-LA FELIZ.
+que realmente vai
+deixá-la feliz.
 
 67
 00:03:07,104 --> 00:03:08,313
-STRIPPER MASCULINO...
+Stripper masculino...
 
 68
 00:03:08,397 --> 00:03:09,022
-REBOLANDO
-MUITO?
+Rebolando
+muito?
 
 69
 00:03:09,106 --> 00:03:11,358
-AH, SIM,
-AH, SIM.
+Ah, sim,
+ah, sim.
 
 70
 00:03:11,441 --> 00:03:12,901
-OK, ACHO QUE TIRÁ-LO
-DO PÚBLICO
+OK, acho que tirá-lo
+do público
 
 71
 00:03:12,985 --> 00:03:13,986
-É UMA BOA IDEIA
-PARA TODOS NÓS.
+é uma boa ideia
+para todos nós.
 
 72
 00:03:15,404 --> 00:03:17,364
 MARCO:
-SEMINÁRIO DE SEXO SEGURO.
+Seminário de sexo seguro.
 
 73
 00:03:17,447 --> 00:03:19,032
-SEXO SEGURO.
+Sexo seguro.
 
 74
 00:03:19,116 --> 00:03:20,450
-AH, OI, TOBY.
-SEMINÁRIO DE SEXO SEGURO.
+Ah, oi, Toby.
+Seminário de sexo seguro.
 
 75
 00:03:20,534 --> 00:03:21,952
-CONFIRA.
+Confira.
 
 76
 00:03:22,035 --> 00:03:22,995
-ESTAMOS DISTRIBUINDO
-CAMISINHAS GRÁTIS.
+Estamos distribuindo
+camisinhas grátis.
 
 77
 00:03:23,078 --> 00:03:24,746
-OOH,
-ESTOU DENTRO.
-EXATAMENTE.
+Ooh,
+estou dentro.
+Exatamente.
 
 78
 00:03:24,830 --> 00:03:26,456
-SEXO SEGURO!
+Sexo seguro!
 
 79
 00:03:26,540 --> 00:03:27,875
 ELLIE:
-OK, EU NÃO ACREDITO
+OK, eu não acredito
 
 80
 00:03:27,958 --> 00:03:29,710
-QUE O CLUBE DA AMIZADE
-LAVOU O CÉREBRO DO SPINNER.
+que o clube da amizade
+lavou o cérebro do Spinner.
 
 81
 00:03:29,793 --> 00:03:30,752
 JIMMY:
-NÃO HÁ MUITO CÉREBRO
-PARA LAVAR-
+Não há muito cérebro
+para lavar-
 
 82
 00:03:30,836 --> 00:03:31,962
 MARCO:
-PESSOAL, ELES NÃO LAVAM O CÉREBRO.
+Pessoal, eles não lavam o cérebro.
 
 83
 00:03:32,045 --> 00:03:33,881
-ELES ESTÃO MUITO OCUPADOS CANTANDO
-E REZANDO E COISAS ASSIM.
+Eles estão muito ocupados cantando
+e rezando e coisas assim.
 
 84
 00:03:33,964 --> 00:03:35,215
 ELLIE:
-TOMATE, TOMATE.
+Tomate, tomate.
 
 85
 00:03:35,299 --> 00:03:37,759
-RELIGIÃO É TÃO CHATO
-E TOSCO.
+Religião é tão chato
+e tosco.
 
 86
 00:03:37,843 --> 00:03:40,053
-ALÔ?
-CATÓLICO AQUI.
+Alô?
+Católico aqui.
 
 87
 00:03:40,137 --> 00:03:42,598
-HUM... MARCO?
-VOCÊ É GAY.
+Hum... Marco?
+Você é gay.
 
 88
 00:03:42,681 --> 00:03:45,225
-E, PORTANTO,
-NÃO POSSO SER CRISTÃO?
+E, portanto,
+não posso ser cristão?
 
 89
 00:03:45,309 --> 00:03:46,602
-TUDO O QUE ESTOU DIZENDO É,
+Tudo o que estou dizendo é,
 
 90
 00:03:46,685 --> 00:03:47,853
-A IGREJA?
+a igreja?
 
 91
 00:03:47,936 --> 00:03:50,063
-NÃO É MUITO A FAVOR DOS GAYS.
+Não é muito a favor dos gays.
 
 92
 00:03:50,147 --> 00:03:51,607
-BEM, AS COISAS VÃO
-MUDAR.
+Bem, as coisas vão
+mudar.
 
 93
 00:03:51,690 --> 00:03:53,817
-SÓ-
-SÓ LEVA TEMPO.
+Só-
+só leva tempo.
 
 94
 00:03:53,901 --> 00:03:55,319
-SEJA LÁ O QUE FOR.
+Seja lá o que for.
 
 95
 00:03:57,029 --> 00:03:59,448
 KIM:
-ACABAMOS DE ARRECADAR US$ 860,00,
+Acabamos de arrecadar us$ 860,00,
 
 96
 00:03:59,531 --> 00:04:01,033
-E É TUDO GRAÇAS A VOCÊ,
-SPIN.
+e é tudo graças a você,
+spin.
 
 97
 00:04:01,116 --> 00:04:03,118
-ISTO VAI COLOCAR COMIDA
-NA BOCA DE MUITAS PESSOAS FAMINAS.
+Isto vai colocar comida
+na boca de muitas pessoas faminas.
 
 98
 00:04:03,202 --> 00:04:04,703
-VOCÊ ARREBENTA.
+Você arrebenta.
 
 99
 00:04:08,165 --> 00:04:09,541
-"DEIXAI BRILHAR A VOSSA LUZ
-DIANTE DOS HOMENS,
+"Deixai brilhar a vossa luz
+diante dos homens,
 
 100
 00:04:09,625 --> 00:04:12,211
-PARA QUE VEJAM
-AS VOSSAS BOAS OBRAS."
+para que vejam
+as vossas boas obras."
 
 101
 00:04:12,294 --> 00:04:13,462
@@ -465,49 +465,49 @@ MATEUS 5:16.
 
 102
 00:04:13,545 --> 00:04:15,756
-ESTOU ORGULHOSA DE VOCÊ,
-SPIN.
+Estou orgulhosa de você,
+spin.
 
 103
 00:04:15,839 --> 00:04:17,341
-TUDO O QUE EU TIVE QUE FAZER
-FOI ME MOLHAR.
+Tudo o que eu tive que fazer
+foi me molhar.
 
 104
 00:04:17,424 --> 00:04:19,301
-É UM PREÇO MUITO
-PEQUENO A PAGAR
+É um preço muito
+pequeno a pagar
 
 105
 00:04:19,384 --> 00:04:21,345
-PARA AJUDAR CRIANÇAS FAMINAS.
+para ajudar crianças faminas.
 
 106
 00:04:21,428 --> 00:04:22,429
-AINDA ASSIM...
+Ainda assim...
 
 107
 00:04:23,013 --> 00:04:25,140
-VOCÊ FEZ UMA GRANDE COISA
-PARA CARIDADE,
+Você fez uma grande coisa
+para caridade,
 
 108
 00:04:25,224 --> 00:04:27,309
-E VOCÊ FEZ O CLUBE DA AMIZADE
-FICAR BEM.
+e você fez o clube da amizade
+ficar bem.
 
 109
 00:04:27,392 --> 00:04:28,810
-VOCÊ É O CARA.
+Você é o cara.
 
 110
 00:04:28,894 --> 00:04:30,270
-EI...
-LIGO PARA VOCÊ MAIS TARDE?
+Ei...
+ligo para você mais tarde?
 
 111
 00:04:30,354 --> 00:04:31,188
-TUDO BEM.
+Tudo bem.
 
 112
 00:04:33,398 --> 00:04:35,651
@@ -516,117 +516,117 @@ TUDO BEM.
 113
 00:04:39,988 --> 00:04:41,031
 SPINNER:
-EI...
+Ei...
 
 114
 00:04:41,740 --> 00:04:43,116
-ESPERO QUE VOCÊ NÃO SE IMPORTE QUE EU PERGUNTE,
+Espero que você não se importe que eu pergunte,
 
 115
 00:04:43,200 --> 00:04:45,994
-MAS, HUM, O QUE VOCÊ ESTÁ FAZENDO
-SENTADO AQUI
+mas, hum, o que você está fazendo
+sentado aqui
 
 116
 00:04:46,078 --> 00:04:46,954
-COMO O JOÃOZINHO DORMINDOQUINHO?
+como o joãozinho dormindoquinho?
 
 117
 00:04:47,037 --> 00:04:49,081
-QUERO DIZER, ONDE ESTÃO
-TODOS OS SEUS AMIGOS?
+Quero dizer, onde estão
+todos os seus amigos?
 
 118
 00:04:50,040 --> 00:04:50,999
-BEM...
+Bem...
 
 119
 00:04:51,708 --> 00:04:56,004
-JIMMY E ELLIE ESTÃO FAZENDO
-AQUELA COISA DE ARTE TIPO 24 HORAS POR DIA, 7 DIAS POR SEMANA.
+Jimmy e Ellie estão fazendo
+aquela coisa de arte tipo 24 horas por dia, 7 dias por semana.
 
 120
 00:04:56,088 --> 00:04:57,214
-PAIGE E ALEX...
+Paige e Alex...
 
 121
 00:04:57,297 --> 00:04:59,675
-PAIGE E ALEX
-SE TRANSFORMARAM EM PALEX.
+Paige e Alex
+se transformaram em palex.
 
 122
 00:05:00,717 --> 00:05:03,387
-E CRAIG ESTÁ EM VANCOUVER
-BUSCANDO FAMA E FORTUNA.
+E Craig está em Vancouver
+buscando fama e fortuna.
 
 123
 00:05:03,470 --> 00:05:06,557
-E EU ESTOU AQUI,
-BUSCANDO TÉDIO.
+E eu estou aqui,
+buscando tédio.
 
 124
 00:05:07,307 --> 00:05:08,225
-É UMA DROGA, CARA.
+É uma droga, cara.
 
 125
 00:05:08,976 --> 00:05:10,018
-HUM, ESCUTE...
+Hum, escute...
 
 126
 00:05:10,102 --> 00:05:11,311
-SE VOCÊ QUISER,
+Se você quiser,
 
 127
 00:05:11,395 --> 00:05:14,439
-PODERÍAMOS, TALVEZ...
-SAIR?
+poderíamos, talvez...
+sair?
 
 128
 00:05:19,194 --> 00:05:19,778
-OU NÃO.
+Ou não.
 
 129
 00:05:20,737 --> 00:05:22,364
-VOCÊ SABE, TANTO FAZ.
+Você sabe, tanto faz.
 
 130
 00:05:25,659 --> 00:05:25,993
-EI!
+Ei!
 
 131
 00:05:27,786 --> 00:05:30,205
-VOCÊ AINDA GOSTA
-DE FILMES IDIOTAS?
+Você ainda gosta
+de filmes idiotas?
 
 132
 00:05:31,874 --> 00:05:34,168
-CARA, QUANTO MAIS IDIOTA
-MELHOR.
+Cara, quanto mais idiota
+melhor.
 
 133
 00:05:40,257 --> 00:05:41,717
 EMMA:
-VAMOS LÁ, MÃE.
-UM POUCO MENOS DE ASPIRADOR DE PÓ,
+Vamos lá, mãe.
+Um pouco menos de aspirador de pó,
 
 134
 00:05:41,800 --> 00:05:43,343
-UM POUCO MAIS DE ALEGRIA!
+um pouco mais de alegria!
 
 135
 00:05:43,427 --> 00:05:45,262
-BROWNIES,
-ELES TRAZEM ALEGRIA.
+Brownies,
+eles trazem alegria.
 
 136
 00:05:45,345 --> 00:05:47,514
-NÃO QUE EU NÃO
-APRECIE O ESFORÇO,
+Não que eu não
+aprecie o esforço,
 
 137
 00:05:47,598 --> 00:05:48,765
-MAS EU ESTOU BEM,
-MESMO.
+mas eu estou bem,
+mesmo.
 
 138
 00:05:50,267 --> 00:05:51,226
@@ -635,1006 +635,1006 @@ MESMO.
 139
 00:05:52,269 --> 00:05:55,606
 EMMA:
-VOCÊ QUER ESFORÇO?
-VÁ ABRIR A PORTA.
+Você quer esforço?
+Vá abrir a porta.
 
 140
 00:06:04,198 --> 00:06:05,199
-SURPRESA!
+Surpresa!
 
 141
 00:06:05,282 --> 00:06:06,450
-CAITLIN!
+Caitlin!
 
 142
 00:06:07,034 --> 00:06:09,578
-DIRETO DE LOS ANGELES,
-QUERIDA.
+Direto de los Angeles,
+querida.
 
 143
 00:06:09,661 --> 00:06:11,413
-SUA COISINHA ESCONDIDA!
+Sua coisinha escondida!
 
 144
 00:06:11,496 --> 00:06:12,831
-VOCÊ NÃO ME DISSE
-QUE ELA ESTAVA VINDO!
+Você não me disse
+que ela estava vindo!
 
 145
 00:06:12,915 --> 00:06:14,625
-BEM, ONDE ESTÁ
-A SURPRESA NISSO?
+Bem, onde está
+a surpresa nisso?
 
 146
 00:06:19,880 --> 00:06:21,924
 MARCO:
-NÃO ACREDITO
+Não acredito
 
 147
 00:06:22,007 --> 00:06:24,510
-QUE ACABAMOS DE PAGAR
-PARA VER AQUELE FILME.
+que acabamos de pagar
+para ver aquele filme.
 
 148
 00:06:24,593 --> 00:06:25,052
-O QUÊ?
+O quê?
 
 149
 00:06:25,135 --> 00:06:27,429
-ACADEMIA DE PALHAÇOS II
-ARREBENTOU, CARA.
+Academia de palhaços II
+arrebentou, cara.
 
 150
 00:06:27,429 --> 00:06:30,349
-QUERO DIZER, VOCÊ TEM...
+Quero dizer, você tem...
 
 151
 00:06:30,349 --> 00:06:32,100
-PALHAÇOS SEXY,
-PERSEGUIÇÕES DE CARRO,
+Palhaços sexy,
+perseguições de carro,
 
 152
 00:06:32,476 --> 00:06:33,685
-DIARREIA EXPLOSIVA.
+diarreia explosiva.
 
 153
 00:06:33,769 --> 00:06:36,980
-O QUE MAIS VOCÊ PODERIA QUERER
-EM UM FILME?
+O que mais você poderia querer
+em um filme?
 
 154
 00:06:37,064 --> 00:06:37,773
-BEM, É BOM VER
+Bem, é bom ver
 
 155
 00:06:37,856 --> 00:06:40,567
-QUE SEU GOSTO PARA FILMES
-NÃO MUDOU.
+que seu gosto para filmes
+não mudou.
 
 156
 00:06:40,651 --> 00:06:41,360
-BEM,
-É BOM VER
+Bem,
+é bom ver
 
 157
 00:06:41,443 --> 00:06:43,362
-QUE SEU GOSTO PARA MODA
-NÃO MUDOU.
+que seu gosto para moda
+não mudou.
 
 158
 00:06:43,445 --> 00:06:47,282
-O SUPER-HERÓI GAY SABE
-QUE VOCÊ PEGOU O CINTO DELE?
+O super-herói gay sabe
+que você pegou o cinto dele?
 
 159
 00:06:47,991 --> 00:06:49,284
 MARCO:
-CARA,
+Cara,
 
 160
 00:06:49,368 --> 00:06:51,995
-VOCÊ NÃO MUDOU
-NADA.
+você não mudou
+nada.
 
 161
 00:06:52,079 --> 00:06:52,871
-EXCETO PELO CABELO.
+Exceto pelo cabelo.
 
 162
 00:06:52,955 --> 00:06:55,582
-E AH...
-GRAÇAS A DEUS POR ISSO.
+E ah...
+graças a Deus por isso.
 
 163
 00:06:55,666 --> 00:06:56,667
-ENGRAÇADO.
+Engraçado.
 
 164
 00:07:01,129 --> 00:07:02,464
-ENTÃO...
-SPINNER,
+Então...
+Spinner,
 
 165
 00:07:05,008 --> 00:07:08,262
-OK, EU TENHO QUE TE PERGUNTAR
-UMA COISA.
+OK, eu tenho que te perguntar
+uma coisa.
 
 166
 00:07:08,345 --> 00:07:09,429
-CLUBE DA AMIZADE.
+Clube da amizade.
 
 167
 00:07:09,513 --> 00:07:12,599
-AGORA, QUAL É A DO
-DISSO?
+Agora, qual é a do
+disso?
 
 168
 00:07:13,809 --> 00:07:14,560
-TUDO BEM.
+Tudo bem.
 
 169
 00:07:14,643 --> 00:07:16,478
-NO COMEÇO DO ANO,
+No começo do ano,
 
 170
 00:07:16,562 --> 00:07:20,566
-MEUS VELHOS AMIGOS NÃO
-QUeriam SABER MEU NOME.
+meus velhos amigos não
+queriam saber meu nome.
 
 171
 00:07:20,649 --> 00:07:23,777
-MAS O CLUBE DA AMIZADE
-ME RECEBEU DE BRAÇOS ABERTOS.
+Mas o clube da amizade
+me recebeu de braços abertos.
 
 172
 00:07:23,861 --> 00:07:26,613
-ELES...
-ELES SÃO COMO UMA FAMÍLIA.
+Eles...
+eles são como uma família.
 
 173
 00:07:28,699 --> 00:07:30,868
-DEVE TER SIDO UMA DROGA
-PARA VOCÊ.
+Deve ter sido uma droga
+para você.
 
 174
 00:07:31,994 --> 00:07:35,038
-A TURMA INTEIRA TE
-IGNORANDO O ANO TODO.
+A turma inteira te
+ignorando o ano todo.
 
 175
 00:07:37,416 --> 00:07:39,334
-ÁGUAS PASSADAS,
-CARA.
+Águas passadas,
+cara.
 
 176
 00:07:39,418 --> 00:07:40,961
-ALÉM DISSO,
-NÃO ESTOU RECLAMANDO,
+Além disso,
+não estou reclamando,
 
 177
 00:07:41,044 --> 00:07:44,047
-DESDE QUE
-VOCÊ E EU ESTEJAMOS BEM.
+desde que
+você e eu estejamos bem.
 
 178
 00:07:44,548 --> 00:07:45,048
-CERTO.
+Certo.
 
 179
 00:07:47,009 --> 00:07:47,926
-ESTAMOS BEM.
+Estamos bem.
 
 180
 00:07:53,765 --> 00:07:55,142
-OBRIGADO PELA VISITA.
+Obrigado pela visita.
 
 181
 00:07:55,225 --> 00:07:56,476
-AJUDA.
+Ajuda.
 
 182
 00:07:56,560 --> 00:07:59,313
-ENTÃO, COMO VOCÊ ESTÁ?
-DE VERDADE?
+Então, como você está?
+De verdade?
 
 183
 00:07:59,396 --> 00:08:01,815
-O QUE ESTÁ ACONTECENDO
-ENTRE VOCÊ E O SNAKE?
+O que está acontecendo
+entre você e o Snake?
 
 184
 00:08:01,899 --> 00:08:03,859
-BEM, EU NÃO VOU
-FICAR ESPERANDO
+Bem, eu não vou
+ficar esperando
 
 185
 00:08:03,942 --> 00:08:07,070
-ENQUANTO ELE CONTEMPLA
-SEU UMBIGO,
+enquanto ele contempla
+seu umbigo,
 
 186
 00:08:07,154 --> 00:08:10,532
-TENTANDO DESCOBRIR
-O SENTIDO DA VIDA.
+tentando descobrir
+o sentido da vida.
 
 187
 00:08:10,616 --> 00:08:11,867
-UM BRINDE A SEGUIR EM FRENTE.
+Um brinde a seguir em frente.
 
 188
 00:08:12,951 --> 00:08:14,453
-A SEGUIR EM FRENTE.
+A seguir em frente.
 
 189
 00:08:14,536 --> 00:08:17,664
-E À MELHOR FESTA DE
-NÃO ANIVERSÁRIO DE TODAS.
+E à melhor festa de
+não aniversário de todas.
 
 190
 00:08:17,748 --> 00:08:19,917
-MINHA MELHOR AMIGA,
-MINHAS GAROTAS,
+Minha melhor amiga,
+minhas garotas,
 
 191
 00:08:20,000 --> 00:08:21,752
-BROWNIES, VINHO.
+brownies, vinho.
 
 192
 00:08:22,753 --> 00:08:24,838
-O QUE MAIS
-EU PODERIA PEDIR?
+O que mais
+eu poderia pedir?
 
 193
 00:08:24,922 --> 00:08:26,507
-UM CARA GOSTOSO
-DE TANGA
+Um cara gostoso
+de tanga
 
 194
 00:08:26,590 --> 00:08:29,593
-REBOLANDO
-MUITO, NÉ?
+rebolando
+muito, né?
 
 195
 00:08:30,761 --> 00:08:32,387
 SIMPSON:
-OLÁ!
+Olá!
 
 196
 00:08:32,471 --> 00:08:34,097
-TEM ALGUÉM EM CASA?
+Tem alguém em casa?
 
 197
 00:08:37,935 --> 00:08:39,019
-CAITLIN, OI!
+Caitlin, oi!
 
 198
 00:08:40,854 --> 00:08:42,648
-QUE GENTILEZA DE LOS ANGELES NOS ENVIAR
-UM POUCO DE SOL!
+Que gentileza de los Angeles nos enviar
+um pouco de sol!
 
 199
 00:08:43,023 --> 00:08:44,358
-OI, ARCHIE.
+Oi, Archie.
 
 200
 00:08:45,025 --> 00:08:47,236
-VOCÊ NÃO PODE SIMPLESMENTE
-INVADIR AQUI A QUALQUER HORA.
+Você não pode simplesmente
+invadir aqui a qualquer hora.
 
 201
 00:08:47,319 --> 00:08:48,779
-DESCULPE.
+Desculpe.
 
 202
 00:08:48,862 --> 00:08:50,531
-É SÓ QUE, HUM...
+É só que, hum...
 
 203
 00:08:50,614 --> 00:08:52,699
-EU ENCOMENDEI ISSO PARA VOCÊ
-HÁ MESES
+Eu encomendei isso para você
+há meses
 
 204
 00:08:52,783 --> 00:08:53,951
-PARA O NOSSO...
+para o nosso...
 
 205
 00:08:54,826 --> 00:08:55,577
-VOCÊ SABE.
+Você sabe.
 
 206
 00:08:56,453 --> 00:08:57,788
-EU PENSEI QUE TALVEZ
-VOCÊ DEVERIA FICAR COM ELE.
+Eu pensei que talvez
+você deveria ficar com ele.
 
 207
 00:09:04,837 --> 00:09:07,506
-EU SÓ...
-EU VOU DEIXAR ISSO AQUI.
+Eu só...
+eu vou deixar isso aqui.
 
 208
 00:09:28,569 --> 00:09:30,404
 SPIKE:
-SAFIRA.
+Safira.
 
 209
 00:09:31,113 --> 00:09:32,364
-MINHA PEDRA DE NASCIMENTO.
+Minha pedra de nascimento.
 
 210
 00:09:34,449 --> 00:09:35,492
-É PERFEITO.
+É perfeito.
 
 211
 00:09:37,327 --> 00:09:39,329
-É ABSOLUTAMENTE PERFEITO.
+É absolutamente perfeito.
 
 212
 00:09:43,500 --> 00:09:44,668
-PERFEITO.
+Perfeito.
 
 213
 00:09:46,086 --> 00:09:47,087
 LINUS:
-EI, EU QUERO AGRADECER A TODOS
+Ei, eu quero agradecer a todos
 
 214
 00:09:47,171 --> 00:09:48,589
-POR VIREM
-TÃO CEDO ESTA MANHÃ,
+por virem
+tão cedo esta manhã,
 
 215
 00:09:48,672 --> 00:09:50,465
-MAS, HUM...
+mas, hum...
 
 216
 00:09:50,549 --> 00:09:52,718
-TEMOS UM PROBLEMA SÉRIO
-EM MÃOS.
+Temos um problema sério
+em mãos.
 
 217
 00:09:54,136 --> 00:09:55,387
-ESTOU ENOJADO...
+Estou enojado...
 
 218
 00:09:56,013 --> 00:10:00,267
-QUE A ESCOLA DEIXARIA
-MARCO DEL ROSSI COMANDAR ISSO.
+Que a escola deixaria
+Marco del rossi comandar isso.
 
 219
 00:10:01,226 --> 00:10:03,604
 DARCY:
-MAS A ESCOLA PROMOVE
-SEXO SEGURO.
+Mas a escola promove
+sexo seguro.
 
 220
 00:10:04,021 --> 00:10:04,605
-POR FAVOR.
+Por favor.
 
 221
 00:10:04,688 --> 00:10:06,106
-TODOS SABEM QUE SEXO SEGURO
+Todos sabem que sexo seguro
 
 222
 00:10:06,190 --> 00:10:08,192
-É APENAS UM CÓDIGO
-PARA SEXO PROMISCUIDADE.
+é apenas um código
+para sexo promiscuidade.
 
 223
 00:10:08,775 --> 00:10:10,402
 LINUS:
-"DIGA SIM AO SEXO SEGURO."
+"Diga sim ao sexo seguro."
 
 224
 00:10:10,485 --> 00:10:11,528
-O QUE É ISSO?
+O que é isso?
 
 225
 00:10:12,696 --> 00:10:15,032
-NÃO HÁ MENÇÃO
-DE ABSTINÊNCIA.
+Não há menção
+de abstinência.
 
 226
 00:10:15,115 --> 00:10:16,491
 SPINNER:
-É, MAS NÃO EXISTE,
+É, mas não existe,
 
 227
 00:10:16,575 --> 00:10:18,702
-TIPO, LIBERDADE DE EXPRESSÃO
-OU ALGO ASSIM?
+tipo, liberdade de expressão
+ou algo assim?
 
 228
 00:10:18,785 --> 00:10:20,162
-VOCÊ ESTÁ CERTO,
-EXISTE.
+Você está certo,
+existe.
 
 229
 00:10:20,245 --> 00:10:21,830
-ELE É LIVRE PARA FALAR
-SOBRE SEXO IMORAL
+Ele é livre para falar
+sobre sexo imoral
 
 230
 00:10:21,914 --> 00:10:23,540
-E NÓS SOMOS LIVRES
-PARA TENTAR IMPEDI-LO.
+e nós somos livres
+para tentar impedi-lo.
 
 231
 00:10:25,209 --> 00:10:27,961
-OK, OLHA, MARCO...
-ELE É MEU AMIGO.
+OK, olha, Marco...
+ele é meu amigo.
 
 232
 00:10:28,545 --> 00:10:29,880
-E É POR ISSO
-QUE NÓS INDICAMOS VOCÊ
+E é por isso
+que nós indicamos você
 
 233
 00:10:29,963 --> 00:10:31,381
-PARA CONVENCÊ-LO A
-CANCELAR ISSO.
+para convencê-lo a
+cancelar isso.
 
 234
 00:10:31,548 --> 00:10:32,257
-QUEM SÃO "NÓS"?
+Quem são "nós"?
 
 235
 00:10:33,884 --> 00:10:36,595
 DARCY:
-EU NÃO VOTEI NISSO.
+Eu não votei nisso.
 
 236
 00:10:36,678 --> 00:10:39,556
-EU ACHEI QUE ESTE CLUBE ERA SOBRE
-TOLERÂNCIA E RESPEITO.
+Eu achei que este clube era sobre
+tolerância e respeito.
 
 237
 00:10:40,641 --> 00:10:43,310
-AH, E QUANTO A AMAR
-AO PRÓXIMO COMO A SI MESMO?
+Ah, e quanto a amar
+ao próximo como a si mesmo?
 
 238
 00:10:43,393 --> 00:10:44,520
 LINUS:
-NÓS ACREDITAMOS NISSO.
+Nós acreditamos nisso.
 
 239
 00:10:44,603 --> 00:10:46,688
-MAS TAMBÉM ACREDITAMOS
-NA ABSTINÊNCIA,
+Mas também acreditamos
+na abstinência,
 
 240
 00:10:46,772 --> 00:10:48,357
-E CAMISINHAS FAZEM OS JOVENS
-TRANSAR.
+e camisinhas fazem os jovens
+transar.
 
 241
 00:10:50,567 --> 00:10:51,652
-DARCY...
+Darcy...
 
 242
 00:10:51,735 --> 00:10:54,738
-ESTE SEMINÁRIO VAI CONTRA
-NOSSOS VALORES.
+Este seminário vai contra
+nossos valores.
 
 243
 00:10:55,989 --> 00:10:57,199
 OK?
-TEMOS QUE IMPEDIR,
+Temos que impedir,
 
 244
 00:10:57,282 --> 00:10:58,408
-E O SPINNER É O NOSSO CARA.
+e o Spinner é o nosso cara.
 
 245
 00:10:59,326 --> 00:11:00,160
 SPINNER:
-NÃO TENHA TANTA CERTEZA.
+Não tenha tanta certeza.
 
 246
 00:11:00,244 --> 00:11:02,037
-MARCO VAI PIRAR.
+Marco vai pirar.
 
 247
 00:11:02,120 --> 00:11:04,623
-OLHA, VOCÊ ESTÁ CONOSCO
-OU NÃO?
+Olha, você está conosco
+ou não?
 
 248
 00:11:14,383 --> 00:11:15,384
-BOM DIA,
+Bom dia,
 
 249
 00:11:15,467 --> 00:11:18,303
-CAROS MEMBROS DA PIOR
-EQUIPE DE ANIMAÇÃO DE TODAS.
+caros membros da pior
+equipe de animação de todas.
 
 250
 00:11:18,387 --> 00:11:20,013
 EMMA:
-ONDE ESTÁ NOSSA VÍTIMA?
+Onde está nossa vítima?
 
 251
 00:11:20,097 --> 00:11:21,932
-ELA FOI
-AO SALÃO CEDO.
+Ela foi
+ao salão cedo.
 
 252
 00:11:22,015 --> 00:11:23,559
-PROVAVELMENTE PARA ENGOLIR TINTURA.
+Provavelmente para engolir tintura.
 
 253
 00:11:24,059 --> 00:11:24,935
-MAS ESTOU PENSANDO
+Mas estou pensando
 
 254
 00:11:25,018 --> 00:11:26,353
-EM COMO DAR
-À EQUIPE DE ANIMAÇÃO
+em como dar
+à equipe de animação
 
 255
 00:11:26,436 --> 00:11:27,604
-UM GRANDE RETORNO.
+um grande retorno.
 
 256
 00:11:28,063 --> 00:11:29,606
 (SUSSURRANDO)
-STRIPPER MASCULINO.
+Stripper masculino.
 
 257
 00:11:29,690 --> 00:11:31,525
 CAITLIN:
-ATÉ AGORA, EU TENHO, AH...
+Até agora, eu tenho, ah...
 
 258
 00:11:31,608 --> 00:11:32,818
-MARATONA DE FILMES DE GAROTAS,
+Maratona de filmes de garotas,
 
 259
 00:11:32,901 --> 00:11:34,027
-NOITE DE ARTESANATO,
+noite de artesanato,
 
 260
 00:11:34,111 --> 00:11:36,321
-PINTURA FACIAL
-E ALGODÃO DOCE.
+pintura facial
+e algodão doce.
 
 261
 00:11:40,117 --> 00:11:41,827
-É, EU SEI,
-NÃO TENHO NADA.
+É, eu sei,
+não tenho nada.
 
 262
 00:11:43,412 --> 00:11:44,788
-EU TENHO UMA IDEIA!
+Eu tenho uma ideia!
 
 263
 00:11:45,622 --> 00:11:47,541
-QUE TAL CONTRATARmos
-UM STRIPPER MASCULINO?
+Que tal contratarmos
+um stripper masculino?
 
 264
 00:11:48,000 --> 00:11:49,543
-CALA A BOCA
-LOGO?!
+Cala a boca
+logo?!
 
 265
 00:11:50,752 --> 00:11:53,088
-NÃO TEM COMO ELA FICAR
-SÉRIA COM ISSO.
+Não tem como ela ficar
+séria com isso.
 
 266
 00:11:53,172 --> 00:11:54,673
-É UMA ÓTIMA IDEIA!
+É uma ótima ideia!
 
 267
 00:11:55,716 --> 00:11:56,633
-ÓTIMA IDEIA?
+Ótima ideia?
 
 268
 00:11:56,717 --> 00:11:58,802
 CAITLIN:
-ME DÊ AS PÁGINAS AMARELAS
-E O TELEFONE.
+Me dê as páginas amarelas
+e o telefone.
 
 269
 00:11:58,886 --> 00:12:00,721
-VAMOS DAR UMA FESTA!
+Vamos dar uma festa!
 
 270
 00:12:00,804 --> 00:12:01,221
-WOO!
+Woo!
 
 271
 00:12:04,433 --> 00:12:06,351
 CAITLIN:
-AH, SIM!
+Ah, sim!
 
 272
 00:12:08,312 --> 00:12:09,938
 SPINNER:
-AH, EU-EU PRECISO FALAR COM VOCÊ
-SOBRE UMA COISA.
+Ah, eu-eu preciso falar com você
+sobre uma coisa.
 
 273
 00:12:10,022 --> 00:12:10,814
-VOCÊ TEM UM SEGUNDO?
+Você tem um segundo?
 
 274
 00:12:10,898 --> 00:12:11,732
-NÃO, SPIN.
+Não, spin.
 
 275
 00:12:11,815 --> 00:12:14,193
-AGORA NÃO É UMA BOA HORA.
+Agora não é uma boa hora.
 
 276
 00:12:14,276 --> 00:12:16,612
-OK, MAS SÓ
-ESSE SEMINÁRIO,
+OK, mas só
+esse seminário,
 
 277
 00:12:17,529 --> 00:12:20,782
-VOCÊ ACHA QUE TALVEZ
-SEJA UM POUCO DEMAIS?
+você acha que talvez
+seja um pouco demais?
 
 278
 00:12:20,866 --> 00:12:22,492
-O QUE EXATAMENTE
-É UM POUCO DEMAIS?
+O que exatamente
+é um pouco demais?
 
 279
 00:12:22,576 --> 00:12:25,120
-CARA, VOCÊS ESTÃO DISTRIBUINDO
-CAMISINHAS.
+Cara, vocês estão distribuindo
+camisinhas.
 
 280
 00:12:25,204 --> 00:12:27,122
-SIM. ESTAMOS PROMOVER
-SEXO SEGURO.
+Sim. Estamos promover
+sexo seguro.
 
 281
 00:12:29,208 --> 00:12:30,209
-NÃO FAÇA ISSO.
+Não faça isso.
 
 282
 00:12:31,960 --> 00:12:32,878
-COMO É?
+Como é?
 
 283
 00:12:34,046 --> 00:12:36,548
-CANCELA O SEMINÁRIO,
+Cancela o seminário,
 OK?
 
 284
 00:12:37,132 --> 00:12:38,175
-O QUÊ?!
+O quê?!
 
 285
 00:12:38,258 --> 00:12:39,384
-SPIN, ME DÁ...
+Spin, me dá...
 
 286
 00:12:39,468 --> 00:12:40,552
-ME DÁ
-UM BOM MOTIVO POR QUÊ?
+Me dá
+um bom motivo por quê?
 
 287
 00:12:42,137 --> 00:12:44,765
-CAMISINHAS INCENTIVAM OS JOVENS
-A TRANSAR, CARA.
+Camisinhas incentivam os jovens
+a transar, cara.
 
 288
 00:12:44,848 --> 00:12:45,807
-AH... UAU...
+Ah... uau...
 
 289
 00:12:45,891 --> 00:12:46,934
-NOSSA, ISSO É RIDÍCULO.
+Nossa, isso é ridículo.
 
 290
 00:12:47,017 --> 00:12:48,143
-DE ONDE VOCÊ TIROU
-ISSO, HEIN?
+De onde você tirou
+isso, hein?
 
 291
 00:12:48,227 --> 00:12:50,479
-ALGUM PANFLETO IDIOTA?
+Algum panfleto idiota?
 
 292
 00:12:51,021 --> 00:12:52,481
-EI, EU NÃO QUERIA SER CHATO,
+Ei, eu não queria ser chato,
 
 293
 00:12:52,564 --> 00:12:55,651
-MAS O QUE VOCÊ ESTÁ FAZENDO
-É IMORAL, MARCO.
+mas o que você está fazendo
+é imoral, Marco.
 
 294
 00:12:55,734 --> 00:12:59,196
-QUEM VOCÊ PENSA QUE É
-PARA DIZER ISSO, SPIN?
+Quem você pensa que é
+para dizer isso, spin?
 
 295
 00:12:59,279 --> 00:13:01,990
-CARA, ESTÁ NA BÍBLIA.
+Cara, está na Bíblia.
 
 296
 00:13:02,074 --> 00:13:03,784
-ISSO É ERRADO, OK?
+Isso é errado, OK?
 
 297
 00:13:03,867 --> 00:13:05,369
-ISSO É PECADO.
+Isso é pecado.
 
 298
 00:13:06,537 --> 00:13:09,164
-NOSSA.
-O JIMMY ESTAVA TÃO CERTO.
+Nossa.
+O Jimmy estava tão certo.
 
 299
 00:13:11,667 --> 00:13:13,627
-EU NUNCA DEVERIA TER TE DADO
-UMA SEGUNDA CHANCE.
+Eu nunca deveria ter te dado
+uma segunda chance.
 
 300
 00:13:20,008 --> 00:13:21,385
 HATZILAKOS:
-CERTO.
+Certo.
 
 301
 00:13:21,468 --> 00:13:24,304
-EU APROVEI O EVENTO.
-ENTÃO, QUAL É O PROBLEMA?
+Eu aprovei o evento.
+Então, qual é o problema?
 
 302
 00:13:24,388 --> 00:13:25,889
-ELES ESTÃO DISTRIBUINDO CAMISINHAS,
-SRTA. H.
+Eles estão distribuindo camisinhas,
+Srta. H.
 
 303
 00:13:25,973 --> 00:13:28,851
-ISSO VAI FAZER OS JOVENS
-SAÍREM CORRENDO PARA TRANSAR.
+Isso vai fazer os jovens
+saírem correndo para transar.
 
 304
 00:13:29,351 --> 00:13:32,938
-DISTRIBUIR CAMISINHAS
-NÃO FAZ OS JOVENS TRANSAR.
+Distribuir camisinhas
+não faz os jovens transar.
 
 305
 00:13:33,021 --> 00:13:35,274
-VOCÊS DOIS SABEM QUE
-ALGUNS ADOLESCENTES TRANSAM.
+Vocês dois sabem que
+alguns adolescentes transam.
 
 306
 00:13:35,357 --> 00:13:37,192
 LINUS:
-E ALGUNS NÃO.
+E alguns não.
 
 307
 00:13:37,818 --> 00:13:39,278
-ACREDITAMOS
-NA ABSTINÊNCIA.
+Acreditamos
+na abstinência.
 
 308
 00:13:39,361 --> 00:13:41,405
 HATZILAKOS:
-BEM, NEM TODO ADOLESCENTE ACREDITA.
+Bem, nem todo adolescente acredita.
 
 309
 00:13:41,488 --> 00:13:43,615
-TIVEMOS UM SURTO DE GONORREIA
-NA ESCOLA NO ANO PASSADO,
+Tivemos um surto de gonorreia
+na escola no ano passado,
 
 310
 00:13:43,699 --> 00:13:45,826
-ENTÃO, SE DISTRIBUIR CAMISINHAS
-AJUDAR A EVITAR ISSO,
+então, se distribuir camisinhas
+ajudar a evitar isso,
 
 311
 00:13:45,909 --> 00:13:47,578
-ENTÃO EU SOU A FAVOR.
+então eu sou a favor.
 
 312
 00:13:53,709 --> 00:13:54,918
-SRTA. HATZILAKOS,
+Srta. Hatzilakos,
 
 313
 00:13:55,002 --> 00:13:57,337
-POR FAVOR,
-CANCELA ESSA COISA.
+por favor,
+cancela essa coisa.
 
 314
 00:13:57,421 --> 00:13:58,964
-É-É ERRADO.
+É-é errado.
 
 315
 00:13:59,047 --> 00:14:00,799
-RECEIO
-QUE NÃO CONCORDAMOS,
+Receio
+que não concordamos,
 
 316
 00:14:00,883 --> 00:14:03,302
-E EU NÃO VOU CANCELAR.
+e eu não vou cancelar.
 
 317
 00:14:03,385 --> 00:14:06,054
-EU PENSEI QUE VOCÊ FOSSE
-UMA BOA CRISTÃ.
+Eu pensei que você fosse
+uma boa cristã.
 
 318
 00:14:06,138 --> 00:14:08,432
-VOCÊ ESTÁ EM TERRENO
-MUITO PERIGOSO AGORA, GAVIN.
+Você está em terreno
+muito perigoso agora, gavin.
 
 319
 00:14:08,515 --> 00:14:09,641
-NÃO ME FAÇA ME ARREPENDER
+Não me faça me arrepender
 
 320
 00:14:09,725 --> 00:14:11,059
-DE PERMITIR QUE VOCÊ VOLTASSE
-PARA ESTA ESCOLA.
+de permitir que você voltasse
+para esta escola.
 
 321
 00:14:16,064 --> 00:14:16,690
-OI, PESSOAL.
+Oi, pessoal.
 
 322
 00:14:16,773 --> 00:14:19,151
-SÓ QUERIA LEMBRÁ-LOS DE QUE
-O SEMINÁRIO DE SEXO SEGURO
+Só queria lembrá-los de que
+o seminário de sexo seguro
 
 323
 00:14:19,234 --> 00:14:21,528
-SERÁ REALIZADO HOJE
-APÓS AS AULAS NO GINÁSIO.
+será realizado hoje
+após as aulas no ginásio.
 
 324
 00:14:21,612 --> 00:14:23,280
-ENTÃO, SE VOCÊS TIVEREM ALGUMA DÚVIDA....
+Então, se vocês tiverem alguma dúvida....
 
 325
 00:14:23,363 --> 00:14:24,698
 SPINNER:
-EU TENTEI IMPEDI-LO.
+Eu tentei impedi-lo.
 
 326
 00:14:24,781 --> 00:14:25,866
-EU REALMENTE TENTEI.
+Eu realmente tentei.
 
 327
 00:14:26,783 --> 00:14:29,161
-ACABOU A AJUDA PARA VOCÊ.
+Acabou a ajuda para você.
 
 328
 00:14:29,244 --> 00:14:32,706
-SPINNER, ISTO NÃO É
-SOBRE ME AJUDAR.
+Spinner, isto não é
+sobre me ajudar.
 
 329
 00:14:32,789 --> 00:14:35,918
-OK? É SOBRE
-CERTO E ERRADO.
+OK? É sobre
+certo e errado.
 
 330
 00:14:37,085 --> 00:14:40,589
-O QUE VOCÊ ACHA
-QUE A SRTA. HATZILAKOS FARIA
+O que você acha
+que a Srta. Hatzilakos faria
 
 331
 00:14:40,672 --> 00:14:41,715
-SE ENTRÁSSEMOS LÁ
+se entrássemos lá
 
 332
 00:14:41,798 --> 00:14:43,550
-E DISSÉSSEMOS A TODOS
-NO QUE ACREDITAMOS?
+e disséssemos a todos
+no que acreditamos?
 
 333
 00:14:43,634 --> 00:14:45,719
-SRTA. ANTI-CRISTÃ.
+Srta. Anti-cristã.
 
 334
 00:14:46,595 --> 00:14:47,888
-É COMO SE FÔSSEMOS
-OS VILÕES.
+É como se fôssemos
+os vilões.
 
 335
 00:14:47,971 --> 00:14:50,516
-PORQUE O SISTEMA
-ESTÁ CONTRA NÓS.
+Porque o sistema
+está contra nós.
 
 336
 00:14:50,599 --> 00:14:51,725
-BEM, ESTOU CANSADO DISSO.
+Bem, estou cansado disso.
 
 337
 00:14:51,808 --> 00:14:52,726
-ESSE É O ESPÍRITO,
-IRMÃO.
+Esse é o espírito,
+irmão.
 
 338
 00:14:52,809 --> 00:14:54,061
-TEMOS QUE RECUPERAR
-ESTA ESCOLA,
+Temos que recuperar
+esta escola,
 
 339
 00:14:54,144 --> 00:14:55,938
-TORNÁ-LA SEGURA
-PARA AS PESSOAS NORMAIS.
+torná-la segura
+para as pessoas normais.
 
 340
 00:15:03,946 --> 00:15:05,948
-"SEXO NENHUM É SEXO SEGURO?"
+"Sexo nenhum é sexo seguro?"
 
 341
 00:15:06,031 --> 00:15:08,575
-É. ESTAMOS REAGINDO,
-EU E O LINUS.
+É. Estamos reagindo,
+eu e o Linus.
 
 342
 00:15:08,659 --> 00:15:10,869
-É UM POUCO EXTREMO,
-VOCÊ NÃO ACHA?
+É um pouco extremo,
+você não acha?
 
 343
 00:15:10,953 --> 00:15:12,704
-ENTÃO VOCÊ QUER QUE O MARCO
-DISTRIBUA CAMISINHAS?
+Então você quer que o Marco
+distribua camisinhas?
 
 344
 00:15:12,788 --> 00:15:14,081
-NÃO,
-NA VERDADE NÃO,
+Não,
+na verdade não,
 
 345
 00:15:14,164 --> 00:15:15,999
-MAS ELE TEM O DIREITO DE FAZER ISSO.
+mas ele tem o direito de fazer isso.
 
 346
 00:15:16,667 --> 00:15:18,961
-É, FOI O QUE
-A SRTA. HATZILAKOS DISSE.
+É, foi o que
+a Srta. Hatzilakos disse.
 
 347
 00:15:19,378 --> 00:15:20,087
-ENTÃO...
+Então...
 
 348
 00:15:20,170 --> 00:15:22,005
-ENTÃO EU NÃO PRESTO CONTAS A ELA,
-TÁ?
+Então eu não presto contas a ela,
+tá?
 
 349
 00:15:22,673 --> 00:15:24,716
-EU PRESTO CONTAS A ALGUÉM
-MUITO SUPERIOR.
+Eu presto contas a alguém
+muito superior.
 
 350
 00:15:24,800 --> 00:15:26,218
-QUEM? O LINUS?
+Quem? O Linus?
 
 351
 00:15:27,261 --> 00:15:28,762
-VOCÊ JÁ OUVIU
-O LINUS?
+Você já ouviu
+o Linus?
 
 352
 00:15:28,846 --> 00:15:30,264
-QUERO DIZER, REALMENTE OUVIU
-ELE?
+Quero dizer, realmente ouviu
+ele?
 
 353
 00:15:30,347 --> 00:15:31,682
-ELE TEM MUITAS OPINIÕES
-QUE SÃO-
+Ele tem muitas opiniões
+que são-
 
 354
 00:15:31,765 --> 00:15:33,809
-SABIA, TALVEZ VOCÊ DEVA
-FICAR FORA DISSO,
+sabia, talvez você deva
+ficar fora disso,
 
 355
 00:15:33,892 --> 00:15:34,560
@@ -1642,216 +1642,216 @@ OK?
 
 356
 00:15:35,477 --> 00:15:36,436
-TUDO BEM.
+Tudo bem.
 
 357
 00:15:42,526 --> 00:15:43,527
-UAU!
+Uau!
 
 358
 00:15:43,610 --> 00:15:44,903
-O SEMINÁRIO ESTÁ COMEÇANDO.
+O seminário está começando.
 
 359
 00:15:44,987 --> 00:15:46,321
-VOCÊ ESTÁ PRONTO?
+Você está pronto?
 
 360
 00:15:47,322 --> 00:15:49,366
 SPINNER:
-SIM, ESTOU PRONTO.
+Sim, estou pronto.
 
 361
 00:15:54,454 --> 00:15:55,414
 GAROTO:
-ESCOLHA ABSTINÊNCIA!
+Escolha abstinência!
 
 362
 00:15:55,497 --> 00:15:56,373
 GAROTA:
-ABSTINÊNCIA É A RESPOSTA!
+Abstinência é a resposta!
 
 363
 00:15:56,456 --> 00:15:58,250
 SPINNER:
-ABSTINÊNCIA É IGUAL A SEXO SEGURO!
+Abstinência é igual a sexo seguro!
 
 364
 00:15:58,333 --> 00:15:59,334
-NÃO! SHHHH!
+Não! Shhhh!
 
 365
 00:15:59,418 --> 00:15:59,877
-O QUE VOCÊ ESTÁ FAZENDO?
+O que você está fazendo?
 
 366
 00:15:59,960 --> 00:16:00,794
-VOCÊ ESTÁ LOUCO?
+Você está louco?
 
 367
 00:16:00,878 --> 00:16:02,546
-O QUE VOCÊ ESTÁ FAZENDO AQUI,
-COM PLACAS?
+O que você está fazendo aqui,
+com placas?
 
 368
 00:16:02,629 --> 00:16:04,131
-TEMOS O DIREITO
-DE PROTESTAR.
+Temos o direito
+de protestar.
 
 369
 00:16:05,340 --> 00:16:08,468
-COMO SE VOCÊ TIVESSE A MÍNIMA IDEIA
-DO QUE ESTÁ PROTESTANDO.
+Como se você tivesse a mínima ideia
+do que está protestando.
 
 370
 00:16:08,552 --> 00:16:10,262
-SÓ ESTAMOS TENTANDO
-EDUCAR AS PESSOAS.
+Só estamos tentando
+educar as pessoas.
 
 371
 00:16:10,345 --> 00:16:11,972
-VOCÊ ESTÁ PROMOVER A
-PROMISCUIDADE.
+Você está promover a
+promiscuidade.
 
 372
 00:16:12,055 --> 00:16:13,599
-VOCÊ ESTÁ PROMOVER A
-ESTUPIDEZ.
+Você está promover a
+estupidez.
 
 373
 00:16:13,682 --> 00:16:15,934
 ELLIE:
-VOCÊ ACHA QUE É MELHOR QUE
-AS PESSOAS TENHAM BEBÊS INDESEJADOS?
+Você acha que é melhor que
+as pessoas tenham bebês indesejados?
 
 374
 00:16:16,018 --> 00:16:17,769
-ACHO QUE É MELHOR
-AS PESSOAS NÃO TRANSAR
+Acho que é melhor
+as pessoas não transar
 
 375
 00:16:17,853 --> 00:16:18,979
-A MENOS QUE SEJAM CASADAS.
+a menos que sejam casadas.
 
 376
 00:16:19,062 --> 00:16:19,354
-PARE!
+Pare!
 
 377
 00:16:19,438 --> 00:16:21,273
-OLHA,
-SÓ NOS DEIXE EM PAZ.
+Olha,
+só nos deixe em paz.
 
 378
 00:16:21,356 --> 00:16:23,734
-VÁ PARA CASA, VÁ PARA A IGREJA,
-FAÇA O QUE QUISER.
+Vá para casa, vá para a igreja,
+faça o que quiser.
 
 379
 00:16:23,817 --> 00:16:24,860
 LINUS:
-POR QUE VOCÊ NÃO TENTA
-IR À IGREJA?
+Por que você não tenta
+ir à igreja?
 
 380
 00:16:24,943 --> 00:16:26,612
-EU VOU,
-TODO DOMINGO.
+Eu vou,
+todo domingo.
 
 381
 00:16:28,822 --> 00:16:30,115
-E ELES DEIXAM VOCÊ ENTRAR?
+E eles deixam você entrar?
 
 382
 00:16:30,199 --> 00:16:31,366
-O QUE ISSO QUER
-DIZER?
+O que isso quer
+dizer?
 
 383
 00:16:31,450 --> 00:16:33,410
 LINUS:
-ACHO QUE VOCÊ SABE
-EXATAMENTE O QUE ISSO SIGNIFICA.
+Acho que você sabe
+exatamente o que isso significa.
 
 384
 00:16:33,493 --> 00:16:35,704
-A BÍBLIA É CLARA
-SOBRE DESVIO SEXUAL.
+A Bíblia é clara
+sobre desvio sexual.
 
 385
 00:16:35,787 --> 00:16:38,457
-O QUÊ?!
-QUEM É ESSE FANÁTICO PRECONCEITUOSO?
+O quê?!
+Quem é esse fanático preconceituoso?
 
 386
 00:16:38,540 --> 00:16:40,125
 LINUS:
-ENTÃO EU SOU UM FANÁTICO.
+Então eu sou um fanático.
 
 387
 00:16:40,209 --> 00:16:42,169
-É MELHOR
-DO QUE SER UM GAY.
+É melhor
+do que ser um gay.
 
 388
 00:16:42,252 --> 00:16:43,128
 SPINNER:
-EI, EI...
+Ei, ei...
 
 389
 00:16:43,212 --> 00:16:43,962
-PESSOAL, CALMA.
+Pessoal, calma.
 
 390
 00:16:44,046 --> 00:16:45,631
-NÃO, SPINNER,
-CALA A BOCA!
+Não, Spinner,
+cala a boca!
 
 391
 00:16:45,714 --> 00:16:46,340
-VOCÊ E SEU AMIGO,
+Você e seu amigo,
 
 392
 00:16:46,423 --> 00:16:48,634
-VÃO PARA O INFERNO.
+vão para o inferno.
 
 393
 00:16:48,717 --> 00:16:49,968
-PARA PODERMOS VISITAR VOCÊS,
-VIADO?
+Para podermos visitar vocês,
+viado?
 
 394
 00:16:57,768 --> 00:16:59,728
 TIM:
-PAREM, PAREM! PAREM!
+Parem, parem! Parem!
 
 395
 00:17:05,901 --> 00:17:06,985
-NÃO DEIXE QUE ELES CORROMPAM VOCÊ,
-SPINNER.
+Não deixe que eles corrompam você,
+Spinner.
 
 396
 00:17:07,069 --> 00:17:08,403
-É O QUE ELES FAZEM.
+É o que eles fazem.
 
 397
 00:17:08,487 --> 00:17:09,988
-LINUS, SE EU FOSSE VOCÊ,
+Linus, se eu fosse você,
 
 398
 00:17:10,072 --> 00:17:11,990
-EU COMEÇARIA A ANDAR,
-AGORA.
+eu começaria a andar,
+agora.
 
 399
 00:17:28,882 --> 00:17:30,926
 LIZ:
-FINALMENTE, VAMOS DESCOBRIR
-O QUE TEM PARA O JANTAR?
+Finalmente, vamos descobrir
+o que tem para o jantar?
 
 400
 00:17:31,009 --> 00:17:32,010
-QUAL É A SURPRESA?
+Qual é a surpresa?
 
 401
 00:17:32,094 --> 00:17:33,220
@@ -1860,18 +1860,18 @@ QUAL É A SURPRESA?
 402
 00:17:33,303 --> 00:17:35,556
 SPIKE:
-COM A CAITLIN NO COMANDO,
-QUEM SABE?
+Com a Caitlin no comando,
+quem sabe?
 
 403
 00:17:35,639 --> 00:17:37,349
-SERÁ ELEGANTE
-DE QUALQUER FORMA.
+Será elegante
+de qualquer forma.
 
 404
 00:17:38,100 --> 00:17:40,269
 CAITLIN:
-O JANTAR ESTÁ SERVIDO!
+O jantar está servido!
 
 405
 00:17:41,270 --> 00:17:42,104
@@ -1880,32 +1880,32 @@ O JANTAR ESTÁ SERVIDO!
 406
 00:17:44,106 --> 00:17:46,275
 SPIKE:
-ISSO É UM ABSURDO!
+Isso é um absurdo!
 
 407
 00:17:46,775 --> 00:17:48,193
 MANNY:
-EXPERIMENTE OS ROLINHOS DINAMITE.
+Experimente os rolinhos dinamite.
 
 408
 00:17:48,277 --> 00:17:50,779
 EMMA:
-OUVI DIZER QUE ELES SÃO DINAMITE!
+Ouvi dizer que eles são dinamite!
 
 409
 00:17:54,575 --> 00:17:55,701
 CAITLIN:
-ESPERO QUE TODOS ESTEJAM COM FOME,
+Espero que todos estejam com fome,
 
 410
 00:17:55,784 --> 00:17:58,704
-PORQUE A SOBREMESA
-É A ESPECIALIDADE DELES!
+porque a sobremesa
+é a especialidade deles!
 
 411
 00:18:05,460 --> 00:18:06,879
 MULHER:
-TIRA ISSO!
+Tira isso!
 
 412
 00:18:06,962 --> 00:18:07,796
@@ -1913,193 +1913,193 @@ TIRA ISSO!
 
 413
 00:18:12,968 --> 00:18:13,468
-DESCULPE,
+Desculpe,
 
 414
 00:18:15,012 --> 00:18:15,929
-VOCÊ NÃO GOSTA DE CHOCOLATE?
+você não gosta de chocolate?
 
 415
 00:18:16,722 --> 00:18:19,057
 SPIKE:
-NÃO, EU ADORO CHOCOLATE.
+Não, eu adoro chocolate.
 
 416
 00:18:21,351 --> 00:18:22,811
-VOCÊ SÓ SE PARECE COM ALGUÉM.
+Você só se parece com alguém.
 
 417
 00:18:26,315 --> 00:18:27,274
-MEU MARIDO.
+Meu marido.
 
 418
 00:18:39,870 --> 00:18:41,788
-AQUI,
-É POR CONTA DA CASA,
+Aqui,
+é por conta da casa,
 
 419
 00:18:41,872 --> 00:18:44,208
-POR AINDA TER ALGUMA COISA
-A VER COMIGO.
+por ainda ter alguma coisa
+a ver comigo.
 
 420
 00:18:44,291 --> 00:18:46,585
-ESTOU ME ACOSTUMANDO
-A PERDOAR VOCÊ.
+Estou me acostumando
+a perdoar você.
 
 421
 00:18:46,668 --> 00:18:48,545
-SE AO MENOS MINHA MELHOR AMIGA
-PUDESSE VER DESSA FORMA.
+Se ao menos minha melhor amiga
+pudesse ver dessa forma.
 
 422
 00:18:53,133 --> 00:18:54,927
-VOCÊ DEVERIA IR LÁ.
+Você deveria ir lá.
 
 423
 00:18:55,010 --> 00:18:57,804
-É COMO ENTRAR
-NA COVA DOS LEÕES.
+É como entrar
+na cova dos leões.
 
 424
 00:18:57,888 --> 00:18:58,680
 DARCY:
-VAMOS LÁ, SPIN.
+Vamos lá, spin.
 
 425
 00:18:58,764 --> 00:19:00,933
-O QUE VOCÊ TEM A PERDER?
+O que você tem a perder?
 
 426
 00:19:10,442 --> 00:19:11,860
 SPINNER:
-AH, MARCO...
+Ah, Marco...
 
 427
 00:19:11,944 --> 00:19:13,487
-EU SÓ QUERIA QUE VOCÊ SOUBESSE,
+Eu só queria que você soubesse,
 
 428
 00:19:13,570 --> 00:19:16,615
-EU NUNCA MAIS VOU FALAR
-COM O LINUS, OK?
+eu nunca mais vou falar
+com o Linus, OK?
 
 429
 00:19:16,698 --> 00:19:18,242
-OU ELE SAI
-DO CLUBE DA AMIZADE,
+Ou ele sai
+do clube da amizade,
 
 430
 00:19:18,325 --> 00:19:19,076
-OU EU SAIO.
+ou eu saio.
 
 431
 00:19:19,159 --> 00:19:20,953
 MARCO:
-SPIN, FAÇA O QUE
-VOCÊ QUISER,
+Spin, faça o que
+você quiser,
 
 432
 00:19:21,036 --> 00:19:21,828
-PORQUE, NA VERDADE,
+porque, na verdade,
 
 433
 00:19:21,912 --> 00:19:24,331
-EU NÃO LIGO A MÍNIMA PARA VOCÊ
-E SEU CLUBE IDIOTA.
+eu não ligo a mínima para você
+e seu clube idiota.
 
 434
 00:19:24,414 --> 00:19:26,792
-EU NÃO SOU COMO ELE,
+Eu não sou como ele,
 OK?
 
 435
 00:19:26,875 --> 00:19:28,293
-SPINNER,
-AGORA NÃO É A HORA.
+Spinner,
+agora não é a hora.
 
 436
 00:19:28,377 --> 00:19:30,879
 SPINNER:
-NÃO, NUNCA VAI
-SER A HORA!
+Não, nunca vai
+ser a hora!
 
 437
 00:19:30,963 --> 00:19:31,880
-VOCÊ ESTÁ CERTO.
+Você está certo.
 
 438
 00:19:32,130 --> 00:19:32,965
-JIMMY, CALA A BOCA!
+Jimmy, cala a boca!
 
 439
 00:19:33,048 --> 00:19:35,592
-MARCO,
-EU NÃO SOU HOMOFÓBICO.
+Marco,
+eu não sou homofóbico.
 
 440
 00:19:35,676 --> 00:19:37,094
-VOCÊ SABE DISSO, OK?
+Você sabe disso, OK?
 
 441
 00:19:37,177 --> 00:19:41,223
-TUDO O QUE EU SEMPRE QUIS
-FOI SER SEU AMIGO NOVAMENTE.
+Tudo o que eu sempre quis
+foi ser seu amigo novamente.
 
 442
 00:19:42,891 --> 00:19:45,143
-EU ESTRAGUEI TUDO,
+Eu estraguei tudo,
 OK?
 
 443
 00:19:45,227 --> 00:19:47,646
-E EU REALMENTE,
-REALMENTE SINTO MUITO.
+E eu realmente,
+realmente sinto muito.
 
 444
 00:20:10,711 --> 00:20:12,546
-EU ME SINTO TERRÍVEL.
+Eu me sinto terrível.
 
 445
 00:20:13,797 --> 00:20:16,967
-NESTE CASO,
-TERRÍVEL É BOM.
+Neste caso,
+terrível é bom.
 
 446
 00:20:17,968 --> 00:20:19,386
-QUERO DIZER, VOCÊ DISSE QUE
-VOCÊ E O SNAKE TERMINARAM.
+Quero dizer, você disse que
+você e o Snake terminaram.
 
 447
 00:20:19,469 --> 00:20:21,013
-VOCÊ PRECISA COMEÇAR
-A LIDAR COM ISSO.
+Você precisa começar
+a lidar com isso.
 
 448
 00:20:21,096 --> 00:20:22,389
-EU NÃO CONSIGO.
+Eu não consigo.
 
 449
 00:20:22,472 --> 00:20:23,807
-VOCÊ NÃO TEM ESCOLHA,
-QUERIDA.
+Você não tem escolha,
+querida.
 
 450
 00:20:23,891 --> 00:20:25,726
-VOCÊ DISSE QUE O RELACIONAMENTO
-ACABOU.
+Você disse que o relacionamento
+acabou.
 
 451
 00:20:26,310 --> 00:20:27,269
-NÃO PARA MIM.
+Não para mim.
 
 452
 00:20:34,193 --> 00:20:34,943
-CAITLIN...
+Caitlin...
 
 453
 00:20:38,614 --> 00:20:40,324
-EU AINDA O AMO.
+Eu ainda o amo.
 
 454
 00:20:46,413 --> 00:20:47,080
@@ -2107,13 +2107,13 @@ EU AINDA O AMO.
 
 455
 00:21:01,678 --> 00:21:02,846
-SPINNER...
+Spinner...
 
 456
 00:21:09,144 --> 00:21:11,813
-VOCÊ REALMENTE ESTÁ PERDIDO,
-NÃO É?
+Você realmente está perdido,
+não é?
 
 457
 00:21:15,400 --> 00:21:17,402
-VOCÊ NÃO TEM IDEIA.
+Você não tem ideia.

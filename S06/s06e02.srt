@@ -920,7 +920,8 @@ Você é caloura?
 
 204
 00:08:40,479 --> 00:08:42,523
-É, nós não damos
+É, nós não damos trabalhos
+para calouros,
 
 205
 00:08:42,606 --> 00:08:44,650
@@ -1113,7 +1114,7 @@ brincos bem caros.
 
 247
 00:10:45,646 --> 00:10:46,480
-(SUSPIRO INCréDULO)
+(SUSPIRO INCRÉDULO)
 
 248
 00:10:46,563 --> 00:10:48,232
@@ -1173,7 +1174,7 @@ E aquela sua colega de quarto.
 
 261
 00:11:28,939 --> 00:11:30,399
-(RIsos)
+(RISOS)
 "Vovó".
 
 262

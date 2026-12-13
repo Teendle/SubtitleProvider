@@ -125,7 +125,7 @@ Vai ser uma viagem e tanto.
 28
 00:00:50,634 --> 00:00:53,178
 (MOTOR ACELERA,
-PNEUS CHIAM)
+Pneus chiam)
 
 29
 00:00:53,262 --> 00:00:55,514
@@ -498,7 +498,7 @@ Você diria?
 111
 00:04:24,932 --> 00:04:26,517
 (RI,
-LEVEMENTE DESCONFORTÁVEL)
+Levemente desconfortável)
 
 112
 00:04:26,600 --> 00:04:30,020
@@ -695,7 +695,7 @@ Você é uma mandona!
 155
 00:06:27,054 --> 00:06:30,349
 (PORTA DO CARRO FECHA,
-MOTOR ACELERA E RONCA)
+Motor acelera e ronca)
 
 156
 00:06:31,391 --> 00:06:32,351
@@ -726,12 +726,12 @@ Jane!
 162
 00:06:48,283 --> 00:06:51,745
 (MARTELADAS FORTES,
-METAL RANGENDO)
+Metal rangendo)
 
 163
 00:06:51,828 --> 00:06:53,830
 (PORTA RANGE,
-SPINNER ARFA E GRUNHE)
+Spinner arfa e grunhe)
 
 164
 00:06:53,914 --> 00:06:55,123
@@ -749,7 +749,7 @@ SPINNER ARFA E GRUNHE)
 167
 00:07:04,299 --> 00:07:06,885
 (SPINNER GRUNHE,
-SOM ALTO DE QUEBRA)
+Som alto de quebra)
 
 168
 00:07:11,181 --> 00:07:12,432
@@ -1226,7 +1226,7 @@ e a Manny vai nos matar.
 274
 00:12:00,053 --> 00:12:01,972
 (CARRO RONCA
-E PARA BRUSCAMENTE)
+E para bruscamente)
 
 275
 00:12:02,055 --> 00:12:15,694
@@ -1389,7 +1389,7 @@ Ai!
 310
 00:14:24,948 --> 00:14:25,949
 (JANE GRUNHE,
-MANNY GRITA)
+Manny grita)
 
 311
 00:14:26,033 --> 00:14:27,075
@@ -1537,7 +1537,7 @@ se dividir ao meio.
 343
 00:15:47,030 --> 00:15:49,992
 (PETER TOCA
-"HERE COMES THE BRIDE")
+"Here comes the bride")
 
 344
 00:15:54,204 --> 00:15:55,122
@@ -1671,7 +1671,7 @@ Eu o beijei em despedida.
 373
 00:18:10,924 --> 00:18:14,469
 (CLICKS DE OBTURADOR DE CÂMERA,
-SOM BAIXO DE CONVERSAS)
+Som baixo de conversas)
 
 374
 00:18:16,638 --> 00:18:19,224

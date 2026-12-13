@@ -764,7 +764,7 @@ Me tirem daqui.
 164
 00:07:08,428 --> 00:07:10,389
 SIMPSON:
-Ok, mentes de segunda-feira,
+OK, mentes de segunda-feira,
 
 165
 00:07:10,472 --> 00:07:11,265
@@ -1374,7 +1374,7 @@ Sim!
 
 295
 00:12:27,456 --> 00:12:30,584
-Ok. Tudo bem.
+OK. Tudo bem.
 Tudo bem.
 
 296
@@ -1384,7 +1384,7 @@ para voltar ao jogo.
 
 297
 00:12:33,629 --> 00:12:35,881
-Vou recuperar, ok?
+Vou recuperar, OK?
 
 298
 00:12:35,964 --> 00:12:36,882
@@ -1427,7 +1427,7 @@ Todo mundo para fora!
 00:12:52,731 --> 00:12:54,608
 MARCO:
 Olha, todo mundo quebra,
-ok?
+OK?
 
 307
 00:12:54,691 --> 00:12:57,277
@@ -1870,7 +1870,7 @@ o tipo de pessoa que desiste.
 401
 00:17:53,949 --> 00:17:56,577
 (CONVERSA INDISTINTA
-NO RÁDIO)
+No rádio)
 
 402
 00:17:59,037 --> 00:18:00,706
@@ -2116,7 +2116,7 @@ Eu terminei.
 454
 00:20:47,331 --> 00:20:49,750
 Eu terminei com isso,
-ok?
+OK?
 
 455
 00:20:50,292 --> 00:20:51,460

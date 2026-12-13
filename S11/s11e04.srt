@@ -1,11 +1,11 @@
 1
 00:00:01,969 --> 00:00:03,178
-Anya:
+ANYA:
 Alguém pegou minha revista.
 
 2
 00:00:03,262 --> 00:00:05,097
-Fiona:
+FIONA:
 Tem que ter alguma coisa aqui.
 
 3
@@ -18,7 +18,7 @@ Isso na verdade não seria ruim.
 
 5
 00:00:07,516 --> 00:00:09,143
-Fiona:
+FIONA:
 Mas é tão clichê!
 
 6
@@ -47,7 +47,7 @@ e bolinhos.
 
 11
 00:00:19,320 --> 00:00:20,237
-Anya:
+ANYA:
 Não sei,
 para o meu aniversário de 18 anos,
 
@@ -71,8 +71,8 @@ Ah! Já sei!
 
 16
 00:00:26,827 --> 00:00:28,370
-Bianca: Não fala.
-Anya: Paris!
+BIANCA: Não fala.
+ANYA: Paris!
 
 17
 00:00:28,454 --> 00:00:29,455
@@ -84,7 +84,7 @@ Argh!
 
 19
 00:00:32,082 --> 00:00:33,125
-Holly J:
+HOLLY J:
 Você realmente quer reviver
 
 20
@@ -108,7 +108,7 @@ namorando o dr. Chris.
 
 24
 00:00:39,840 --> 00:00:44,011
-Fiona:
+FIONA:
 Devo adicionar mais um
 à lista de convidados?
 
@@ -122,7 +122,7 @@ Tá bom.
 
 27
 00:00:48,682 --> 00:00:50,267
-Dr. Chris:
+DR. CHRIS:
 Dr. Christopoulos.
 
 28
@@ -131,7 +131,7 @@ Dr. Christopoulos.
 
 29
 00:00:52,061 --> 00:00:52,978
-Dr. Chris:
+DR. CHRIS:
 Ah, alô?
 
 30
@@ -140,7 +140,7 @@ Ah, oi, é a Anya.
 
 31
 00:00:55,314 --> 00:00:57,066
-Dr. Chris:
+DR. CHRIS:
 Oi! Eu estava querendo
 te ligar.
 
@@ -155,7 +155,7 @@ me ligar!
 
 34
 00:00:59,902 --> 00:01:03,072
-Dr. Chris:
+DR. CHRIS:
 Eu estou no viva-voz?
 
 35
@@ -320,7 +320,7 @@ um mistério para mim.
 
 72
 00:02:57,227 --> 00:03:00,564
-Anya:
+ANYA:
 Certo, então, conselhos de roupa
 para o encontro, por favor!
 
@@ -347,7 +347,7 @@ Ah, é!
 
 78
 00:03:11,408 --> 00:03:13,035
-Anya:
+ANYA:
 (Suspiro de nojo)
 
 79
@@ -382,12 +382,12 @@ no meu encontro hoje à noite.
 
 85
 00:03:26,924 --> 00:03:27,841
-Holly J:
+HOLLY J:
 Você vem para a aula?
 
 86
 00:03:27,925 --> 00:03:29,426
-Anya:
+ANYA:
 Sim, já estou indo.
 
 87
@@ -566,7 +566,7 @@ para o meu celular,
 
 125
 00:05:05,272 --> 00:05:07,066
-Holly J:
+HOLLY J:
 Odeio ser
 a chata da história,
 
@@ -611,7 +611,7 @@ interessado em uma garota como eu?
 
 134
 00:05:21,789 --> 00:05:23,123
-Fiona:
+FIONA:
 Não é; muitas garotas
 que eu conheci em Nova York
 
@@ -668,7 +668,7 @@ deixa o advogado falar.
 
 146
 00:05:50,943 --> 00:05:51,944
-Advogado:
+ADVOGADO:
 Eu li sua declaração.
 
 147
@@ -778,7 +778,7 @@ por um longo tempo?
 
 170
 00:06:35,279 --> 00:06:36,613
-Advogado:
+ADVOGADO:
 Com as informações
 que você der a eles,
 
@@ -934,7 +934,7 @@ que a suzy está a fim de mim?
 
 205
 00:07:56,276 --> 00:07:58,237
-Jenna:
+JENNA:
 Bom, nosso garotinho
 está dormindo.
 
@@ -958,7 +958,7 @@ na casa do Dave!
 
 210
 00:08:05,953 --> 00:08:08,247
-Jenna:
+JENNA:
 Espera, você vai sair?
 
 211
@@ -1039,7 +1039,7 @@ por causa do seu médico dos sonhos.
 
 228
 00:08:41,322 --> 00:08:43,407
-Marisol:
+MARISOL:
 Posso anotar a sobremesa de vocês?
 
 229
@@ -1165,7 +1165,7 @@ Sim.
 
 256
 00:10:03,570 --> 00:10:05,864
-Owen:
+OWEN:
 Então...
 
 257
@@ -1183,7 +1183,7 @@ pediu sua mão?
 
 260
 00:10:18,502 --> 00:10:19,545
-Holly J:
+HOLLY J:
 Ei!
 
 261
@@ -1330,7 +1330,7 @@ Ufa!
 
 294
 00:11:36,455 --> 00:11:38,040
-Anya:
+ANYA:
 Ai meu Deus, eu...
 
 295
@@ -1347,7 +1347,7 @@ Eu não entrei.
 
 298
 00:11:54,473 --> 00:11:57,559
-Holly J: (No sistema de som)
+HOLLY J: (No sistema de som)
 Imogen marino,
 apresente-se à secretaria,
 
@@ -1361,7 +1361,7 @@ Imogen marino.
 
 301
 00:12:05,150 --> 00:12:06,151
-Connor:
+CONNOR:
 Oi.
 
 302
@@ -1568,7 +1568,7 @@ de fraldas?
 
 347
 00:13:51,715 --> 00:13:54,385
-Jenna:
+JENNA:
 Shhh! Calma, tá tudo bem.
 
 348
@@ -1632,12 +1632,12 @@ Eu não demoro!
 
 362
 00:14:37,511 --> 00:14:39,054
-Dr. Chris:
+DR. CHRIS:
 Anya, oi.
 
 363
 00:14:39,138 --> 00:14:42,057
-Anya:
+ANYA:
 Oi! Hum...
 você está dando uma festa?
 
@@ -1699,7 +1699,8 @@ Vai estar aqui quando voltarmos.
 
 377
 00:15:09,335 --> 00:15:11,420
-Está bem, você... você não pode estar falando sério!
+Está bem, você... você não
+pode estar falando sério!
 
 378
 00:15:11,503 --> 00:15:14,173
@@ -1785,7 +1786,7 @@ e fios em curto ♪
 
 396
 00:16:19,613 --> 00:16:22,157
-Audra:
+AUDRA:
 Sim, eu entendo.
 Obrigada.
 
@@ -1827,7 +1828,7 @@ que podemos fazer.
 
 405
 00:16:45,931 --> 00:16:47,099
-Audra:
+AUDRA:
 (Respira assustada)
 
 406
@@ -1870,7 +1871,7 @@ voltasse ao normal.
 
 414
 00:17:11,623 --> 00:17:13,459
-Anya:
+ANYA:
 Fiona?
 
 415
@@ -1888,7 +1889,7 @@ uma noite das garotas.
 
 418
 00:17:19,631 --> 00:17:20,632
-Todos:
+TODOS:
 Surpresa!
 
 419
@@ -1901,7 +1902,7 @@ O que é isso?
 
 421
 00:17:26,305 --> 00:17:28,223
-Fiona:
+FIONA:
 Não poderíamos deixar seu 18º aniversário
 passar em branco!
 
@@ -1916,7 +1917,7 @@ Espero que você não esteja chateada.
 
 424
 00:17:31,644 --> 00:17:33,228
-Anya:
+ANYA:
 Hum, eu? Chateada? Não!
 
 425
@@ -1970,8 +1971,8 @@ desejar feliz aniversário a ela.
 
 435
 00:17:54,458 --> 00:17:55,959
-Hannah: Eu vou com você.
-Connor: Ah, eu também!
+HANNAH: Eu vou com você.
+CONNOR: Ah, eu também!
 
 436
 00:17:56,043 --> 00:17:58,629
@@ -2072,7 +2073,7 @@ Sai, por favor?
 
 459
 00:19:44,401 --> 00:19:46,153
-Jenna:
+JENNA:
 Shhh...
 
 460
@@ -2214,7 +2215,7 @@ se nem conseguisse sentir ♪
 
 490
 00:20:59,727 --> 00:21:04,106
-Owen:
+OWEN:
 A festa é sua,
 e você chora se quiser.
 
@@ -2250,7 +2251,7 @@ Por quê?
 
 498
 00:21:14,033 --> 00:21:16,035
-Owen:
+OWEN:
 Bom, é que,
 
 499

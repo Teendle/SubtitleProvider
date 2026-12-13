@@ -1,11 +1,11 @@
 1
 00:00:01,585 --> 00:00:04,588
-♪ MAS ALGUÉM TEM QUE ME PARAR ♪
+♪ Mas alguém tem que me parar ♪
 
 2
 00:00:06,131 --> 00:00:09,134
-♪ PORQUE MEUS PÉS
-NÃO TOCAM O CHÃO ♪
+♪ Porque meus pés
+não tocam o chão ♪
 
 3
 00:00:09,593 --> 00:00:11,345
@@ -14,8 +14,8 @@ JIMMY:
 
 4
 00:00:11,428 --> 00:00:14,598
-♪ NÃO CONSIGO TIRAR
-MINHAS MÃOS DE VOCÊ ♪
+♪ Não consigo tirar
+minhas mãos de você ♪
 
 5
 00:00:15,974 --> 00:00:18,060
@@ -25,75 +25,75 @@ JIMMY:
 6
 00:00:21,104 --> 00:00:24,107
 CRAIG:
-♪ NÃO CONSIGO TIRAR
-MINHAS MÃOS DE VOCÊ ♪
+♪ Não consigo tirar
+minhas mãos de você ♪
 
 7
 00:00:25,192 --> 00:00:26,985
-CERTO, PARE.
-PARE.
+Certo, pare.
+Pare.
 
 8
 00:00:27,069 --> 00:00:28,362
-JIMMY...
+Jimmy...
 
 9
 00:00:28,445 --> 00:00:31,698
-OLHA, A MENOS QUE SEU
-SOBRENOME SEJA HENDRIX
+Olha, a menos que seu
+sobrenome seja Hendrix
 
 10
 00:00:31,782 --> 00:00:34,201
-E VOCÊ TENHA VOLTADO
-DO TÚMULO PARA NOS ABALAR,
+e você tenha voltado
+do túmulo para nos abalar,
 
 11
 00:00:34,284 --> 00:00:35,953
-SEM SOLOS ENQUANTO EU ESTOU CANTANDO.
+sem solos enquanto eu estou cantando.
 
 12
 00:00:36,036 --> 00:00:38,080
-NUNCA VAMOS CONSEGUIR
-UM TRABALHO DE CASAMENTO.
+Nunca vamos conseguir
+um trabalho de casamento.
 
 13
 00:00:38,163 --> 00:00:39,998
 CRAIG:
-NÃO. NÃO, VAMOS SIM.
+Não. Não, vamos sim.
 
 14
 00:00:40,082 --> 00:00:42,543
-E-E-E CADA CENTAVO QUE GANHARMOS
-VAMOS GASTAR EM EQUIPAMENTOS DE GRAVAÇÃO.
+E-e-e cada centavo que ganharmos
+vamos gastar em equipamentos de gravação.
 
 15
 00:00:42,626 --> 00:00:44,253
-VAMOS PODER GRAVAR
-NOSSO PRÓPRIO DISCO.
+Vamos poder gravar
+nosso próprio disco.
 
 16
 00:00:44,336 --> 00:00:45,462
-(ZOMBA) OLHA,
+(ZOMBA) Olha,
 
 17
 00:00:45,546 --> 00:00:47,923
-A MÚSICA QUE VOCÊ NOS FAZ TOCAR
-É TOSCA.
+a música que você nos faz tocar
+é tosca.
 
 18
 00:00:48,006 --> 00:00:49,341
-E BANDAS DE CASAMENTO
-SÃO TOSCAS.
+E bandas de casamento
+são toscas.
 
 19
 00:00:49,424 --> 00:00:51,051
-LOGO,
-VOCÊ É TOSCO.
+Logo,
+você é tosco.
 
 20
 00:00:51,134 --> 00:00:53,220
 CRAIG:
-NÃO, SEU FUNK NA GUITARRA É TOSCO.
+Não, seu funk na guitarra é tosco.
 
 21
 00:00:53,303 --> 00:00:54,012
@@ -106,22 +106,22 @@ NÃO, SEU FUNK NA GUITARRA É TOSCO.
 23
 00:00:55,806 --> 00:00:57,432
 OK, OK.
-O QUE É TOSCO
+O que é tosco
 
 24
 00:00:57,516 --> 00:01:00,185
-É FICAR SENTADO
-CRITICANDO.
+é ficar sentado
+criticando.
 
 25
 00:01:00,269 --> 00:01:03,438
-A MENOS QUE VOCÊ TENHA
-UMA IDEIA MELHOR.
+A menos que você tenha
+uma ideia melhor.
 
 26
 00:01:03,522 --> 00:01:05,315
-CASAMENTOS SÃO SHOWS,
-EU ACHO.
+Casamentos são shows,
+eu acho.
 
 27
 00:01:05,399 --> 00:01:06,316
@@ -129,76 +129,76 @@ EU ACHO.
 
 28
 00:01:07,651 --> 00:01:09,611
-É MEU PAI.
+É meu pai.
 
 29
 00:01:09,695 --> 00:01:10,571
-AH, SIM,
-JIMMY,
+Ah, sim,
+Jimmy,
 
 30
 00:01:10,654 --> 00:01:12,573
-TUDO BEM SE EU
-PEGAR UMA CARONA COM VOCÊ?
+tudo bem se eu
+pegar uma carona com você?
 
 31
 00:01:12,656 --> 00:01:13,574
-SIM.
+Sim.
 
 32
 00:01:17,202 --> 00:01:19,705
-OBRIGADA POR ME APOIAR,
-ELLIE.
+Obrigada por me apoiar,
+Ellie.
 
 33
 00:01:19,788 --> 00:01:21,373
-EU GOSTO DE TOCAR COM VOCÊ.
+Eu gosto de tocar com você.
 
 34
 00:01:21,456 --> 00:01:23,041
-COM A BANDA, QUERO DIZER.
+Com a banda, quero dizer.
 
 35
 00:01:23,125 --> 00:01:25,335
-EU REALMENTE APRENDI MUITO.
+Eu realmente aprendi muito.
 
 36
 00:01:25,419 --> 00:01:26,003
-BEM, APARECE.
+Bem, aparece.
 
 37
 00:01:26,086 --> 00:01:27,546
-SUA BATERIA ESTÁ ÓTIMA.
+Sua bateria está ótima.
 
 38
 00:01:27,629 --> 00:01:28,922
-NÃO NA ÚLTIMA MÚSICA.
+Não na última música.
 
 39
 00:01:29,006 --> 00:01:30,591
-TUDO BEM.
+Tudo bem.
 
 40
 00:01:30,674 --> 00:01:32,092
-ENTÃO, DEIXE-ME DAR
-UMA PEQUENA AULA
+Então, deixe-me dar
+uma pequena aula
 
 41
 00:01:32,176 --> 00:01:33,969
-DE BATERIA FUNK.
+de bateria funk.
 
 42
 00:01:36,388 --> 00:01:37,723
-NO FUNK,
+No funk,
 
 43
 00:01:37,806 --> 00:01:39,600
-É TUDO SOBRE
-A BATIDA DE ACENTUAÇÃO.
+é tudo sobre
+a batida de acentuação.
 
 44
 00:01:39,683 --> 00:01:41,018
-ENTÃO É TIPO...
+Então é tipo...
 (IMITA A BATIDA)
 
 45
@@ -207,8 +207,8 @@ ENTÃO É TIPO...
 
 46
 00:01:49,860 --> 00:01:51,820
-VOCÊ CONSEGUIU.
-VOCÊ TEM QUE SENTIR.
+Você conseguiu.
+Você tem que sentir.
 
 47
 00:01:56,867 --> 00:01:58,785
@@ -262,157 +262,157 @@ nos visite em: teendle.win
 59
 00:02:37,407 --> 00:02:40,244
 JOEY:
-BEM, HÁ ALGUMAS OPÇÕES
-NA SUA FAIXA DE PREÇO.
+Bem, há algumas opções
+na sua faixa de preço.
 
 60
 00:02:40,327 --> 00:02:41,954
-TEM ESSE CARRINHO
-AQUI.
+Tem esse carrinho
+aqui.
 
 61
 00:02:42,037 --> 00:02:43,705
-TEM ESTILO,
-DESEMPENHO.
+Tem estilo,
+desempenho.
 
 62
 00:02:43,789 --> 00:02:45,666
-É UM PACOTINHO COMPLETO
-E LEGAL.
+É um pacotinho completo
+e legal.
 
 63
 00:02:45,749 --> 00:02:49,336
 DIANE:
-MEU EX-NAMORADO DISSE QUE EU
-NÃO DEVERIA COMPRAR UM IMPORTADO.
+Meu ex-namorado disse que eu
+não deveria comprar um importado.
 
 64
 00:02:49,419 --> 00:02:52,172
 JOEY:
-BEM, EU QUESTIONO
-A SABEDORIA DE QUALQUER HOMEM
+Bem, eu questiono
+a sabedoria de qualquer homem
 
 65
 00:02:52,256 --> 00:02:54,758
-BURRO O SUFICIENTE PARA
-DEIXAR VOCÊ IR EMBORA.
+burro o suficiente para
+deixar você ir embora.
 
 66
 00:02:54,842 --> 00:02:56,176
-O CARA É OBVIAMENTE UM IDIOTA.
+O cara é obviamente um idiota.
 
 67
 00:02:56,593 --> 00:02:58,262
 DIANE:
-NÃO, EU SOU.
+Não, eu sou.
 
 68
 00:02:58,345 --> 00:02:59,513
-EU SOU A ÚNICA
-QUE CONTRATOU A BANDA DELE
+Eu sou a única
+que contratou a banda dele
 
 69
 00:02:59,596 --> 00:03:01,390
-PARA TOCAR NO CASAMENTO
-DA MINHA IRMÃ ESTE FIM DE SEMANA
+para tocar no casamento
+da minha irmã este fim de semana
 
 70
 00:03:01,473 --> 00:03:02,349
-ANTES DELE TERMINAR COMIGO
+antes dele terminar comigo
 
 71
 00:03:02,432 --> 00:03:04,142
-E SUMIR DA FACE
-DA TERRA.
+e sumir da face
+da terra.
 
 72
 00:03:04,226 --> 00:03:07,187
-ENTÃO VOCÊ ESTÁ PROCURANDO
-UMA BANDA DE CASAMENTO?
+Então você está procurando
+uma banda de casamento?
 
 73
 00:03:07,271 --> 00:03:08,438
-AH, EU TENHO UMA BANDA.
+Ah, eu tenho uma banda.
 
 74
 00:03:08,522 --> 00:03:10,148
-PODEMOS FAZER CASAMENTOS.
+Podemos fazer casamentos.
 
 75
 00:03:10,232 --> 00:03:11,316
-DIANE,
-ESTE É O CRAIG.
+Diane,
+este é o Craig.
 
 76
 00:03:11,400 --> 00:03:13,193
-ELE É MÚSICO,
-GARÇOM DE DRIVE-IN,
+Ele é músico,
+garçom de drive-in,
 
 77
 00:03:13,277 --> 00:03:15,237
-E UM DIVULGADOR
-DESENVERGONHADO.
+e um divulgador
+desenvergonhado.
 
 78
 00:03:15,320 --> 00:03:17,447
-EU JURO, TODAS AS OUTRAS BANDAS
-DA CIDADE ESTÃO RESERVADAS.
+Eu juro, todas as outras bandas
+da cidade estão reservadas.
 
 79
 00:03:17,531 --> 00:03:19,283
-ESTOU DESESPERADA.
+Estou desesperada.
 
 80
 00:03:19,783 --> 00:03:20,868
-BEM, SE ESTIVER TUDO BEM
-PARA VOCÊ,
+Bem, se estiver tudo bem
+para você,
 
 81
 00:03:20,951 --> 00:03:23,328
-VOCÊ PODERIA VIR À MINHA CASA
-AMANHÃ À NOITE.
+você poderia vir à minha casa
+amanhã à noite.
 
 82
 00:03:23,412 --> 00:03:24,788
-VOCÊ PODE FAZER A BANDA
-FAZER UMA AUDIÇÃO PARA VOCÊ
+Você pode fazer a banda
+fazer uma audição para você
 
 83
 00:03:24,872 --> 00:03:26,832
-E EU POSSO CONVENCÊ-LA
-A COMPRAR UM IMPORTADO.
+e eu posso convencê-la
+a comprar um importado.
 
 84
 00:03:26,915 --> 00:03:29,168
-COM UMA TAÇA DE VINHO?
+Com uma taça de vinho?
 
 85
 00:03:29,668 --> 00:03:30,961
-AH, SIM.
+Ah, sim.
 
 86
 00:03:31,044 --> 00:03:32,880
-É UM ACORDO.
+É um acordo.
 
 87
 00:03:32,963 --> 00:03:34,923
-EU LIGO PARA VOCÊ.
+Eu ligo para você.
 
 88
 00:03:35,007 --> 00:03:36,341
-TUDO BEM.
+Tudo bem.
 
 89
 00:03:40,429 --> 00:03:41,847
-QUEM É O CARA?!
+Quem é o cara?!
 
 90
 00:03:41,930 --> 00:03:42,931
-VOCÊ É, JOEY.
+Você é, Joey.
 
 91
 00:03:43,015 --> 00:03:44,641
-ISSO MESMO.
+Isso mesmo.
 
 92
 00:03:47,144 --> 00:03:48,729
@@ -421,36 +421,36 @@ ISSO MESMO.
 93
 00:03:51,607 --> 00:03:52,482
 CRAIG:
-QUAIS AS CHANCES?
+Quais as chances?
 
 94
 00:03:52,566 --> 00:03:53,609
-QUANDO PRECISAMOS
-DO NOSSO PRIMEIRO SHOW,
+Quando precisamos
+do nosso primeiro show,
 
 95
 00:03:53,692 --> 00:03:55,402
-ESSA GAROTA APARECE
-NO DRIVE-IN.
+essa garota aparece
+no drive-in.
 
 96
 00:03:55,485 --> 00:03:58,488
-É COMO SE ALGUÉM LÁ EM CIMA
-QUISESSE QUE TOCÁSSEMOS EM UM CASAMENTO.
+É como se alguém lá em cima
+quisesse que tocássemos em um casamento.
 
 97
 00:03:58,572 --> 00:03:59,823
-O DEUS
-DA MEDIOCRIDADE?
+O Deus
+da mediocridade?
 
 98
 00:03:59,907 --> 00:04:01,074
-"DOWNTOWN SASQUATCH,
+"Downtown sasquatch,
 
 99
 00:04:01,158 --> 00:04:03,202
-VÃO E TOQUEM
-A DANÇA DO PATO."
+vão e toquem
+a dança do pato."
 
 100
 00:04:03,285 --> 00:04:03,911
@@ -458,97 +458,97 @@ A DANÇA DO PATO."
 
 101
 00:04:03,994 --> 00:04:05,120
-NÉ?
+Né?
 
 102
 00:04:05,204 --> 00:04:06,788
-ENTÃO,
-NA OUTRA NOITE,
+Então,
+na outra noite,
 
 103
 00:04:06,872 --> 00:04:07,372
-VOCÊ E A ELLIE...?
+você e a Ellie...?
 
 104
 00:04:07,456 --> 00:04:08,665
-O QUÊ?
-ENSAIAMOS MAIS UM POUCO.
+O quê?
+Ensaiamos mais um pouco.
 
 105
 00:04:08,749 --> 00:04:10,334
-FIZEMOS UM FUNK
-PESADO.
+Fizemos um funk
+pesado.
 
 106
 00:04:10,417 --> 00:04:12,878
-VOCÊ ESCUTA AS PALAVRAS
-QUE SAEM DA SUA BOCA?
+Você escuta as palavras
+que saem da sua boca?
 
 107
 00:04:12,961 --> 00:04:13,378
-TANTO FAZ.
+Tanto faz.
 
 108
 00:04:13,462 --> 00:04:15,005
-SAÍMOS,
-ASSISTIMOS A UM DVD.
+Saímos,
+assistimos a um DVD.
 
 109
 00:04:15,088 --> 00:04:16,173
 OK,
-QUAL?
+qual?
 
 110
 00:04:16,256 --> 00:04:17,799
-"AS INTENÇÕES DE CRAIG"?
+"As intenções de Craig"?
 
 111
 00:04:17,883 --> 00:04:19,092
-"COMO CRAIG RECUPEROU
-SEU RITMO"?
+"Como Craig recuperou
+seu ritmo"?
 
 112
 00:04:19,176 --> 00:04:20,636
-90% DOS MEUS PROBLEMAS
-NA VIDA -
+90% dos meus problemas
+na vida -
 
 113
 00:04:20,719 --> 00:04:22,012
-GAROTAS, GAROTAS, GAROTAS.
+garotas, garotas, garotas.
 
 114
 00:04:22,095 --> 00:04:23,055
-VERDADE.
+Verdade.
 
 115
 00:04:23,138 --> 00:04:25,265
-ENTÃO ESTE ANO,
-SOU UM MONGE.
+Então este ano,
+sou um monge.
 
 116
 00:04:25,349 --> 00:04:26,350
-SÓ ESCOLA
-E A BANDA.
+Só escola
+e a banda.
 
 117
 00:04:26,433 --> 00:04:28,435
-SEM DISTRAÇÕES,
-SEM DRAMA.
+Sem distrações,
+sem drama.
 
 118
 00:04:28,519 --> 00:04:29,561
-BOM.
-BOM QUE
+Bom.
+Bom que
 
 119
 00:04:29,645 --> 00:04:31,730
-VOCÊ COLOCOU A GAROTA
-MAIS FOFA DA ESCOLA NA BATERIA.
+você colocou a garota
+mais fofa da escola na bateria.
 
 120
 00:04:31,813 --> 00:04:33,190
-TALVEZ VOCÊ NÃO
-TENHA ME OUVIDO.
+Talvez você não
+tenha me ouvido.
 
 121
 00:04:37,486 --> 00:04:38,820
@@ -556,233 +556,233 @@ TENHA ME OUVIDO.
 
 122
 00:04:40,072 --> 00:04:41,698
-SEM DISTRAÇÕES,
-NÉ, AMIGO?
+Sem distrações,
+né, amigo?
 
 123
 00:04:45,494 --> 00:04:46,954
 JT:
-LIBERTY? ESPERE.
+Liberty? Espere.
 
 124
 00:04:47,037 --> 00:04:48,664
-COMO VOCÊ
-TEM SE SENTIDO?
+Como você
+tem se sentido?
 
 125
 00:04:48,747 --> 00:04:51,583
-AINDA ESTÁ REPUGNADA PELO
-CONCEITO DE CAFÉ DA MANHÃ?
+Ainda está repugnada pelo
+conceito de café da manhã?
 
 126
 00:04:51,667 --> 00:04:53,544
-VOCÊ VAI VOLTAR A
-FALAR COMIGO ALGUM DIA?
+Você vai voltar a
+falar comigo algum dia?
 
 127
 00:04:53,627 --> 00:04:54,419
-OK, TANTO FAZ.
+OK, tanto faz.
 
 128
 00:04:54,503 --> 00:04:55,254
-SE HOUVER ALGO
-QUE EU POSSA FAZER POR VOCÊ,
+Se houver algo
+que eu possa fazer por você,
 
 129
 00:04:55,337 --> 00:04:56,880
-QUALQUER COISA,
-EU FAÇO.
+qualquer coisa,
+eu faço.
 
 130
 00:04:56,964 --> 00:04:58,090
-VOCÊ PODERIA MUTILAR
-SUAS PARTES MASCULINAS
+Você poderia mutilar
+suas partes masculinas
 
 131
 00:04:58,173 --> 00:05:01,260
-EM UM TRÁGICO ACIDENTE
-INDUSTRIAL.
+em um trágico acidente
+industrial.
 
 132
 00:05:02,719 --> 00:05:04,888
 MANNY:
-OI, SPINNER. DARCY.
+Oi, Spinner. Darcy.
 
 133
 00:05:07,474 --> 00:05:10,060
 PETER:
-OI, MANNY,
-SENTE-SE.
+Oi, Manny,
+sente-se.
 
 134
 00:05:12,354 --> 00:05:13,564
-NÃO PODEMOS SIMPLESMENTE DEIXAR
-PARA LÁ?
+Não podemos simplesmente deixar
+para lá?
 
 135
 00:05:13,647 --> 00:05:15,440
-MINHA MÃE ME DEIXOU
-DE CASTIGO POR SEMANAS.
+Minha mãe me deixou
+de castigo por semanas.
 
 136
 00:05:15,524 --> 00:05:16,400
-POR FAVOR.
+Por favor.
 
 137
 00:05:16,483 --> 00:05:18,652
-EU NÃO TERMINEI.
+Eu não terminei.
 
 138
 00:05:18,735 --> 00:05:20,654
 CRAIG:
-ACHO QUE SIM.
+Acho que sim.
 
 139
 00:05:21,572 --> 00:05:24,074
-VOCÊ NÃO FALA
-COM ELA,
+Você não fala
+com ela,
 
 140
 00:05:24,157 --> 00:05:26,410
-VOCÊ NEM
-OLHA PARA ELA...
+você nem
+olha para ela...
 
 141
 00:05:26,493 --> 00:05:27,160
-NUNCA MAIS,
+Nunca mais,
 
 142
 00:05:27,244 --> 00:05:28,579
-OU VOCÊ LIDA
-COMIGO.
+ou você lida
+comigo.
 
 143
 00:05:29,288 --> 00:05:30,289
-ENTENDEU?
+Entendeu?
 
 144
 00:05:31,373 --> 00:05:32,541
-CRISTALINO.
+Cristalino.
 
 145
 00:05:36,795 --> 00:05:39,089
-VAMOS SAIR DAQUI.
+Vamos sair daqui.
 
 146
 00:05:41,508 --> 00:05:42,259
-VOCÊ ESTÁ BEM?
+Você está bem?
 
 147
 00:05:43,051 --> 00:05:44,761
-SIMPSON É UM GRANDE FÃ
-DE MAIONESE.
+Simpson é um grande fã
+de maionese.
 
 148
 00:05:44,845 --> 00:05:47,014
-É TIPO GLOBULAR.
+É tipo globular.
 
 149
 00:05:47,097 --> 00:05:50,058
-VOCÊ ESTÁ BEM
-EM UM SENTIDO MAIS AMPLO?
+Você está bem
+em um sentido mais amplo?
 
 150
 00:05:50,142 --> 00:05:52,769
-VOCÊ NÃO VIU
-O VÍDEO?
+Você não viu
+o vídeo?
 
 151
 00:05:52,853 --> 00:05:53,854
-VOCÊ SABE, EU,
+Você sabe, eu,
 
 152
 00:05:53,937 --> 00:05:55,731
-MUITA VODCA,
-POUCA ROUPA?
+muita vodca,
+pouca roupa?
 
 153
 00:05:55,814 --> 00:05:57,274
-NÃO, EU NÃO VI.
+Não, eu não vi.
 
 154
 00:05:57,357 --> 00:05:58,483
-EU PERDI.
+Eu perdi.
 
 155
 00:05:58,567 --> 00:05:59,318
-OK, EU VI.
+OK, eu vi.
 
 156
 00:05:59,401 --> 00:06:00,694
-MAS EU FECHEI
-RAPIDINHO.
+Mas eu fechei
+rapidinho.
 
 157
 00:06:00,777 --> 00:06:02,571
-ARGH!
-POR FAVOR, ME DEIXA MORRER.
+Argh!
+Por favor, me deixa morrer.
 
 158
 00:06:02,654 --> 00:06:03,739
-QUEM SE IMPORTA
-QUE EU VI?
+Quem se importa
+que eu vi?
 
 159
 00:06:03,822 --> 00:06:05,240
-EU ME IMPORTO, OK?
+Eu me importo, OK?
 
 160
 00:06:06,450 --> 00:06:07,868
-VOCÊ É VOCÊ.
+Você é você.
 
 161
 00:06:13,916 --> 00:06:14,499
-É ESTRANHO DIZER
+É estranho dizer
 
 162
 00:06:14,583 --> 00:06:16,919
-QUE EU QUERIA
-TER ESTADO LÁ NAQUELA NOITE?
+que eu queria
+ter estado lá naquela noite?
 
 163
 00:06:17,002 --> 00:06:19,171
-PARA IMPEDIR AQUELE
-TARADO DE TE FILMAR?
+Para impedir aquele
+tarado de te filmar?
 
 164
 00:06:19,254 --> 00:06:21,215
-NÃO,
-NÃO É ESTRANHO.
+Não,
+não é estranho.
 
 165
 00:06:21,298 --> 00:06:23,217
-ME FAZ SENTIR MELHOR.
+Me faz sentir melhor.
 
 166
 00:06:23,300 --> 00:06:25,469
-COMO SE VOCÊ FOSSE
-MEU PROTETOR.
+Como se você fosse
+meu protetor.
 
 167
 00:06:26,803 --> 00:06:29,640
-PARA QUE SERVEM OS AMIGOS,
-NÉ?
+Para que servem os amigos,
+né?
 
 168
 00:06:33,143 --> 00:06:36,939
 TERAPEUTA:
-ENTÃO, CRAIG, CONTE-NOS O QUE
-TEM ACONTECIDO COM VOCÊ.
+Então, Craig, conte-nos o que
+tem acontecido com você.
 
 169
 00:06:37,022 --> 00:06:39,107
 CRAIG:
-BEM, EU E A ELLIE TEMOS
-UMA AUDIÇÃO HOJE À NOITE
+Bem, eu e a Ellie temos
+uma audição hoje à noite
 
 170
 00:06:39,191 --> 00:06:40,692
-PARA UM SHOW DE CASAMENTO.
+para um show de casamento.
 
 171
 00:06:41,985 --> 00:06:42,819
@@ -790,44 +790,44 @@ PARA UM SHOW DE CASAMENTO.
 
 172
 00:06:43,487 --> 00:06:44,738
-ENTÃO ESTOU BEM,
-ESTOU ME SENTINDO BEM.
+Então estou bem,
+estou me sentindo bem.
 
 173
 00:06:44,821 --> 00:06:45,656
-ESTOU FELIZ.
+Estou feliz.
 
 174
 00:06:46,281 --> 00:06:49,743
-VOCÊS ME VIRAM
-LÁ NO FUNDO,
+Vocês me viram
+lá no fundo,
 
 175
 00:06:49,826 --> 00:06:51,703
-ENTÃO É BOM ESTAR SAINDO
-DO OUTRO LADO
+então é bom estar saindo
+do outro lado
 
 176
 00:06:51,787 --> 00:06:54,414
-ME SENTINDO FORTE.
+me sentindo forte.
 
 177
 00:06:54,498 --> 00:06:55,624
-MAS EU PRECISO DIZER,
-EU NÃO ESTARIA EM LUGAR NENHUM
+Mas eu preciso dizer,
+eu não estaria em lugar nenhum
 
 178
 00:06:55,707 --> 00:06:58,710
-SEM AQUELA GAROTA
-ALI.
+sem aquela garota
+ali.
 
 179
 00:06:59,253 --> 00:07:01,839
-A ELLIE TEM SIDO INCRÍVEL.
+A Ellie tem sido incrível.
 
 180
 00:07:03,048 --> 00:07:03,674
-OBRIGADA.
+Obrigada.
 
 181
 00:07:05,008 --> 00:07:05,843
@@ -835,67 +835,67 @@ OBRIGADA.
 
 182
 00:07:06,844 --> 00:07:08,178
-OBRIGADA.
+Obrigada.
 
 183
 00:07:17,020 --> 00:07:19,523
-JOEY, É ISSO QUE
-VOCÊ VAI USAR?
+Joey, é isso que
+você vai usar?
 
 184
 00:07:19,606 --> 00:07:21,108
-MEU TRAJE ESPORTE FINO
-ESTÁ NA LAVANDERIA.
+Meu traje esporte fino
+está na lavanderia.
 
 185
 00:07:22,901 --> 00:07:23,944
-CASO VOCÊ NÃO SAIBA,
+Caso você não saiba,
 
 186
 00:07:24,027 --> 00:07:25,195
-TEM UMA MULHER
-INCRIVELMENTE GOSTOSA
+tem uma mulher
+incrivelmente gostosa
 
 187
 00:07:25,279 --> 00:07:27,573
-QUE VAI ESTAR AQUI
-EM OH... EM 20 MINUTOS.
+que vai estar aqui
+em oh... em 20 minutos.
 
 188
 00:07:27,656 --> 00:07:28,782
-EU SEI.
+Eu sei.
 
 189
 00:07:28,866 --> 00:07:29,658
-O QUE ACONTECEU COM VOCÊ?
+O que aconteceu com você?
 
 190
 00:07:29,741 --> 00:07:31,410
-VOCÊ ESTAVA CAIDINHO POR ELA
-ONTEM.
+Você estava caidinho por ela
+ontem.
 
 191
 00:07:31,493 --> 00:07:32,077
-EU SEI.
+Eu sei.
 
 192
 00:07:32,953 --> 00:07:35,330
-E ENTÃO EU DESCOBRI
-QUE A DIANE TEM 23 ANOS.
+E então eu descobri
+que a Diane tem 23 anos.
 
 193
 00:07:35,414 --> 00:07:36,290
-EU TENHO 34, CRAIG.
+Eu tenho 34, Craig.
 
 194
 00:07:36,373 --> 00:07:38,041
-O QUE EU VOU FAZER
-COM UMA GAROTA DE 23 ANOS?
+O que eu vou fazer
+com uma garota de 23 anos?
 
 195
 00:07:38,125 --> 00:07:39,293
-PRECISA QUE EU FAÇA
-UM DIAGRAMA?
+Precisa que eu faça
+um diagrama?
 
 196
 00:07:39,877 --> 00:07:40,544
@@ -903,60 +903,60 @@ UM DIAGRAMA?
 
 197
 00:07:41,295 --> 00:07:42,796
-O QUÊ?
-AH, QUAL É.
+O quê?
+Ah, qual é.
 
 198
 00:07:43,547 --> 00:07:44,798
-E VOCÊ, HEIN?
+E você, hein?
 
 199
 00:07:44,882 --> 00:07:47,718
-AQUELA GAROTA, A ELLIE,
-PARECE MEIO FOFA.
+Aquela garota, a Ellie,
+parece meio fofa.
 
 200
 00:07:47,801 --> 00:07:48,927
-ELA É FOFA.
-ELA É UMA AMIGA.
+Ela é fofa.
+Ela é uma amiga.
 
 201
 00:07:49,011 --> 00:07:51,221
-ELA É UMA AMIGA
-QUE POR ACASO É UMA GAROTA.
+Ela é uma amiga
+que por acaso é uma garota.
 
 202
 00:07:51,305 --> 00:07:52,472
-ELA É HUM...
+Ela é hum...
 
 203
 00:07:52,556 --> 00:07:54,975
-ELA É AMIGA-GAROTA,
-POR ASSIM DIZER.
+Ela é amiga-garota,
+por assim dizer.
 
 204
 00:07:55,058 --> 00:07:55,893
 JOEY:
-AH, SIM,
+Ah, sim,
 
 205
 00:07:55,976 --> 00:07:57,394
-ACREDITE EM ALGUÉM
-QUE SABE -
+acredite em alguém
+que sabe -
 
 206
 00:07:57,477 --> 00:07:58,729
-NÃO EXISTE TAL COISA.
+não existe tal coisa.
 
 207
 00:08:01,815 --> 00:08:02,566
 CRAIG:
-OK, AH...
+OK, ah...
 
 208
 00:08:02,649 --> 00:08:05,152
-OBRIGADO POR VIR
-NOS OUVIR, DIANE.
+Obrigado por vir
+nos ouvir, Diane.
 
 209
 00:08:05,235 --> 00:08:06,403
@@ -964,11 +964,11 @@ NOS OUVIR, DIANE.
 
 210
 00:08:09,698 --> 00:08:11,742
-SOMOS A DOWNTOWN SASQUATCH.
+Somos a downtown sasquatch.
 
 211
 00:08:15,996 --> 00:08:16,246
-AH!
+Ah!
 
 212
 00:08:17,789 --> 00:08:18,790
@@ -976,67 +976,67 @@ AH!
 
 213
 00:08:20,876 --> 00:08:21,585
-♪ TODO MUNDO ♪
+♪ Todo mundo ♪
 
 214
 00:08:23,086 --> 00:08:24,087
-♪ TEM UM SEGREDO ♪
+♪ Tem um segredo ♪
 
 215
 00:08:25,547 --> 00:08:26,548
-♪ PESSOAL DA FESTA ♪
+♪ Pessoal da festa ♪
 
 216
 00:08:27,758 --> 00:08:28,759
-♪ SE DIVERTINDO ♪
+♪ Se divertindo ♪
 
 217
 00:08:30,427 --> 00:08:31,428
-♪ MAS ALGUÉM ♪
+♪ Mas alguém ♪
 
 218
 00:08:32,721 --> 00:08:33,972
-♪ A DEIXOU ME PARAR ♪
+♪ A deixou me parar ♪
 
 219
 00:08:34,973 --> 00:08:38,060
-♪ PORQUE MEUS PÉS NÃO
-TOCAM O CHÃO ♪
+♪ Porque meus pés não
+tocam o chão ♪
 
 220
 00:08:40,437 --> 00:08:43,106
-♪ NÃO CONSIGO TIRAR MINHAS MÃOS
-DE VOCÊ ♪
+♪ Não consigo tirar minhas mãos
+de você ♪
 
 221
 00:08:44,775 --> 00:08:47,110
-♪ E NÃO HÁ NADA
-QUE EU POSSA FAZER ♪
+♪ E não há nada
+que eu possa fazer ♪
 
 222
 00:08:50,030 --> 00:08:52,449
-♪ NÃO CONSIGO TIRAR MINHAS MÃOS
-DE... ♪
+♪ Não consigo tirar minhas mãos
+de... ♪
 
 223
 00:08:54,243 --> 00:08:54,576
-♪ VOCÊ! ♪
+♪ Você! ♪
 
 224
 00:09:00,332 --> 00:09:03,460
 DIANE:
-ELES SÃO QUASE MODERNOS DEMAIS
-PARA MINHA IRMÃ.
+Eles são quase modernos demais
+para minha irmã.
 
 225
 00:09:03,544 --> 00:09:05,003
 JOEY:
-BEM, ESTOU FELIZ
-QUE VOCÊ CONSEGUIU SUBSTITUIR
+Bem, estou feliz
+que você conseguiu substituir
 
 226
 00:09:05,087 --> 00:09:06,255
-A BANDA DO SEU EX.
+a banda do seu ex.
 
 227
 00:09:06,338 --> 00:09:07,422
@@ -1044,114 +1044,114 @@ A BANDA DO SEU EX.
 
 228
 00:09:07,506 --> 00:09:10,342
-IMAGINO QUE VOCÊ AINDA DEVE ESTAR
-SE RECUPERANDO DISSO.
+Imagino que você ainda deve estar
+se recuperando disso.
 
 229
 00:09:10,425 --> 00:09:11,718
-DO TÉRMINO,
-QUERO DIZER.
+Do término,
+quero dizer.
 
 230
 00:09:11,802 --> 00:09:13,345
-AH... NÃO ACHO.
+Ah... não acho.
 
 231
 00:09:13,428 --> 00:09:14,680
-QUEM PRECISA DE 90 QUILOS
-DE IDIOTA
+Quem precisa de 90 quilos
+de idiota
 
 232
 00:09:14,763 --> 00:09:16,849
-BABANDO EM CIMA DELAS
-O TEMPO TODO?
+babando em cima delas
+o tempo todo?
 
 233
 00:09:16,932 --> 00:09:18,851
-NÃO.
-ACABOU. PASSADO.
+Não.
+Acabou. Passado.
 
 234
 00:09:19,852 --> 00:09:22,396
-E VOCÊ CONSEGUE SUPERAR ALGUÉM
-TÃO RÁPIDO?
+E você consegue superar alguém
+tão rápido?
 
 235
 00:09:22,479 --> 00:09:24,064
-TODOS OS 90 QUILOS?
+Todos os 90 quilos?
 
 236
 00:09:24,147 --> 00:09:25,566
-SIMPLESMENTE DO JEITO QUE EU SOU.
+Simplesmente do jeito que eu sou.
 
 237
 00:09:25,649 --> 00:09:29,027
-EU SEI O QUE EU QUERO
-E EU AJO.
+Eu sei o que eu quero
+e eu ajo.
 
 238
 00:09:30,112 --> 00:09:31,572
-A VIDA É MUITO CURTA.
+A vida é muito curta.
 
 239
 00:09:31,655 --> 00:09:32,739
-SAÚDE.
+Saúde.
 
 240
 00:09:35,701 --> 00:09:37,369
-OOH, TENHO QUE IR.
+Ooh, tenho que ir.
 
 241
 00:09:39,371 --> 00:09:41,123
-JANTAR DE ENSAIO.
+Jantar de ensaio.
 
 242
 00:09:41,206 --> 00:09:43,750
-NÃO ESTOU NADA ANIMADA
-PARA ESTE CASAMENTO.
+Não estou nada animada
+para este casamento.
 
 243
 00:09:43,834 --> 00:09:45,377
-NÃO HÁ NADA TÃO
-DEPRIMENTE
+Não há nada tão
+deprimente
 
 244
 00:09:45,460 --> 00:09:48,755
-QUANTO ESTAR SEM PAR
-EM UM VESTIDO DE MADRINHA.
+quanto estar sem par
+em um vestido de madrinha.
 
 245
 00:09:48,839 --> 00:09:50,090
-OBRIGADA.
+Obrigada.
 
 246
 00:09:50,174 --> 00:09:52,885
-BEM, AH...
-SE VOCÊ PRECISAR DE UM PAR,
+Bem, ah...
+se você precisar de um par,
 
 247
 00:09:52,968 --> 00:09:54,761
-EU POR ACASO CONHEÇO UM CARA
-LEGAL E SOLTEIRO
+eu por acaso conheço um cara
+legal e solteiro
 
 248
 00:09:54,845 --> 00:09:56,805
-QUE COMBINA COM A MAIORIA
-DOS VESTIDOS.
+que combina com a maioria
+dos vestidos.
 
 249
 00:09:57,890 --> 00:10:00,893
-BEM, SE VOCÊ POR ACASO
-FALAR COM ELE?
+Bem, se você por acaso
+falar com ele?
 
 250
 00:10:01,727 --> 00:10:05,189
-DIGA A ELE QUE A DIANE QUER QUE ELE
-SEJA SEU PAR
+Diga a ele que a Diane quer que ele
+seja seu par
 
 251
 00:10:05,272 --> 00:10:07,357
-E QUE LIGUE PARA ELA AMANHÃ.
+e que ligue para ela amanhã.
 
 252
 00:10:08,817 --> 00:10:09,735
@@ -1159,7 +1159,7 @@ OK.
 
 253
 00:10:17,701 --> 00:10:18,869
-TCHAU.
+Tchau.
 
 254
 00:10:23,582 --> 00:10:24,416
@@ -1168,250 +1168,250 @@ TCHAU.
 255
 00:10:26,210 --> 00:10:29,087
 SPINNER: (AO TELEFONE)
-DARCE, O QUE VOCÊ VAI FAZER
-NO DOMINGO?
+Darce, o que você vai fazer
+no domingo?
 
 256
 00:10:29,171 --> 00:10:30,422
-SIM, EU SEI
-QUE VOCÊ TEM IGREJA.
+Sim, eu sei
+que você tem igreja.
 
 257
 00:10:30,506 --> 00:10:31,882
-E DEPOIS?
+E depois?
 
 258
 00:10:32,424 --> 00:10:33,800
-NADA, É?
+Nada, é?
 
 259
 00:10:33,884 --> 00:10:35,886
-EI, EU E O JIMMY,
-VAMOS SAIR.
+Ei, eu e o Jimmy,
+vamos sair.
 
 260
 00:10:35,969 --> 00:10:36,303
-ENTÃO TE VEJO MAIS TARDE.
+Então te vejo mais tarde.
 
 261
 00:10:36,386 --> 00:10:37,804
 CRAIG:
-ESPERE,
+Espere,
 
 262
 00:10:37,888 --> 00:10:39,181
-VAMOS COMEMORAR.
+vamos comemorar.
 
 263
 00:10:39,264 --> 00:10:41,725
-NÃO, VAMOS ESTUDAR.
+Não, vamos estudar.
 
 264
 00:10:41,808 --> 00:10:43,894
-VOCÊS VÃO COMEMORAR.
+Vocês vão comemorar.
 
 265
 00:10:58,242 --> 00:10:59,409
-SUA AULA DE BATERIA?
+Sua aula de bateria?
 
 266
 00:10:59,493 --> 00:11:00,494
-TÃO ÓTIMA.
+Tão ótima.
 
 267
 00:11:00,577 --> 00:11:02,871
-EU SÓ QUERIA
-AGRADECER.
+Eu só queria
+agradecer.
 
 268
 00:11:03,705 --> 00:11:06,250
-EU DEVERIA AGRADECER A VOCÊ
-POR SALVAR A BANDA,
+Eu deveria agradecer a você
+por salvar a banda,
 
 269
 00:11:06,333 --> 00:11:07,960
-E POR ME APOIAR
-O TEMPO TODO.
+e por me apoiar
+o tempo todo.
 
 270
 00:11:08,043 --> 00:11:10,170
-BEM, EU TE OUVI DIZER
-MUITA COISA NA TERAPIA EM GRUPO
+Bem, eu te ouvi dizer
+muita coisa na terapia em grupo
 
 271
 00:11:10,254 --> 00:11:12,422
-SOBRE PRECISAR DAS PESSOAS.
+sobre precisar das pessoas.
 
 272
 00:11:12,506 --> 00:11:15,342
-ACHO QUE TODOS NÓS
-PRECISAMOS ÀS VEZES.
+Acho que todos nós
+precisamos às vezes.
 
 273
 00:11:17,177 --> 00:11:17,678
-MANNY!
+Manny!
 
 274
 00:11:18,595 --> 00:11:21,098
-EI, AQUI!
-JUNTE-SE A NÓS.
+Ei, aqui!
+Junte-se a nós.
 
 275
 00:11:22,558 --> 00:11:23,809
-EU NÃO QUERIA INTERROMPER.
+Eu não queria interromper.
 
 276
 00:11:23,892 --> 00:11:25,936
-TEM CERTEZA DE QUE VOCÊS
-NÃO QUEREM PRIVACIDADE?
+Tem certeza de que vocês
+não querem privacidade?
 
 277
 00:11:26,019 --> 00:11:27,187
-QUEM PRECISA DE PRIVACIDADE?
+Quem precisa de privacidade?
 
 278
 00:11:27,271 --> 00:11:29,690
-SOMOS TODOS AMIGOS AQUI,
-CERTO?
+Somos todos amigos aqui,
+certo?
 
 279
 00:11:29,773 --> 00:11:31,358
-CERTO.
-CIDADE DA AMIZADE.
+Certo.
+Cidade da amizade.
 
 280
 00:11:38,198 --> 00:11:39,533
-ENTÃO... CRAIG,
+Então... Craig,
 
 281
 00:11:40,993 --> 00:11:42,452
-QUALQUER COISA QUE VOCÊ QUEIRA
-COMPARTILHAR COM SEU MELHOR AMIGO
+qualquer coisa que você queira
+compartilhar com seu melhor amigo
 
 282
 00:11:42,536 --> 00:11:43,495
-NO MUNDO INTEIRO?
+no mundo inteiro?
 
 283
 00:11:43,579 --> 00:11:44,663
-EU ACHEI QUE A ELLIE
-FOSSE SUA MELHOR AMIGA.
+Eu achei que a Ellie
+fosse sua melhor amiga.
 
 284
 00:11:44,746 --> 00:11:46,915
-ELLIE, ELLIE.
-QUEM É ELLIE?
+Ellie, Ellie.
+Quem é Ellie?
 
 285
 00:11:46,999 --> 00:11:47,749
-AH, É!
+Ah, é!
 
 286
 00:11:47,833 --> 00:11:49,877
-ELA É AQUELA GAROTA FOFA,
-INTELIGENTE E ENGRAÇADA.
+Ela é aquela garota fofa,
+inteligente e engraçada.
 
 287
 00:11:49,960 --> 00:11:51,378
-AQUELA COM QUEM VOCÊ TEVE
-UM ENCONTRO ONTEM À NOITE.
+Aquela com quem você teve
+um encontro ontem à noite.
 
 288
 00:11:51,461 --> 00:11:53,589
-NÃO FOI UM ENCONTRO.
-MONGES NÃO TÊM ENCONTROS.
+Não foi um encontro.
+Monges não têm encontros.
 
 289
 00:11:53,672 --> 00:11:54,673
-ERAM AMIGOS
-PASSANDO UM TEMPO JUNTOS.
+Eram amigos
+passando um tempo juntos.
 
 290
 00:11:54,756 --> 00:11:55,591
-ALIÁS?
+Aliás?
 
 291
 00:11:55,674 --> 00:11:59,052
-MEU OUTRO AMIGO, MANNY,
-SE JUNTOU A NÓS.
+Meu outro amigo, Manny,
+se juntou a nós.
 
 292
 00:11:59,136 --> 00:12:02,055
-COMEÇA O DESASTRE
-ROMÂNTICO.
+Começa o desastre
+romântico.
 
 293
 00:12:06,602 --> 00:12:09,062
-JOEY, EI,
-O QUE VOCÊ ESTÁ FAZENDO AQUI?
+Joey, ei,
+o que você está fazendo aqui?
 
 294
 00:12:09,146 --> 00:12:09,855
-OH, AH...
+Oh, ah...
 
 295
 00:12:11,481 --> 00:12:14,193
-EU SÓ ESTAVA PEGANDO ESSES...
-HUM.... AH...
+Eu só estava pegando esses...
+hum.... ah...
 
 296
 00:12:14,276 --> 00:12:15,694
 AMBOS:
-PRESERVATIVOS?
+Preservativos?
 
 297
 00:12:15,777 --> 00:12:16,695
 JOEY:
-SIM.
+Sim.
 
 298
 00:12:16,778 --> 00:12:17,821
-SIM, MARCO,
+Sim, Marco,
 
 299
 00:12:17,905 --> 00:12:18,947
-É EXATAMENTE ISSO
-QUE EU ESTOU FAZENDO.
+é exatamente isso
+que eu estou fazendo.
 
 300
 00:12:19,031 --> 00:12:21,742
-PORQUE, AH, BEM,
-TEM QUE SE PROTEGER, CERTO?
+Porque, ah, bem,
+tem que se proteger, certo?
 
 301
 00:12:21,825 --> 00:12:22,993
 MARCO:
-CLARO.
+Claro.
 
 302
 00:12:23,076 --> 00:12:24,453
 JOEY:
-ENTÃO VOCÊS SE LEMBRAM DISSO,
+Então vocês se lembram disso,
 OK?
 
 303
 00:12:24,536 --> 00:12:26,121
-SEM CAMISINHA,
-SEM AMOR.
+Sem camisinha,
+sem amor.
 
 304
 00:12:31,084 --> 00:12:31,502
-ECA.
+Eca.
 
 305
 00:12:33,795 --> 00:12:34,922
-SABE DE UMA COISA?
-VOCÊ ESTÁ ME MATANDO, CARA.
+Sabe de uma coisa?
+Você está me matando, cara.
 
 306
 00:12:35,005 --> 00:12:37,341
-ESSA COISA É
-MUITO PESADA.
+Essa coisa é
+muito pesada.
 (ASSOBIA)
 
 307
 00:12:41,678 --> 00:12:42,679
-PRECISA DE AJUDA?
+Precisa de ajuda?
 
 308
 00:12:42,763 --> 00:12:44,306
@@ -1419,114 +1419,114 @@ PRECISA DE AJUDA?
 
 309
 00:12:44,389 --> 00:12:46,308
-AI! MEU DEDO!
+Ai! Meu dedo!
 
 310
 00:12:46,391 --> 00:12:47,392
-DESCULPE.
+Desculpe.
 
 311
 00:12:48,894 --> 00:12:50,854
-EU ME DISTRAÍ.
+Eu me distraí.
 
 312
 00:12:51,980 --> 00:12:52,814
-OH, CRAIG?
+Oh, Craig?
 
 313
 00:12:54,900 --> 00:12:56,485
-OLHA SÓ.
+Olha só.
 
 314
 00:12:59,446 --> 00:13:00,781
-OI, PESSOAL.
-ELLIE.
+Oi, pessoal.
+Ellie.
 
 315
 00:13:10,999 --> 00:13:11,959
-EU CONVIDEI A MANNY.
+Eu convidei a Manny.
 
 316
 00:13:12,042 --> 00:13:14,086
-ACHEI QUE PRECISARÍAMOS
-DE UMA AJUDA EXTRA.
+Achei que precisaríamos
+de uma ajuda extra.
 
 317
 00:13:14,169 --> 00:13:16,672
 ELLIE:
-É, FANTASIA DE ROA
+É, fantasia de roa
 
 318
 00:13:22,261 --> 00:13:23,220
 CRAIG:
-POR QUÊ?
+Por quê?
 
 319
 00:13:23,762 --> 00:13:25,973
-POR QUE ELAS PRECISAM SER
-TÃO GOSTOSAS?
+Por que elas precisam ser
+tão gostosas?
 
 320
 00:13:26,056 --> 00:13:27,724
 MARCO:
-VOCÊ NÃO DEVERIA ACHAR
-SUAS AMIGAS GOSTOSAS.
+Você não deveria achar
+suas amigas gostosas.
 
 321
 00:13:27,808 --> 00:13:29,560
-NÃO É MINHA CULPA.
+Não é minha culpa.
 
 322
 00:13:29,643 --> 00:13:31,186
-EU NÃO SOU O ÚNICO QUE APARECEU
-COM ESSA APARÊNCIA.
+Eu não sou o único que apareceu
+com essa aparência.
 
 323
 00:13:31,270 --> 00:13:31,854
-O QUÊ?
+O quê?
 
 324
 00:13:31,937 --> 00:13:34,189
-VOCÊ DISSE QUE IA SER
-UM MONGE.
+Você disse que ia ser
+um monge.
 
 325
 00:13:34,273 --> 00:13:37,359
-O MONGE ESTÁ CANSADO
-DO MOSTEIRO, OK?
+O monge está cansado
+do mosteiro, OK?
 
 326
 00:13:37,442 --> 00:13:40,529
-A VIDA MONÁSTICA
-SIMPLESMENTE NÃO ERA PARA ELE.
+A vida monástica
+simplesmente não era para ele.
 
 327
 00:13:40,612 --> 00:13:43,949
-E AGORA EU NÃO TENHO IDEIA
-DO QUE FAZER.
+E agora eu não tenho ideia
+do que fazer.
 
 328
 00:13:47,244 --> 00:13:49,204
-OK, SE VOCÊ ESTÁ AQUI
-PARA FAZER COISAS,
+OK, se você está aqui
+para fazer coisas,
 
 329
 00:13:49,288 --> 00:13:51,582
-VOCÊ DEVERIA FAZER COISAS.
+você deveria fazer coisas.
 
 330
 00:13:51,665 --> 00:13:54,334
-NÃO HÁ NADA MAIS
-PARA FAZER.
+Não há nada mais
+para fazer.
 
 331
 00:13:55,043 --> 00:13:56,128
-A MENOS QUE...
+A menos que...
 
 332
 00:13:57,129 --> 00:13:59,339
-O CRAIG AMA
-MEU TAMBORIM.
+O Craig ama
+meu tamborim.
 
 333
 00:13:59,423 --> 00:14:00,132
@@ -1534,51 +1534,51 @@ MEU TAMBORIM.
 
 334
 00:14:00,215 --> 00:14:03,051
-NÃO PRECISAMOS DE NENHUMA
-BELIDADE BARATA NA NOSSA BANDA.
+Não precisamos de nenhuma
+belidade barata na nossa banda.
 
 335
 00:14:03,135 --> 00:14:05,679
-BEM, DIZEM
-QUE DEVERIA HAVER
+Bem, dizem
+que deveria haver
 
 336
 00:14:05,762 --> 00:14:08,056
-PELO MENOS UMA GAROTA
-ATRATIVA EM CADA BANDA.
+pelo menos uma garota
+atrativa em cada banda.
 
 337
 00:14:09,016 --> 00:14:10,475
-OH, VOCÊ NÃO ESTÁ
-ME CHAMANDO DE FEIA.
+Oh, você não está
+me chamando de feia.
 
 338
 00:14:19,651 --> 00:14:22,237
-GAROTAS, ESTE É O JOEY.
+Garotas, este é o Joey.
 
 339
 00:14:22,321 --> 00:14:24,198
-JOEY, ESTAS SÃO MINHAS AMIGAS
-MIA E KATHERINE.
+Joey, estas são minhas amigas
+Mia e Katherine.
 
 340
 00:14:25,699 --> 00:14:26,366
-OI.
+Oi.
 
 341
 00:14:26,450 --> 00:14:28,035
 DIANE:
-O JOEY TEM SEU PRÓPRIO NEGÓCIO.
+O Joey tem seu próprio negócio.
 
 342
 00:14:28,118 --> 00:14:29,578
-É. SOU REPRESENTANTE
-DE VENDAS
+É. Sou representante
+de vendas
 
 343
 00:14:29,661 --> 00:14:31,455
-DE VEÍCULOS
-SEMINOVOS.
+de veículos
+seminovos.
 
 344
 00:14:31,538 --> 00:14:32,372
@@ -1586,17 +1586,17 @@ SEMINOVOS.
 
 345
 00:14:33,123 --> 00:14:34,625
-SOU UM VENDEDOR DE CARROS USADOS.
+Sou um vendedor de carros usados.
 
 346
 00:14:34,708 --> 00:14:36,210
-VOCÊS DEVEM TER VISTO
+Vocês devem ter visto
 MEU COMERCIAL:
 
 347
 00:14:36,293 --> 00:14:37,628
-"DOU A CAMISA
-QUE ESTOU VESTINDO".
+"dou a camisa
+que estou vestindo".
 
 348
 00:14:38,462 --> 00:14:39,296
@@ -1604,12 +1604,12 @@ QUE ESTOU VESTINDO".
 
 349
 00:14:40,797 --> 00:14:41,423
-NÃO?
+Não?
 
 350
 00:14:41,507 --> 00:14:43,425
 CRAIG:
-TESTANDO UM, DOIS. TESTANDO.
+Testando um, dois. Testando.
 
 351
 00:14:43,509 --> 00:14:44,343
@@ -1618,21 +1618,21 @@ TESTANDO UM, DOIS. TESTANDO.
 352
 00:14:46,512 --> 00:14:47,221
 MIA:
-AI MEU DEUS,
+Ai meu Deus,
 
 353
 00:14:47,304 --> 00:14:48,430
-VOCÊ NOS ENGANOU
-POR UM SEGUNDO.
+você nos enganou
+por um segundo.
 
 354
 00:14:48,514 --> 00:14:49,973
-O CARA DO ANÚNCIO DA
-JEREMIAH MOTORS
+O cara do anúncio da
+Jeremiah motors
 
 355
 00:14:50,057 --> 00:14:51,475
-É TÃO BREGA.
+é tão brega.
 
 356
 00:14:52,267 --> 00:14:53,101
@@ -1641,35 +1641,35 @@ JEREMIAH MOTORS
 357
 00:14:53,894 --> 00:14:55,729
 CRAIG:
-BOA NOITE,
-SENHORAS E SENHORES.
+Boa noite,
+senhoras e senhores.
 
 358
 00:14:55,812 --> 00:14:57,523
-SOMOS A DOWNTOWN SASQUATCH!
+Somos a downtown sasquatch!
 
 359
 00:14:57,606 --> 00:14:58,982
-VAMOS DANÇAR.
+Vamos dançar.
 
 360
 00:14:59,066 --> 00:14:59,441
-AH, NÃO, NÃO.
+Ah, não, não.
 
 361
 00:14:59,525 --> 00:15:01,777
-VAMOS LÁ,
-VAI SER DIVERTIDO!
+Vamos lá,
+vai ser divertido!
 
 362
 00:15:01,860 --> 00:15:03,278
 JOEY:
-VOCÊS REALMENTE NÃO QUEREM
-ME VER DANÇAR.
+Vocês realmente não querem
+me ver dançar.
 
 363
 00:15:04,530 --> 00:15:05,572
-♪ OOUUW! ♪
+♪ Oouuw! ♪
 
 364
 00:15:05,656 --> 00:15:06,698
@@ -1677,46 +1677,46 @@ ME VER DANÇAR.
 
 365
 00:15:09,368 --> 00:15:10,118
-♪ TODO MUNDO ♪
+♪ Todo mundo ♪
 
 366
 00:15:11,703 --> 00:15:12,704
-♪ TEM UM SEGREDO ♪
+♪ Tem um segredo ♪
 
 367
 00:15:14,206 --> 00:15:15,207
-♪ PESSOAL DA FESTA ♪
+♪ Pessoal da festa ♪
 
 368
 00:15:16,542 --> 00:15:17,543
-♪ SE DIVERTINDO ♪
+♪ Se divertindo ♪
 
 369
 00:15:19,169 --> 00:15:20,170
-♪ MAS ALGUÉM ♪
+♪ Mas alguém ♪
 
 370
 00:15:21,588 --> 00:15:22,881
-♪ A DEIXOU ME PARAR ♪
+♪ A deixou me parar ♪
 
 371
 00:15:23,715 --> 00:15:26,718
-♪ PORQUE MEUS PÉS
-NÃO TOCAM O CHÃO ♪
+♪ Porque meus pés
+não tocam o chão ♪
 
 372
 00:15:27,719 --> 00:15:29,972
-RELAXE.
-DANCE COMIGO.
+Relaxe.
+Dance comigo.
 
 373
 00:15:30,556 --> 00:15:31,515
-O QUÊ?
+O quê?
 
 374
 00:15:31,598 --> 00:15:33,058
-ESSES SÃO ALGUNS
-DOS MEUS MELHORES PASSOS.
+Esses são alguns
+dos meus melhores passos.
 
 375
 00:15:33,141 --> 00:15:34,476
@@ -1724,29 +1724,29 @@ DOS MEUS MELHORES PASSOS.
 
 376
 00:15:34,560 --> 00:15:35,602
-É ISSO AÍ.
+É isso aí.
 
 377
 00:15:35,686 --> 00:15:37,312
-OH, É. OH, É.
+Oh, é. Oh, é.
 
 378
 00:15:37,396 --> 00:15:39,064
-ESSE É BOM.
+Esse é bom.
 
 379
 00:15:39,147 --> 00:15:41,567
-♪ NÃO CONSIGO TIRAR
-MINHAS MÃOS DE... ♪
+♪ Não consigo tirar
+minhas mãos de... ♪
 
 380
 00:15:42,985 --> 00:15:43,318
-♪ VOCÊ! ♪
+♪ Você! ♪
 
 381
 00:15:45,654 --> 00:15:48,824
-SENHORAS E SENHORES,
-SR. JIMMY BROOKS.
+Senhoras e senhores,
+Sr. Jimmy Brooks.
 
 382
 00:15:49,575 --> 00:15:50,909
@@ -1754,92 +1754,92 @@ SR. JIMMY BROOKS.
 
 383
 00:15:57,541 --> 00:15:58,166
-VAMOS LÁ!
+Vamos lá!
 
 384
 00:15:58,250 --> 00:15:59,418
 MANNY:
-EU NÃO CONSIGO! EU NÃO CONSIGO!
+Eu não consigo! Eu não consigo!
 
 385
 00:15:59,501 --> 00:16:00,752
 CRAIG:
-VAMOS LÁ!
+Vamos lá!
 
 386
 00:16:16,226 --> 00:16:19,855
-VOCÊ É UMA MÁQUINA DE DANÇAR,
-SR. JEREMIAH,
+Você é uma máquina de dançar,
+Sr. Jeremiah,
 
 387
 00:16:19,938 --> 00:16:22,149
-E VOCÊ ESTÁ
-ME ESGOTANDO,
+e você está
+me esgotando,
 
 388
 00:16:22,232 --> 00:16:25,235
-O NOME DO MEU PAI
-É SR. JEREMIAH.
+o nome do meu pai
+é Sr. Jeremiah.
 
 389
 00:16:26,278 --> 00:16:27,696
-ESTOU MORTA DE SEDE.
+Estou morta de sede.
 
 390
 00:16:27,779 --> 00:16:29,156
-BEM, ENTÃO...
+Bem, então...
 
 391
 00:16:30,365 --> 00:16:32,910
-POR QUE EU NÃO
-PEGO UMA BEBIDA PARA NÓS.
+Por que eu não
+pego uma bebida para nós.
 
 392
 00:16:32,993 --> 00:16:34,661
-VOLTO JÁ.
+Volto já.
 
 393
 00:16:43,629 --> 00:16:46,298
-OI. POSSO PEDIR
-DOIS VINHOS TINTOS, POR FAVOR.
+Oi. Posso pedir
+dois vinhos tintos, por favor.
 
 394
 00:16:46,381 --> 00:16:47,174
-NÃO, ESPERE.
+Não, espere.
 
 395
 00:16:47,257 --> 00:16:48,509
-WHISKY SOURS
-SÃO MAIS MODERNOS.
+Whisky sours
+são mais modernos.
 
 396
 00:16:48,592 --> 00:16:50,135
-DOIS WHISKY SOURS.
+Dois whisky sours.
 
 397
 00:16:50,219 --> 00:16:52,221
 KATHERINE:
-A MENOS QUE A DIANE ESTEJA
-TENDO UM GRANDE RECUO,
+A menos que a Diane esteja
+tendo um grande recuo,
 
 398
 00:16:52,304 --> 00:16:53,514
-EU NÃO VEJO NENHUMA DESCULPA.
+eu não vejo nenhuma desculpa.
 
 399
 00:16:53,597 --> 00:16:54,681
 MIA:
-NÃO. EU ESTAVA TENTANDO
-DESCOBRIR UMA MANEIRA
+Não. Eu estava tentando
+descobrir uma maneira
 
 400
 00:16:54,765 --> 00:16:57,267
-DE DESCREVER A DANÇA DELE?
+de descrever a dança dele?
 
 401
 00:16:57,809 --> 00:17:00,229
-TUDO O QUE EU CONSEGUI PENSAR
-FOI "BURRO ESPÁSTICO".
+Tudo o que eu consegui pensar
+foi "burro espástico".
 
 402
 00:17:00,312 --> 00:17:01,146
@@ -1848,80 +1848,80 @@ FOI "BURRO ESPÁSTICO".
 403
 00:17:02,731 --> 00:17:04,733
 KATHERINE:
-OH, ALGUÉM PODERIA COLOCAR
-ESSE BURRO PARA PASTAR!
+Oh, alguém poderia colocar
+esse burro para pastar!
 
 404
 00:17:04,816 --> 00:17:06,485
-ELE ESTÁ TOTALMENTE PEGANDO
-UMA NOVINHA.
+Ele está totalmente pegando
+uma novinha.
 
 405
 00:17:06,568 --> 00:17:10,155
 MIA:
-NÃO, A DIANE ESTÁ TOTALMENTE
-PEGANDO ALGUÉM DO TÚMULO!
+Não, a Diane está totalmente
+pegando alguém do túmulo!
 
 406
 00:17:13,659 --> 00:17:16,787
-DIANE, EU-
-EU NÃO ESTOU ME SENTINDO BEM.
+Diane, eu-
+eu não estou me sentindo bem.
 
 407
 00:17:16,870 --> 00:17:18,205
-SIMPLESMENTE-
-APARECEU DE REPENTE.
+Simplesmente-
+apareceu de repente.
 
 408
 00:17:18,288 --> 00:17:20,791
-VOCÊ PEGOU
-ALGUMA COISA?
+Você pegou
+alguma coisa?
 
 409
 00:17:21,416 --> 00:17:23,919
-OBRIGADA
-PELA DANÇA.
+Obrigada
+pela dança.
 
 410
 00:17:28,715 --> 00:17:30,050
 DOWNTOWN SASQUATCH:
-♪ AVANCE ♪
+♪ Avance ♪
 
 411
 00:17:30,884 --> 00:17:33,136
-♪ MEXA-SE ♪
+♪ Mexa-se ♪
 
 412
 00:17:33,220 --> 00:17:35,889
-♪ BALANCE SEU CORPO
-AO SOM DESSE FUNK ♪
+♪ Balance seu corpo
+ao som desse funk ♪
 
 413
 00:17:37,182 --> 00:17:39,476
-♪ AVANCE ♪
+♪ Avance ♪
 
 414
 00:17:39,560 --> 00:17:42,271
-♪ MEXA-SE ♪
+♪ Mexa-se ♪
 
 415
 00:17:42,354 --> 00:17:44,773
-♪ BALANCE SEU CORPO
-AO SOM DESSE FUNK ♪
+♪ Balance seu corpo
+ao som desse funk ♪
 
 416
 00:17:46,692 --> 00:17:48,193
 CRAIG:
-♪ ME ESCUTE ♪
+♪ Me escute ♪
 
 417
 00:17:48,277 --> 00:17:49,361
-♪ É TÃO LEGAL... ♪
+♪ É tão legal... ♪
 
 418
 00:17:49,444 --> 00:17:52,614
 (A BANDA COMEÇA A
-PERDER A SINCRONIA)
+Perder a sincronia)
 
 419
 00:17:52,698 --> 00:17:53,782
@@ -1930,180 +1930,180 @@ PERDER A SINCRONIA)
 420
 00:17:55,617 --> 00:17:58,453
 MANNY:
-VOCÊ ACABOU DE JOGAR
-UMA BAQUETA NA MINHA CABEÇA?
+Você acabou de jogar
+uma baqueta na minha cabeça?
 
 421
 00:17:58,537 --> 00:18:00,289
-VOCÊ CONSEGUIU SENTIR
-ATRAVÉS DE TODO ESSE SPRAY DE CABELO?
+Você conseguiu sentir
+através de todo esse spray de cabelo?
 
 422
 00:18:00,372 --> 00:18:01,039
-INCRÍVEL!
+Incrível!
 
 423
 00:18:07,796 --> 00:18:09,006
 CRAIG:
-NÓS PEDIMOS DESCULPAS.
+Nós pedimos desculpas.
 
 424
 00:18:09,089 --> 00:18:11,508
-ESTAMOS COM AH,
-DIFICULDADES TÉCNICAS.
+Estamos com ah,
+dificuldades técnicas.
 
 425
 00:18:11,592 --> 00:18:12,885
-VOLTAREMOS
-PARA NOSSO PRÓXIMO SET EM 20.
+Voltaremos
+para nosso próximo set em 20.
 
 426
 00:18:12,968 --> 00:18:14,970
-MUITO OBRIGADO.
+Muito obrigado.
 
 427
 00:18:16,722 --> 00:18:17,681
-O QUE EU FAÇO?
+O que eu faço?
 
 428
 00:18:17,764 --> 00:18:20,225
-OH, UAU, ESTOU OCUPADO DEMAIS
-APROVEITANDO NÃO SER VOCÊ.
+Oh, uau, estou ocupado demais
+aproveitando não ser você.
 
 429
 00:18:26,231 --> 00:18:27,357
 CRAIG:
-ELLIE, ESPERE.
+Ellie, espere.
 
 430
 00:18:27,441 --> 00:18:28,317
-QUE DIABOS ESTÁ ACONTECENDO?
+Que diabos está acontecendo?
 
 431
 00:18:28,400 --> 00:18:29,818
 ELLIE:
-VOCÊ ME DIZ.
+Você me diz.
 
 432
 00:18:29,902 --> 00:18:30,777
-VOCÊ É QUEM
-LIGOU PARA ELA.
+Você é quem
+ligou para ela.
 
 433
 00:18:30,861 --> 00:18:31,987
-VOCÊ É QUEM
-FICOU SENTADO LÁ
+Você é quem
+ficou sentado lá
 
 434
 00:18:32,070 --> 00:18:33,030
-BABANDO POR ELA
-A NOITE TODA
+babando por ela
+a noite toda
 
 435
 00:18:33,113 --> 00:18:34,865
-COMO UM TARADO.
+como um tarado.
 
 436
 00:18:36,158 --> 00:18:37,409
-E ISSO?
+E isso?
 
 437
 00:18:37,492 --> 00:18:39,077
-ISSO NÃO SOU EU.
+Isso não sou eu.
 
 438
 00:18:39,161 --> 00:18:41,580
 OK,
-EU NÃO ME ARRUMO.
+eu não me arrumo.
 
 439
 00:18:42,080 --> 00:18:43,207
-ESTOU LISONJEADA.
+Estou lisonjeada.
 
 440
 00:18:43,290 --> 00:18:44,750
-NÃO FIQUE.
+Não fique.
 
 441
 00:18:44,833 --> 00:18:45,667
-ISSO É PARA O SHOW.
+Isso é para o show.
 
 442
 00:18:45,751 --> 00:18:47,628
-ISSO NÃO SIGNIFICA NADA.
+Isso não significa nada.
 
 443
 00:18:47,711 --> 00:18:49,087
-ELLIE...
+Ellie...
 
 444
 00:18:49,171 --> 00:18:51,507
-NÓS FAZEMOS TERAPIA JUNTOS.
+Nós fazemos terapia juntos.
 
 445
 00:18:51,590 --> 00:18:54,218
-VOCÊ ME VIU LÁ EMBAIXO
-NA SARJETA.
+Você me viu lá embaixo
+na sarjeta.
 
 446
 00:18:54,301 --> 00:18:54,968
-MAIS PARA BAIXO AINDA -
+Mais para baixo ainda -
 
 447
 00:18:55,052 --> 00:18:58,347
-MAIS DO QUE EU QUERO
-QUE QUALQUER OUTRA PESSOA ME VEJA.
+mais do que eu quero
+que qualquer outra pessoa me veja.
 
 448
 00:18:58,430 --> 00:18:59,723
-É POR ISSO QUE VOCÊ É
-MINHA AMIGA,
+É por isso que você é
+minha amiga,
 
 449
 00:18:59,806 --> 00:19:02,184
-MINHA MUITO BOA AMIGA.
+minha muito boa amiga.
 
 450
 00:19:02,267 --> 00:19:04,686
-ESTOU TÃO FELIZ
-POR PODER ESTAR LÁ POR VOCÊ.
+Estou tão feliz
+por poder estar lá por você.
 
 451
 00:19:04,770 --> 00:19:05,646
-ELLIE...
+Ellie...
 
 452
 00:19:05,729 --> 00:19:07,981
-TCHAU.
-TE VEJO NA TERAPIA.
+Tchau.
+Te vejo na terapia.
 
 453
 00:19:13,904 --> 00:19:15,447
-EI, VOCÊ FOI EMBORA
-ONTEM À NOITE.
+Ei, você foi embora
+ontem à noite.
 
 454
 00:19:15,531 --> 00:19:16,823
-O QUE ACONTECEU?
+O que aconteceu?
 
 455
 00:19:16,907 --> 00:19:20,285
-DIGAMOS QUE
-O ENCONTRO TERMINOU CEDO.
+Digamos que
+o encontro terminou cedo.
 
 456
 00:19:20,369 --> 00:19:22,287
-EI, ISSO É MEU!
+Ei, isso é meu!
 
 457
 00:19:22,371 --> 00:19:23,497
-COMO FOI O SHOW?
+Como foi o show?
 
 458
 00:19:23,580 --> 00:19:25,082
 CRAIG:
-DIGAMOS QUE
-O SHOW TERMINOU CEDO.
+Digamos que
+o show terminou cedo.
 
 459
 00:19:25,165 --> 00:19:26,500
@@ -2111,162 +2111,162 @@ O SHOW TERMINOU CEDO.
 
 460
 00:19:27,376 --> 00:19:29,878
-TE CONTO
-MAIS TARDE.
+Te conto
+mais tarde.
 
 461
 00:19:33,090 --> 00:19:34,091
-DIANE.
+Diane.
 
 462
 00:19:35,676 --> 00:19:37,594
-O QUE VOCÊ
-ESTÁ FAZENDO AQUI?
+O que você
+está fazendo aqui?
 
 463
 00:19:38,011 --> 00:19:39,805
-NA SUA PRESSA PARA IR EMBORA
-ONTEM À NOITE,
+Na sua pressa para ir embora
+ontem à noite,
 
 464
 00:19:39,888 --> 00:19:43,225
-VOCÊ ESQUECEU
-SEU HORRÍVEL FAVOR.
+você esqueceu
+seu horrível favor.
 
 465
 00:19:43,308 --> 00:19:44,309
-NÃO RIA.
+Não ria.
 
 466
 00:19:44,393 --> 00:19:46,478
-EU PASSEI SEMANAS
-FAZENDO AQUELE TROÇO HORRÍVEL.
+Eu passei semanas
+fazendo aquele troço horrível.
 
 467
 00:19:46,562 --> 00:19:48,981
-ISSO É BEM HORRÍVEL.
+Isso é bem horrível.
 
 468
 00:19:49,606 --> 00:19:53,193
-É QUASE TÃO RUIM QUANTO EU
-NA PISTA DE DANÇA.
+É quase tão ruim quanto eu
+na pista de dança.
 
 469
 00:19:53,277 --> 00:19:56,363
-JOEY, EU GOSTO
-DO SEU JEITO DE DANÇAR.
+Joey, eu gosto
+do seu jeito de dançar.
 
 470
 00:20:00,576 --> 00:20:02,035
-DIANA, EU SINTO A NECESSIDADE
-DE TE LEMBRAR
+Diana, eu sinto a necessidade
+de te lembrar
 
 471
 00:20:02,119 --> 00:20:05,122
-QUE EU SOU UM PAI SOLTEIRO
-DE 34 ANOS,
+que eu sou um pai solteiro
+de 34 anos,
 
 472
 00:20:05,205 --> 00:20:07,165
-QUE É DONO DE UMA
-CONCESSIONÁRIA DE CARROS USADOS.
+que é dono de uma
+concessionária de carros usados.
 
 473
 00:20:07,249 --> 00:20:10,419
-EU TENHO UMA CASA
-QUE NEM É MINHA-
+Eu tenho uma casa
+que nem é minha-
 
 474
 00:20:12,796 --> 00:20:14,631
-E EU SOU UMA GAROTA
-DE 23 ANOS
+e eu sou uma garota
+de 23 anos
 
 475
 00:20:14,715 --> 00:20:17,176
-QUE ESTÁ CANSADA
-DE NAMORAR GAROTOS.
+que está cansada
+de namorar garotos.
 
 476
 00:20:17,259 --> 00:20:21,513
-UMA GAROTA QUE QUER UM CARA
-FOFO, DOCE E CONFIÁVEL,
+Uma garota que quer um cara
+fofo, doce e confiável,
 
 477
 00:20:21,597 --> 00:20:24,516
-QUE REALMENTE A FAÇA
-RIR.
+que realmente a faça
+rir.
 
 478
 00:20:24,600 --> 00:20:29,229
-UMA GAROTA QUE TAMBÉM FAZ
-UMA OMELETE FLORENTINA MATADORA.
+Uma garota que também faz
+uma omelete florentina matadora.
 
 479
 00:20:29,813 --> 00:20:31,481
-POSSO ENTRAR?
+Posso entrar?
 
 480
 00:20:43,827 --> 00:20:46,330
-COMO SE NÃO FOSSE
-CONSTRANGEDOR O SUFICIENTE ONTEM À NOITE,
+Como se não fosse
+constrangedor o suficiente ontem à noite,
 
 481
 00:20:46,413 --> 00:20:49,875
-AGORA VOCÊ TEM QUE ME VER
-DE PIJAMA.
+agora você tem que me ver
+de pijama.
 
 482
 00:20:49,958 --> 00:20:52,794
-DESCULPE POR TER ESTRAGADO
-SEU SHOW.
+Desculpe por ter estragado
+seu show.
 
 483
 00:20:52,878 --> 00:20:55,923
 CRAIG:
-AH, O SASQUATCH
-É FEITO PARA CASAMENTOS.
+Ah, o sasquatch
+é feito para casamentos.
 
 484
 00:20:56,006 --> 00:20:57,341
-FUNERAIS, TALVEZ.
+Funerais, talvez.
 
 485
 00:20:58,133 --> 00:21:00,177
-APESAR DO SHOW DE HORRORES,
+Apesar do show de horrores,
 
 486
 00:21:00,260 --> 00:21:01,553
-EU ME DIVERTI.
+eu me diverti.
 
 487
 00:21:01,637 --> 00:21:04,806
-FOI LEGAL DA SUA PARTE
-ME CONVIDAR.
+Foi legal da sua parte
+me convidar.
 
 488
 00:21:05,474 --> 00:21:07,893
-EU TINHA OUTRAS INTENÇÕES.
+Eu tinha outras intenções.
 
 489
 00:21:08,477 --> 00:21:10,103
-DESDE QUE AQUELE
-VÍDEO SAIU,
+Desde que aquele
+vídeo saiu,
 
 490
 00:21:10,187 --> 00:21:12,940
-AS COISAS TÊM SIDO
-RUINS PARA VOCÊ.
+as coisas têm sido
+ruins para você.
 
 491
 00:21:13,023 --> 00:21:15,442
-ENTÃO EU QUERIA
-TE ANIMAR;
+Então eu queria
+te animar;
 
 492
 00:21:15,526 --> 00:21:17,819
-TE FAZER SORRIR NOVAMENTE.
+te fazer sorrir novamente.
 
 493
 00:21:18,487 --> 00:21:21,406
-PARA QUE SERVEM OS AMIGOS,
-NÉ?
+Para que servem os amigos,
+né?

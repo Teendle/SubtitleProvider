@@ -1,6 +1,6 @@
 1
 00:00:12,262 --> 00:00:13,597
-Hatzilakos:
+HATZILAKOS:
 Bom trabalho, Manny.
 
 2
@@ -15,7 +15,7 @@ por favor.
 
 4
 00:00:19,478 --> 00:00:20,646
-Kendra:
+KENDRA:
 Srta. H?
 
 5
@@ -52,7 +52,7 @@ Manny, vamos.
 
 12
 00:00:45,212 --> 00:00:47,047
-Craig:
+CRAIG:
 É para o anuário.
 
 13
@@ -61,7 +61,7 @@ Você não quer sorrir?
 
 14
 00:00:51,802 --> 00:00:56,515
-Manny:
+MANNY:
 Olhar para você não me dá
 muita vontade de sorrir.
 
@@ -112,7 +112,7 @@ Nos visite em: Teendle.Win
 
 26
 00:01:45,063 --> 00:01:46,773
-Anúncio:
+ANÚNCIO:
 Algum funcionário da limpeza
 
 27
@@ -127,25 +127,25 @@ imediatamente?
 
 29
 00:01:50,861 --> 00:01:54,156
-Ashley:
+ASHLEY:
 Ei, Ellie, você está
 sentindo esse cheiro?
 
 30
 00:01:54,239 --> 00:01:56,200
-Ellie:
+ELLIE:
 Acho que é o fedor
 peculiar de ladra de namorados.
 
 31
 00:01:58,202 --> 00:02:00,662
-Manny:
+MANNY:
 Sabe, eu não quero o Craig.
 Ele é...
 
 32
 00:02:00,746 --> 00:02:01,455
-Paige:
+PAIGE:
 É difícil ser você
 agora, né?
 
@@ -169,7 +169,7 @@ Sério?
 
 37
 00:02:08,170 --> 00:02:11,131
-Paige:
+PAIGE:
 Bom, só quando não estão
 falando da sua
 
@@ -184,7 +184,7 @@ Que ótimo.
 
 40
 00:02:14,301 --> 00:02:15,511
-Paige:
+PAIGE:
 Mas, enquanto isso,
 
 41
@@ -227,7 +227,7 @@ O show do ano.
 
 49
 00:02:38,242 --> 00:02:38,617
-Toby:
+TOBY:
 Ei, jimmer!
 
 50
@@ -236,7 +236,7 @@ E aí, cara?
 
 51
 00:02:39,868 --> 00:02:41,328
-Jimmy:
+JIMMY:
 Nada. Não me chame assim.
 
 52
@@ -245,7 +245,7 @@ Você vai ou não, t?
 
 53
 00:02:42,412 --> 00:02:44,581
-Jt:
+JT:
 Sim, eu vou. Muito.
 
 54
@@ -354,7 +354,7 @@ Posso ser dispensada?
 
 77
 00:04:07,456 --> 00:04:09,541
-Kwan:
+KWAN:
 Deixe-me adivinhar,
 você também está doente?
 
@@ -370,7 +370,7 @@ Por favor!
 
 80
 00:04:40,697 --> 00:04:42,908
-Jimmy:
+JIMMY:
 Tenho estudado
 como um maníaco.
 
@@ -406,7 +406,7 @@ a viagem para o show.
 
 87
 00:04:52,626 --> 00:04:54,127
-Toby:
+TOBY:
 Ei, cara,
 e aí?
 
@@ -421,7 +421,7 @@ Eu amo dj crazy guns.
 
 90
 00:04:59,091 --> 00:05:01,218
-Jimmy:
+JIMMY:
 Você quer dizer,
 dj madd bulletz?
 
@@ -440,7 +440,7 @@ de rap.
 
 94
 00:05:08,892 --> 00:05:12,062
-Toby:
+TOBY:
 E se um certo parceiro
 soubesse de uma falha
 
@@ -459,7 +459,7 @@ Com as suas notas nele?
 
 98
 00:05:18,235 --> 00:05:20,112
-Jimmy:
+JIMMY:
 Então eu compraria um ingresso
 para o show do madd bulletz
 
@@ -478,7 +478,7 @@ Certo.
 
 102
 00:05:30,080 --> 00:05:33,208
-Emma:
+EMMA:
 Ei, Manny, por que a pressa
 para sair da aula de inglês?
 
@@ -529,7 +529,7 @@ nervosa, tá?
 
 113
 00:06:13,916 --> 00:06:15,584
-Hatzilakos:
+HATZILAKOS:
 Certo, meninas.
 
 114
@@ -625,7 +625,7 @@ fazendo alguma coisa.
 
 133
 00:07:27,239 --> 00:07:28,156
-Hazel:
+HAZEL:
 Cinquenta pratas para quem
 
 134
@@ -639,7 +639,7 @@ O que aconteceu?
 
 136
 00:07:31,660 --> 00:07:32,786
-Hazel:
+HAZEL:
 Não acredito que ninguém percebeu.
 
 137
@@ -671,7 +671,7 @@ Tenho treinado muito.
 
 143
 00:07:46,383 --> 00:07:48,218
-Hazel:
+HAZEL:
 Alô? Triagem, urgente!
 
 144
@@ -680,7 +680,7 @@ Desculpe.
 
 145
 00:07:53,515 --> 00:07:56,143
-Emma:
+EMMA:
 Manny, eu sei que isso
 não é da minha conta,
 
@@ -696,7 +696,7 @@ sei lá, outra coisa?
 
 148
 00:08:04,902 --> 00:08:05,986
-Manny:
+MANNY:
 Você tem razão.
 
 149
@@ -715,7 +715,7 @@ Nove...
 
 152
 00:08:41,522 --> 00:08:43,565
-Spinner:
+SPINNER:
 Oh! Oh! Vamos lá! Craig!
 
 153
@@ -724,7 +724,7 @@ Paige?
 
 154
 00:09:18,308 --> 00:09:21,395
-Paige:
+PAIGE:
 Ah, claro, querida.
 Aqui está.
 
@@ -735,18 +735,18 @@ na limpeza, eu aposto...
 
 156
 00:09:27,234 --> 00:09:27,734
-Manny:
+MANNY:
 Paige.
 
 157
 00:09:29,319 --> 00:09:32,614
-Paige:
+PAIGE:
 Certo, não precisa
 agradecer.
 
 158
 00:09:32,698 --> 00:09:34,658
-Manny:
+MANNY:
 Como eu sei se um cara...
 
 159
@@ -755,7 +755,7 @@ Se ele usou camisinha?
 
 160
 00:09:38,871 --> 00:09:40,289
-Paige:
+PAIGE:
 O quê?
 
 161
@@ -841,7 +841,7 @@ depois tire a roupa.
 
 179
 00:10:42,559 --> 00:10:44,978
-Raditch:
+RADITCH:
 Um lembrete de que a
 competição de ginástica
 
@@ -862,7 +862,7 @@ no ginásio em vez da sala.
 
 183
 00:10:52,653 --> 00:10:54,321
-Toby:
+TOBY:
 Tem uma entrada de
 bibliotecário não usada ali
 
@@ -878,7 +878,7 @@ isso é suicídio?
 
 186
 00:10:59,701 --> 00:11:00,494
-Toby:
+TOBY:
 Bom, é mais seguro do que
 conectar
 
@@ -903,7 +903,7 @@ te levar com a gente.
 
 191
 00:11:06,917 --> 00:11:08,001
-Toby:
+TOBY:
 Não é esse o ponto, j.T..
 
 192
@@ -913,7 +913,7 @@ porque gosta de você.
 
 193
 00:11:10,420 --> 00:11:13,257
-Jt:
+JT:
 Certo, certo.
 Só me dá a droga da coisa.
 
@@ -924,13 +924,13 @@ está na coisa.
 
 195
 00:11:24,560 --> 00:11:26,895
-Toby:
+TOBY:
 Certo, estou na conta.
 Conectado.
 
 196
 00:11:26,979 --> 00:11:29,189
-Kwan:
+KWAN:
 Joanne, precisa
 de ajuda?
 
@@ -940,13 +940,13 @@ Rápido!
 
 198
 00:11:30,941 --> 00:11:34,403
-Toby:
+TOBY:
 É um laptop velho,
 está lento.
 
 199
 00:11:34,486 --> 00:11:34,987
-Kwan:
+KWAN:
 Rapazes?
 
 200
@@ -970,7 +970,7 @@ seu trabalho de moby dick.
 
 204
 00:11:46,790 --> 00:11:47,541
-Jt:
+JT:
 É... Isso!
 
 205
@@ -1003,7 +1003,7 @@ Você que é o idiota.
 
 211
 00:12:27,039 --> 00:12:29,750
-Hatzilakos:
+HATZILAKOS:
 Então como está a nossa estrela?
 
 212
@@ -1043,7 +1043,7 @@ Inclusive a sua mãe.
 
 220
 00:12:46,183 --> 00:12:48,435
-Locutor:
+LOCUTOR:
 Representando Degrassi
 na travessa,
 
@@ -1057,7 +1057,7 @@ Vai lá!
 
 223
 00:13:26,265 --> 00:13:28,267
-Hatzilakos:
+HATZILAKOS:
 Manny!
 
 224
@@ -1081,7 +1081,7 @@ Você consegue.
 
 228
 00:13:36,233 --> 00:13:37,693
-Armstrong:
+ARMSTRONG:
 Desistência de Degrassi.
 
 229
@@ -1095,17 +1095,17 @@ você não pode fazer isso.
 
 231
 00:13:52,666 --> 00:13:54,251
-Craig:
+CRAIG:
 Ei, você está bem?
 
 232
 00:13:56,587 --> 00:13:56,879
-Manny:
+MANNY:
 Não.
 
 233
 00:13:58,922 --> 00:14:01,425
-Craig:
+CRAIG:
 Não é tão horrível assim.
 
 234
@@ -1179,7 +1179,7 @@ está fazendo sentido.
 
 249
 00:15:00,067 --> 00:15:03,403
-Manny:
+MANNY:
 Não há,
 não há nada de errado, tá?
 
@@ -1193,7 +1193,7 @@ Bom, hum, te vejo por aí.
 
 252
 00:15:24,883 --> 00:15:26,218
-Jimmy:
+JIMMY:
 Tobes!
 
 253
@@ -1238,7 +1238,7 @@ consertar.
 
 262
 00:15:43,944 --> 00:15:44,778
-Toby:
+TOBY:
 Não é tão fácil.
 
 263
@@ -1249,13 +1249,13 @@ de fora...
 
 264
 00:15:49,157 --> 00:15:51,577
-Jimmy:
+JIMMY:
 De dentro então.
 Antes que eu seja pego.
 
 265
 00:15:51,660 --> 00:15:53,871
-Toby:
+TOBY:
 Eu não posso simplesmente...
 Alguém pode entrar...
 
@@ -1269,7 +1269,7 @@ Vamos, vamos.
 
 268
 00:16:07,050 --> 00:16:10,012
-Raditch:
+RADITCH:
 Sr. Isaacs, o cara
 que eu estava procurando.
 
@@ -1333,13 +1333,13 @@ Ah, bom...
 
 282
 00:17:26,547 --> 00:17:29,132
-Spike:
+SPIKE:
 Desde quando você
 está tão pesada, hein?
 
 283
 00:17:32,219 --> 00:17:32,719
-Manny:
+MANNY:
 Spike!
 
 284
@@ -1387,7 +1387,7 @@ Eu não consigo.
 
 294
 00:18:09,673 --> 00:18:12,217
-Spike:
+SPIKE:
 Eu poderia ir com você
 falar com seus pais?
 
@@ -1436,12 +1436,12 @@ Nem um pouco.
 
 305
 00:19:04,353 --> 00:19:06,230
-Garota:
+GAROTA:
 Obrigada pela carona, mãe.
 
 306
 00:19:13,487 --> 00:19:15,447
-Jimmy:
+JIMMY:
 Sr. Raditch,
 o Senhor queria me ver?
 
@@ -1472,7 +1472,7 @@ eu não fiz nada.
 
 312
 00:19:26,542 --> 00:19:27,584
-Sr. Raditch:
+SR. RADITCH:
 Vocês dois são bons garotos.
 
 313
@@ -1497,7 +1497,7 @@ detenção especial de sábado.
 
 317
 00:19:37,261 --> 00:19:40,556
-Kwan:
+KWAN:
 Sr. Raditch,
 posso falar um momento?
 
@@ -1546,7 +1546,7 @@ falso.
 
 327
 00:20:15,507 --> 00:20:19,011
-Craig:
+CRAIG:
 Recebi sua mensagem.
 Desculpe o atraso.
 
@@ -1562,7 +1562,7 @@ Algo ruim aconteceu.
 
 330
 00:20:29,229 --> 00:20:30,230
-Craig:
+CRAIG:
 O quê?
 
 331
@@ -1571,7 +1571,7 @@ O que foi?
 
 332
 00:20:35,110 --> 00:20:38,447
-Manny:
+MANNY:
 Eu tenho uma consulta médica
 para ter certeza,
 

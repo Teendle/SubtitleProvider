@@ -109,7 +109,7 @@ Essa é nova.
 24
 00:00:56,306 --> 00:00:59,268
 (LIBERTY RI,
-CELULAR TOCA)
+Celular toca)
 
 25
 00:01:01,937 --> 00:01:04,481
@@ -425,7 +425,7 @@ A opção "A" não estava disponível.
 92
 00:04:32,606 --> 00:04:34,816
 (FONTE BORBULHA,
-MELODIA DE PIANO TOCA)
+Melodia de piano toca)
 
 93
 00:04:34,900 --> 00:04:37,110
@@ -518,13 +518,13 @@ Ah!
 
 112
 00:05:13,605 --> 00:05:15,107
-MANNY, LIBERTY E EMMA:
+Manny, Liberty e Emma:
 (RIEM)
 
 113
 00:05:15,190 --> 00:05:18,193
 (BATIDA URBANA TOCA,
-CONVERSA ANIMADA)
+Conversa animada)
 
 114
 00:05:20,237 --> 00:05:21,655
@@ -705,7 +705,7 @@ are never gonna shake me ♪
 152
 00:06:46,406 --> 00:06:48,992
 (MÚSICA CONTINUA
-E DESAPARECE)
+E desaparece)
 
 153
 00:06:51,912 --> 00:06:53,413
@@ -853,12 +853,12 @@ Peter!
 184
 00:07:50,304 --> 00:07:52,973
 (PORTA DA FRENTE ABRE
-E BATE)
+E bate)
 
 185
 00:07:53,056 --> 00:07:55,851
 ("UNWRITTEN" DE
-NATASHA BEDINGFIELD TOCA)
+Natasha Bedingfield toca)
 
 186
 00:07:55,934 --> 00:07:58,896
@@ -1121,12 +1121,12 @@ Bomba!
 243
 00:10:38,514 --> 00:10:41,433
 (ÁGUA RESPINGA COM
-GRITOS BRINCALHÕES)
+Gritos brincalhões)
 
 244
 00:10:43,435 --> 00:10:44,645
 (ÁGUA RESPINGA COM
-GRITOS BRINCALHÕES)
+Gritos brincalhões)
 
 245
 00:10:44,728 --> 00:10:46,939
@@ -1181,7 +1181,7 @@ Lá vamos nós.
 255
 00:11:05,749 --> 00:11:08,460
 (ÁGUA RESPINGA,
-ALUNOS RIEM)
+Alunos riem)
 
 256
 00:11:08,544 --> 00:11:09,253
@@ -1309,12 +1309,12 @@ ALUNOS:
 283
 00:12:17,237 --> 00:12:19,907
 (ÁGUA RESPINGA,
-BOLHAS BORBULHAM)
+Bolhas borbulham)
 
 284
 00:12:19,990 --> 00:12:22,826
 (BOLHAS BORBULHAM COM
-COMEMORAÇÕES ABÁFADAS)
+Comemorações abáfadas)
 
 285
 00:12:24,953 --> 00:12:26,288
@@ -1454,7 +1454,7 @@ antes de você ir.
 314
 00:13:36,942 --> 00:13:39,695
 (ÁGUA RESPINGANDO,
-GRITOS ANIMADOS)
+Gritos animados)
 
 315
 00:13:40,404 --> 00:13:41,947
@@ -1850,7 +1850,7 @@ Me desculpem.
 400
 00:18:24,438 --> 00:18:26,857
 (CONVERSA CONFUSA,
-PORTA DO AUDITÓRIO FECHA)
+Porta do auditório fecha)
 
 401
 00:18:26,940 --> 00:18:28,609
@@ -1943,7 +1943,7 @@ para fazer.
 420
 00:19:39,555 --> 00:19:42,933
 ("UNWRITTEN" DE
-NATASHA BEDINGFIELD TOCA)
+Natasha Bedingfield toca)
 
 421
 00:19:46,228 --> 00:19:47,521
@@ -1967,7 +1967,7 @@ Gavin Mason.
 00:19:54,820 --> 00:19:56,780
 PLATEIA:
 (APLAUSOS E COMEMORAÇÕES
-ENTUSIASTAS)
+Entusiastas)
 
 426
 00:19:56,864 --> 00:19:59,658

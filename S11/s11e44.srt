@@ -1,12 +1,12 @@
 1
 00:00:04,805 --> 00:00:06,390
-Fiona:
+FIONA:
 Vamos lá.
 É hora de atacar.
 
 2
 00:00:06,473 --> 00:00:07,391
-Imogen:
+IMOGEN:
 Legal!
 
 3
@@ -53,7 +53,7 @@ está pronto para ser tomado.
 
 12
 00:00:21,322 --> 00:00:22,823
-Marisol:
+MARISOL:
 Pessoal! Pessoal!
 
 13
@@ -87,7 +87,7 @@ né?
 
 19
 00:00:37,463 --> 00:00:40,090
-Fiona:
+FIONA:
 Você tem razão.
 
 20
@@ -115,7 +115,7 @@ Temos?
 
 25
 00:00:48,599 --> 00:00:49,933
-Marisol:
+MARISOL:
 Sabe que eu sou a
 conselheira social.
 
@@ -135,7 +135,7 @@ algo divertido este ano?
 
 29
 00:00:54,688 --> 00:00:55,606
-Alunos:
+ALUNOS:
 Não...
 
 30
@@ -198,8 +198,8 @@ Eu?
 
 42
 00:01:24,009 --> 00:01:25,344
-Mo: Desculpem, meninas.
-Fiona: O quê? Não.
+MO: Desculpem, meninas.
+FIONA: O quê? Não.
 
 43
 00:01:25,427 --> 00:01:26,679
@@ -287,7 +287,7 @@ nos visite em: teendle.win
 
 63
 00:02:28,615 --> 00:02:29,408
-Clare:
+CLARE:
 Oi, pessoal, desculpem o atraso!
 
 64
@@ -301,7 +301,7 @@ Cadê a Katie?
 
 66
 00:02:35,622 --> 00:02:36,874
-Liam:
+LIAM:
 Ah, ela está lidando
 com alguns problemas pessoais,
 
@@ -321,7 +321,7 @@ Aproveitem o recesso!
 
 70
 00:02:44,965 --> 00:02:46,467
-Clare:
+CLARE:
 (Zomba) Isso é loucura!
 
 71
@@ -331,7 +331,7 @@ só porque a Katie não está aqui?
 
 72
 00:02:49,178 --> 00:02:50,512
-Liam:
+LIAM:
 É uma coisa a menos para fazer
 antes do Natal.
 
@@ -412,13 +412,13 @@ tudo isso.
 
 89
 00:03:28,258 --> 00:03:29,718
-Eli:
+ELI:
 Então você teve um pequeno
 contratempo.
 
 90
 00:03:29,802 --> 00:03:32,262
-Fiona:
+FIONA:
 É. Somado a um semestre
 inteiro de contratempos.
 
@@ -433,7 +433,7 @@ do que apenas apoio moral.
 
 93
 00:03:34,390 --> 00:03:36,433
-Fiona:
+FIONA:
 Obrigada,
 Mestre Zen Goldsworthy.
 
@@ -590,7 +590,7 @@ Desculpa!
 
 126
 00:04:46,795 --> 00:04:50,090
-Srta. Oh:
+SRTA. OH:
 Tudo bem.
 Acompanhe. Está tudo bem.
 
@@ -632,7 +632,7 @@ quando tinha seis anos.
 
 135
 00:05:07,816 --> 00:05:09,151
-Srta. Oh:
+SRTA. OH:
 Então você não deve ter
 problemas para tocá-la
 
@@ -647,7 +647,7 @@ no processo.
 
 138
 00:05:13,405 --> 00:05:15,115
-Srta. Oh:
+SRTA. OH:
 Olha, se você não está feliz
 nesta aula,
 
@@ -678,7 +678,7 @@ E um, dois, três.
 
 144
 00:05:31,090 --> 00:05:33,217
-Fiona:
+FIONA:
 A Marisol não tem o direito
 de excluir outros alunos
 
@@ -701,7 +701,7 @@ Ela tem o direito.
 
 149
 00:05:38,722 --> 00:05:40,975
-Fiona:
+FIONA:
 De comandar o Grêmio Estudantil
 como se fosse sua panelinha?
 
@@ -712,7 +712,7 @@ uma democracia?
 
 151
 00:05:42,685 --> 00:05:43,602
-Simpson:
+SIMPSON:
 (Suspira) Olha,
 
 152
@@ -765,7 +765,7 @@ de eventos extracurriculares?
 
 162
 00:06:04,456 --> 00:06:05,332
-Fiona:
+FIONA:
 Fácil solução:
 
 163
@@ -858,7 +858,7 @@ Muito obrigada.
 
 182
 00:06:41,744 --> 00:06:44,288
-Dave: (No autofalante)
+DAVE: (No autofalante)
 Perdeu o mais recente Mano a Mano com o Dave e o Adam?
 
 183
@@ -871,7 +871,7 @@ Confiram!
 
 185
 00:06:47,791 --> 00:06:48,917
-Clare:
+CLARE:
 Oi, pessoal!
 
 186
@@ -935,7 +935,7 @@ Você está aí?
 
 199
 00:07:34,421 --> 00:07:36,340
-Lara:
+LARA:
 Nunca consigo achar
 meu passaporte!
 
@@ -945,7 +945,7 @@ Você vai a algum lugar?
 
 201
 00:07:37,966 --> 00:07:40,886
-Lara:
+LARA:
 Estou voando para casa
 para mais reuniões de contabilidade.
 
@@ -955,7 +955,7 @@ Ah, voilà!
 
 203
 00:07:42,513 --> 00:07:43,973
-Fiona:
+FIONA:
 Aqueles fiscais ainda estão
 te punindo
 
@@ -966,7 +966,7 @@ em arrecadação de fundos?
 
 205
 00:07:46,433 --> 00:07:47,851
-Lara:
+LARA:
 Com o dinheiro
 que doamos para a caridade,
 
@@ -1044,7 +1044,7 @@ no dia em que eu fizer dezoito anos!
 
 221
 00:08:19,758 --> 00:08:21,051
-Lara:
+LARA:
 Me desculpe.
 
 222
@@ -1092,7 +1092,7 @@ maior para violoncelo, de bach)
 
 232
 00:08:58,464 --> 00:09:00,507
-Sr. Matlin:
+SR. MATLIN:
 Maya! Maya!
 
 233
@@ -1105,7 +1105,7 @@ Sua irmã está dormindo.
 
 235
 00:09:03,344 --> 00:09:04,386
-Maya:
+MAYA:
 Já?
 
 236
@@ -1137,7 +1137,7 @@ Tá bom!
 
 242
 00:09:19,026 --> 00:09:21,945
-Sr. Matlin:
+SR. MATLIN:
 Ah, (pigarreia)
 com licença!
 
@@ -1205,7 +1205,7 @@ uma de atrevida com ela?
 
 256
 00:09:48,597 --> 00:09:51,725
-Fiona:
+FIONA:
 Aham... Humrum...
 
 257
@@ -1316,7 +1316,7 @@ OK.
 
 280
 00:10:50,659 --> 00:10:52,536
-Marisol:
+MARISOL:
 Bem, bem, bem.
 
 281
@@ -1381,7 +1381,7 @@ Cala a boca, Marisol.
 
 294
 00:11:16,935 --> 00:11:17,853
-Marisol:
+MARISOL:
 Ah! E esbanjando dinheiro
 
 295
@@ -1391,7 +1391,7 @@ namoradinha!
 
 296
 00:11:19,730 --> 00:11:20,856
-Imogen:
+IMOGEN:
 Ei!
 
 297
@@ -1419,7 +1419,7 @@ Tchau.
 
 302
 00:11:33,869 --> 00:11:34,870
-Imogen:
+IMOGEN:
 Trancada para fora clássico!
 
 303
@@ -1428,7 +1428,7 @@ Ei!
 
 304
 00:11:35,954 --> 00:11:37,164
-Fiona:
+FIONA:
 Veja como ela gosta.
 
 305
@@ -1478,7 +1478,7 @@ Claro.
 
 315
 00:11:57,309 --> 00:11:58,560
-Maya:
+MAYA:
 Como a senhora deve ter percebido,
 
 316
@@ -1564,7 +1564,7 @@ Quando eu começo?
 
 333
 00:12:43,856 --> 00:12:45,774
-Connor:
+CONNOR:
 Legal.
 
 334
@@ -1603,7 +1603,7 @@ O que é isso?
 
 341
 00:13:05,502 --> 00:13:07,755
-Connor:
+CONNOR:
 É uma maquete de um jornal
 do final do século XIX.
 
@@ -1637,7 +1637,7 @@ e a Alli, afinal?
 
 348
 00:13:19,767 --> 00:13:22,728
-Connor:
+CONNOR:
 Elas se odeiam desde que
 a Alli beijou o Jake ou algo assim.
 
@@ -1679,7 +1679,7 @@ nos falando.
 
 357
 00:13:36,784 --> 00:13:37,701
-Connor:
+CONNOR:
 É uma pena que não possamos
 todos ser amigos
 
@@ -1689,7 +1689,7 @@ como costumávamos ser.
 
 359
 00:13:41,163 --> 00:13:43,248
-Imogen:
+IMOGEN:
 A reação obtida
 é A) leve,
 
@@ -1893,7 +1893,7 @@ um pouco preguiçosos... ♪
 
 402
 00:16:14,400 --> 00:16:15,901
-Clare:
+CLARE:
 Alli...
 
 403
@@ -2033,7 +2033,7 @@ Eu já liguei para o 190!
 
 432
 00:17:31,852 --> 00:17:33,437
-Sherm:
+SHERM:
 Fiona!
 
 433
@@ -2043,7 +2043,7 @@ se preocupar!
 
 434
 00:17:35,147 --> 00:17:37,024
-Fiona:
+FIONA:
 Sherm, quem são essas pessoas?
 
 435
@@ -2053,7 +2053,7 @@ com as minhas coisas?
 
 436
 00:17:38,150 --> 00:17:39,234
-Sherm:
+SHERM:
 Bom, são provas.
 
 437
@@ -2063,7 +2063,7 @@ com as finanças da fundação.
 
 438
 00:17:42,237 --> 00:17:43,155
-Fiona:
+FIONA:
 É, eu sei.
 
 439
@@ -2073,7 +2073,7 @@ em Nova York há muito tempo.
 
 440
 00:17:45,991 --> 00:17:48,661
-Sherm:
+SHERM:
 Bom, sabe, agora o tribunal
 acha que tem um caso.
 
@@ -2156,7 +2156,7 @@ Obrigada.
 
 457
 00:18:40,379 --> 00:18:40,963
-Connor:
+CONNOR:
 Vai ser divertido!
 
 458
@@ -2166,7 +2166,7 @@ enterrarem o machado de guerra.
 
 459
 00:18:42,756 --> 00:18:44,383
-Jenna:
+JENNA:
 É. Tudo bem
 se eu ajudar também?
 
@@ -2201,7 +2201,7 @@ com as atribuições.
 
 466
 00:19:00,107 --> 00:19:01,525
-Connor:
+CONNOR:
 Diagramação!
 
 467
@@ -2211,7 +2211,7 @@ Eu fico com esportes.
 
 468
 00:19:02,609 --> 00:19:04,403
-Jenna:
+JENNA:
 Ah! Quero as críticas musicais.
 
 469
@@ -2220,7 +2220,7 @@ Eu posso tirar fotos.
 
 470
 00:19:05,821 --> 00:19:07,239
-Clare:
+CLARE:
 Ótimo!
 
 471
@@ -2239,7 +2239,7 @@ cobrir teatro?
 
 474
 00:19:16,290 --> 00:19:19,001
-Alli:
+ALLI:
 É. E eu acho que ninguém mais
 
 475
@@ -2249,13 +2249,13 @@ aquela porta, Clare.
 
 476
 00:19:21,211 --> 00:19:24,006
-Jenna:
+JENNA:
 É, tem mais alguém com quem
 você precisa fazer as pazes?
 
 477
 00:19:24,089 --> 00:19:25,674
-Eli:
+ELI:
 (Tosse)
 
 478
@@ -2274,7 +2274,7 @@ eu sou o cara.
 
 481
 00:19:39,104 --> 00:19:40,022
-Alli:
+ALLI:
 Perfeito!
 
 482
@@ -2311,7 +2311,7 @@ Sim.
 
 489
 00:20:05,714 --> 00:20:09,259
-Fiona:
+FIONA:
 Homens estranhos na minha casa
 levando nossas coisas...
 
@@ -2325,7 +2325,7 @@ Sinto muito por isso.
 
 492
 00:20:14,056 --> 00:20:16,141
-Fiona:
+FIONA:
 Não, a culpa é minha.
 
 493
@@ -2372,7 +2372,7 @@ se fosse uma criminosa!
 
 502
 00:20:41,917 --> 00:20:43,961
-Lara:
+LARA:
 Até que o tribunal
 decida que eu não sou,
 
@@ -2421,7 +2421,7 @@ Eu enviei...
 
 513
 00:21:04,815 --> 00:21:07,109
-Holly J:
+HOLLY J:
 Fiona? Olá!
 
 514
@@ -2430,12 +2430,12 @@ Na hora certa, como sempre.
 
 515
 00:21:08,944 --> 00:21:10,154
-Fiona:
+FIONA:
 Holly J?!
 
 516
 00:21:10,237 --> 00:21:12,698
-Holly J:
+HOLLY J:
 Ainda tenho minha chave!
 
 517
@@ -2489,7 +2489,7 @@ O quê? Por quê?
 
 528
 00:21:33,135 --> 00:21:34,887
-Lara:
+LARA:
 Nossa família está em apuros,
 Fiona.
 

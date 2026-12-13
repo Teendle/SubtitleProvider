@@ -201,7 +201,7 @@ E se ela não chegar?
 45
 00:01:52,237 --> 00:01:54,698
 Você tem que encontrar uma Trixie
-que funcione para você, ok?
+que funcione para você, OK?
 
 46
 00:01:54,781 --> 00:01:56,742
@@ -615,11 +615,11 @@ Se você sobreviver a isso,
 134
 00:06:22,216 --> 00:06:24,551
 damos o próximo passo.
-Ok?
+OK?
 
 135
 00:06:29,973 --> 00:06:30,974
-Ok.
+OK.
 
 136
 00:06:41,902 --> 00:06:43,946
@@ -728,12 +728,12 @@ a próxima cidade.
 
 158
 00:08:00,189 --> 00:08:02,065
-Ok, tente agora.
+OK, tente agora.
 
 159
 00:08:02,149 --> 00:08:04,818
 (IGNIÇÃO LIGA,
-MOTOR RONCA)
+Motor ronca)
 
 160
 00:08:05,819 --> 00:08:07,112
@@ -938,7 +938,7 @@ Pare o ônibus!
 
 203
 00:10:48,941 --> 00:10:51,318
-ACABEI DE VER O BEN AFFLECK!
+Acabei de ver o Ben Affleck!
 
 204
 00:10:53,946 --> 00:10:55,405
@@ -952,9 +952,9 @@ Pare o ônibus.
 
 206
 00:10:57,574 --> 00:10:58,700
-DANNY, PETER, SAV E MIA:
+Danny, Peter, Sav e Mia:
 (CONVERSAS SOBREPOSTAS,
-IMPRESSIONADOS)
+impressionados)
 
 207
 00:10:58,784 --> 00:11:01,954
@@ -1021,7 +1021,7 @@ AMBAS:
 220
 00:11:56,049 --> 00:11:58,385
 (PORTA ABRE, FLASHES DE CÂMERAS,
-MULTIDÃO APLAUDE)
+Multidão aplaude)
 
 221
 00:12:06,602 --> 00:12:07,686
@@ -1033,11 +1033,11 @@ Manny?!
 
 223
 00:12:08,770 --> 00:12:09,813
-OHHH!
+Ohhh!
 
 224
 00:12:09,897 --> 00:12:10,647
-AI!
+Ai!
 
 225
 00:12:10,731 --> 00:12:11,815
@@ -1059,7 +1059,7 @@ Minha perna!
 229
 00:12:18,238 --> 00:12:21,408
 (PAIGE GEME DE DOR,
-MULTIDÃO APLAUDE)
+Multidão aplaude)
 
 230
 00:12:29,625 --> 00:12:31,752
@@ -1289,39 +1289,39 @@ você vai querer ver isso.
 279
 00:15:08,784 --> 00:15:13,830
 MANNY:
-♪ E FICAR NO PALCO
-É ONDE EU PERTENÇO ♪
+♪ E ficar no palco
+é onde eu pertenço ♪
 
 280
 00:15:13,914 --> 00:15:17,793
-♪ OH! A VIDA É UM SHOW ♪
+♪ Oh! A vida é um show ♪
 
 281
 00:15:17,876 --> 00:15:21,672
-♪ SALTO DE PARAQUEDAS
-PRESTES A ME SOLTAR ♪
+♪ Salto de paraquedas
+prestes a me soltar ♪
 
 282
 00:15:21,755 --> 00:15:24,591
-♪ ANDANDO NA CORDA BAMBA
-SEM NADA EMBAIXO ♪
+♪ Andando na corda bamba
+sem nada embaixo ♪
 
 283
 00:15:24,675 --> 00:15:25,843
-♪ VOCÊ NÃO SABE ♪
+♪ Você não sabe ♪
 
 284
 00:15:25,926 --> 00:15:28,637
-♪ VOCÊ NÃO SABE ♪
+♪ Você não sabe ♪
 
 285
 00:15:28,720 --> 00:15:30,472
-♪ PORQUE A VIDA É UM SHOW ♪
+♪ Porque a vida é um show ♪
 
 286
 00:15:31,807 --> 00:15:35,644
-♪ EM TODOS OS TONS
-DO ARCO-ÍRIS ♪
+♪ Em todos os tons
+do arco-íris ♪
 
 287
 00:15:35,727 --> 00:15:38,981
@@ -1366,41 +1366,41 @@ Você é o papel!
 
 296
 00:16:01,128 --> 00:16:03,630
-♪ VAMOS LÁ!
-VAI! VAI! VAI! ♪
+♪ Vamos lá!
+Vai! Vai! Vai! ♪
 
 297
 00:16:03,714 --> 00:16:05,340
-♪ A VIDA É UM SHOW ♪
+♪ A vida é um show ♪
 
 298
 00:16:05,424 --> 00:16:07,050
-♪ A VIDA É UM SHOW ♪
+♪ A vida é um show ♪
 
 299
 00:16:07,134 --> 00:16:08,760
-♪ PORQUE A VIDA É UM SHOW ♪
+♪ Porque a vida é um show ♪
 
 300
 00:16:08,844 --> 00:16:10,721
-♪ A VIDA É UM SHOW ♪
+♪ A vida é um show ♪
 
 301
 00:16:10,804 --> 00:16:12,264
-♪ A VIDA É UM SHOW ♪
+♪ A vida é um show ♪
 
 302
 00:16:12,347 --> 00:16:15,058
-♪ A VIDA É UM...
-A VIDA É UMA MENTIRA ♪
+♪ A vida é um...
+a vida é uma mentira ♪
 
 303
 00:16:15,142 --> 00:16:17,352
-♪ EU QUERO ESTAR NO SHOW ♪
+♪ Eu quero estar no show ♪
 
 304
 00:16:17,436 --> 00:16:19,855
-♪ A VIDA É UM SHOW ♪
+♪ A vida é um show ♪
 
 305
 00:16:19,938 --> 00:16:21,773
@@ -1463,70 +1463,70 @@ Ação!
 
 318
 00:17:03,232 --> 00:17:05,317
-♪ VIVENDO NO LADO SELVAGEM ♪
+♪ Vivendo no lado selvagem ♪
 
 319
 00:17:06,318 --> 00:17:07,319
-♪ TODA NOITE ♪
+♪ Toda noite ♪
 
 320
 00:17:09,780 --> 00:17:12,074
-♪ SAINDO
-SEM NADA PARA FAZER ♪
+♪ Saindo
+sem nada para fazer ♪
 
 321
 00:17:12,157 --> 00:17:13,825
-♪ SIGNIFICAVA QUE O MUNDO
-ESTAVA CERTO ♪
+♪ Significava que o mundo
+estava certo ♪
 
 322
 00:17:15,994 --> 00:17:19,706
 MANNY E MICHAEL:
-♪ E EU ESTAVA ESPERANDO
-PODER TE MUDAR ♪
+♪ E eu estava esperando
+poder te mudar ♪
 
 323
 00:17:19,790 --> 00:17:21,333
-♪ EU SERIA A ÚNICA A TE DOMAR ♪
+♪ Eu seria a única a te domar ♪
 
 324
 00:17:21,416 --> 00:17:24,461
-♪ MAS VOCÊ NUNCA CHEGOU PERTO ♪
+♪ Mas você nunca chegou perto ♪
 
 325
 00:17:24,545 --> 00:17:27,172
-♪ QUERIDO, VOCÊ NÃO SABIA, OH! ♪
+♪ Querido, você não sabia, oh! ♪
 
 326
 00:17:28,173 --> 00:17:30,676
-♪ VOCÊ ERA INTOCÁVEL ♪
+♪ Você era intocável ♪
 
 327
 00:17:31,677 --> 00:17:33,387
-♪ IMPOSSÍVEL ♪
+♪ Impossível ♪
 
 328
 00:17:34,388 --> 00:17:36,306
-♪ VOCÊ ERA LEGAL DEMAIS ♪
+♪ Você era legal demais ♪
 
 329
 00:17:36,390 --> 00:17:39,935
-♪ CRIMINOSO DEMAIS PARA ACREDITAR ♪
+♪ Criminoso demais para acreditar ♪
 
 330
 00:17:40,936 --> 00:17:44,314
-♪ VOCÊ ESTAVA SEMPRE
-A UM SÁBADO À NOITE ♪
+♪ Você estava sempre
+a um sábado à noite ♪
 
 331
 00:17:44,398 --> 00:17:48,402
-♪ SEMPRE A UM SÁBADO À NOITE
-DE DISTÂNCIA DE MIM ♪
+♪ Sempre a um sábado à noite
+de distância de mim ♪
 
 332
 00:17:52,197 --> 00:17:55,617
-♪ A UM SÁBADO À NOITE
-DE DISTÂNCIA ♪
+♪ A um sábado à noite
+de distância ♪
 
 333
 00:18:00,414 --> 00:18:02,499
@@ -1562,18 +1562,18 @@ ELLIE:
 340
 00:18:42,039 --> 00:18:44,249
 MANNY:
-♪ VOCÊ ACHOU QUE POSSUÍA ♪
+♪ Você achou que possuía ♪
 
 341
 00:18:44,333 --> 00:18:47,711
 MICHAEL:
-♪ MAS ISSO ERA SÓ UMA FARSA ♪
+♪ Mas isso era só uma farsa ♪
 
 342
 00:18:47,794 --> 00:18:50,214
 MANNY:
-♪ EU ACHEI QUE VOCÊ ESTAVA
-ACIMA DISSO ♪
+♪ Eu achei que você estava
+acima disso ♪
 
 343
 00:18:50,297 --> 00:18:51,965
@@ -1586,59 +1586,59 @@ Sim, senhor. Funciona.
 345
 00:18:55,093 --> 00:18:56,470
 AMBOS:
-♪ NÓS... ♪
+♪ Nós... ♪
 
 346
 00:18:56,553 --> 00:18:58,013
-♪ NÓS... ♪
+♪ Nós... ♪
 
 347
 00:18:58,096 --> 00:18:59,598
-♪ NÓS... ♪
+♪ Nós... ♪
 
 348
 00:18:59,681 --> 00:19:01,808
-♪ VOLTARÍAMOS?!
+♪ Voltaríamos?!
 É! ♪
 
 349
 00:19:02,809 --> 00:19:03,810
-♪ INTOCÁVEL! ♪
+♪ Intocável! ♪
 
 350
 00:19:05,479 --> 00:19:07,272
-♪ IMPOSSÍVEL! ♪
+♪ Impossível! ♪
 
 351
 00:19:08,273 --> 00:19:10,067
 MANNY:
-♪ VOCÊ ERA LEGAL DEMAIS ♪
+♪ Você era legal demais ♪
 
 352
 00:19:10,150 --> 00:19:12,819
 MICHAEL:
-♪ BONITO DEMAIS PARA ACREDITAR ♪
+♪ Bonito demais para acreditar ♪
 
 353
 00:19:14,863 --> 00:19:16,949
-♪ VOCÊ ESTAVA SEMPRE
-A UM SÁBADO À NOITE ♪
+♪ Você estava sempre
+a um sábado à noite ♪
 
 354
 00:19:17,950 --> 00:19:20,494
 MANNY:
-♪ VOCÊ ESTAVA SEMPRE
-A UM SÁBADO À NOITE ♪
+♪ Você estava sempre
+a um sábado à noite ♪
 
 355
 00:19:21,495 --> 00:19:23,455
-♪ SEMPRE A UM
-SÁBADO À NOITE ♪
+♪ Sempre a um
+sábado à noite ♪
 
 356
 00:19:23,539 --> 00:19:25,999
 AMBOS:
-♪ DE DISTÂNCIA DE MIM ♪
+♪ De distância de mim ♪
 
 357
 00:19:32,256 --> 00:19:34,049
@@ -1691,7 +1691,7 @@ querida.
 
 368
 00:20:37,738 --> 00:20:40,490
-Manny:
+MANNY:
 ♪ Tudo que
 me derruba ♪
 

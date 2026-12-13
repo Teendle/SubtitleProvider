@@ -438,7 +438,7 @@ estão alinhados.
 
 99
 00:04:20,511 --> 00:04:21,887
-Ok, hum...
+OK, hum...
 
 100
 00:04:23,138 --> 00:04:24,473
@@ -503,7 +503,7 @@ Ah, esquece.
 113
 00:04:54,628 --> 00:04:57,422
 Vamos manter isso só entre
-nós, ok?
+nós, OK?
 
 114
 00:04:57,506 --> 00:04:59,174
@@ -639,7 +639,7 @@ mais fácil.
 143
 00:06:23,926 --> 00:06:25,010
 ALTO-FALANTE:
-Lembrete:
+LEMBRETE:
 
 144
 00:06:25,093 --> 00:06:28,055
@@ -743,7 +743,7 @@ Se você estiver livre.
 
 167
 00:07:18,856 --> 00:07:20,232
-Ok.
+OK.
 
 168
 00:07:20,315 --> 00:07:23,861
@@ -1149,7 +1149,7 @@ Boa sorte.
 258
 00:12:24,453 --> 00:12:26,580
 SR. ARMSTRONG:
-Ok, então...
+OK, então...
 
 259
 00:12:26,663 --> 00:12:30,125
@@ -1452,7 +1452,7 @@ então vamos revisar
 327
 00:16:12,181 --> 00:16:16,059
 as que deram mais trabalho
-para vocês, ok?
+para vocês, OK?
 
 328
 00:16:16,143 --> 00:16:19,271
@@ -1543,7 +1543,7 @@ de fingir.
 
 348
 00:17:16,495 --> 00:17:18,997
-Ah, ok, bem, você pode vender
+Ah, OK, bem, você pode vender
 bebidas.
 
 349
@@ -1569,7 +1569,7 @@ Sinto que vou vomitar.
 
 354
 00:17:27,589 --> 00:17:30,425
-Ok, bem, vamos nos apressar
+OK, bem, vamos nos apressar
 então.
 
 355
@@ -1799,7 +1799,7 @@ Te vejo em setembro, KC.
 406
 00:20:11,295 --> 00:20:12,421
 (CONVERSA DOS PARTICIPANTES
-DA FESTA)
+Da festa)
 
 407
 00:20:12,504 --> 00:20:15,799

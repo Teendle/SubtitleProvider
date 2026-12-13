@@ -1,6 +1,6 @@
 1
 00:00:06,140 --> 00:00:07,766
-Adam:
+ADAM:
 Vocês vão acordar
 a mamãe e o papai!
 
@@ -474,7 +474,7 @@ sobre isso.
 
 106
 00:04:12,386 --> 00:04:13,804
-Julian:
+JULIAN:
 Encontrei outro
 daqueles clubes
 
@@ -484,7 +484,7 @@ que não existem.
 
 108
 00:04:14,888 --> 00:04:15,806
-Owen:
+OWEN:
 Ah, que bom!
 
 109
@@ -742,13 +742,13 @@ editorialmente.
 
 164
 00:06:35,529 --> 00:06:37,281
-Clare:
+CLARE:
 Bem, e quanto a
 um debate em página dividida?
 
 165
 00:06:37,364 --> 00:06:38,782
-Katie:
+KATIE:
 Isso é muita largura de coluna.
 
 166
@@ -758,7 +758,7 @@ desse espaço?
 
 167
 00:06:40,409 --> 00:06:41,952
-Katie:
+KATIE:
 Teríamos que tirar
 o Sudoku
 
@@ -773,7 +773,7 @@ Na sala dos professores, pelo menos.
 
 170
 00:06:47,082 --> 00:06:48,751
-Drew:
+DREW:
 (Ofegante)
 Por favor...
 
@@ -816,7 +816,7 @@ Desculpa, eu tenho que ir.
 
 180
 00:07:13,192 --> 00:07:15,069
-Fiona:
+FIONA:
 OK, último alfinete...
 
 181
@@ -864,7 +864,7 @@ uma coisa.
 
 190
 00:07:39,426 --> 00:07:41,679
-Fiona:
+FIONA:
 Holly J! Alfinetes pontudos!
 
 191
@@ -1074,7 +1074,7 @@ OK.
 
 236
 00:09:52,935 --> 00:09:54,937
-Multidão:
+MULTIDÃO:
 (Aplaudindo)
 
 237
@@ -1083,17 +1083,17 @@ Multidão:
 
 238
 00:10:08,033 --> 00:10:09,284
-Multidão:
+MULTIDÃO:
 (Aplaude)
 
 239
 00:10:11,036 --> 00:10:12,913
-Árbitro:
+ÁRBITRO:
 É isso aí!
 
 240
 00:10:12,997 --> 00:10:15,290
-Owen:
+OWEN:
 OK, não vou entrar aí.
 
 241
@@ -1123,22 +1123,22 @@ Eu acabei de chegar.
 
 246
 00:10:22,840 --> 00:10:24,091
-Árbitro:
+ÁRBITRO:
 Quem é o próximo?
 
 247
 00:10:24,174 --> 00:10:25,175
-Drew:
+DREW:
 Sim, aqui.
 
 248
 00:10:25,259 --> 00:10:26,635
-Julian:
+JULIAN:
 Drew! Drew!
 
 249
 00:10:27,720 --> 00:10:29,722
-Multidão:
+MULTIDÃO:
 (Gritando e assobiando)
 
 250
@@ -1148,13 +1148,13 @@ Vamos lá! Isso! Vamos!
 
 251
 00:10:37,730 --> 00:10:38,981
-Árbitro:
+ÁRBITRO:
 Vamos lá, pessoal!
 Mandem ver!
 
 252
 00:10:39,064 --> 00:10:41,692
-Multidão:
+MULTIDÃO:
 (Aplaudindo e gritando)
 
 253
@@ -1164,7 +1164,7 @@ Ugh!
 
 254
 00:10:43,068 --> 00:10:44,320
-Multidão:
+MULTIDÃO:
 Ooh...
 
 255
@@ -1197,7 +1197,7 @@ Lee, ele está acabado!
 
 261
 00:11:18,646 --> 00:11:19,980
-Owen:
+OWEN:
 Sai da minha frente!
 
 262
@@ -1211,24 +1211,24 @@ Olha para mim!
 
 264
 00:11:23,651 --> 00:11:24,985
-Julian:
+JULIAN:
 Drew! Drew!
 
 265
 00:11:26,987 --> 00:11:28,322
-Owen:
+OWEN:
 Acorda.
 Vamos.
 
 266
 00:11:33,160 --> 00:11:35,287
-Julian:
+JULIAN:
 Você não tira férias,
 né?
 
 267
 00:11:35,371 --> 00:11:37,456
-Drew:
+DREW:
 Eu só preciso ficar mais forte.
 
 268
@@ -1364,7 +1364,7 @@ um chá?
 
 297
 00:12:45,733 --> 00:12:47,985
-Alli:
+ALLI:
 Hum, não para o Dave.
 
 298
@@ -1392,7 +1392,7 @@ Ou cartas?
 
 303
 00:13:02,291 --> 00:13:03,250
-Sra. Bhandari:
+SRA. BHANDARI:
 Ah, não, nós não-
 
 304
@@ -1751,12 +1751,12 @@ Quando quiser, Sr. Bhandar-
 
 381
 00:16:27,871 --> 00:16:29,289
-Dave: Oh!
-Sr. Bhandari: Cuidado!
+DAVE: Oh!
+SR. BHANDARI: Cuidado!
 
 382
 00:16:29,373 --> 00:16:30,290
-Dave:
+DAVE:
 Quase pisei em um coração.
 
 383
@@ -1821,7 +1821,7 @@ Awww.
 
 396
 00:16:59,987 --> 00:17:01,155
-Ambos:
+AMBOS:
 (Risos)
 
 397
@@ -1859,7 +1859,7 @@ ou vamos mandar flores para ela.
 
 404
 00:17:20,841 --> 00:17:21,842
-Ambos:
+AMBOS:
 (Rindo)
 
 405
@@ -1874,7 +1874,7 @@ Essa é a melhor notícia de todas!
 
 407
 00:17:31,518 --> 00:17:32,603
-Mary Kate:
+MARY KATE:
 E o que é isso?
 
 408
@@ -1909,7 +1909,7 @@ o quanto eu amo vocês?
 
 415
 00:17:51,789 --> 00:17:54,291
-Multidão:
+MULTIDÃO:
 (Aplaudindo e gritando)
 
 416
@@ -1936,12 +1936,12 @@ Vamos lá.
 
 421
 00:18:15,437 --> 00:18:17,856
-Multidão:
+MULTIDÃO:
 (Gritando e assobiando)
 
 422
 00:18:21,235 --> 00:18:22,319
-Árbitro:
+ÁRBITRO:
 Vocês conhecem as regras!
 
 423
@@ -1962,7 +1962,7 @@ Ugh!
 
 427
 00:18:39,753 --> 00:18:40,671
-Drew:
+DREW:
 Uunnngh!
 
 428
@@ -1975,7 +1975,7 @@ Woo!
 
 430
 00:18:54,435 --> 00:18:56,145
-Árbitro:
+ÁRBITRO:
 É isso aí!
 Ele bateu!
 
@@ -1994,7 +1994,7 @@ Vamos!
 
 434
 00:19:08,115 --> 00:19:09,408
-Katie:
+KATIE:
 Drew!
 
 435
@@ -2016,7 +2016,7 @@ Aarrgghhh!
 
 439
 00:19:16,623 --> 00:19:17,833
-Árbitro:
+ÁRBITRO:
 Chega!
 
 440
@@ -2049,7 +2049,7 @@ Eu te peguei.
 
 446
 00:19:36,894 --> 00:19:39,563
-Alli:
+ALLI:
 E ele vem jantar
 no domingo!
 
@@ -2082,7 +2082,7 @@ por dias a fio...
 
 453
 00:19:49,698 --> 00:19:52,368
-Sr. Betenkamp:
+SR. BETENKAMP:
 Srta. Bhandari,
 posso falar com você?
 
@@ -2146,7 +2146,7 @@ Estou feliz que você veio.
 
 467
 00:20:47,089 --> 00:20:48,007
-Drew:
+DREW:
 Desculpe o atraso.
 
 468

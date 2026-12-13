@@ -1,11 +1,11 @@
 1
 00:00:05,589 --> 00:00:07,382
 (SOM DE ÁGUA)
-AH! FILHO DA-
+Ah! Filho da-
 
 2
 00:00:07,466 --> 00:00:08,467
-SALADA DE FRUTAS!
+salada de frutas!
 
 3
 00:00:10,761 --> 00:00:12,804
@@ -1386,7 +1386,8 @@ Não consigo dormir.
 
 304
 00:11:55,632 --> 00:11:56,967
-Estou estressada 24 horas por dia, 7 dias por semana
+Estou estressada 24 horas por dia,
+7 dias por semana
 
 305
 00:11:57,050 --> 00:11:59,094

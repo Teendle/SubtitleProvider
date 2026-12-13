@@ -339,7 +339,7 @@ duas de açúcar para mim.
 
 75
 00:03:05,769 --> 00:03:08,480
-Ok, Hazel,
+OK, Hazel,
 qual é o grande segredo?
 
 76
@@ -877,7 +877,7 @@ em te ver aqui!
 190
 00:08:34,097 --> 00:08:35,641
 MARCO:
-Ok, o bebedouro está quebrado,
+OK, o bebedouro está quebrado,
 
 191
 00:08:35,724 --> 00:08:37,100
@@ -936,7 +936,7 @@ Tudo bem, pessoal...
 
 203
 00:09:05,879 --> 00:09:07,047
-Ok,
+OK,
 antes de cantar esta música,
 
 204
@@ -951,7 +951,7 @@ Medo.
 206
 00:09:13,470 --> 00:09:16,473
 Spinner,
-do
+o que mais te assusta?
 
 207
 00:09:17,724 --> 00:09:18,934
@@ -987,7 +987,7 @@ você irá para o céu.
 214
 00:09:31,363 --> 00:09:33,532
 LINUS:
-Ok. Mas e se você morrer
+OK. Mas e se você morrer
 
 215
 00:09:33,615 --> 00:09:35,909
@@ -1812,7 +1812,7 @@ há, tipo, um ano.
 
 394
 00:18:39,494 --> 00:18:42,331
-Ok,
+OK,
 comece do começo.
 
 395
@@ -1959,7 +1959,7 @@ Seja honesto.
 
 426
 00:20:05,998 --> 00:20:07,749
-Ok.
+OK.
 Hazel, olha...
 
 427
@@ -2109,8 +2109,8 @@ juntos.
 
 460
 00:21:28,747 --> 00:21:29,665
-Ok?
+OK?
 
 461
 00:21:32,960 --> 00:21:33,961
-Ok.
+OK.

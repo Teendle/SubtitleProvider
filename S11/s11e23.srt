@@ -268,7 +268,7 @@ superar ♪
 
 61
 00:02:15,185 --> 00:02:16,645
-Alli:
+ALLI:
 Tudo pronto para conhecer
 seus pais?
 
@@ -292,7 +292,7 @@ Você está bem?
 
 66
 00:02:23,152 --> 00:02:25,362
-Alli:
+ALLI:
 Sim, estou ótima,
 só tenho uma tosse,
 
@@ -311,7 +311,7 @@ Podemos adiar.
 
 70
 00:02:30,117 --> 00:02:31,410
-Alli:
+ALLI:
 Não! Não, não.
 Não, eu estou bem.
 
@@ -327,7 +327,7 @@ tonta, mas isso é-
 
 73
 00:02:34,621 --> 00:02:35,539
-Dave:
+DAVE:
 Vomitar nos meus pais
 
 74
@@ -370,7 +370,7 @@ Tudo bem.
 
 82
 00:02:52,765 --> 00:02:54,433
-Hannah:
+HANNAH:
 Liam, você devia ter visto
 o Wes dirigindo ontem,
 
@@ -384,7 +384,7 @@ Pode me chamar de Dumbledore!
 
 85
 00:02:56,810 --> 00:02:57,728
-Liam:
+LIAM:
 Aham.
 
 86
@@ -399,7 +399,7 @@ não combina com você.
 
 88
 00:03:00,439 --> 00:03:01,273
-Wesley:
+WESLEY:
 Ah, não?
 
 89
@@ -426,7 +426,7 @@ Onde você fez aulas?
 
 94
 00:03:08,489 --> 00:03:09,406
-Wesley:
+WESLEY:
 Ah, em lugar nenhum especial.
 
 95
@@ -459,7 +459,7 @@ Confie em mim,
 
 101
 00:03:18,540 --> 00:03:20,000
-Sr. Betenkamp:
+SR. BETENKAMP:
 Bem, resolvam isso logo.
 
 102
@@ -497,7 +497,7 @@ Eu tenho tudo sob controle.
 
 109
 00:03:32,054 --> 00:03:33,055
-Hannah:
+HANNAH:
 Mas o Liam está certo!
 
 110
@@ -518,7 +518,7 @@ Não sei...
 
 113
 00:03:38,602 --> 00:03:40,437
-Liam:
+LIAM:
 Olha, eu sei que seu tio tem aquela
 regra de um passageiro por vez,
 
@@ -648,12 +648,12 @@ Você está de pavio curto hoje!
 
 142
 00:05:07,858 --> 00:05:09,985
-Bianca:
+BIANCA:
 Vince, vamos lá.
 
 143
 00:05:10,069 --> 00:05:13,572
-Vince:
+VINCE:
 Só quero dizer o quanto estou
 orgulhoso dos lucros de ontem.
 
@@ -669,7 +669,7 @@ que você é minha favorita.
 
 146
 00:05:20,412 --> 00:05:22,081
-Bianca:
+BIANCA:
 De novo não, Vince.
 
 147
@@ -723,7 +723,7 @@ Dane-se!
 
 158
 00:05:45,479 --> 00:05:47,773
-Vince:
+VINCE:
 Nós temos um acordo, B.
 
 159
@@ -745,7 +745,7 @@ quer?
 
 163
 00:05:59,910 --> 00:06:01,870
-Jenna:
+JENNA:
 Então, quanto você ganhou
 ontem à noite?
 
@@ -788,7 +788,7 @@ Sopa?
 
 172
 00:06:16,051 --> 00:06:17,761
-Jenna:
+JENNA:
 Ah! Hum...
 
 173
@@ -1083,7 +1083,7 @@ Você é o melhor.
 
 236
 00:08:47,036 --> 00:08:50,289
-Wesley:
+WESLEY:
 Centro de Ciências,
 aqui vamos nós!
 
@@ -1373,7 +1373,7 @@ eu nunca mais vou acelerar!
 
 299
 00:11:00,252 --> 00:11:02,254
-Policial:
+POLICIAL:
 Você estava dirigindo vinte
 abaixo do limite.
 
@@ -1387,7 +1387,7 @@ Eu não tenho isso exatamente.
 
 302
 00:11:07,051 --> 00:11:08,886
-Policial:
+POLICIAL:
 Eles não estão com você?
 
 303
@@ -1396,12 +1396,12 @@ Só a minha permissão de aprendiz.
 
 304
 00:11:10,429 --> 00:11:12,556
-Hannah: Wesley!
-Liam: Sério?
+HANNAH: Wesley!
+LIAM: Sério?
 
 305
 00:11:12,640 --> 00:11:14,892
-Policial:
+POLICIAL:
 Nenhum de vocês
 tem carteira?
 
@@ -1425,7 +1425,7 @@ eu juro!
 
 310
 00:11:20,147 --> 00:11:21,690
-Policial:
+POLICIAL:
 OK, todos para fora.
 
 311
@@ -1446,7 +1446,7 @@ Você é o cara.
 
 315
 00:11:28,947 --> 00:11:29,990
-Dave:
+DAVE:
 Certo, eu desisto.
 
 316
@@ -1456,7 +1456,7 @@ do que eu posso pagar.
 
 317
 00:11:31,825 --> 00:11:34,870
-Alli:
+ALLI:
 Não se preocupe,
 eu recupero para você.
 
@@ -1475,7 +1475,7 @@ O que você tem?
 
 321
 00:11:43,462 --> 00:11:45,714
-Alli:
+ALLI:
 Chupa essa, meninos!
 
 322
@@ -1497,7 +1497,7 @@ Isso está quase fácil demais.
 
 326
 00:11:54,139 --> 00:11:55,391
-Dave:
+DAVE:
 Talvez devêssemos
 cortar nossas perdas
 
@@ -1686,7 +1686,7 @@ que eu quero.
 
 368
 00:13:50,756 --> 00:13:52,716
-Alli:
+ALLI:
 Eu aposto tudo.
 
 369
@@ -1817,7 +1817,7 @@ por você mesma.
 
 395
 00:14:45,853 --> 00:14:46,812
-Sr. Betenkamp:
+SR. BETENKAMP:
 Bem, eu nem consigo começar
 a te dizer
 
@@ -2053,7 +2053,7 @@ depois das provas?
 
 448
 00:16:52,813 --> 00:16:54,565
-Hannah:
+HANNAH:
 Acabei de explicar aos meus pais
 
 449
@@ -2072,7 +2072,7 @@ Eles não ficaram impressionados!
 
 452
 00:16:58,193 --> 00:16:59,236
-Wesley:
+WESLEY:
 Olha, me desculpe, Hannah!
 
 453
@@ -2235,7 +2235,7 @@ nossas cartas.
 
 487
 00:18:18,190 --> 00:18:20,192
-Alli:
+ALLI:
 (Zomba) Ah!
 Bem, vocês não precisam.
 
@@ -2315,12 +2315,12 @@ com nada disso!
 
 504
 00:18:48,846 --> 00:18:51,473
-Alli: Me solta!
-Dave: Tire as mãos dela!
+ALLI: Me solta!
+DAVE: Tire as mãos dela!
 
 505
 00:18:51,557 --> 00:18:52,599
-Alli:
+ALLI:
 Dave, eu-
 
 506
@@ -2378,7 +2378,7 @@ Olá, Sr. Turner.
 
 519
 00:19:27,801 --> 00:19:29,720
-Hannah:
+HANNAH:
 Como foram as coisas
 com seus pais?
 
@@ -2393,7 +2393,7 @@ ele se safou fácil.
 
 522
 00:19:33,223 --> 00:19:34,141
-Liam:
+LIAM:
 Aí.
 
 523
@@ -2413,7 +2413,7 @@ se foi bom o suficiente.
 
 526
 00:19:39,563 --> 00:19:41,482
-Sr. Betenkamp:
+SR. BETENKAMP:
 Bom dia, turma!
 
 527
@@ -2448,8 +2448,8 @@ Parabéns!
 
 534
 00:19:57,122 --> 00:19:59,249
-Hannah: Você arrasou!
-Wesley: Foi um esforço de equipe.
+HANNAH: Você arrasou!
+WESLEY: Foi um esforço de equipe.
 
 535
 00:19:59,333 --> 00:20:00,584

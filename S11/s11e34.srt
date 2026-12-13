@@ -1,16 +1,16 @@
 1
 00:00:01,969 --> 00:00:03,304
-Técnico:
+TÉCNICO:
 Vamos lá! Vamos lá!
 
 2
 00:00:03,387 --> 00:00:05,055
-Garota:
+GAROTA:
 Estou livre! Estou livre!
 
 3
 00:00:05,139 --> 00:00:06,849
-Técnico:
+TÉCNICO:
 Vamos lá! Vamos lá!
 
 4
@@ -24,7 +24,7 @@ Vocês têm que querer!
 
 6
 00:00:10,936 --> 00:00:12,688
-Katie:
+KATIE:
 Sai da minha frente!
 
 7
@@ -33,12 +33,12 @@ Sai da minha frente!
 
 8
 00:00:15,024 --> 00:00:16,066
-Garota:
+GAROTA:
 Para ela!
 
 9
 00:00:16,150 --> 00:00:17,818
-Técnico:
+TÉCNICO:
 Vamos lá, meninas, vamos lá!
 
 10
@@ -60,7 +60,7 @@ Oh!
 
 14
 00:00:23,866 --> 00:00:24,783
-Drew:
+DREW:
 Gol incrível!
 
 15
@@ -73,7 +73,7 @@ Gol incrível!
 
 17
 00:00:29,330 --> 00:00:31,290
-Katie:
+KATIE:
 Olha o que eu fiz com aquela garota.
 Eu devia me desculpar.
 
@@ -93,13 +93,13 @@ vão entender.
 
 21
 00:00:35,919 --> 00:00:38,797
-Técnica:
+TÉCNICA:
 Peguem o kit de primeiros socorros,
 por favor!
 
 22
 00:00:38,881 --> 00:00:42,635
-Drew:
+DREW:
 Vamos lá, Katie,
 foco no prêmio!
 
@@ -188,7 +188,7 @@ nos visite em: teendle.win
 
 43
 00:01:38,273 --> 00:01:40,442
-Alli:
+ALLI:
 Ah! Voltando para a música?
 
 44
@@ -220,7 +220,7 @@ e deixar o sol entrar!
 
 50
 00:01:54,289 --> 00:01:55,833
-Jenna:
+JENNA:
 Se fosse tão simples.
 
 51
@@ -458,12 +458,12 @@ da escola?
 
 103
 00:03:58,372 --> 00:04:01,709
-Katie: Sim.
-Maggie: Então vá ser presidencial!
+KATIE: Sim.
+MAGGIE: Então vá ser presidencial!
 
 104
 00:04:05,671 --> 00:04:07,965
-Tori:
+TORI:
 Deixe-me começar declarando que a
 estreia da temporada de "West Drive",
 
@@ -474,7 +474,7 @@ está no seu auge!
 
 106
 00:04:10,509 --> 00:04:11,885
-Tristan:
+TRISTAN:
 Temos tanta coisa
 para falar aqui
 
@@ -484,7 +484,7 @@ na "West Drive Experience".
 
 108
 00:04:13,220 --> 00:04:14,138
-Tori:
+TORI:
 Ai, meu Deus!
 
 109
@@ -513,18 +513,18 @@ foi tão quente!
 
 114
 00:04:25,274 --> 00:04:26,358
-Tristan:
+TRISTAN:
 Mais como acidente de carro!
 
 115
 00:04:26,442 --> 00:04:27,609
-Tori:
+TORI:
 Hum, com licença!
 
 116
 00:04:27,693 --> 00:04:28,986
-Tristan: Não, sério...
-Tori: Tipo, não!
+TRISTAN: Não, sério...
+TORI: Tipo, não!
 
 117
 00:04:29,069 --> 00:04:30,362
@@ -827,7 +827,7 @@ ia querer.
 
 184
 00:07:23,786 --> 00:07:27,831
-Sra. Robin:
+SRA. ROBIN:
 Então, bom dia,
 senhoras e senhores.
 
@@ -850,7 +850,7 @@ evocar uma resposta emocional.
 
 189
 00:07:39,677 --> 00:07:41,720
-Tristan:
+TRISTAN:
 Ei, posso te perguntar uma coisa?
 
 190
@@ -1004,7 +1004,7 @@ falando comigo!
 
 224
 00:09:00,883 --> 00:09:02,551
-Garota:
+GAROTA:
 Estou livre!
 
 225
@@ -1065,7 +1065,7 @@ Unh!
 
 238
 00:09:40,214 --> 00:09:41,215
-Katie:
+KATIE:
 Oof!
 
 239
@@ -1074,7 +1074,7 @@ Ops! Acidente.
 
 240
 00:09:44,385 --> 00:09:45,302
-Técnica:
+TÉCNICA:
 Acho que ela se machucou!
 
 241
@@ -1091,7 +1091,7 @@ Ai!
 
 244
 00:09:50,057 --> 00:09:51,809
-Técnico:
+TÉCNICO:
 Você caiu feio, Matlin.
 
 245
@@ -1132,7 +1132,7 @@ Foco no prêmio.
 
 253
 00:10:11,870 --> 00:10:13,455
-Jogadoras: (Gritando)
+JOGADORAS: (Gritando)
 Por aqui!
 
 254
@@ -1244,8 +1244,8 @@ Eba! Eu vou colocar estes aqui.
 
 278
 00:11:01,670 --> 00:11:03,380
-Marisol: Oi!
-Drew: Oi.
+MARISOL: Oi!
+DREW: Oi.
 
 279
 00:11:03,464 --> 00:11:04,590
@@ -1661,7 +1661,7 @@ no clima.
 
 369
 00:14:28,002 --> 00:14:29,336
-Alli:
+ALLI:
 Ainda não!
 
 370
@@ -1710,7 +1710,7 @@ Eu disse abane!
 
 380
 00:14:46,687 --> 00:14:47,980
-Jenna:
+JENNA:
 (Rindo) OK,
 estou abanando!
 
@@ -1905,7 +1905,7 @@ incomodar ninguém ♪
 
 422
 00:16:19,196 --> 00:16:20,572
-Jenna:
+JENNA:
 ♪ Brilhar... ♪
 
 423
@@ -1969,7 +1969,7 @@ Obrigada.
 
 436
 00:16:45,556 --> 00:16:46,849
-Jake:
+JAKE:
 Mas bem,
 
 437
@@ -2027,7 +2027,7 @@ Eu pensei que fosse você.
 
 449
 00:17:23,093 --> 00:17:24,553
-Tristan:
+TRISTAN:
 Fui eu.
 
 450
@@ -2109,7 +2109,7 @@ no acampamento de verão?
 
 467
 00:18:04,677 --> 00:18:07,388
-Tristan:
+TRISTAN:
 E apresentamos no casamento
 do seu tio!
 
@@ -2145,7 +2145,7 @@ Uau! Alguém está com fome!
 
 475
 00:18:35,416 --> 00:18:36,375
-Katie:
+KATIE:
 Não é o que você pensa.
 
 476
@@ -2300,12 +2300,12 @@ cachorro late)
 
 510
 00:21:01,228 --> 00:21:04,356
-Drew:
+DREW:
 Então, o que o Dr. Dawkins disse?
 
 511
 00:21:04,440 --> 00:21:05,441
-Katie:
+KATIE:
 Que há cinquenta por cento de
 chance
 
@@ -2324,7 +2324,7 @@ certo?
 
 515
 00:21:10,446 --> 00:21:13,741
-Drew:
+DREW:
 Nossa! Você é durona!
 
 516
@@ -2343,7 +2343,7 @@ Você pediu por isso!
 
 519
 00:21:22,124 --> 00:21:23,125
-Drew:
+DREW:
 Uau!
 
 520

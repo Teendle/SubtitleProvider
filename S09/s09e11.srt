@@ -29,7 +29,7 @@
 8
 00:00:28,320 --> 00:00:31,698
 (SINAL SONORO,
-TORCIDA VIBRA)
+Torcida vibra)
 
 9
 00:00:31,782 --> 00:00:32,824
@@ -280,7 +280,7 @@ Associação Atlética.
 
 62
 00:02:33,028 --> 00:02:34,363
-Divulguem
+Não deixem de divulgar
 
 63
 00:02:34,446 --> 00:02:36,657
@@ -750,7 +750,7 @@ como é.
 
 163
 00:06:41,235 --> 00:06:42,653
-Ok, prorrogação concedida.
+OK, prorrogação concedida.
 
 164
 00:06:42,736 --> 00:06:44,613
@@ -862,7 +862,7 @@ treinador.
 187
 00:07:46,967 --> 00:07:48,260
 E não é da sua conta,
-ok?
+OK?
 
 188
 00:07:50,304 --> 00:07:52,472
@@ -1073,7 +1073,7 @@ Sua avaliação que eu digito.
 
 235
 00:10:46,271 --> 00:10:47,314
-Ok, pessoal, desculpem,
+OK, pessoal, desculpem,
 
 236
 00:10:47,397 --> 00:10:51,360
@@ -1753,7 +1753,7 @@ Só fazendo meu trabalho.
 
 384
 00:17:39,726 --> 00:17:41,603
-Ok, primeiro você disse
+OK, primeiro você disse
 que eu podia ter mais tempo,
 
 385
@@ -1827,7 +1827,7 @@ e aí arremessa.
 400
 00:18:17,431 --> 00:18:19,433
 KC:
-Ok, treinador. Entendi.
+OK, treinador. Entendi.
 
 401
 00:18:22,728 --> 00:18:24,188
@@ -1868,7 +1868,7 @@ Aqui...
 409
 00:18:44,249 --> 00:18:45,751
 Não conte para o resto
-do time, ok?
+do time, OK?
 
 410
 00:18:45,834 --> 00:18:47,085
@@ -1881,7 +1881,7 @@ meus jogadores que mais evoluíram.
 
 412
 00:18:49,963 --> 00:18:50,923
-Ok, sim.
+OK, sim.
 
 413
 00:18:51,965 --> 00:18:52,966
@@ -1991,7 +1991,7 @@ Que... espírito?
 437
 00:19:51,191 --> 00:19:54,194
 Só não na frente de um professor,
-ok?
+OK?
 
 438
 00:19:58,740 --> 00:20:00,367

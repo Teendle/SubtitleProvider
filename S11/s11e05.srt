@@ -225,7 +225,7 @@ nos visite em: teendle.win
 
 53
 00:02:14,059 --> 00:02:15,477
-Wesley:
+WESLEY:
 O que aconteceu com você
 na outra noite?
 
@@ -269,7 +269,7 @@ eu consegui o que precisava.
 
 62
 00:02:27,865 --> 00:02:29,033
-Wesley:
+WESLEY:
 Lá está a Sra. Oh!
 Espere aqui.
 
@@ -280,7 +280,7 @@ um encontro com ela!
 
 64
 00:02:30,242 --> 00:02:31,535
-Wesley:
+WESLEY:
 Eu não sou louco, Connor!
 
 65
@@ -308,12 +308,12 @@ pode tomar banho!
 
 70
 00:02:39,877 --> 00:02:41,462
-Sra. Oh:
+SRA. OH:
 Certo.
 
 71
 00:02:44,214 --> 00:02:46,258
-Wesley:
+WESLEY:
 Essa imagem vai ficar
 na minha cabeça o dia todo!
 
@@ -394,7 +394,7 @@ Vou ter que fumigar.
 
 89
 00:03:19,750 --> 00:03:22,211
-Holly J:
+HOLLY J:
 Ugh! Quem em sã consciência
 iria...
 
@@ -443,7 +443,7 @@ Onde vamos almoçar hoje?
 
 100
 00:03:42,523 --> 00:03:44,483
-Fiona:
+FIONA:
 Como se tivéssemos terminado
 de falar sobre isso!
 
@@ -489,7 +489,7 @@ mas isso é loucura!
 
 110
 00:04:09,049 --> 00:04:11,093
-Connor:
+CONNOR:
 Só assobie
 se alguém estiver vindo.
 
@@ -535,7 +535,7 @@ Vamos!
 
 120
 00:04:28,444 --> 00:04:31,405
-Técnico Armstrong:
+TÉCNICO ARMSTRONG:
 Regras, números, valores.
 
 121
@@ -564,7 +564,7 @@ Café demais?
 
 126
 00:04:44,710 --> 00:04:46,712
-Sr. Armstrong:
+SR. ARMSTRONG:
 É por isso que adoro falar
 sobre matemática.
 
@@ -580,7 +580,7 @@ não há laços temáticos com pessoas...
 
 129
 00:04:51,425 --> 00:04:52,718
-Drew:
+DREW:
 Ah! Abaixem-se!
 
 130
@@ -593,7 +593,7 @@ Ah! Abaixem-se!
 
 132
 00:04:57,348 --> 00:04:59,642
-Sr. Armstrong:
+SR. ARMSTRONG:
 Está tudo bem,
 Sr. Torres?
 
@@ -612,7 +612,7 @@ de que foi só a lixeira.
 
 136
 00:05:07,900 --> 00:05:10,736
-Técnico Armstrong:
+TÉCNICO ARMSTRONG:
 Algo te deixou nervoso?
 
 137
@@ -630,7 +630,7 @@ no seu rosto.
 
 140
 00:05:21,914 --> 00:05:23,082
-Julian:
+JULIAN:
 Troque sua cueca também!
 
 141
@@ -750,7 +750,7 @@ Estou brincando.
 
 167
 00:06:21,056 --> 00:06:22,057
-Bianca:
+BIANCA:
 (Suspira)
 
 168
@@ -993,7 +993,7 @@ Ah, sim, só um segundo.
 
 223
 00:08:25,848 --> 00:08:28,183
-Riley:
+RILEY:
 Anya, vamos!
 
 224
@@ -1002,8 +1002,8 @@ Anya, vamos!
 
 225
 00:08:34,315 --> 00:08:36,358
-Drew: Pronto?
-Dave: Vamos.
+DREW: Pronto?
+DAVE: Vamos.
 
 226
 00:08:36,442 --> 00:08:38,861
@@ -1021,18 +1021,18 @@ Sai da tabela!
 
 229
 00:08:43,699 --> 00:08:45,909
-Dave: Oh, não!
-Drew: Uhul! Uhul!
+DAVE: Oh, não!
+DREW: Uhul! Uhul!
 
 230
 00:08:45,993 --> 00:08:47,077
-Drew:
+DREW:
 Vamos lá,
 mais uma partida!
 
 231
 00:08:47,161 --> 00:08:49,246
-Dave:
+DAVE:
 Não! Não, estou cansado de te
 esmagar.
 
@@ -1042,7 +1042,7 @@ Ei, cara, eu aguento.
 
 233
 00:08:50,622 --> 00:08:52,416
-Dave:
+DAVE:
 Sem brincadeira.
 Como estão suas costelas?
 
@@ -1165,7 +1165,7 @@ Fale com ela!
 
 260
 00:09:52,893 --> 00:09:54,436
-Dave:
+DAVE:
 Certo,
 te vejo em breve.
 
@@ -1296,7 +1296,7 @@ Tchau, tchau.
 
 290
 00:11:36,121 --> 00:11:37,706
-Audra:
+AUDRA:
 Tchau.
 
 291
@@ -1313,8 +1313,8 @@ Tchau.
 
 294
 00:11:51,720 --> 00:11:52,721
-Connor: Ei.
-Wesley: Oh, ei!
+CONNOR: Ei.
+WESLEY: Oh, ei!
 
 295
 00:11:52,805 --> 00:11:53,764
@@ -1323,7 +1323,7 @@ para o almoço?
 
 296
 00:11:53,847 --> 00:11:54,974
-Connor:
+CONNOR:
 Ah, presunto no pão integral.
 
 297
@@ -1411,7 +1411,7 @@ O quê?
 
 315
 00:12:27,673 --> 00:12:29,591
-Sra. Oh:
+SRA. OH:
 Oh, Wesley.
 
 316
@@ -1459,7 +1459,7 @@ Certo.
 
 326
 00:13:11,133 --> 00:13:12,134
-Bianca:
+BIANCA:
 Oh!
 
 327
@@ -1661,7 +1661,7 @@ garotas rindo)
 
 371
 00:15:24,892 --> 00:15:29,688
-Anya:
+ANYA:
 Então, quem está pronto para começar
 esta festa de planejamento do baile?
 
@@ -1671,7 +1671,7 @@ Você ainda não sabe?
 
 373
 00:15:31,690 --> 00:15:32,608
-Anya:
+ANYA:
 Saber o quê?
 
 374
@@ -1680,7 +1680,7 @@ Você foi hackeada.
 
 375
 00:15:34,109 --> 00:15:36,570
-Fiona:
+FIONA:
 Alguém postou no mural do Owen
 da sua conta.
 
@@ -1696,7 +1696,7 @@ o principal suspeito.
 
 378
 00:15:41,116 --> 00:15:42,284
-Holly J:
+HOLLY J:
 Owen? Ele é inteligente o suficiente?
 
 379
@@ -1705,7 +1705,7 @@ Tanto faz. Ele é nojento.
 
 380
 00:15:43,535 --> 00:15:45,037
-Anya:
+ANYA:
 Ele não é nojento.
 
 381
@@ -1738,8 +1738,8 @@ que você e o Owen tiveram...
 
 387
 00:16:05,307 --> 00:16:08,435
-Holly J: Você fez?
-Fiona: Ai meu Deus!
+HOLLY J: Você fez?
+FIONA: Ai meu Deus!
 
 388
 00:16:08,519 --> 00:16:09,812
@@ -1815,7 +1815,7 @@ convencendo Simpson.
 
 404
 00:16:45,597 --> 00:16:48,642
-Sra. Oh:
+SRA. OH:
 Certo, meninas,
 vocês estão atrasadas!
 
@@ -1954,7 +1954,7 @@ Eu vou desaparecer.
 
 436
 00:18:47,886 --> 00:18:50,180
-Anya:
+ANYA:
 Certo, use o cosseno inverso
 para encontrar o ângulo
 
@@ -2181,7 +2181,7 @@ impacto de golpes)
 
 486
 00:21:10,738 --> 00:21:12,573
-Drew:
+DREW:
 (Geme)
 
 487
@@ -2190,7 +2190,7 @@ Drew:
 
 488
 00:21:25,502 --> 00:21:26,503
-Drew:
+DREW:
 (Choraminga)
 
 489
@@ -2222,12 +2222,12 @@ santinho.
 
 495
 00:21:41,894 --> 00:21:43,020
-Homem:
+HOMEM:
 Você está bem?
 
 496
 00:21:43,103 --> 00:21:44,063
-Mulher:
+MULHER:
 Você consegue me ouvir?
 
 497

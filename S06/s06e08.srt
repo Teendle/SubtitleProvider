@@ -115,7 +115,7 @@ Somos nós mesmo?
 
 27
 00:01:09,152 --> 00:01:12,155
-Emma: Seis longos anos atrás.
+EMMA: Seis longos anos atrás.
 
 28
 00:01:13,532 --> 00:01:16,785
@@ -152,7 +152,7 @@ nos visite em: teendle.win
 
 35
 00:02:20,057 --> 00:02:21,767
-Simpson: Como estava o sofá?
+SIMPSON: Como estava o sofá?
 Não muito irregular?
 
 36
@@ -179,7 +179,7 @@ até eu me reerguer.
 
 41
 00:02:27,856 --> 00:02:29,650
-Spike: Quais são seus planos
+SPIKE: Quais são seus planos
 agora que você está fora?
 
 42
@@ -212,7 +212,7 @@ de um novo mecânico.
 
 48
 00:02:41,578 --> 00:02:42,329
-Simpson: E a escola?
+SIMPSON: E a escola?
 
 49
 00:02:42,412 --> 00:02:44,915
@@ -254,7 +254,7 @@ minha própria oficina.
 
 57
 00:03:02,391 --> 00:03:03,475
-Simpson: Bem, isso parece
+SIMPSON: Bem, isso parece
 um bom plano,
 
 58
@@ -274,7 +274,7 @@ com sua ficha criminal...
 
 61
 00:03:09,064 --> 00:03:09,565
-Emma: Mãe?
+EMMA: Mãe?
 
 62
 00:03:09,648 --> 00:03:12,234
@@ -283,7 +283,7 @@ Dá para ir com calma, por favor?
 
 63
 00:03:12,317 --> 00:03:14,236
-Spike: Desculpa.
+SPIKE: Desculpa.
 
 64
 00:03:14,319 --> 00:03:16,029
@@ -292,7 +292,7 @@ que você esteja aqui, Sean.
 
 65
 00:03:16,113 --> 00:03:17,155
-Simpson: E temos certeza de que você vai
+SIMPSON: E temos certeza de que você vai
 dar um jeito em tudo...
 
 66
@@ -319,11 +319,11 @@ Nada de correr nos corredores!
 
 71
 00:03:43,807 --> 00:03:45,100
-Ambos: Desculpe, Sr. Perino.
+AMBOS: Desculpe, Sr. Perino.
 
 72
 00:03:45,184 --> 00:03:46,310
-Perino: Desculpe?
+PERINO: Desculpe?
 
 73
 00:03:46,393 --> 00:03:48,228
@@ -368,7 +368,7 @@ Vão!
 
 82
 00:04:08,207 --> 00:04:10,083
-Perino: Espertalhões,
+PERINO: Espertalhões,
 sabiam?
 
 83
@@ -417,7 +417,7 @@ você entende de carros.
 
 93
 00:04:34,024 --> 00:04:35,442
-Sean: Carros são a minha vida.
+SEAN: Carros são a minha vida.
 
 94
 00:04:35,526 --> 00:04:37,110
@@ -538,7 +538,7 @@ que história seja tão chata.
 
 120
 00:05:24,950 --> 00:05:25,993
-Perino: Bem, pode ser para você,
+PERINO: Bem, pode ser para você,
 
 121
 00:05:26,076 --> 00:05:26,869
@@ -570,7 +570,7 @@ seja homem e diga.
 
 127
 00:05:40,716 --> 00:05:41,758
-Ok, eu vou.
+OK, eu vou.
 
 128
 00:05:42,426 --> 00:05:44,011
@@ -687,7 +687,7 @@ pombinhos, né?
 
 153
 00:06:41,985 --> 00:06:42,986
-Sean: Deveríamos sair todos juntos,
+SEAN: Deveríamos sair todos juntos,
 né?
 
 154
@@ -705,7 +705,7 @@ Velhos tempos são superestimados.
 
 157
 00:06:53,539 --> 00:06:55,415
-Sean: Tudo bem, então, hum...
+SEAN: Tudo bem, então, hum...
 
 158
 00:06:55,499 --> 00:06:57,459
@@ -820,7 +820,7 @@ peitos de Manny.
 
 183
 00:08:23,253 --> 00:08:23,795
-Manny: Qual é o grande problema?
+MANNY: Qual é o grande problema?
 
 184
 00:08:23,879 --> 00:08:25,672
@@ -829,7 +829,7 @@ com o Sean.
 
 185
 00:08:25,756 --> 00:08:26,840
-Emma: Não é um encontro.
+EMMA: Não é um encontro.
 
 186
 00:08:26,924 --> 00:08:28,008
@@ -869,7 +869,7 @@ que acha você incrível.
 
 194
 00:08:40,270 --> 00:08:42,940
-Manny: Ao contrário desses sapatos,
+MANNY: Ao contrário desses sapatos,
 
 195
 00:08:43,023 --> 00:08:44,942
@@ -891,7 +891,7 @@ não é companhia.
 
 199
 00:08:54,576 --> 00:08:55,827
-Emma: Jay é o melhor amigo do Sean.
+EMMA: Jay é o melhor amigo do Sean.
 
 200
 00:08:55,911 --> 00:08:58,455
@@ -905,7 +905,7 @@ na ravina.
 
 202
 00:09:02,835 --> 00:09:04,962
-Manny: Você estava solteira.
+MANNY: Você estava solteira.
 Foi uma época louca.
 
 203
@@ -925,7 +925,7 @@ então deveria.
 
 206
 00:09:18,809 --> 00:09:22,187
-Spinner: Ok, eu volto
+SPINNER: OK, eu volto
 em uma hora para trancar tudo.
 
 207
@@ -1504,7 +1504,7 @@ aconteceu?
 
 333
 00:15:17,459 --> 00:15:18,710
-Ok.
+OK.
 
 334
 00:15:18,794 --> 00:15:20,712
@@ -1611,7 +1611,7 @@ Bom trabalho, vocês dois.
 
 356
 00:16:27,988 --> 00:16:30,240
-Ok, quem é minha próxima vítima?
+OK, quem é minha próxima vítima?
 
 357
 00:16:31,033 --> 00:16:33,118
@@ -1735,7 +1735,7 @@ O que aconteceu com você?
 
 383
 00:17:50,529 --> 00:17:51,697
-Emma: Eu cresci.
+EMMA: Eu cresci.
 
 384
 00:17:51,780 --> 00:17:54,032
@@ -1808,7 +1808,7 @@ esquecer disso, vai?
 
 399
 00:18:22,394 --> 00:18:23,979
-Ok, garotinho,
+OK, garotinho,
 eu desisto.
 
 400
@@ -1851,7 +1851,7 @@ se eu estiver um pouco assustado?
 
 408
 00:19:30,754 --> 00:19:31,839
-Não fique, ok?
+Não fique, OK?
 
 409
 00:19:31,922 --> 00:19:34,007
@@ -1947,7 +1947,7 @@ para o Tony.
 
 429
 00:21:09,770 --> 00:21:13,524
-Ok, eu vou tirar
+OK, eu vou tirar
 meu certificado de conclusão do ensino médio.
 
 430

@@ -1,6 +1,7 @@
 1
 00:00:01,542 --> 00:00:04,511
-Obrigada pelo almoço, pai. Eu me diverti muito.
+Obrigada pelo almoço,
+pai. Eu me diverti muito.
 
 2
 00:00:04,545 --> 00:00:05,312
@@ -12,7 +13,8 @@ O Sr. Simpson está tão animado
 
 4
 00:00:06,447 --> 00:00:08,582
-que você virá falar para a nossa turma amanhã.
+que você virá falar para a
+nossa turma amanhã.
 
 5
 00:00:08,615 --> 00:00:09,650
@@ -48,7 +50,8 @@ Tchau querida.
 
 13
 00:00:23,864 --> 00:00:25,432
-Você não colocou o vinagre na máquina de lavar louça
+Você não colocou o vinagre na
+máquina de lavar louça
 
 14
 00:00:25,466 --> 00:00:26,867
@@ -56,11 +59,13 @@ como eu te pedi, né?
 
 15
 00:00:26,900 --> 00:00:29,303
-Me desculpe Kate, eu só não consigo me lembrar de coisas assim.
+Me desculpe Kate, eu só não consigo
+me lembrar de coisas assim.
 
 16
 00:00:29,336 --> 00:00:31,372
-Qual é, essa é uma desculpa que o Toby daria.
+Qual é, essa é uma
+desculpa que o Toby daria.
 
 17
 00:00:31,405 --> 00:00:35,209
@@ -76,7 +81,8 @@ Ela está de mal humor de novo.
 
 20
 00:00:37,945 --> 00:00:43,317
-Eu não estaria, se você entendesse o conceito de água dura.
+Eu não estaria, se você
+entendesse o conceito de água dura.
 
 21
 00:00:43,884 --> 00:00:45,519
@@ -96,7 +102,8 @@ Então, como foi o almoço?
 
 25
 00:00:52,593 --> 00:00:54,728
-que ele foi a uma recepção real na semana passada
+que ele foi a uma recepção
+real na semana passada
 
 26
 00:00:54,762 --> 00:00:57,231
@@ -177,7 +184,8 @@ nos visite em: teendle.win
 
 45
 00:02:09,703 --> 00:02:13,273
-Meu pai deu para a minha mãe no primeiro aniversário de casamento deles.
+Meu pai deu para a minha mãe no primeiro
+aniversário de casamento deles.
 
 46
 00:02:13,307 --> 00:02:15,609
@@ -193,7 +201,8 @@ Sua mãe - ela é tão bonita!
 
 49
 00:02:19,513 --> 00:02:21,615
-Meu pai a chamava de "minha estrela de cinema".
+Meu pai a chamava de
+"minha estrela de cinema".
 
 50
 00:02:21,648 --> 00:02:23,317
@@ -209,19 +218,23 @@ Shhh. Calem a boca.
 
 53
 00:02:30,824 --> 00:02:34,394
-Lembrem-se, nosso teste sobre O Senhor das Moscas é em dois dias.
+Lembrem-se, nosso teste sobre O
+Senhor das Moscas é em dois dias.
 
 54
 00:02:34,428 --> 00:02:36,730
-Então, vamos usar esse tempo em sala de aula para recuperar
+Então, vamos usar esse tempo em
+sala de aula para recuperar
 
 55
 00:02:36,763 --> 00:02:39,299
-qualquer leitura que vocês não tenham feito.
+qualquer leitura que
+vocês não tenham feito.
 
 56
 00:02:39,333 --> 00:02:42,402
-Então, o que sua mãe acha do seu pai ter voltado?
+Então, o que sua mãe acha do
+seu pai ter voltado?
 
 57
 00:02:42,436 --> 00:02:43,871
@@ -265,7 +278,8 @@ Ashley -?
 
 67
 00:03:03,891 --> 00:03:05,759
-Então, seu pai ainda vem para a imersão em mídia
+Então, seu pai ainda
+vem para a imersão em mídia
 
 68
 00:03:05,792 --> 00:03:07,294
@@ -273,19 +287,23 @@ esta tarde, certo?
 
 69
 00:03:07,327 --> 00:03:08,629
-Sim. Você não vai acreditar em algumas coisas
+Sim. Você não vai
+acreditar em algumas coisas
 
 70
 00:03:08,662 --> 00:03:11,498
-que ele fez, cobrindo guerras para o jornal.
+que ele fez, cobrindo
+guerras para o jornal.
 
 71
 00:03:11,532 --> 00:03:14,868
-Certo, então tudo o que você precisa fazer é destacar isso aqui -
+Certo, então tudo o que você precisa
+fazer é destacar isso aqui -
 
 72
 00:03:14,902 --> 00:03:17,604
-e então clicar no botão de hiperlink. E pronto!
+e então clicar no botão de
+hiperlink. E pronto!
 
 73
 00:03:17,638 --> 00:03:18,906
@@ -293,7 +311,8 @@ Bom.
 
 74
 00:03:18,939 --> 00:03:21,575
-Você já terminou seu haicai para a Sra. Kwan?
+Você já terminou seu
+haicai para a Sra. Kwan?
 
 75
 00:03:21,608 --> 00:03:24,545
@@ -365,7 +384,8 @@ O que foi que deu na Liberty?
 
 92
 00:04:19,833 --> 00:04:22,369
-Ela estava agindo de forma totalmente estranha.
+Ela estava agindo de forma
+totalmente estranha.
 
 93
 00:04:22,402 --> 00:04:23,670
@@ -373,7 +393,8 @@ Ela é estranha.
 
 94
 00:04:23,704 --> 00:04:26,573
-Por que a Liberty, que nunca perdeu um dia de aula
+Por que a Liberty, que
+nunca perdeu um dia de aula
 
 95
 00:04:26,607 --> 00:04:27,608
@@ -397,19 +418,23 @@ Qual é! É tão óbvio.
 
 100
 00:04:40,821 --> 00:04:43,757
-Eu peguei quando o Sr. Simpson não estava olhando.
+Eu peguei quando o Sr.
+Simpson não estava olhando.
 
 101
 00:04:43,790 --> 00:04:46,026
-Obrigada. Você não precisava ter feito isso.
+Obrigada. Você não
+precisava ter feito isso.
 
 102
 00:04:46,059 --> 00:04:48,028
-Você não precisava levar a culpa hoje na sala.
+Você não precisava levar a
+culpa hoje na sala.
 
 103
 00:04:48,061 --> 00:04:50,564
-Bem, você sabe, você se mete em encrenca tanto.
+Bem, você sabe, você se
+mete em encrenca tanto.
 
 104
 00:04:50,597 --> 00:04:52,399
@@ -425,11 +450,13 @@ Ah, e por falar nisso.
 
 107
 00:04:55,469 --> 00:04:56,970
-Está na hora da Folha da Escola ter um aluno da sétima série
+Está na hora da Folha da Escola
+ter um aluno da sétima série
 
 108
 00:04:57,004 --> 00:05:00,507
-como estudante da semana. Então eu escolho você.
+como estudante da semana.
+Então eu escolho você.
 
 109
 00:05:00,540 --> 00:05:01,208
@@ -445,7 +472,8 @@ que você vai ser famoso um dia.
 
 112
 00:05:03,910 --> 00:05:07,581
-Então, eu só quero dizer que eu te entrevistei primeiro.
+Então, eu só quero dizer que
+eu te entrevistei primeiro.
 
 113
 00:05:07,614 --> 00:05:08,015
@@ -505,7 +533,8 @@ Um poema sobre odiar poesia.
 
 127
 00:05:42,849 --> 00:05:44,618
-Como a poesia é sobre colocar seus sentimentos
+Como a poesia é sobre
+colocar seus sentimentos
 
 128
 00:05:44,651 --> 00:05:47,921
@@ -545,7 +574,8 @@ Uma sílaba a mais no segundo verso,
 
 137
 00:06:16,550 --> 00:06:19,786
-mas seus sentimentos estão definitivamente transparecendo.
+mas seus sentimentos estão
+definitivamente transparecendo.
 
 138
 00:06:19,820 --> 00:06:21,421
@@ -553,7 +583,8 @@ mas seus sentimentos estão definitivamente transparecendo.
 
 139
 00:06:25,692 --> 00:06:27,828
-Bem, eles me costuraram em um hospital de campanha
+Bem, eles me costuraram em um
+hospital de campanha
 
 140
 00:06:27,861 --> 00:06:29,996
@@ -573,7 +604,8 @@ Mas - eu deveria estar falando com vocês
 
 144
 00:06:36,737 --> 00:06:38,772
-sobre o papel da comunicação em massa na sociedade,
+sobre o papel da comunicação em
+massa na sociedade,
 
 145
 00:06:38,805 --> 00:06:41,441
@@ -585,11 +617,13 @@ Tudo bem.
 
 147
 00:06:43,543 --> 00:06:46,546
-Alguém mais tem uma pergunta para o Sr. Kerwin?
+Alguém mais tem uma
+pergunta para o Sr. Kerwin?
 
 148
 00:06:46,580 --> 00:06:49,149
-Quando o estilhaço te acertou - sua vida, tipo,
+Quando o estilhaço te
+acertou - sua vida, tipo,
 
 149
 00:06:49,182 --> 00:06:50,684
@@ -641,7 +675,8 @@ Ele nos deixou e foi para a Europa.
 
 161
 00:07:12,139 --> 00:07:13,874
-Não havia muito que minha mãe pudesse fazer.
+Não havia muito que
+minha mãe pudesse fazer.
 
 162
 00:07:13,907 --> 00:07:16,076
@@ -673,7 +708,8 @@ Bem, agora que ele voltou,
 
 169
 00:07:24,217 --> 00:07:26,686
-talvez sua mãe e seu pai resolvam as coisas.
+talvez sua mãe e seu
+pai resolvam as coisas.
 
 170
 00:07:26,720 --> 00:07:28,221
@@ -681,11 +717,13 @@ Voltem a ficar juntos.
 
 171
 00:07:31,024 --> 00:07:33,760
-Ei, Ash - precisa de carona para casa depois da aula?
+Ei, Ash - precisa de carona
+para casa depois da aula?
 
 172
 00:07:33,794 --> 00:07:36,897
-Te encontro lá na frente. Foi um prazer conhecê-las, meninas.
+Te encontro lá na frente.
+Foi um prazer conhecê-las, meninas.
 
 173
 00:07:36,930 --> 00:07:38,632
@@ -733,7 +771,8 @@ Estou caindo fora.
 
 184
 00:08:14,034 --> 00:08:18,738
-J.T., você deveria ter me encontrado há sete minutos.
+J.T., você deveria ter me
+encontrado há sete minutos.
 
 185
 00:08:18,772 --> 00:08:20,607
@@ -769,11 +808,13 @@ Aula de dança... com um garoto!
 
 193
 00:08:44,931 --> 00:08:48,702
-De qualquer forma, vamos usar seu humor no artigo.
+De qualquer forma,
+vamos usar seu humor no artigo.
 
 194
 00:08:48,735 --> 00:08:50,670
-Mas se você algum dia quiser ter aulas de dança de verdade,
+Mas se você algum dia quiser
+ter aulas de dança de verdade,
 
 195
 00:08:50,704 --> 00:08:52,105
@@ -789,11 +830,13 @@ Lá vamos nós.
 
 198
 00:09:02,048 --> 00:09:04,851
-Obrigada novamente por falar para a nossa turma hoje, pai.
+Obrigada novamente por falar
+para a nossa turma hoje, pai.
 
 199
 00:09:04,885 --> 00:09:07,087
-Eu já te disse como estou feliz que você voltou?
+Eu já te disse como estou
+feliz que você voltou?
 
 200
 00:09:07,120 --> 00:09:09,623
@@ -825,7 +868,8 @@ Ash - tem mais um saco na garagem.
 
 207
 00:09:25,405 --> 00:09:27,641
-Você pode pegá-lo enquanto seu pai e eu conversamos?
+Você pode pegá-lo enquanto
+seu pai e eu conversamos?
 
 208
 00:09:27,674 --> 00:09:27,974
@@ -833,7 +877,8 @@ Claro.
 
 209
 00:09:32,746 --> 00:09:34,915
-Pai - ainda está de pé para domingo, certo?
+Pai - ainda está de
+pé para domingo, certo?
 
 210
 00:09:34,948 --> 00:09:36,082
@@ -877,7 +922,8 @@ Claro.
 
 220
 00:10:07,180 --> 00:10:09,215
-Seu pai e eu ainda nos importamos um com o outro.
+Seu pai e eu ainda nos
+importamos um com o outro.
 
 221
 00:10:09,249 --> 00:10:10,584
@@ -885,7 +931,8 @@ Você sabe disso, Ash.
 
 222
 00:10:10,617 --> 00:10:14,854
-Nossa, parece até que você quer voltar para ele...
+Nossa, parece até que você
+quer voltar para ele...
 
 223
 00:10:14,888 --> 00:10:16,823
@@ -901,11 +948,13 @@ Eu não sei,
 
 226
 00:10:19,459 --> 00:10:21,761
-vocês estão agindo como se tivesse um grande segredo ultimamente.
+vocês estão agindo como se tivesse um
+grande segredo ultimamente.
 
 227
 00:10:21,795 --> 00:10:25,999
-Eu só pensei que talvez fosse algo sobre vocês dois.
+Eu só pensei que talvez
+fosse algo sobre vocês dois.
 
 228
 00:10:26,800 --> 00:10:28,868
@@ -933,11 +982,13 @@ Então o que foi?
 
 234
 00:10:39,179 --> 00:10:43,249
-Ele é gay? É isso que você está tentando me dizer?
+Ele é gay? É isso que você
+está tentando me dizer?
 
 235
 00:10:45,352 --> 00:10:49,022
-Ash, tem coisas que seu pai e eu devíamos ter falado com você
+Ash, tem coisas que seu pai e
+eu devíamos ter falado com você
 
 236
 00:10:49,055 --> 00:10:50,957
@@ -961,7 +1012,8 @@ Não entendo.
 
 241
 00:11:05,372 --> 00:11:08,375
-Como assim o pai da Ash, tipo, faz aquilo com outros caras?
+Como assim o pai da Ash, tipo,
+faz aquilo com outros caras?
 
 242
 00:11:08,408 --> 00:11:10,810
@@ -973,7 +1025,8 @@ Eu não sei, J.T. Eu não perguntei.
 
 244
 00:11:13,213 --> 00:11:16,082
-Mulheres tudo bem... Mulheres de verdade, não garotas... São sexy.
+Mulheres tudo bem... Mulheres de
+verdade, não garotas... São sexy.
 
 245
 00:11:16,116 --> 00:11:16,883
@@ -1013,7 +1066,8 @@ Algumas pessoas só são gays, eu acho.
 
 254
 00:11:31,798 --> 00:11:33,333
-Então - como foi sua entrevista com a Liberty?
+Então - como foi sua
+entrevista com a Liberty?
 
 255
 00:11:33,366 --> 00:11:35,201
@@ -1033,7 +1087,8 @@ Sim. Está tudo ótimo.
 
 259
 00:11:54,320 --> 00:11:57,390
-Você está agindo de forma estranha o dia todo...
+Você está agindo de forma
+estranha o dia todo...
 
 260
 00:11:57,424 --> 00:12:00,427
@@ -1049,7 +1104,8 @@ Paige, estamos conversando -
 
 263
 00:12:05,532 --> 00:12:09,235
-Perfeito. Porque eu quero conversar sobre uma coisa também -
+Perfeito. Porque eu quero
+conversar sobre uma coisa também -
 
 264
 00:12:09,269 --> 00:12:11,438
@@ -1069,11 +1125,13 @@ Certo, eu estava pensando.
 
 268
 00:12:17,343 --> 00:12:21,281
-Robert Kerwin - bonito, estiloso, charmoso, bem-sucedido.
+Robert Kerwin - bonito, estiloso,
+charmoso, bem-sucedido.
 
 269
 00:12:21,314 --> 00:12:25,251
-Um partido e tanto, né? E mesmo assim - ainda solteiro?
+Um partido e tanto,
+né? E mesmo assim - ainda solteiro?
 
 270
 00:12:25,919 --> 00:12:27,420
@@ -1081,15 +1139,18 @@ Qual é a sua?
 
 271
 00:12:28,288 --> 00:12:30,824
-Bem - ele ainda pode ser apaixonado pela sua mãe.
+Bem - ele ainda pode ser
+apaixonado pela sua mãe.
 
 272
 00:12:30,857 --> 00:12:34,127
-Ou - e tenho certeza que esse não é o caso -
+Ou - e tenho certeza que
+esse não é o caso -
 
 273
 00:12:36,229 --> 00:12:40,366
-mas você já pensou que talvez seu pai seja gay?
+mas você já pensou que
+talvez seu pai seja gay?
 
 274
 00:12:40,400 --> 00:12:42,368
@@ -1105,7 +1166,8 @@ Não, querida, não -
 
 277
 00:12:48,108 --> 00:12:52,512
-É melhor você cuidar da sua vida pela primeira vez, Paige.
+É melhor você cuidar da sua
+vida pela primeira vez, Paige.
 
 278
 00:12:54,047 --> 00:12:55,548
@@ -1121,7 +1183,8 @@ Terri, eu só estava tentando ajudar!
 
 281
 00:13:13,399 --> 00:13:16,903
-Você não acha que estou fazendo progresso com o J.T.?
+Você não acha que estou
+fazendo progresso com o J.T.?
 
 282
 00:13:16,936 --> 00:13:17,804
@@ -1129,7 +1192,8 @@ Não seria legal
 
 283
 00:13:17,837 --> 00:13:20,273
-se nos tornássemos os novos Jimmy e Ashley?
+se nos tornássemos os
+novos Jimmy e Ashley?
 
 284
 00:13:20,306 --> 00:13:22,609
@@ -1137,7 +1201,8 @@ se nos tornássemos os novos Jimmy e Ashley?
 
 285
 00:13:22,642 --> 00:13:25,044
-Você acha que eu deveria chamá-lo para sair?
+Você acha que eu deveria
+chamá-lo para sair?
 
 286
 00:13:25,078 --> 00:13:26,312
@@ -1157,7 +1222,8 @@ Você não acha que o J.T. gosta de mim?
 
 290
 00:13:32,252 --> 00:13:36,389
-O J.T. é um garoto. Quem sabe o que se passa na cabeça dele?
+O J.T. é um garoto.
+Quem sabe o que se passa na cabeça dele?
 
 291
 00:13:46,900 --> 00:13:48,234
@@ -1169,19 +1235,23 @@ Eu dei o fora nela, eu a ignorei,
 
 293
 00:13:50,670 --> 00:13:54,474
-eu fui muito grosso com ela - e ela não entende!
+eu fui muito grosso com
+ela - e ela não entende!
 
 294
 00:13:54,507 --> 00:13:58,878
-Então diz para ela, sem rodeios, que você não está interessado.
+Então diz para ela, sem rodeios,
+que você não está interessado.
 
 295
 00:13:58,912 --> 00:14:02,348
-Certo, isso pode parecer desesperado, mas - é um plano.
+Certo, isso pode parecer
+desesperado, mas - é um plano.
 
 296
 00:14:02,382 --> 00:14:04,984
-Lembra da nossa conversinha sobre o pai da Ashley,
+Lembra da nossa conversinha
+sobre o pai da Ashley,
 
 297
 00:14:05,018 --> 00:14:06,352
@@ -1193,11 +1263,13 @@ e a "orientação" dele...?
 
 299
 00:14:08,288 --> 00:14:10,590
-Bem, você sabe o que a revelação fez com o casamento dele.
+Bem, você sabe o que a revelação
+fez com o casamento dele.
 
 300
 00:14:10,623 --> 00:14:14,194
-E se eu, hum, "me revelasse" para a Liberty?
+E se eu, hum,
+"me revelasse" para a Liberty?
 
 301
 00:14:14,227 --> 00:14:14,427
@@ -1241,11 +1313,13 @@ o que eu vou te contar,
 
 311
 00:14:56,636 --> 00:14:58,504
-e eu gostaria que continuasse assim. Certo?
+e eu gostaria que
+continuasse assim. Certo?
 
 312
 00:14:58,538 --> 00:15:01,241
-Então, você promete que pode guardar um segredo?
+Então, você promete que
+pode guardar um segredo?
 
 313
 00:15:01,274 --> 00:15:02,508
@@ -1281,11 +1355,13 @@ Não, não estou.
 
 321
 00:15:23,263 --> 00:15:27,734
-E eu pensei que você deveria saber, já que você acha que nós...
+E eu pensei que você deveria saber,
+já que você acha que nós...
 
 322
 00:15:27,767 --> 00:15:30,103
-Você achou que eu tinha uma queda por você?
+Você achou que eu
+tinha uma queda por você?
 
 323
 00:15:30,136 --> 00:15:32,305
@@ -1293,7 +1369,8 @@ Por favor. É claro que não.
 
 324
 00:15:35,108 --> 00:15:40,179
-Certo, bem... Ótimo. Foi muito mais fácil do que eu imaginava.
+Certo, bem... Ótimo. Foi muito
+mais fácil do que eu imaginava.
 
 325
 00:15:41,447 --> 00:15:42,615
@@ -1301,7 +1378,8 @@ Você queria falar sobre algo?
 
 326
 00:15:42,649 --> 00:15:47,353
-Não, não... É importante. Mas obrigada por me contar.
+Não, não... É importante.
+Mas obrigada por me contar.
 
 327
 00:15:47,387 --> 00:15:49,522
@@ -1317,7 +1395,8 @@ Ash, você era muito nova para entender -
 
 330
 00:16:00,767 --> 00:16:02,769
-Muito nova? Quando você nos deixou, tudo bem.
+Muito nova? Quando
+você nos deixou, tudo bem.
 
 331
 00:16:02,802 --> 00:16:05,405
@@ -1325,11 +1404,13 @@ Mas vocês tiveram cinco anos -
 
 332
 00:16:07,573 --> 00:16:10,543
-Nós não lidamos com isso da forma correta, eu admito.
+Nós não lidamos com isso da
+forma correta, eu admito.
 
 333
 00:16:10,576 --> 00:16:12,245
-Mas achamos que seria melhor se esperássemos
+Mas achamos que seria
+melhor se esperássemos
 
 334
 00:16:12,278 --> 00:16:13,513
@@ -1357,7 +1438,8 @@ mas eu tinha que me encontrar, Ash.
 
 340
 00:16:32,065 --> 00:16:34,701
-Mesmo que isso significasse magoar você e sua mãe.
+Mesmo que isso significasse
+magoar você e sua mãe.
 
 341
 00:16:34,734 --> 00:16:39,172
@@ -1369,7 +1451,8 @@ Não é culpa de ninguém. E não é errado.
 
 343
 00:16:42,608 --> 00:16:46,079
-Então por que você casou? Você não amava a mamãe --
+Então por que você casou?
+Você não amava a mamãe --
 
 344
 00:16:46,112 --> 00:16:49,082
@@ -1393,7 +1476,8 @@ E eu me odeio por ter te magoado -
 
 349
 00:17:00,827 --> 00:17:04,564
-mas era a única coisa que eu podia fazer. É sério.
+mas era a única coisa que
+eu podia fazer. É sério.
 
 350
 00:17:11,104 --> 00:17:13,072
@@ -1401,11 +1485,13 @@ Não acredito que funcionou.
 
 351
 00:17:13,106 --> 00:17:16,609
-Não - eu não acredito que você usou essa desculpa!
+Não - eu não acredito que
+você usou essa desculpa!
 
 352
 00:17:17,143 --> 00:17:21,214
-Certo, lá está ela. É hora de selar o acordo.
+Certo, lá está ela.
+É hora de selar o acordo.
 
 353
 00:17:21,614 --> 00:17:23,616
@@ -1425,7 +1511,8 @@ outros homens?
 
 357
 00:18:09,362 --> 00:18:12,698
-Mas principalmente, só um homem. Christopher.
+Mas principalmente,
+só um homem. Christopher.
 
 358
 00:18:12,732 --> 00:18:13,566
@@ -1441,19 +1528,23 @@ Christopher. O loiro, de bigode.
 
 361
 00:18:21,941 --> 00:18:23,709
-O cara com quem fomos ao zoológico aquele dia.
+O cara com quem fomos ao
+zoológico aquele dia.
 
 362
 00:18:23,743 --> 00:18:26,746
-Quando eu fiquei com aquela insolação horrível -
+Quando eu fiquei com aquela
+insolação horrível -
 
 363
 00:18:26,779 --> 00:18:28,881
-O cara que você disse que era seu amigo de trabalho.
+O cara que você disse que
+era seu amigo de trabalho.
 
 364
 00:18:28,915 --> 00:18:31,250
-Pai - nós o recebemos para jantar, na nossa casa--!
+Pai - nós o recebemos para
+jantar, na nossa casa--!
 
 365
 00:18:31,284 --> 00:18:31,684
@@ -1473,7 +1564,8 @@ Nós nos apaixonamos.
 
 369
 00:18:40,293 --> 00:18:42,662
-Me desculpe, mas eu não sei como dizer isso de outra forma -
+Me desculpe, mas eu não sei como
+dizer isso de outra forma -
 
 370
 00:18:42,695 --> 00:18:43,162
@@ -1493,7 +1585,8 @@ Como você pôde fazer isso comigo?
 
 374
 00:18:49,669 --> 00:18:52,605
-até você ser mais velha. Para que você entendesse -
+até você ser mais velha.
+Para que você entendesse -
 
 375
 00:18:52,638 --> 00:18:53,706
@@ -1513,7 +1606,8 @@ Por saber que você era gay?
 
 379
 00:18:57,844 --> 00:19:00,713
-Ou por saber que tudo o que você fez foi mentir para mim?!
+Ou por saber que tudo o que
+você fez foi mentir para mim?!
 
 380
 00:19:00,746 --> 00:19:01,414
@@ -1521,7 +1615,8 @@ Ashley?!
 
 381
 00:19:20,867 --> 00:19:23,603
-Liberty. Você não ouviu o que eu disse antes?
+Liberty. Você não ouviu
+o que eu disse antes?
 
 382
 00:19:23,636 --> 00:19:25,438
@@ -1529,11 +1624,13 @@ Alto e bom som.
 
 383
 00:19:25,471 --> 00:19:27,907
-E embora tenha sido um choque, eu deveria ter imaginado.
+E embora tenha sido um choque,
+eu deveria ter imaginado.
 
 384
 00:19:27,940 --> 00:19:31,744
-Aulas de dança? E aquela coleção de CDs de boy band que você tem?
+Aulas de dança? E aquela coleção de
+CDs de boy band que você tem?
 
 385
 00:19:31,777 --> 00:19:33,546
@@ -1541,15 +1638,18 @@ Aqueles CDs são da minha irmã -!
 
 386
 00:19:33,579 --> 00:19:35,615
-Seja lá o que for! Então, eu estava pensando.
+Seja lá o que for! Então,
+eu estava pensando.
 
 387
 00:19:35,648 --> 00:19:37,450
-Não seria legal - quer dizer, você pode dizer não -
+Não seria legal - quer dizer,
+você pode dizer não -
 
 388
 00:19:37,483 --> 00:19:41,387
-mas não seria legal se você se revelasse na Folha da Escola?
+mas não seria legal se você se
+revelasse na Folha da Escola?
 
 389
 00:19:41,420 --> 00:19:41,621
@@ -1565,7 +1665,8 @@ Como parte da entrevista.
 
 392
 00:19:45,491 --> 00:19:46,492
-Para ajudar todas as outras crianças que estão passando
+Para ajudar todas as outras
+crianças que estão passando
 
 393
 00:19:46,526 --> 00:19:48,628
@@ -1573,7 +1674,8 @@ por esse mesmo problema.
 
 394
 00:19:48,661 --> 00:19:50,663
-Liberty, eu não acho que seja uma boa ideia.
+Liberty, eu não acho que
+seja uma boa ideia.
 
 395
 00:19:50,696 --> 00:19:52,298
@@ -1601,7 +1703,8 @@ Liberty -
 
 401
 00:20:08,014 --> 00:20:12,552
-Se você não gostava de mim, você deveria ter apenas dito isso.
+Se você não gostava de mim,
+você deveria ter apenas dito isso.
 
 402
 00:20:21,694 --> 00:20:24,430
@@ -1621,11 +1724,13 @@ Você quer saber o que está acontecendo?
 
 406
 00:20:33,506 --> 00:20:35,808
-Meu pai veio aqui para me contar que, além de ser gay,
+Meu pai veio aqui para me
+contar que, além de ser gay,
 
 407
 00:20:35,841 --> 00:20:38,644
-ele desapareceu da minha vida por causa do namorado dele.
+ele desapareceu da minha
+vida por causa do namorado dele.
 
 408
 00:20:38,678 --> 00:20:39,845
@@ -1645,7 +1750,8 @@ Eu - cheguei a uma decisão.
 
 412
 00:20:44,650 --> 00:20:48,287
-Meu pai está fora da minha vida. Para sempre.
+Meu pai está fora da
+minha vida. Para sempre.
 
 413
 00:20:48,321 --> 00:20:49,655
@@ -1653,7 +1759,8 @@ Ash, qual é -
 
 414
 00:20:49,689 --> 00:20:53,593
-Eu tenho minha mãe, eu tenho o Jeff - eu até tenho o Toby.
+Eu tenho minha mãe, eu tenho o
+Jeff - eu até tenho o Toby.
 
 415
 00:20:53,626 --> 00:20:55,361
@@ -1661,7 +1768,8 @@ Eu não preciso dele.
 
 416
 00:20:55,394 --> 00:20:57,597
-Ash, o que você descobriu - claro que você está chateada.
+Ash, o que você descobriu -
+claro que você está chateada.
 
 417
 00:20:57,630 --> 00:20:59,365
@@ -1669,11 +1777,12 @@ Mas você não quer dizer isso.
 
 418
 00:20:59,398 --> 00:21:01,033
-Não me diga o que eu quero dizer, ok?
+Não me diga o que eu quero dizer, OK?
 
 419
 00:21:01,067 --> 00:21:04,604
-Você não tem ideia do que eu estou passando!
+Você não tem ideia do que
+eu estou passando!
 
 420
 00:21:07,340 --> 00:21:08,808

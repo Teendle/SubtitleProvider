@@ -45,13 +45,13 @@ que isso é uma pegadinha.
 
 11
 00:00:17,151 --> 00:00:19,069
-Audra:
+AUDRA:
 É só algo que
 estamos discutindo, Adam.
 
 12
 00:00:19,153 --> 00:00:20,404
-Adam:
+ADAM:
 Quem é "nós"?
 
 13
@@ -345,7 +345,7 @@ Não. Manda ver.
 
 77
 00:03:07,029 --> 00:03:07,946
-Dave:
+DAVE:
 OK, então olha...
 
 78
@@ -384,12 +384,12 @@ namorada nenhuma.
 
 85
 00:03:17,915 --> 00:03:18,916
-Dave:
+DAVE:
 Eu gosto dela.
 
 86
 00:03:18,999 --> 00:03:20,751
-Adam:
+ADAM:
 Só não tanto quanto da Alli.
 
 87
@@ -398,7 +398,7 @@ O que eu faço?
 
 88
 00:03:21,919 --> 00:03:23,462
-Adam:
+ADAM:
 Por que não...
 
 89
@@ -412,7 +412,7 @@ Ei! Ah, não, você não vai fazer isso.
 
 91
 00:03:26,715 --> 00:03:28,300
-Adam:
+ADAM:
 Adam aqui com um dilema
 daqueles.
 
@@ -423,7 +423,7 @@ Vejam só, meu amigo, Dave,
 93
 00:03:29,385 --> 00:03:31,887
 não consegue escolher entre Xbox
-e PlayStation.
+e playstation.
 
 94
 00:03:31,971 --> 00:03:34,098
@@ -462,7 +462,7 @@ e dá corda no relógio ♪
 
 102
 00:03:46,735 --> 00:03:49,363
-Alli:
+ALLI:
 E aí o Dave foi embora
 bem na hora que eu estava pedindo a sobremesa!
 
@@ -472,7 +472,7 @@ Parece incrível.
 
 104
 00:03:53,242 --> 00:03:55,285
-Alli:
+ALLI:
 O quê? Vocês dois
 estão tipo, namorando agora?
 
@@ -525,7 +525,7 @@ eu não vou.
 
 115
 00:04:14,179 --> 00:04:15,347
-Jake:
+JAKE:
 Ei, hum...
 
 116
@@ -757,7 +757,7 @@ Eu também.
 
 166
 00:06:40,534 --> 00:06:42,369
-Sadie:
+SADIE:
 E aí o LeBron acertou
 uma cesta de três pontos
 
@@ -773,13 +773,13 @@ no meu celular.
 
 169
 00:06:46,415 --> 00:06:48,042
-Dave:
+DAVE:
 Ei, eu provavelmente deveria
 ajudar a Alli.
 
 170
 00:06:48,125 --> 00:06:50,836
-Sadie:
+SADIE:
 Certo. Mais coisas da Noite do Cinema.
 
 171
@@ -982,7 +982,7 @@ culpada.
 
 214
 00:09:34,166 --> 00:09:35,167
-Multidão:
+MULTIDÃO:
 (Ri)
 
 215
@@ -1047,7 +1047,7 @@ Eu não posso me apegar.
 
 228
 00:10:00,776 --> 00:10:03,028
-Alli:
+ALLI:
 Então, em vez de um cara,
 você vai namorar vários?
 
@@ -1106,7 +1106,7 @@ entre você e a Alli?
 
 241
 00:10:47,489 --> 00:10:48,949
-Dave:
+DAVE:
 Nada.
 Somos só amigos.
 
@@ -1239,7 +1239,7 @@ Onde você vai?
 
 270
 00:12:17,287 --> 00:12:20,290
-Filme:
+FILME:
 (Gritos agudos)
 
 271
@@ -1253,12 +1253,12 @@ arranje um quarto?
 
 273
 00:12:27,464 --> 00:12:28,716
-Clare:
+CLARE:
 Podemos pegar um ar?
 
 274
 00:12:28,799 --> 00:12:30,342
-Liam:
+LIAM:
 OK, mas primeiro eu gostaria
 que você esclarecesse
 
@@ -1268,7 +1268,7 @@ essa coisa do quarto.
 
 276
 00:12:42,896 --> 00:12:45,107
-Drew:
+DREW:
 Ei, o que você
 está fazendo aqui?
 
@@ -1283,7 +1283,7 @@ O filme é péssimo.
 
 279
 00:12:50,529 --> 00:12:51,196
-Owen:
+OWEN:
 O que você esperava?
 
 280
@@ -1297,7 +1297,7 @@ que organizou isso?
 
 282
 00:12:54,366 --> 00:12:55,492
-Julian:
+JULIAN:
 Está pronto?
 
 283
@@ -1306,13 +1306,13 @@ Tenho praticado em casa.
 
 284
 00:12:57,036 --> 00:12:59,038
-Julian:
+JULIAN:
 Certo,
 vamos ver o que você tem.
 
 285
 00:12:59,121 --> 00:13:01,999
-Owen:
+OWEN:
 Vamos lá, garotão.
 
 286
@@ -1325,7 +1325,7 @@ Vamos lá, garotão.
 
 288
 00:13:14,136 --> 00:13:16,055
-Julian:
+JULIAN:
 Boa.
 
 289
@@ -1363,7 +1363,7 @@ gafanhoto.
 
 296
 00:13:40,663 --> 00:13:41,580
-Owen:
+OWEN:
 Cara.
 
 297
@@ -1372,7 +1372,7 @@ Cara.
 
 298
 00:13:44,500 --> 00:13:45,834
-Owen:
+OWEN:
 Obrigado.
 
 299
@@ -1385,7 +1385,7 @@ Louco!
 
 301
 00:13:55,094 --> 00:13:57,221
-Dave:
+DAVE:
 Ei... Este lugar está ocupado?
 
 302
@@ -1460,7 +1460,7 @@ Uau...
 
 318
 00:14:37,970 --> 00:14:42,141
-Liam:
+LIAM:
 Estou tão feliz que estejamos aqui fora...
 No corredor.
 
@@ -1560,7 +1560,7 @@ OK.
 
 339
 00:15:48,791 --> 00:15:50,793
-Drew:
+DREW:
 (Suspira) OK, vamos lá.
 
 340
@@ -1569,12 +1569,12 @@ Drew:
 
 341
 00:15:54,963 --> 00:15:57,216
-Drew:
+DREW:
 Oh! (Dor) Ah! Ah ah!
 
 342
 00:15:59,635 --> 00:16:00,970
-Julian:
+JULIAN:
 Que vergonha.
 
 343
@@ -1589,12 +1589,12 @@ eu mal estava tentando.
 
 345
 00:16:05,224 --> 00:16:06,642
-Drew:
+DREW:
 Podemos ir de novo.
 
 346
 00:16:06,725 --> 00:16:07,935
-Julian:
+JULIAN:
 Vamos lá,
 o filme está quase acabando.
 
@@ -1605,7 +1605,7 @@ para o meu encontro.
 
 348
 00:16:09,603 --> 00:16:10,938
-Drew:
+DREW:
 É, eu também.
 
 349
@@ -1629,7 +1629,7 @@ não estiver com muito medo.
 
 353
 00:16:18,070 --> 00:16:20,072
-Owen:
+OWEN:
 Hu-hu-hu! OK.
 
 354
@@ -1643,7 +1643,7 @@ São palavras de desafio.
 
 356
 00:16:30,916 --> 00:16:33,627
-Dave:
+DAVE:
 Ei... Dave Turner,
 apresentando-se para o serviço de limpeza.
 
@@ -1659,7 +1659,7 @@ não é a melhor política.
 
 359
 00:16:39,133 --> 00:16:41,552
-Alli:
+ALLI:
 O que você fez?
 Insultou o Justin Bieber?
 
@@ -1889,12 +1889,12 @@ eu vou ficar bem.
 
 409
 00:18:44,633 --> 00:18:46,343
-Jake:
+JAKE:
 Então...?
 
 410
 00:18:46,427 --> 00:18:48,387
-Clare:
+CLARE:
 Eu encontrei os papéis
 do divórcio dos meus pais
 
@@ -2020,7 +2020,7 @@ Aaaaahhhhh!
 
 438
 00:20:36,829 --> 00:20:38,580
-Clare:
+CLARE:
 (Ri)
 
 439
@@ -2030,18 +2030,18 @@ Eu acho que minha mãe está em casa.
 
 440
 00:20:41,709 --> 00:20:43,585
-Jake:
+JAKE:
 O quê? Agora você está preocupada
 em ser pega?
 
 441
 00:20:43,669 --> 00:20:45,671
-Sra. Edwards:
+SRA. EDWARDS:
 Clare, é você?
 
 442
 00:20:45,754 --> 00:20:47,798
-Clare:
+CLARE:
 Hum... Sim.
 Sim, mãe, sou eu.
 

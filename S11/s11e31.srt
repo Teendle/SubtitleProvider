@@ -12,14 +12,14 @@ Vou procurar a Clare.
 
 4
 00:00:08,475 --> 00:00:09,643
-Marisol:
+MARISOL:
 E se a energia
 cair de novo?
 
 5
 00:00:09,727 --> 00:00:11,103
-Jake: Não vai.
-Marisol: Como você sabe?
+JAKE: Não vai.
+MARISOL: Como você sabe?
 
 6
 00:00:11,186 --> 00:00:12,896
@@ -28,7 +28,7 @@ Eu vou indo.
 
 7
 00:00:14,481 --> 00:00:17,109
-Drew:
+DREW:
 Jake, a Clare só está sendo
 dramática.
 
@@ -38,7 +38,7 @@ Ela vai voltar, cara.
 
 9
 00:00:18,777 --> 00:00:19,778
-Bianca:
+BIANCA:
 Alô?
 
 10
@@ -81,12 +81,12 @@ Certo, eu vou com você, cara.
 
 18
 00:00:34,501 --> 00:00:36,211
-Alli: Eu também.
-Jake: Não, má ideia.
+ALLI: Eu também.
+JAKE: Não, má ideia.
 
 19
 00:00:36,295 --> 00:00:37,546
-Alli:
+ALLI:
 Mas ela é minha melhor amiga.
 
 20
@@ -96,7 +96,7 @@ atrapalhar.
 
 21
 00:00:40,549 --> 00:00:41,800
-Bianca:
+BIANCA:
 É melhor vocês ficarem aqui.
 
 22
@@ -156,8 +156,8 @@ Cuidado, tá?
 
 34
 00:01:12,873 --> 00:01:15,167
-Drew: Tá.
-Jake: Vamos.
+DREW: Tá.
+JAKE: Vamos.
 
 35
 00:01:20,130 --> 00:01:22,299
@@ -299,12 +299,12 @@ Apagam sim.
 
 67
 00:02:58,479 --> 00:02:59,813
-Marisol:
+MARISOL:
 Algo está errado.
 
 68
 00:02:59,897 --> 00:03:02,566
-Katie:
+KATIE:
 A única coisa errada
 é a Bianca.
 
@@ -334,7 +334,7 @@ Tem barulhos estranhos.
 
 74
 00:03:11,492 --> 00:03:12,409
-Bianca:
+BIANCA:
 Engraçado,
 
 75
@@ -363,7 +363,7 @@ Estou pirando.
 
 80
 00:03:22,127 --> 00:03:23,212
-Bianca:
+BIANCA:
 (Risinha)
 
 81
@@ -411,7 +411,7 @@ Eu achei no sofá.
 
 90
 00:03:47,194 --> 00:03:49,780
-Katie:
+KATIE:
 Você quer fumar algo
 que achou no sofá?!
 
@@ -477,7 +477,7 @@ vão lá fora.
 
 104
 00:04:20,019 --> 00:04:21,395
-Katie:
+KATIE:
 Tá bom, tudo bem.
 
 105
@@ -486,7 +486,7 @@ Voltamos já.
 
 106
 00:04:27,109 --> 00:04:28,152
-Jake:
+JAKE:
 Não acredito que a Clare
 me seguiu
 
@@ -501,19 +501,19 @@ siga em frente?
 
 109
 00:04:31,155 --> 00:04:32,865
-Drew:
+DREW:
 Claramente ela não quer
 que você siga, irmão.
 
 110
 00:04:32,948 --> 00:04:35,534
-Jake:
+JAKE:
 Hoje mais cedo ela disse que
 a gente tinha "acabado".
 
 111
 00:04:35,617 --> 00:04:36,827
-Drew:
+DREW:
 Você já conheceu garotas,
 certo?
 
@@ -584,7 +584,7 @@ quando chegou.
 
 126
 00:05:07,399 --> 00:05:09,693
-Drew:
+DREW:
 Hum, Jake, isso é...?
 
 127
@@ -642,7 +642,7 @@ com a Clare?
 
 138
 00:05:46,105 --> 00:05:49,274
-Bianca:
+BIANCA:
 Você provavelmente nunca
 vai se perdoar.
 
@@ -713,7 +713,7 @@ Interessada?
 
 153
 00:06:21,849 --> 00:06:22,850
-Alli:
+ALLI:
 Ah...
 
 154
@@ -868,7 +868,7 @@ Azar o dela.
 
 187
 00:07:40,260 --> 00:07:41,261
-Ambas:
+AMBAS:
 (Risos)
 
 188
@@ -909,7 +909,7 @@ Me solta! Não! Socorro!
 
 196
 00:08:31,520 --> 00:08:32,646
-Homem:
+HOMEM:
 Tudo bem. Calma!
 Sou eu!
 
@@ -1010,8 +1010,8 @@ Deixa eu ver.
 
 218
 00:09:23,614 --> 00:09:26,367
-Katie: Nos tire daqui!
-Marisol: Socorro!
+KATIE: Nos tire daqui!
+MARISOL: Socorro!
 
 219
 00:09:26,450 --> 00:09:27,534
@@ -1133,7 +1133,7 @@ Shhhhhh!
 
 246
 00:10:33,100 --> 00:10:34,393
-Marisol:
+MARISOL:
 Ai meu Deus.
 
 247
@@ -1208,7 +1208,7 @@ por você ter me encontrado?
 
 263
 00:11:14,433 --> 00:11:15,684
-Jake:
+JAKE:
 Clare!
 
 264
@@ -1320,17 +1320,17 @@ Katie e Marisol:
 
 289
 00:12:31,969 --> 00:12:34,013
-Marisol:
+MARISOL:
 Corram! (Gritando)
 
 290
 00:12:35,723 --> 00:12:36,849
-Alli:
+ALLI:
 Vocês estão bem?
 
 291
 00:12:36,932 --> 00:12:38,100
-Katie:
+KATIE:
 Ai meu Deus, alguém nos
 trancou no barracão de ferramentas.
 
@@ -1606,7 +1606,7 @@ só me dá outra chance.
 
 353
 00:15:28,228 --> 00:15:31,023
-Drew:
+DREW:
 Então? O que vocês fizeram
 enquanto estávamos fora?
 
@@ -1620,7 +1620,7 @@ O que vocês fizeram?
 
 356
 00:15:35,069 --> 00:15:36,528
-Katie:
+KATIE:
 Só ficamos de boa.
 
 357
@@ -1630,13 +1630,13 @@ na mata.
 
 358
 00:15:39,615 --> 00:15:42,826
-Drew:
+DREW:
 Alguém pode, por favor,
 sedá-la?
 
 359
 00:15:42,910 --> 00:15:44,161
-Eli:
+ELI:
 Todo mundo está aqui, certo?
 
 360
@@ -1646,7 +1646,7 @@ ninguém na mata.
 
 361
 00:15:46,664 --> 00:15:47,623
-Bianca:
+BIANCA:
 Ou ela está viajando,
 
 362
@@ -1656,7 +1656,7 @@ muito bizarro.
 
 363
 00:15:49,208 --> 00:15:51,085
-Drew:
+DREW:
 Viajando?
 Com o quê?
 
@@ -1674,12 +1674,12 @@ Fumaça passiva!
 
 367
 00:16:07,142 --> 00:16:08,018
-Drew: Putz!
-Eli: Ai meu Deus!
+DREW: Putz!
+ELI: Ai meu Deus!
 
 368
 00:16:08,102 --> 00:16:09,019
-Eli:
+ELI:
 Tranque a porta!
 
 369
@@ -1689,12 +1689,12 @@ né?
 
 370
 00:16:10,229 --> 00:16:11,146
-Marisol:
+MARISOL:
 Jake!
 
 371
 00:16:11,230 --> 00:16:12,356
-Drew:
+DREW:
 Jake, tem alguém
 na porta, cara.
 
@@ -1704,12 +1704,12 @@ Então atenda.
 
 373
 00:16:13,691 --> 00:16:14,775
-Todos: Não!
-Marisol: É o assassino!
+TODOS: Não!
+MARISOL: É o assassino!
 
 374
 00:16:14,858 --> 00:16:15,985
-Jake:
+JAKE:
 Vocês estão ridículos.
 
 375
@@ -1727,7 +1727,7 @@ Sua história é real.
 
 378
 00:16:22,741 --> 00:16:23,701
-Jake:
+JAKE:
 Pratt.
 
 379
@@ -1737,7 +1737,7 @@ do antigo dono.
 
 380
 00:16:27,746 --> 00:16:28,998
-Bianca:
+BIANCA:
 Ai meu Deus!
 Ele está lá fora.
 
@@ -1756,7 +1756,7 @@ se sacrifiquem!
 
 384
 00:16:33,419 --> 00:16:34,837
-Jake:
+JAKE:
 Todo mundo, calma!
 
 385
@@ -1765,7 +1765,7 @@ Todo mundo, calma!
 
 386
 00:16:36,922 --> 00:16:39,758
-Drew:
+DREW:
 Calma? Então por que você
 precisa de um machado, cara?!
 
@@ -1787,7 +1787,7 @@ precisa de um machado, cara?!
 
 391
 00:16:53,147 --> 00:16:54,231
-Todos:
+TODOS:
 (Grito)
 
 392
@@ -1796,12 +1796,12 @@ Pai!
 
 393
 00:16:58,944 --> 00:17:01,405
-Glenn:
+GLENN:
 Alguém usou minha motosserra?
 
 394
 00:17:01,488 --> 00:17:02,656
-Bianca:
+BIANCA:
 Foi a Katie.
 
 395
@@ -1810,7 +1810,7 @@ Essa garota é perigosa.
 
 396
 00:17:03,949 --> 00:17:06,285
-Helen:
+HELEN:
 Clare! Graças a Deus
 você está aqui.
 
@@ -1831,7 +1831,7 @@ então ficamos preocupados.
 
 400
 00:17:10,581 --> 00:17:11,790
-Helen:
+HELEN:
 Nós não conseguíamos aproveitar
 nossa lua de mel,
 
@@ -1884,7 +1884,7 @@ ficamos um pouco assustados.
 
 411
 00:17:29,141 --> 00:17:31,977
-Marisol:
+MARISOL:
 Mas e as alianças!
 É verdade.
 
@@ -1905,7 +1905,7 @@ coisas muito feias.
 
 415
 00:17:41,695 --> 00:17:42,863
-Katie:
+KATIE:
 Então o assassino não é real?
 
 416
@@ -1924,7 +1924,7 @@ são os adolescentes.
 
 419
 00:17:49,495 --> 00:17:50,454
-Todos:
+TODOS:
 (Risos)
 
 420
@@ -1948,7 +1948,7 @@ Andem.
 
 424
 00:17:58,671 --> 00:18:00,756
-Helen:
+HELEN:
 Sua mão!
 O que aconteceu?
 
@@ -1981,7 +1981,7 @@ Bom, o mesmo vale para você.
 
 431
 00:18:26,365 --> 00:18:27,366
-Ambos:
+AMBOS:
 (Risos)
 
 432
@@ -2079,7 +2079,7 @@ Incrível. Obrigada.
 452
 00:19:28,302 --> 00:19:30,804
 Ei, meu carro vai precisar
-DE UMA CHUPEta.
+DE UMA CHUPETA.
 
 453
 00:19:30,888 --> 00:19:32,806
@@ -2102,7 +2102,7 @@ Combinado.
 
 457
 00:19:39,396 --> 00:19:40,731
-Katie:
+KATIE:
 Cadê seus modos?
 
 458
@@ -2116,7 +2116,7 @@ Boa ideia.
 
 460
 00:19:45,694 --> 00:19:46,612
-Drew:
+DREW:
 Ei, Bianca, espera.
 
 461
@@ -2184,7 +2184,7 @@ vai ser tão divertida.
 
 475
 00:20:17,059 --> 00:20:19,144
-Marisol:
+MARISOL:
 O ônibus está saindo
 deste inferno!
 
@@ -2254,7 +2254,7 @@ Eca.
 
 491
 00:20:49,550 --> 00:20:51,260
-Ambos:
+AMBOS:
 (Risos)
 
 492
@@ -2263,7 +2263,7 @@ Ambos:
 
 493
 00:20:55,639 --> 00:20:56,932
-Helen:
+HELEN:
 Voltamos!
 
 494
@@ -2273,7 +2273,7 @@ Como foi a busca por antiguidades?
 
 495
 00:20:59,143 --> 00:21:01,520
-Glenn:
+GLENN:
 Foi bom.
 Compramos uma urna.
 
@@ -2299,7 +2299,7 @@ Obrigado, helen.
 
 500
 00:21:08,444 --> 00:21:09,361
-Helen:
+HELEN:
 De nada.
 
 501
@@ -2324,8 +2324,8 @@ Boa noite, Jake.
 
 506
 00:21:17,286 --> 00:21:19,163
-Clare: Boa noite!
-Glenn: Boa noite.
+CLARE: Boa noite!
+GLENN: Boa noite.
 
 507
 00:21:19,246 --> 00:21:22,333

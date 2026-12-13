@@ -65,7 +65,7 @@ Eu sei.
 16
 00:00:28,120 --> 00:00:29,955
 Nós estávamos bem
-INTENSOs...
+INTENSOS...
 
 17
 00:00:30,039 --> 00:00:32,374
@@ -358,7 +358,7 @@ todo mundo.
 
 81
 00:02:51,305 --> 00:02:53,182
-Eli:
+ELI:
 Eu vou esconder meus
 remédios na mochila do Jake,
 
@@ -511,7 +511,7 @@ então faça a ligação.
 
 114
 00:04:11,385 --> 00:04:13,470
-Dave:
+DAVE:
 Ei, inimigo público
 número um,
 
@@ -590,7 +590,7 @@ o power squad te odeia.
 
 130
 00:04:48,630 --> 00:04:50,257
-Eli:
+ELI:
 Lá vamos nós...
 lá vamos nós...
 
@@ -600,7 +600,7 @@ o quê?!
 
 132
 00:05:01,101 --> 00:05:03,020
-Policial Turner:
+POLICIAL TURNER:
 Senhor, encontramos
 alguma coisa aqui.
 
@@ -638,7 +638,7 @@ Ops! (Ri)
 
 140
 00:05:20,746 --> 00:05:23,582
-Sr. Simpson:
+SR. SIMPSON:
 Clare, hum, venha comigo.
 Vamos conversar um pouco.
 
@@ -654,7 +654,7 @@ eles foram parar lá!
 
 143
 00:05:27,461 --> 00:05:30,047
-Sr. Simpson:
+SR. SIMPSON:
 A-há.
 
 144
@@ -770,7 +770,7 @@ Muito obrigada, KC.
 
 168
 00:06:35,195 --> 00:06:36,113
-Clare:
+CLARE:
 Qual é, sr. Simpson!
 
 169
@@ -795,7 +795,7 @@ para sua mãe!
 
 173
 00:06:43,620 --> 00:06:46,707
-Eli:
+ELI:
 Diretor Simpson,
 esses comprimidos são meus.
 
@@ -915,7 +915,7 @@ Alô?
 
 199
 00:07:50,771 --> 00:07:52,982
-Tenente Stedman:
+TENENTE STEDMAN:
 Anya, é o tenente Stedman
 ligando.
 
@@ -940,7 +940,7 @@ Como no passado?
 
 204
 00:08:02,616 --> 00:08:03,617
-Tenente Stedman:
+TENENTE STEDMAN:
 Há um problema, Anya.
 
 205
@@ -954,7 +954,7 @@ Oh! Uh...
 
 207
 00:08:08,872 --> 00:08:10,165
-Tenente Stedman:
+TENENTE STEDMAN:
 Sua análise de urina
 deu positivo
 
@@ -977,13 +977,13 @@ alistá-la.
 
 212
 00:08:19,550 --> 00:08:22,511
-Clare:
+CLARE:
 Então, como você descreveria
 esse processo criativo?
 
 213
 00:08:22,594 --> 00:08:24,513
-Fiona:
+FIONA:
 Sabia, houve
 muitas mudanças,
 
@@ -1004,7 +1004,7 @@ de uma entrevista.
 
 217
 00:08:31,854 --> 00:08:32,980
-Riley:
+RILEY:
 Vamos.
 
 218
@@ -1160,7 +1160,7 @@ Eu estou uma bagunça.
 
 251
 00:09:50,307 --> 00:09:52,017
-Fiona:
+FIONA:
 Bem, uh, se recompõe!
 
 252
@@ -1254,7 +1254,7 @@ hora do show.
 
 272
 00:10:38,314 --> 00:10:40,107
-Anya:
+ANYA:
 (Suspiro exasperado)
 
 273
@@ -1388,7 +1388,7 @@ Eles não me aceitaram.
 
 301
 00:11:40,376 --> 00:11:43,212
-Pam:
+PAM:
 Por causa da cocaína.
 
 302
@@ -1467,7 +1467,7 @@ no caminho certo ♪
 
 319
 00:13:14,094 --> 00:13:15,554
-Eli: (Como ari)
+ELI: (Como ari)
 obrigado por vir,
 eu só...
 
@@ -1495,7 +1495,7 @@ Uh, o quê?
 
 325
 00:13:30,361 --> 00:13:31,945
-Fiona: (Como clara)
+FIONA: (Como clara)
 hum...
 
 326
@@ -1529,13 +1529,13 @@ exatamente seguindo o texto, ari!
 
 332
 00:13:43,999 --> 00:13:47,294
-Eli:
+ELI:
 Não importa,
 você não é ela.
 
 333
 00:13:48,921 --> 00:13:50,297
-Fiona:
+FIONA:
 Eli, vamos lá,
 estamos quase terminando.
 
@@ -1651,7 +1651,7 @@ fogo estala)
 
 358
 00:15:20,512 --> 00:15:21,847
-Fiona:
+FIONA:
 Hum...
 
 359
@@ -1721,7 +1721,7 @@ estão esperando por você.
 
 373
 00:16:16,819 --> 00:16:19,071
-Jenna:
+JENNA:
 Obrigada por tudo.
 
 374
@@ -1777,7 +1777,7 @@ os pisos não eram grandes ♪
 
 386
 00:17:12,875 --> 00:17:15,127
-Sra. Dawes:
+SRA. DAWES:
 Que monólogo extraordinário,
 Eli.
 
@@ -1801,7 +1801,7 @@ um escritor muito talentoso.
 
 391
 00:17:20,883 --> 00:17:21,800
-Sra. Goldsworthy:
+SRA. GOLDSWORTHY:
 Obrigada.
 
 392
@@ -1811,7 +1811,7 @@ ele tira essas coisas!
 
 393
 00:17:23,636 --> 00:17:25,095
-Sra. Dawes:
+SRA. DAWES:
 É, eu nunca vi uma produção
 estudantil
 
@@ -1840,7 +1840,7 @@ com certeza.
 
 399
 00:17:34,063 --> 00:17:34,980
-Bullfrog:
+BULLFROG:
 Você está bem, garoto?
 
 400
@@ -1850,7 +1850,7 @@ eu só preciso de um pouco de água.
 
 401
 00:17:36,398 --> 00:17:37,816
-Simpson:
+SIMPSON:
 Sr. E sra. Goldsworthy.
 
 402
@@ -1879,7 +1879,7 @@ Parece que você é um sucesso.
 
 408
 00:18:16,021 --> 00:18:17,439
-Eli:
+ELI:
 Eu sou uma fraude.
 
 409
@@ -2008,7 +2008,7 @@ Pai?
 
 437
 00:19:30,429 --> 00:19:32,348
-Anya:
+ANYA:
 Massagista...
 
 438
@@ -2017,7 +2017,7 @@ higienista dental...
 
 439
 00:19:33,599 --> 00:19:35,017
-Pam:
+PAM:
 Hmm, você odeia o dentista.
 
 440
@@ -2148,8 +2148,9 @@ Sim, Senhor!
 
 467
 00:20:35,494 --> 00:20:40,541
-Jake:
-"'Estreia na direção de Coyne... Incrivelmente bom!' Por Clare Edwards."
+JAKE:
+"'Estreia na direção de Coyne...
+Incrivelmente bom!' Por Clare Edwards."
 
 468
 00:20:40,624 --> 00:20:42,251
@@ -2226,7 +2227,7 @@ OK.
 
 484
 00:21:17,036 --> 00:21:17,953
-Bullfrog:
+BULLFROG:
 Isso é bom, Eli.
 
 485
@@ -2241,13 +2242,13 @@ ajustar os remédios.
 
 487
 00:21:20,873 --> 00:21:22,082
-Eli:
+ELI:
 Mas você tem que me tirar
 da escola?
 
 488
 00:21:22,166 --> 00:21:23,167
-Bullfrog:
+BULLFROG:
 É só por alguns dias.
 
 489

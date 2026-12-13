@@ -88,7 +88,7 @@ KC: Isso aí, Bianca!
 
 20
 00:00:39,173 --> 00:00:41,091
-Drew:
+DREW:
 Isso! Uhu!
 
 21
@@ -105,7 +105,7 @@ Isso! Uhu!
 
 24
 00:00:57,733 --> 00:00:59,151
-Drew:
+DREW:
 Uhu!
 
 25
@@ -118,7 +118,7 @@ Uhu!
 
 27
 00:01:08,202 --> 00:01:10,287
-Bianca:
+BIANCA:
 Dois para você,
 
 28
@@ -150,7 +150,7 @@ Só mais duas semanas!
 
 34
 00:01:23,342 --> 00:01:25,719
-Anson:
+ANSON:
 Arrasando, B!
 
 35
@@ -176,7 +176,7 @@ Ele é seu amigo?
 
 40
 00:01:38,023 --> 00:01:38,941
-Bianca:
+BIANCA:
 Anson? Não.
 
 41
@@ -316,7 +316,7 @@ Bianca L. DeSousa.
 
 73
 00:03:10,282 --> 00:03:12,326
-Audra:
+AUDRA:
 Drew? Você está acordado?
 
 74
@@ -372,7 +372,7 @@ não esqueça isso.
 
 86
 00:03:57,913 --> 00:03:59,540
-Fiona:
+FIONA:
 Obrigada, já estou descendo.
 
 87
@@ -458,7 +458,7 @@ nosso primeiro beijo.
 
 105
 00:04:36,452 --> 00:04:37,786
-Holly J:
+HOLLY J:
 Então você só vai improvisar?
 
 106
@@ -471,12 +471,12 @@ Você não vai gostar disso.
 
 108
 00:04:41,498 --> 00:04:43,208
-Fiona:
+FIONA:
 O quê? O spa está lotado?
 
 109
 00:04:43,292 --> 00:04:45,586
-Sra. Coyne:
+SRA. COYNE:
 Um vulcão entrou em erupção
 em São Cristóvão!
 
@@ -500,7 +500,7 @@ por sete dias?
 
 114
 00:04:51,634 --> 00:04:53,844
-Holly J:
+HOLLY J:
 Estou fazendo uma aula de arte.
 Você devia vir!
 
@@ -613,7 +613,7 @@ Vamos!
 
 139
 00:05:52,653 --> 00:05:53,570
-Dave:
+DAVE:
 Dez dólares por hora para ensinar
 
 140
@@ -661,7 +661,7 @@ Ele se parece com você também!
 
 150
 00:06:09,712 --> 00:06:10,671
-Dave:
+DAVE:
 OK, chega de papo de bebê!
 
 151
@@ -680,17 +680,17 @@ bem no meio de...
 
 154
 00:06:15,342 --> 00:06:17,594
-Dave:
+DAVE:
 (Pigarreia)
 
 155
 00:06:21,807 --> 00:06:23,934
-Drew:
+DREW:
 Então, estávamos fazendo...
 
 156
 00:06:24,018 --> 00:06:25,436
-Dave:
+DAVE:
 Fazendo um sanduíche.
 
 157
@@ -716,8 +716,8 @@ Oh!
 
 162
 00:06:31,692 --> 00:06:33,110
-Dave: De castigo?
-Drew: Um mês.
+DAVE: De castigo?
+DREW: Um mês.
 
 163
 00:06:33,193 --> 00:06:34,695
@@ -758,7 +758,7 @@ Vamos para casa.
 
 172
 00:06:50,044 --> 00:06:52,046
-Alli:
+ALLI:
 Sav! Você já tem um par
 igual a esse.
 
@@ -837,7 +837,7 @@ Comprar óculos de sol?
 
 190
 00:07:24,161 --> 00:07:26,872
-Sav:
+SAV:
 Eu... eu estava trabalhando em
 uma música,
 
@@ -848,7 +848,7 @@ me obrigou a sair.
 
 192
 00:07:29,833 --> 00:07:30,959
-Segurança:
+SEGURANÇA:
 Keyana!
 
 193
@@ -857,7 +857,7 @@ Nós temos que ir!
 
 194
 00:07:33,337 --> 00:07:37,675
-Sav:
+SAV:
 Nossa, papai tem que ir quando
 papai tem que ir, né?
 
@@ -887,7 +887,7 @@ Qu... quem está tocando?
 
 201
 00:07:47,309 --> 00:07:49,186
-Segurança:
+SEGURANÇA:
 Keyana!
 
 202
@@ -908,7 +908,8 @@ Legal!
 
 206
 00:08:03,158 --> 00:08:05,327
-Cer
+Certo,
+aqui está.
 
 207
 00:08:05,411 --> 00:08:06,537
@@ -1045,13 +1046,13 @@ tipo nossa ♪
 
 238
 00:09:06,055 --> 00:09:08,349
-Holly J:
+HOLLY J:
 Olha, confia em mim, a aula de arte
 vai ser muito divertida!
 
 239
 00:09:08,432 --> 00:09:09,350
-Fiona:
+FIONA:
 Estou me inscrevendo,
 
 240
@@ -1061,7 +1062,7 @@ por que você se inscreveu!
 
 241
 00:09:10,809 --> 00:09:12,353
-Holly J:
+HOLLY J:
 Meu currículo está carente
 em artes visuais,
 
@@ -1079,7 +1080,7 @@ Ou garotas.
 
 245
 00:09:17,566 --> 00:09:19,902
-Fiona:
+FIONA:
 Holly J, eu aceitei que meu sonho
 de um romance de primavera
 
@@ -1137,7 +1138,7 @@ Sou tão novata.
 
 258
 00:09:46,553 --> 00:09:48,013
-Holly J:
+HOLLY J:
 Ah, qual é, "Eu peguei seu bloco
 de desenho?"
 
@@ -1186,7 +1187,7 @@ Eu disse que não, Drew!
 
 269
 00:10:09,326 --> 00:10:11,286
-Drew:
+DREW:
 Mas todo mundo vai estar no show!
 
 270
@@ -1287,7 +1288,7 @@ Pronta?
 
 292
 00:11:02,755 --> 00:11:04,089
-Bianca:
+BIANCA:
 Onde estão as meninas?
 
 293
@@ -1297,7 +1298,7 @@ Lá dentro.
 
 294
 00:11:05,174 --> 00:11:07,134
-Bianca:
+BIANCA:
 Vamos entrar lá!
 
 295
@@ -1311,7 +1312,7 @@ pesados toca)
 
 297
 00:11:23,984 --> 00:11:25,903
-Alli:
+ALLI:
 Ingressos grátis para o show da
 Keke Palmer?
 
@@ -1348,7 +1349,7 @@ está prestes a começar!
 
 305
 00:11:37,998 --> 00:11:41,919
-Keke:
+KEKE:
 ♪ Ooh ooh ♪
 
 306
@@ -1419,7 +1420,7 @@ Aquela era a Keke Palmer!
 
 322
 00:12:32,344 --> 00:12:34,305
-Anson:
+ANSON:
 Ei, B!
 
 323
@@ -1518,12 +1519,12 @@ Deixe-me comprar uma bebida para você.
 
 346
 00:13:39,036 --> 00:13:40,537
-Fiona:
+FIONA:
 Como eu sei se ela é gay?
 
 347
 00:13:40,621 --> 00:13:41,538
-Holly J:
+HOLLY J:
 Converse com ela.
 
 348
@@ -1644,7 +1645,7 @@ Andar de scooter com você?
 
 374
 00:14:33,799 --> 00:14:35,634
-Charlie:
+CHARLIE:
 Parece ótimo!
 
 375
@@ -1657,7 +1658,7 @@ Parece ótimo!
 
 377
 00:14:47,021 --> 00:14:48,230
-Holly J:
+HOLLY J:
 Como foi?
 
 378
@@ -1666,7 +1667,7 @@ Precisamos ir às compras.
 
 379
 00:14:49,815 --> 00:14:50,733
-Holly J:
+HOLLY J:
 Acessórios?
 
 380
@@ -1675,7 +1676,7 @@ Mais ou menos.
 
 381
 00:14:51,817 --> 00:14:53,902
-Keke:
+KEKE:
 Então você acha que pode
 simplesmente me ligar assim?
 
@@ -1803,7 +1804,7 @@ Uhu! É!
 
 410
 00:15:54,672 --> 00:15:56,173
-♪ Então
+♪ Então você não escuta ♪
 
 411
 00:15:56,256 --> 00:15:57,341
@@ -1889,17 +1890,17 @@ Isso é tão louco!
 
 430
 00:16:31,625 --> 00:16:32,543
-Drew:
+DREW:
 Ei, pessoal!
 
 431
 00:16:32,626 --> 00:16:33,711
-Todos:
+TODOS:
 Ei!
 
 432
 00:16:33,794 --> 00:16:35,379
-Dave:
+DAVE:
 Olha só quem apareceu.
 
 433
@@ -1918,7 +1919,7 @@ há um tempo.
 
 436
 00:16:44,763 --> 00:16:45,806
-Keke:
+KEKE:
 ♪ Mas o que te dá o direito ♪
 
 437
@@ -2030,7 +2031,7 @@ Basicamente!
 
 461
 00:17:46,033 --> 00:17:49,620
-Keke:
+KEKE:
 ♪ Não, não vai ser eu ♪
 
 462
@@ -2076,7 +2077,7 @@ pode ser?
 
 471
 00:18:02,049 --> 00:18:03,467
-Fiona:
+FIONA:
 Antes de você poder subir em uma
 scooter,
 
@@ -2101,12 +2102,12 @@ Acho que só há uma coisa a fazer.
 
 476
 00:18:10,432 --> 00:18:11,850
-Holly J:
+HOLLY J:
 Contar a verdade para a Charlie?
 
 477
 00:18:11,934 --> 00:18:13,519
-Fiona:
+FIONA:
 E deixar que ela saiba que eu sou uma
 idiota inexperiente
 
@@ -2295,7 +2296,7 @@ Socorro!
 
 521
 00:20:10,260 --> 00:20:11,303
-Anson:
+ANSON:
 Shhh! Shhh! Shhh!
 
 522
@@ -2316,12 +2317,12 @@ Me ajude!
 
 526
 00:20:20,020 --> 00:20:22,022
-Drew:
+DREW:
 Sai de perto dela!
 
 527
 00:20:23,440 --> 00:20:24,817
-Anson:
+ANSON:
 Cuida da sua vida, hein?
 
 528
@@ -2330,7 +2331,7 @@ Cuida da sua vida, hein?
 
 529
 00:20:25,901 --> 00:20:28,737
-Bianca:
+BIANCA:
 (Gritando)
 Pare com isso!
 
@@ -2349,7 +2350,7 @@ Ugh!
 
 533
 00:20:34,493 --> 00:20:35,411
-Bianca:
+BIANCA:
 Por favor!
 
 534
@@ -2358,12 +2359,12 @@ Por favor!
 
 535
 00:20:37,913 --> 00:20:39,581
-Anson:
+ANSON:
 Levanta!
 
 536
 00:20:40,749 --> 00:20:41,667
-Anson:
+ANSON:
 Levanta!!
 
 537
@@ -2389,12 +2390,12 @@ Sim.
 
 542
 00:20:52,261 --> 00:20:53,679
-Vince:
+VINCE:
 Ei!
 
 543
 00:20:56,015 --> 00:20:59,018
-Bianca:
+BIANCA:
 Vamos sair daqui!
 
 544
@@ -2407,7 +2408,7 @@ Vamos sair daqui!
 
 546
 00:21:18,871 --> 00:21:19,955
-Bianca:
+BIANCA:
 (Arfando)
 
 547

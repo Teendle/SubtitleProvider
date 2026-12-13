@@ -1,7 +1,7 @@
 1
 00:00:01,460 --> 00:00:04,421
 (GRUPO DE MÚSICOS DE RUA
-TOCA MÚSICA ANIMADA)
+Toca música animada)
 
 2
 00:00:07,257 --> 00:00:09,301
@@ -227,7 +227,7 @@ Como vou saber as suas músicas?
 
 51
 00:01:41,101 --> 00:01:43,687
-MySpace.
+Myspace.
 Flashin' Midnight.
 
 52
@@ -396,7 +396,7 @@ encontrar algo para se ocupar.
 88
 00:03:32,296 --> 00:03:37,009
 (RUÍDOS DA RUA,
-TRÂNSITO)
+Trânsito)
 
 89
 00:03:43,390 --> 00:03:44,600
@@ -641,7 +641,7 @@ Quando quiser!
 141
 00:05:52,102 --> 00:05:55,230
 (GAROTA CANTA,
-FAZENDO TESTE PARA A BANDA)
+Fazendo teste para a banda)
 
 142
 00:05:59,902 --> 00:06:01,862
@@ -913,7 +913,7 @@ do Flashing Midnight!
 200
 00:09:15,013 --> 00:09:15,973
 (JANE E HOLLY J
-RIR FELIZES)
+Rir felizes)
 
 201
 00:09:16,056 --> 00:09:17,599
@@ -947,12 +947,12 @@ Eu amo Nova York!
 207
 00:09:27,109 --> 00:09:28,235
 (GRITOS ANIMADOS
-E RISOS)
+E risos)
 
 208
 00:09:29,611 --> 00:09:33,907
 (SIRENES AO LONGE,
-TRÂNSITO)
+Trânsito)
 
 209
 00:09:39,079 --> 00:09:40,831
@@ -1152,7 +1152,7 @@ desse jeito.
 252
 00:11:44,580 --> 00:11:46,707
 (TRÂNSITO,
-BUZINAS)
+Buzinas)
 
 253
 00:11:48,250 --> 00:11:49,209
@@ -1252,7 +1252,7 @@ o que fazer.
 273
 00:12:31,585 --> 00:12:34,379
 (ESTALA OS DEDOS
-PARA OS ESTAGIÁRIOS)
+Para os estagiários)
 
 274
 00:12:36,757 --> 00:12:39,301
@@ -1422,7 +1422,7 @@ Estou cuidando disso.
 310
 00:14:00,465 --> 00:14:03,927
 (CONVERSAS ANIMADAS,
-TELEFONES TOCANDO)
+Telefones tocando)
 
 311
 00:14:05,053 --> 00:14:06,305
@@ -1853,7 +1853,7 @@ Se você quer ganhar,
 400
 00:17:40,185 --> 00:17:43,397
 tem que jogar
-com
+com os grandes.
 
 401
 00:17:48,277 --> 00:17:50,737
@@ -1966,7 +1966,7 @@ A Holly J me trancou...
 424
 00:18:49,838 --> 00:18:52,674
 (KRISTIN GRITA COM FIONA,
-FIONA CONTINUA A IMPLORAR)
+Fiona continua a implorar)
 
 425
 00:18:52,758 --> 00:18:56,386
@@ -2210,7 +2210,7 @@ JANE:
 478
 00:21:27,996 --> 00:21:31,124
 (BANDA TOCA AS NOTAS FINAIS
-E TERMINA A MÚSICA)
+E termina a música)
 
 479
 00:21:31,208 --> 00:21:33,669

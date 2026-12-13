@@ -5,7 +5,7 @@
 2
 00:00:03,170 --> 00:00:04,087
 (BARULHO DE APITO,
-SAV GRUNHE, SURPRESO)
+Sav grunhe, surpreso)
 
 3
 00:00:04,171 --> 00:00:05,923
@@ -305,7 +305,7 @@ Você não deveria brincar com fogo!
 69
 00:02:48,001 --> 00:02:51,463
 (ANÚNCIO NO SISTEMA DE SOM,
-CONVERSA DE ALUNOS)
+Conversa de alunos)
 
 70
 00:02:51,547 --> 00:02:52,506
@@ -803,7 +803,7 @@ de aluguel de trajes para o baile.
 180
 00:06:58,085 --> 00:07:01,505
 ("DEAD ON FASHION"
-POR "POP FASCIST" TOCA)
+Por "pop fascist" toca)
 
 181
 00:07:06,385 --> 00:07:08,512
@@ -1348,7 +1348,7 @@ Certo.
 301
 00:11:50,377 --> 00:11:52,546
 (CLIQUE DA PORTA,
-CHAVES TILINTANDO)
+Chaves tilintando)
 
 302
 00:11:55,340 --> 00:11:57,301
@@ -1432,7 +1432,7 @@ qualquer momento agora.
 320
 00:12:36,798 --> 00:12:40,135
 (CARROS PASSANDO,
-MÚSICA TOCANDO NO BAR DE SINUCA)
+Música tocando no bar de sinuca)
 
 321
 00:12:40,219 --> 00:12:41,845
@@ -1993,7 +1993,7 @@ tenham uma vida feliz.
 447
 00:18:08,922 --> 00:18:12,384
 (CAMPAINHA DE BICICLETA,
-CONVERSA DE ALUNOS)
+Conversa de alunos)
 
 448
 00:18:23,687 --> 00:18:24,605
@@ -2062,7 +2062,7 @@ Eu nem vou tentar.
 463
 00:19:01,308 --> 00:19:04,686
 (JOHNNY GRITA EM PROTESTO,
-BRUCE RI)
+Bruce ri)
 
 464
 00:19:06,855 --> 00:19:08,440

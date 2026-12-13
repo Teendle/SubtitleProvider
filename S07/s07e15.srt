@@ -5,12 +5,12 @@ DEREK E DANNY:
 
 2
 00:00:02,586 --> 00:00:03,921
-NÃO.
-ASSIM, SEM MAIS NEM MENOS?
+Não.
+Assim, sem mais nem menos?
 
 3
 00:00:04,004 --> 00:00:04,838
-SIM.
+Sim.
 
 4
 00:00:06,089 --> 00:00:07,007
@@ -220,7 +220,7 @@ Estão falando sério?
 
 47
 00:02:12,132 --> 00:02:15,219
-Ok, como fazemos para não ficar
+OK, como fazemos para não ficar
 totalmente ridículo?
 
 48
@@ -247,7 +247,7 @@ Irmãos de mães diferentes.
 53
 00:02:22,434 --> 00:02:24,561
 RACHEL:
-Ok, vamos simplificar.
+OK, vamos simplificar.
 
 54
 00:02:24,645 --> 00:02:26,647
@@ -818,7 +818,7 @@ Tipo "sair" sair?
 
 177
 00:07:15,018 --> 00:07:17,354
-Ok.
+OK.
 Seria legal.
 
 178
@@ -1157,7 +1157,7 @@ Ugh! Pesquisa.
 
 251
 00:10:15,282 --> 00:10:17,367
-E você não pode trocar, ok?
+E você não pode trocar, OK?
 
 252
 00:10:17,451 --> 00:10:19,036
@@ -1262,7 +1262,7 @@ até tarde da noite, já?
 
 274
 00:11:12,673 --> 00:11:14,633
-Ok, gangster,
+OK, gangster,
 
 275
 00:11:14,716 --> 00:11:17,261
@@ -1288,11 +1288,11 @@ Filma.
 
 280
 00:11:28,021 --> 00:11:29,314
-Ok.
+OK.
 
 281
 00:11:29,398 --> 00:11:30,816
-Ok, passo 3:
+OK, passo 3:
 
 282
 00:11:30,899 --> 00:11:32,276
@@ -1348,7 +1348,7 @@ tem um grande buraco nela.
 
 293
 00:11:51,378 --> 00:11:52,296
-Nojento. Ok,
+Nojento. OK,
 
 294
 00:11:52,379 --> 00:11:54,256
@@ -1453,7 +1453,7 @@ Eggers!
 
 316
 00:12:39,343 --> 00:12:41,512
-Ok, tudo bem.
+OK, tudo bem.
 Rufus!
 
 317
@@ -1592,7 +1592,7 @@ Liga a câmera.
 347
 00:13:43,365 --> 00:13:45,993
 RACHEL:
-Ok, cheire isto.
+OK, cheire isto.
 
 348
 00:13:47,160 --> 00:13:48,328
@@ -1706,7 +1706,7 @@ e não late, por favor.
 371
 00:14:40,964 --> 00:14:42,925
 SR. SIMPSON:
-Ok, mas mesmo
+OK, mas mesmo
 que eu seja inocentado,
 
 372

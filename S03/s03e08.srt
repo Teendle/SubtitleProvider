@@ -52,7 +52,7 @@ Oi.
 
 13
 00:00:51,009 --> 00:00:51,885
-Sra. Nash:
+SRA. NASH:
 Oi.
 
 14
@@ -65,13 +65,13 @@ Certo.
 
 16
 00:00:58,058 --> 00:01:01,395
-Coronel Nash:
+CORONEL NASH:
 Ei, mantenha esse sorriso,
 certo?
 
 17
 00:01:02,980 --> 00:01:04,731
-Ellie:
+ELLIE:
 Tchau, pai.
 
 18
@@ -94,7 +94,7 @@ e acene.
 
 22
 00:01:14,575 --> 00:01:16,243
-Multidão:
+MULTIDÃO:
 Tchau! Tchau!
 
 23
@@ -230,7 +230,7 @@ conseguir o emprego.
 
 52
 00:02:49,503 --> 00:02:50,879
-Hazel:
+HAZEL:
 Quando o scott me ligar de volta?
 
 53
@@ -299,12 +299,12 @@ Qual é...
 
 67
 00:03:23,954 --> 00:03:26,373
-Terri:
+TERRI:
 Eu tenho que ir para a aula.
 
 68
 00:03:32,796 --> 00:03:34,381
-Ellie:
+ELLIE:
 Lição de casa.
 
 69
@@ -313,7 +313,7 @@ Fale comigo.
 
 70
 00:03:35,674 --> 00:03:38,010
-Marco:
+MARCO:
 O quê? Você não fez?
 
 71
@@ -341,7 +341,7 @@ Claro.
 
 76
 00:03:45,767 --> 00:03:47,394
-Paige:
+PAIGE:
 Por favor. As mães
 sempre dizem isso.
 
@@ -351,7 +351,7 @@ sempre dizem isso.
 
 78
 00:03:50,898 --> 00:03:53,442
-Armstrong:
+ARMSTRONG:
 Certo, pessoal,
 guardem seus livros.
 
@@ -361,7 +361,7 @@ De jeito nenhum.
 
 80
 00:03:54,401 --> 00:03:56,570
-Armstrong:
+ARMSTRONG:
 Vamos começar hoje
 com uma prova surpresa.
 
@@ -383,7 +383,7 @@ Boa sorte, querida.
 
 84
 00:04:13,420 --> 00:04:15,839
-Marco:
+MARCO:
 Certo, então por que os
 professores mentem?
 
@@ -408,7 +408,7 @@ mas minha média é...
 
 89
 00:04:23,180 --> 00:04:24,723
-Ellie:
+ELLIE:
 Isso vale apenas o quê?
 
 90
@@ -440,7 +440,7 @@ segure esse pensamento.
 
 96
 00:04:47,204 --> 00:04:49,706
-Paige: É ruim ser hétero.
+PAIGE: É ruim ser hétero.
 
 97
 00:04:49,790 --> 00:04:51,750
@@ -454,7 +454,7 @@ pelo meu irmão?
 
 99
 00:04:57,047 --> 00:04:58,340
-Sauve:
+SAUVE:
 Oi, garotas, desculpem
 interromper o almoço de vocês.
 
@@ -508,12 +508,12 @@ Qual é o seu objetivo?
 
 110
 00:05:24,366 --> 00:05:25,075
-Ellie:
+ELLIE:
 Paige...
 
 111
 00:05:25,158 --> 00:05:26,159
-Paige:
+PAIGE:
 O quê? Eu só estou...
 
 112
@@ -526,12 +526,12 @@ Não. Está tudo bem.
 
 114
 00:05:41,258 --> 00:05:43,927
-Paige:
+PAIGE:
 O quê? Foi um acidente.
 
 115
 00:06:07,367 --> 00:06:09,536
-Paige:
+PAIGE:
 Foi um prazer finalmente
 conhecer você, Caitlin.
 
@@ -542,7 +542,7 @@ pela entrevista incrível.
 
 117
 00:06:12,956 --> 00:06:15,542
-Caitlin:
+CAITLIN:
 Ah, de nada.
 Tchau, tchau.
 
@@ -660,13 +660,13 @@ Hum, faz um tempo.
 
 142
 00:07:18,105 --> 00:07:19,982
-Caitlin:
+CAITLIN:
 É um ótimo jornal
 para se escrever.
 
 143
 00:07:21,984 --> 00:07:24,194
-Hazel:
+HAZEL:
 Pare de ser tão covarde.
 
 144
@@ -700,7 +700,7 @@ A vida é muito curta.
 
 150
 00:07:36,957 --> 00:07:38,208
-Terri:
+TERRI:
 Certo.
 
 151
@@ -710,7 +710,7 @@ eu vou...
 
 152
 00:07:39,459 --> 00:07:41,211
-Toby:
+TOBY:
 Olá, therese.
 
 153
@@ -732,7 +732,7 @@ Ah. Eu acho que sim.
 
 157
 00:07:51,263 --> 00:07:53,765
-Manny:
+MANNY:
 Toby, pare de ser estranho.
 
 158
@@ -741,18 +741,18 @@ Até nos reencontrarmos.
 
 159
 00:07:58,896 --> 00:08:02,399
-Hazel:
+HAZEL:
 Ou talvez seu admirador
 seja o Toby.
 
 160
 00:08:03,066 --> 00:08:03,901
-Ambas:
+AMBAS:
 Eca.
 
 161
 00:08:08,197 --> 00:08:09,406
-Ellie:
+ELLIE:
 Mãe?
 
 162
@@ -811,7 +811,7 @@ Sra. Nash:Oh, não...
 
 175
 00:10:48,649 --> 00:10:49,983
-Paige:
+PAIGE:
 A Caitlin é incrível.
 
 176
@@ -855,7 +855,7 @@ e a Paige por um momento?
 
 184
 00:11:12,047 --> 00:11:13,382
-Armstrong:
+ARMSTRONG:
 Claro.
 
 185
@@ -883,19 +883,19 @@ realmente teve pena de você.
 
 190
 00:11:46,290 --> 00:11:48,166
-Ashley:
+ASHLEY:
 Terri Isaacs.
 Tem um certo atractivo.
 
 191
 00:11:48,250 --> 00:11:50,127
-Terri:
+TERRI:
 Não acredito que a Hazel
 contou para você.
 
 192
 00:11:50,210 --> 00:11:50,460
-Ashley:
+ASHLEY:
 Mas eu preciso saber.
 
 193
@@ -909,18 +909,18 @@ Qual é, ter, é fofo.
 
 195
 00:11:54,089 --> 00:11:55,132
-Terri:
+TERRI:
 É estranho e...
 
 196
 00:11:55,215 --> 00:11:55,799
-Ashley:
+ASHLEY:
 Estranhamente
 decepcionante?
 
 197
 00:11:55,883 --> 00:11:57,384
-Terri:
+TERRI:
 Só um pouquinho.
 
 198
@@ -943,7 +943,7 @@ mais longo até a aula de música?
 
 202
 00:12:11,648 --> 00:12:12,983
-Caitlin:
+CAITLIN:
 Ellie?
 
 203
@@ -953,12 +953,12 @@ em ter você aqui.
 
 204
 00:12:15,068 --> 00:12:15,235
-Ellie:
+ELLIE:
 Está mesmo?
 
 205
 00:12:15,319 --> 00:12:17,237
-Caitlin:
+CAITLIN:
 Ah, sim. Absolutamente.
 
 206
@@ -1038,7 +1038,7 @@ ver como você está depois.
 
 222
 00:12:50,854 --> 00:12:52,397
-Ellie:
+ELLIE:
 Estou ligando do
 Caitlin Ryan unscripted.
 
@@ -1054,7 +1054,7 @@ Tudo bem. Eu espero.
 
 225
 00:12:56,693 --> 00:12:57,819
-Homem:
+HOMEM:
 Ah, cara, nós lidamos
 com de tudo.
 
@@ -1075,7 +1075,7 @@ isso deve ser difícil.
 
 229
 00:13:06,161 --> 00:13:10,666
-Homem:
+HOMEM:
 É incrível poder
 realmente ajudar.
 
@@ -1086,7 +1086,7 @@ do mundo.
 
 231
 00:13:16,964 --> 00:13:19,132
-Ellie:
+ELLIE:
 Oi, pai. Então você está bem?
 
 232
@@ -1126,7 +1126,7 @@ Eu também. Tchau.
 
 240
 00:13:53,500 --> 00:13:56,920
-Caitlin:
+CAITLIN:
 Oi, Ellie, dê uma olhada
 em todas, por favor.
 
@@ -1158,7 +1158,7 @@ por favor.
 
 247
 00:14:57,564 --> 00:14:58,565
-Mulher:
+MULHER:
 Bilhete?
 
 248
@@ -1173,7 +1173,7 @@ apresentar um bilhete.
 
 250
 00:15:04,029 --> 00:15:05,364
-Ellie:
+ELLIE:
 Isso não vai
 acontecer de novo.
 
@@ -1278,7 +1278,7 @@ Meu braço está bem.
 
 273
 00:17:23,043 --> 00:17:25,796
-Paige:
+PAIGE:
 Eu não estou falando
 do seu braço!
 
@@ -1308,7 +1308,7 @@ do pequeno nerd logo.
 
 279
 00:17:41,728 --> 00:17:43,355
-Terri:
+TERRI:
 O coração ou o pescoço dele?
 
 280
@@ -1347,12 +1347,12 @@ Eu vou chamar a polícia.
 
 287
 00:18:04,251 --> 00:18:05,419
-Terri:
+TERRI:
 Sobre o quê?
 
 288
 00:18:05,502 --> 00:18:06,753
-Toby:
+TOBY:
 P.E.S.
 
 289
@@ -1376,7 +1376,7 @@ Quem me dera.
 
 293
 00:18:30,736 --> 00:18:31,904
-Sauve:
+SAUVE:
 Ei, Paige.
 
 294
@@ -1455,7 +1455,7 @@ Então me mostre seu braço.
 
 310
 00:19:11,944 --> 00:19:13,695
-Ellie:
+ELLIE:
 Não há nada de errado comigo.
 
 311
@@ -1539,19 +1539,19 @@ E eu acho isso fofo.
 
 329
 00:20:32,983 --> 00:20:34,735
-Rick:
+RICK:
 Você não tinha ideia
 de que era eu?
 
 330
 00:20:34,818 --> 00:20:37,779
-Terri:
+TERRI:
 Não. Acho que não sou
 vidente.
 
 331
 00:21:05,224 --> 00:21:08,727
-Sauve:
+SAUVE:
 Bem, esse é todo o tempo
 que temos para hoje.
 

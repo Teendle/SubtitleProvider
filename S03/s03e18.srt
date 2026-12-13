@@ -1,6 +1,6 @@
 1
 00:00:02,669 --> 00:00:04,755
-Jimmy:
+JIMMY:
 O novo cd do kid elrick é incrível.
 
 2
@@ -9,7 +9,7 @@ Tem um som totalmente novo.
 
 3
 00:00:07,257 --> 00:00:08,509
-Craig:
+CRAIG:
 E aí, pessoal.
 
 4
@@ -18,30 +18,30 @@ Olhem isso.
 
 5
 00:00:10,260 --> 00:00:11,136
-Jimmy:
+JIMMY:
 O que é?
 
 6
 00:00:11,220 --> 00:00:14,973
-Marco:
+MARCO:
 "Sua banda tem o que é preciso
 para fazer um som da hora em t.O.?"
 
 7
 00:00:15,057 --> 00:00:17,893
-Jimmy:
+JIMMY:
 "Ganhe dois dias de estúdio
 e grave seu próprio single?"
 
 8
 00:00:17,976 --> 00:00:20,562
-Craig:
+CRAIG:
 É exatamente o tipo de atenção
 que precisamos agora.
 
 9
 00:00:20,646 --> 00:00:23,023
-Jimmy:
+JIMMY:
 Aí vêm as limusines,
 os jatos particulares,
 
@@ -51,28 +51,28 @@ As joias brilhantes.
 
 11
 00:00:24,566 --> 00:00:27,069
-Spinner:
+SPINNER:
 As calcinhas voando
 no palco.
 
 12
 00:00:27,152 --> 00:00:28,779
-Craig:
+CRAIG:
 Cara, nós temos que ganhar isso.
 
 13
 00:00:28,862 --> 00:00:30,364
-Ashley:
+ASHLEY:
 Com licença, posers.
 
 14
 00:00:30,447 --> 00:00:32,199
-Ellie:
+ELLIE:
 Músicas de verdade chegando.
 
 15
 00:00:32,282 --> 00:00:34,034
-Craig:
+CRAIG:
 Ah, vocês vão se inscrever? Legal.
 
 16
@@ -82,7 +82,7 @@ nunca fez mal a ninguém.
 
 17
 00:00:36,954 --> 00:00:39,915
-Ashley:
+ASHLEY:
 Porque nada impede o Craig
 de conseguir o que quer.
 
@@ -93,7 +93,7 @@ sentimentos dos outros...
 
 19
 00:00:45,712 --> 00:00:49,091
-Craig:
+CRAIG:
 Está ouvindo isso?
 Ela ainda me odeia.
 
@@ -153,7 +153,7 @@ Nos visite em: Teendle.Win
 
 33
 00:01:40,851 --> 00:01:43,187
-Craig:
+CRAIG:
 Sísmico subterrâneo...
 
 34
@@ -172,7 +172,7 @@ Isso é horrível.
 
 37
 00:01:55,449 --> 00:01:59,453
-Marco:
+MARCO:
 É, mas a Ashley toca piano
 há, o quê? Doze anos?
 
@@ -186,7 +186,7 @@ E ainda tem a Hazel...
 
 40
 00:02:02,039 --> 00:02:02,998
-Craig:
+CRAIG:
 Marco, relaxa.
 
 41
@@ -206,7 +206,7 @@ a música?
 
 44
 00:02:09,880 --> 00:02:12,466
-Jimmy:
+JIMMY:
 Sim. É,
 nós ouvimos o dia todo.
 
@@ -258,7 +258,7 @@ E Spinner...
 
 56
 00:02:53,507 --> 00:02:55,551
-Jimmy:
+JIMMY:
 Tá. Tudo bem. Só relaxa.
 
 57
@@ -268,7 +268,7 @@ certo?
 
 58
 00:02:58,220 --> 00:03:01,223
-Craig:
+CRAIG:
 Certo. É só uma música.
 
 59
@@ -277,7 +277,7 @@ Deixe-me afinar sua guitarra.
 
 60
 00:03:13,485 --> 00:03:15,320
-Hazel:
+HAZEL:
 Eu entendo como você se sente,
 Ashley.
 
@@ -288,7 +288,7 @@ história do hospital no começo.
 
 62
 00:03:17,531 --> 00:03:20,367
-Paige:
+PAIGE:
 Mas a ter está 200% melhor,
 bochechas rosadas,
 
@@ -298,7 +298,7 @@ Ela pode acordar a qualquer minuto.
 
 64
 00:03:22,619 --> 00:03:24,580
-Ashley:
+ASHLEY:
 Certo, eu vou com
 vocês da próxima vez,
 
@@ -350,7 +350,7 @@ em suas veias."
 
 75
 00:04:06,705 --> 00:04:08,123
-Craig:
+CRAIG:
 
 76
 00:04:09,833 --> 00:04:12,127
@@ -364,25 +364,25 @@ para quando ouvirmos mais, tudo bem?
 
 78
 00:04:16,840 --> 00:04:19,760
-Ashley:
+ASHLEY:
 Não acredito que ninguém disse
 nada sobre a minha música.
 
 79
 00:04:19,843 --> 00:04:22,596
-Paige:
+PAIGE:
 Hum, querida, acho que ninguém
 entendeu.
 
 80
 00:04:22,679 --> 00:04:25,474
-Ashley:
+ASHLEY:
 É sobre uma garota que morreu
 na guerra civil espanhola.
 
 81
 00:04:25,557 --> 00:04:26,934
-Craig:
+CRAIG:
 É, hum...
 
 82
@@ -391,7 +391,7 @@ Eu sinto a dor dela.
 
 83
 00:04:28,769 --> 00:04:30,145
-Ellie:
+ELLIE:
 Odeio ser cruel...
 
 84
@@ -400,13 +400,13 @@ Mas você vai ser de qualquer jeito.
 
 85
 00:04:32,189 --> 00:04:34,983
-Ellie:
+ELLIE:
 Você deveria escrever sobre
 coisas que você já viveu.
 
 86
 00:04:35,067 --> 00:04:37,236
-Hazel:
+HAZEL:
 É, como seu ex.
 
 87
@@ -425,7 +425,7 @@ Acho que o Craig está em apuros.
 
 90
 00:04:50,707 --> 00:04:51,917
-Joey:
+JOEY:
 Hum, angie,
 cuidado com essa sacola,
 
@@ -435,7 +435,7 @@ Os ovos estão aí dentro, tá?
 
 92
 00:04:53,502 --> 00:04:54,753
-Angela:
+ANGELA:
 Eu sei.
 
 93
@@ -461,7 +461,7 @@ Você está bem?
 
 98
 00:05:18,902 --> 00:05:20,153
-Joey:
+JOEY:
 Viu só o que acontece
 quando as menininhas
 
@@ -471,7 +471,7 @@ Não vão para a cama na hora?
 
 100
 00:05:21,905 --> 00:05:24,867
-Caitlin:
+CAITLIN:
 Não chore, angie. Vamos.
 
 101
@@ -480,7 +480,7 @@ Ah, ela está bem.
 
 102
 00:05:26,118 --> 00:05:27,035
-Caitlin:
+CAITLIN:
 Eu sei.
 
 103
@@ -503,7 +503,7 @@ consegue fazer isso? Hein?
 
 107
 00:05:39,548 --> 00:05:40,465
-Angela:
+ANGELA:
 Não!
 
 108
@@ -528,17 +528,17 @@ Ah!
 
 113
 00:05:53,729 --> 00:05:56,315
-Caitlin:
+CAITLIN:
 Ah, Joey! Você está bem?
 
 114
 00:05:57,191 --> 00:05:59,860
-Joey:
+JOEY:
 Ah. Ah, não, não, não, não, não.
 
 115
 00:06:15,292 --> 00:06:16,460
-Craig:
+CRAIG:
 Ashley.
 
 116
@@ -615,16 +615,17 @@ o que eu estava pensando?
 
 132
 00:07:07,761 --> 00:07:09,221
-Angela e Caitlin:
+ANGELA E CAITLIN:
+(BRINCAM E GRITAM)
 
 133
 00:07:09,304 --> 00:07:11,473
-Caitlin:
+CAITLIN:
 Cuidado, bandidos!
 
 134
 00:07:11,557 --> 00:07:12,933
-Joey:
+JOEY:
 Ah, não, não, não. Angie, por favor!
 
 135
@@ -633,12 +634,12 @@ Não, não, não. Para. Para.
 
 136
 00:07:15,102 --> 00:07:16,728
-Caitlin:
+CAITLIN:
 Querida, ele é um cara legal.
 
 137
 00:07:16,812 --> 00:07:17,521
-Joey:
+JOEY:
 Ah.
 
 138
@@ -662,12 +663,12 @@ suas calcinhas...
 
 142
 00:07:26,488 --> 00:07:28,866
-Angela:
+ANGELA:
 Ooh, malinha da barbie!
 
 143
 00:07:29,533 --> 00:07:31,577
-Joey:
+JOEY:
 Caitlin, me passa o telefone,
 por favor.
 
@@ -705,7 +706,7 @@ O quê?
 
 151
 00:07:49,761 --> 00:07:50,888
-Joey:
+JOEY:
 Bem...
 
 152
@@ -751,18 +752,18 @@ amanhã à noite.
 
 161
 00:08:39,603 --> 00:08:42,064
-Spinner:
+SPINNER:
 É, nós vamos ter letras
 até lá, né?
 
 162
 00:08:42,147 --> 00:08:43,690
-Craig:
+CRAIG:
 Deixa comigo.
 
 163
 00:08:43,774 --> 00:08:44,691
-Armstrong:
+ARMSTRONG:
 Em seguida,
 
 164
@@ -822,18 +823,18 @@ você é a pedra no meu sapato ♪
 
 176
 00:09:44,585 --> 00:09:47,588
-Caitlin:
+CAITLIN:
 Coma seu café da manhã,
 pestinha.
 
 177
 00:09:50,174 --> 00:09:52,718
-Joey:
+JOEY:
 Ah, você não precisa fazer isso.
 
 178
 00:09:52,801 --> 00:09:53,719
-Caitlin:
+CAITLIN:
 Tudo bem.
 
 179
@@ -843,17 +844,17 @@ antes da minha reunião.
 
 180
 00:09:59,141 --> 00:10:00,475
-Angela:
+ANGELA:
 Eu não gosto disso.
 
 181
 00:10:00,559 --> 00:10:02,394
-Joey:
+JOEY:
 Que pena. Coma.
 
 182
 00:10:02,477 --> 00:10:04,521
-Caitlin:
+CAITLIN:
 Eu dou um jeito nisso, obrigada.
 
 183
@@ -874,7 +875,7 @@ Eu quero panquecas!
 
 187
 00:10:13,906 --> 00:10:15,199
-Joey:
+JOEY:
 Angela!
 
 188
@@ -883,10 +884,11 @@ Panquecas com calda!
 
 189
 00:10:17,659 --> 00:10:19,244
-Joey:
+JOEY:
 Angie...
 
 190
+00:10:19,328 --> 00:10:21,663
 CAITLIN:
 Certo. Hum, panquecas...
 
@@ -913,7 +915,7 @@ Tia Caitlin!
 
 196
 00:10:47,940 --> 00:10:49,274
-Joey:
+JOEY:
 Bom dia,
 o café da manhã está na mesa.
 
@@ -924,19 +926,19 @@ após o sinal.
 
 198
 00:10:55,030 --> 00:10:58,492
-Simpson:
+SIMPSON:
 Bem, parece que o banco de dados
 está funcionando.
 
 199
 00:10:58,575 --> 00:11:00,911
-Craig:
+CRAIG:
 Aquelas suas letras?
 Nada legal.
 
 200
 00:11:00,994 --> 00:11:02,120
-Ashley:
+ASHLEY:
 Típico.
 
 201
@@ -946,7 +948,7 @@ acha que a música é sobre ele.
 
 202
 00:11:05,082 --> 00:11:06,375
-Ellie:
+ELLIE:
 Nossa. Que convencido.
 
 203
@@ -982,7 +984,7 @@ Pessoal. Calma, por favor.
 
 210
 00:11:23,684 --> 00:11:27,312
-Craig:
+CRAIG:
 Sabe, se você não fosse
 tão certinha,
 
@@ -1002,7 +1004,7 @@ Ah, quer saber? Vá...
 
 214
 00:11:31,692 --> 00:11:32,651
-Simpson:
+SIMPSON:
 Ei!
 
 215
@@ -1012,7 +1014,7 @@ a lição de casa é em dobro.
 
 216
 00:11:46,623 --> 00:11:49,126
-Spinner:
+SPINNER:
 Cara, onde você estava?
 
 217
@@ -1025,13 +1027,13 @@ Só queria avisar vocês.
 
 219
 00:11:53,213 --> 00:11:54,298
-Jimmy:
+JIMMY:
 O quê? Craig, você não pode
 simplesmente...
 
 220
 00:11:54,381 --> 00:11:55,215
-Craig:
+CRAIG:
 Não.
 
 221
@@ -1072,7 +1074,7 @@ chutar o...
 
 229
 00:12:22,367 --> 00:12:24,369
-Spinner:
+SPINNER:
 Bola e corrente?
 Não é esse o seu nome?
 
@@ -1083,7 +1085,7 @@ e isso é uma vergonha,
 
 231
 00:12:27,289 --> 00:12:29,708
-Jimmy:
+JIMMY:
 E garotas como você
 não valem muito.
 
@@ -1106,13 +1108,13 @@ Craig, eu e você. Vamos.
 
 236
 00:12:47,434 --> 00:12:49,061
-Craig:
+CRAIG:
 Aquele rap não sai
 da nossa garagem.
 
 237
 00:12:49,144 --> 00:12:51,897
-Marco:
+MARCO:
 E é por isso que você precisa
 escrever uma letra para nós, tá?
 
@@ -1122,12 +1124,12 @@ O mais rápido possível.
 
 239
 00:12:53,065 --> 00:12:54,066
-Craig:
+CRAIG:
 Marco...
 
 240
 00:12:54,149 --> 00:12:56,360
-Marco:
+MARCO:
 Bem, o que você tem até agora?
 
 241
@@ -1136,7 +1138,7 @@ Olha, talvez eu possa ajudar.
 
 242
 00:12:58,695 --> 00:13:01,323
-Craig:
+CRAIG:
 Olha, eu estou travado, tá?
 
 243
@@ -1206,13 +1208,13 @@ Não. Desculpa. Nada.
 
 258
 00:14:03,468 --> 00:14:06,805
-Joey:
+JOEY:
 Então, você e a tia Caitlin
 se divertiram fazendo compras hoje?
 
 259
 00:14:06,889 --> 00:14:08,557
-Angela:
+ANGELA:
 Foi legal.
 
 260
@@ -1226,18 +1228,18 @@ as mãos para o jantar.
 
 262
 00:14:16,231 --> 00:14:17,357
-Angela:
+ANGELA:
 Cinco minutos.
 
 263
 00:14:17,441 --> 00:14:19,109
-Caitlin:
+CAITLIN:
 Não. Preciso que você lave
 agora.
 
 264
 00:14:19,193 --> 00:14:20,444
-Angela:
+ANGELA:
 Tchau!
 
 265
@@ -1258,7 +1260,7 @@ Eu te odeio!
 
 269
 00:15:08,450 --> 00:15:10,410
-Marco:
+MARCO:
 Aquele é o Craig?
 
 270
@@ -1272,12 +1274,12 @@ Com um computador hoje em dia.
 
 272
 00:15:15,123 --> 00:15:16,542
-Craig:
+CRAIG:
 Eu desisto.
 
 273
 00:15:17,751 --> 00:15:20,045
-Ashley:
+ASHLEY:
 E desculpa, eu me importo, por quê?
 
 274
@@ -1300,7 +1302,7 @@ Por favor, não comece de novo.
 
 278
 00:15:31,098 --> 00:15:34,601
-Ashley:
+ASHLEY:
 Você acha que essa camiseta é difícil
 de lidar, ou a nossa música?
 
@@ -1316,7 +1318,7 @@ ouvindo...
 
 281
 00:15:37,980 --> 00:15:39,398
-Ashley:
+ASHLEY:
 Não. Não está tudo bem.
 
 282
@@ -1325,7 +1327,7 @@ Nunca vai ficar tudo bem.
 
 283
 00:15:40,899 --> 00:15:42,150
-Craig:
+CRAIG:
 Me desculpe.
 
 284
@@ -1407,7 +1409,8 @@ Você é tão certinho.
 
 301
 00:16:44,588 --> 00:16:47,216
-Plateia:
+PLATEIA:
+(ACLAMAÇÕES ENTUSIASMADAS)
 
 302
 00:16:50,928 --> 00:16:52,763
@@ -1415,7 +1418,7 @@ Certo, elas são boas.
 
 303
 00:16:54,848 --> 00:16:55,557
-Spinner:
+SPINNER:
 Mesmo que fossem péssimas,
 
 304
@@ -1425,7 +1428,7 @@ sem um vocalista.
 
 305
 00:17:00,521 --> 00:17:02,356
-Liberty:
+LIBERTY:
 Eu anotei vocês
 como um quarteto de rock.
 
@@ -1466,7 +1469,8 @@ Com a minha letra.
 
 314
 00:17:21,667 --> 00:17:23,877
-Plateia:
+PLATEIA:
+(ACLAMAÇÕES ENTUSIASMADAS)
 
 315
 00:17:23,961 --> 00:17:26,463
@@ -1481,11 +1485,12 @@ são os downtown sasquatch.
 
 317
 00:17:29,424 --> 00:17:32,386
-Plateia:
+PLATEIA:
+(POUCOS APLAUSOS)
 
 318
 00:17:32,469 --> 00:17:35,889
-Spinner:
+SPINNER:
 Hum, oi, nós somos os
 downtown sasquatch.
 
@@ -1513,11 +1518,11 @@ Uhu!
 
 324
 00:17:51,363 --> 00:17:52,865
-Plateia:
+PLATEIA:
 
 325
 00:17:55,659 --> 00:17:59,246
-Spinner:
+SPINNER:
 E ela é mais ou menos assim.
 
 326
@@ -1526,7 +1531,7 @@ Vai, spin!
 
 327
 00:18:15,179 --> 00:18:16,138
-Craig:
+CRAIG:
 E...
 
 328
@@ -1608,16 +1613,17 @@ sua confiança ♪
 
 344
 00:19:42,182 --> 00:19:44,226
-Plateia:
+PLATEIA:
+(ACLAMAM ENTUSIASMADOS)
 
 345
 00:19:58,574 --> 00:20:00,075
-Joey:
+JOEY:
 Como foi?
 
 346
 00:20:00,909 --> 00:20:04,621
-Caitlin:
+CAITLIN:
 Ela ainda não
 abriu a porta.
 
@@ -1627,7 +1633,7 @@ Eu me sinto horrível.
 
 348
 00:20:07,583 --> 00:20:10,419
-Joey:
+JOEY:
 Bem, pelo menos ela não tem
 idade para roubar seu carro.
 
@@ -1643,7 +1649,7 @@ tivesse saído da minha boca.
 
 351
 00:20:17,176 --> 00:20:20,429
-Joey:
+JOEY:
 Bem, acontece
 com os melhores.
 
@@ -1699,21 +1705,22 @@ Só não suma, tá?
 
 363
 00:21:01,428 --> 00:21:04,932
-Spinner e Marco: É isso aí! Nós ganhamos! Nós ganhamos!
+Spinner e Marco: É isso aí!
+Nós ganhamos! Nós ganhamos!
 
 364
 00:21:06,892 --> 00:21:08,560
-Jimmy:
+JIMMY:
 Sim.
 
 365
 00:21:09,186 --> 00:21:10,521
-Marco:
+MARCO:
 Bom trabalho, cara!
 
 366
 00:21:12,523 --> 00:21:15,651
-Spinner:
+SPINNER:
 Ah, você veio aqui para
 nos desanimar? Porque...
 

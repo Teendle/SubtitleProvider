@@ -57,11 +57,11 @@ um dinheiro?
 13
 00:00:23,982 --> 00:00:26,735
 (MÚSICA TOCA SOBRE
-CONVERSAS ANIMADAS)
+Conversas animadas)
 
 14
 00:00:27,319 --> 00:00:28,946
-Marco: Com licença?
+MARCO: Com licença?
 Olá?
 
 15
@@ -210,7 +210,7 @@ nos visite em: teendle.win
 47
 00:02:21,808 --> 00:02:24,478
 (CONVERSAS NA RUA,
-CARROS PASSANDO)
+carros passando)
 
 48
 00:02:25,896 --> 00:02:26,730
@@ -427,7 +427,7 @@ Valeu.
 95
 00:03:53,817 --> 00:03:56,778
 (CARRO PASSA,
-MARCHAS DE BICICLETA GIRAM)
+Marchas de bicicleta giram)
 
 96
 00:03:58,530 --> 00:04:00,365
@@ -570,7 +570,7 @@ em uma batida.
 
 126
 00:05:00,759 --> 00:05:02,427
-Sr. Santos: Ela funciona
+SR. SANTOS: Ela funciona
 como um sonho.
 
 127
@@ -581,7 +581,7 @@ está na manutenção regular.
 128
 00:05:05,097 --> 00:05:06,807
 (CHAVES TILINTAM
-ENQUANTO O PORTA-MALAS ABRE)
+Enquanto o porta-malas abre)
 
 129
 00:05:06,890 --> 00:05:08,433
@@ -614,12 +614,12 @@ rapaz inteligente.
 135
 00:05:24,575 --> 00:05:27,953
 (MÚSICA ABÁFADA RESSOANDO
-DA BOATE)
+Da boate)
 
 136
 00:05:29,246 --> 00:05:32,416
 (MÚSICA ALTA DE BOATE TOCA
-SOBRE CONVERSAS ANIMADAS)
+Sobre conversas animadas)
 
 137
 00:05:32,499 --> 00:05:34,251
@@ -645,7 +645,7 @@ Ah, obrigado.
 
 142
 00:05:45,971 --> 00:05:47,514
-Marco: Certo, namorado
+MARCO: Certo, namorado
 espanhol?
 
 143
@@ -756,7 +756,7 @@ Ah...
 166
 00:06:38,607 --> 00:06:41,944
 É, parece ótimo.
-Me manda uma mensagem, ok?
+Me manda uma mensagem, OK?
 
 167
 00:06:44,488 --> 00:06:46,532
@@ -860,7 +860,7 @@ amanhã.
 
 190
 00:07:33,036 --> 00:07:34,246
-Marco: Você está
+MARCO: Você está
 brincando.
 
 191
@@ -902,7 +902,7 @@ Mas esta rodada
 
 199
 00:07:58,854 --> 00:08:00,856
-Emma: Sete escolas de
+EMMA: Sete escolas de
 drama?
 
 200
@@ -1031,7 +1031,7 @@ Ai!
 
 227
 00:08:54,952 --> 00:08:56,870
-Eric: Você sabe que seu número
+ERIC: Você sabe que seu número
 ainda aparece
 
 228
@@ -1040,11 +1040,11 @@ como Dylan Michalchuk?
 
 229
 00:08:58,455 --> 00:08:59,039
-Marco: Michalchuk.
+MARCO: Michalchuk.
 
 230
 00:08:59,122 --> 00:08:59,873
-Eric: Ah.
+ERIC: Ah.
 
 231
 00:08:59,957 --> 00:09:01,708
@@ -1084,7 +1084,7 @@ jogo Sudoku.
 
 239
 00:09:16,807 --> 00:09:17,850
-Marco: Uau!
+MARCO: Uau!
 
 240
 00:09:17,933 --> 00:09:18,976
@@ -1117,7 +1117,7 @@ Você gosta de jazz?
 
 247
 00:09:36,660 --> 00:09:37,911
-Griffin: Eric, o cara
+GRIFFIN: Eric, o cara
 do The Core?
 
 248
@@ -1146,7 +1146,7 @@ Chato.
 
 253
 00:09:47,504 --> 00:09:48,881
-Marco: Ele gosta de jazz.
+MARCO: Ele gosta de jazz.
 
 254
 00:09:48,964 --> 00:09:50,048
@@ -1187,7 +1187,7 @@ junto com a camisa.
 
 262
 00:10:07,357 --> 00:10:09,443
-Griffin: Não, não olhe
+GRIFFIN: Não, não olhe
 para mim, cara, estou duro.
 
 263
@@ -1263,7 +1263,7 @@ Hmm... difícil dizer.
 
 279
 00:10:46,104 --> 00:10:49,149
-Manny: Uau! Jay, você me
+MANNY: Uau! Jay, você me
 mostrou um mundo totalmente
 novo hoje à noite.
 
@@ -1381,7 +1381,7 @@ Bem, nós estamos noivos!
 
 305
 00:12:03,974 --> 00:12:05,309
-Marco: Devon! Ei, pessoal!
+MARCO: Devon! Ei, pessoal!
 
 306
 00:12:05,392 --> 00:12:06,560
@@ -1460,13 +1460,13 @@ você está enganado.
 
 322
 00:12:53,774 --> 00:12:56,235
-Sr. Santos: Por que esta
+SR. SANTOS: Por que esta
 é a primeira vez que ouvimos
 falar desse noivado?
 
 323
 00:12:56,318 --> 00:12:58,153
-Sra. Santos: Há algo
+SRA. SANTOS: Há algo
 de errado?
 
 324
@@ -1498,7 +1498,7 @@ Inapropriado, certo.
 
 330
 00:13:17,256 --> 00:13:19,424
-Manny: Eu sei o quanto
+MANNY: Eu sei o quanto
 nossa família respeita
 
 331
@@ -1543,7 +1543,7 @@ GranSport Spyder V8.
 339
 00:13:45,868 --> 00:13:48,871
 (RELÓGIO BATE
-EM SILÊNCIO MORTAL)
+Em silêncio mortal)
 
 340
 00:13:51,999 --> 00:13:53,917
@@ -1570,7 +1570,7 @@ papai.
 
 345
 00:14:06,263 --> 00:14:07,723
-Marco: Eric, oi.
+MARCO: Eric, oi.
 
 346
 00:14:07,806 --> 00:14:08,557
@@ -1872,7 +1872,7 @@ Parece certo.
 410
 00:16:50,177 --> 00:16:52,804
 (GRILOS CANTAM,
-CARRO PASSA)
+Carro passa)
 
 411
 00:16:54,973 --> 00:16:57,518
@@ -1973,7 +1973,7 @@ Isso funciona para nós.
 
 433
 00:18:04,918 --> 00:18:06,628
-Marco: Devon, por que
+MARCO: Devon, por que
 estamos parados?
 
 434
@@ -2048,7 +2048,7 @@ O quê, muito cedo?
 
 450
 00:18:46,710 --> 00:18:48,504
-Sra. Santos: Fico feliz
+SRA. SANTOS: Fico feliz
 que estejam gostando.
 
 451
@@ -2110,12 +2110,12 @@ mas eu não sou católico.
 
 463
 00:19:17,741 --> 00:19:19,034
-Sra. Santos: Ainda não,
+SRA. SANTOS: Ainda não,
 querido.
 
 464
 00:19:26,375 --> 00:19:27,793
-(SUSPIRO INCréDULO)
+(SUSPIRO INCRÉDULO)
 
 465
 00:19:27,876 --> 00:19:28,877
@@ -2123,7 +2123,7 @@ querido.
 
 466
 00:19:31,088 --> 00:19:32,005
-Ellie: Você está aqui?
+ELLIE: Você está aqui?
 
 467
 00:19:32,089 --> 00:19:33,549
@@ -2164,8 +2164,8 @@ largou sua bunda inútil?
 
 475
 00:19:51,149 --> 00:19:54,194
-Marco: Chega de sarcasmo,
-ok?
+MARCO: Chega de sarcasmo,
+OK?
 
 476
 00:19:58,574 --> 00:20:02,369
@@ -2178,7 +2178,7 @@ por dinheiro.
 
 478
 00:20:04,454 --> 00:20:05,747
-Ellie: Eca!
+ELLIE: Eca!
 
 479
 00:20:05,831 --> 00:20:06,331
@@ -2243,7 +2243,7 @@ não são como o Devon.
 
 493
 00:20:52,127 --> 00:20:54,546
-Marco: É, alguns deles
+MARCO: É, alguns deles
 são bem legais,
 
 494

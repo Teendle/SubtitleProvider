@@ -4,8 +4,8 @@
 
 2
 00:00:10,636 --> 00:00:11,845
-VOCÊ ESTÁ FAZENDO
-TUDO ERRADO.
+Você está fazendo
+tudo errado.
 
 3
 00:00:11,929 --> 00:00:13,514
@@ -29,7 +29,7 @@ cresceu.
 
 7
 00:00:20,521 --> 00:00:21,146
-Ok, Jubert,
+OK, Jubert,
 
 8
 00:00:21,230 --> 00:00:22,898
@@ -158,7 +158,7 @@ Jubert, valse agora!
 35
 00:01:14,241 --> 00:01:16,660
 (PEQUENO CONJUNTO DE CORDAS
-TOCA UMA VALSA)
+Toca uma valsa)
 
 36
 00:02:00,320 --> 00:02:02,131
@@ -239,7 +239,7 @@ Você simplesmente não entende.
 52
 00:02:33,570 --> 00:02:36,782
 (BANCAS DE JORNAL
-CAEM E BATEM)
+Caem e batem)
 
 53
 00:02:36,865 --> 00:02:38,200
@@ -492,7 +492,7 @@ Combinado.
 
 107
 00:04:45,202 --> 00:04:47,788
-Ok, eu preciso de uma pausa.
+OK, eu preciso de uma pausa.
 
 108
 00:04:47,871 --> 00:04:49,790
@@ -570,7 +570,7 @@ em uma cadeira de rodas estúpida.
 
 125
 00:05:30,163 --> 00:05:31,248
-Ok.
+OK.
 
 126
 00:05:32,332 --> 00:05:36,211
@@ -598,7 +598,7 @@ de si mesmo,
 
 131
 00:05:56,106 --> 00:05:58,275
-e depois volte a falar comigo, ok?
+e depois volte a falar comigo, OK?
 
 132
 00:06:06,950 --> 00:06:07,534
@@ -1462,7 +1462,7 @@ Ei!
 
 321
 00:13:54,626 --> 00:13:55,460
-Ok.
+OK.
 
 322
 00:13:55,544 --> 00:13:56,628
@@ -1647,7 +1647,7 @@ prata diamante metálico.
 360
 00:15:34,726 --> 00:15:37,396
 (RI E COMENTA
-EM FILIPINO)
+Em filipino)
 
 361
 00:15:37,479 --> 00:15:37,729
@@ -1898,7 +1898,7 @@ Você fica com a demo.
 
 413
 00:17:32,386 --> 00:17:32,636
-Ok?
+OK?
 
 414
 00:17:32,719 --> 00:17:35,180
@@ -2166,7 +2166,7 @@ Ahhh!
 471
 00:19:53,360 --> 00:19:55,070
 (RESPIRA COM DIFICULDADE
-ENQUANTO SE ESFORÇA)
+Enquanto se esforça)
 
 472
 00:20:03,120 --> 00:20:03,370

@@ -70,7 +70,7 @@ vou precisar estar.
 
 16
 00:00:30,114 --> 00:00:31,282
-Imogen:
+IMOGEN:
 Fiona!
 
 17
@@ -329,7 +329,7 @@ acho que não.
 
 73
 00:02:48,753 --> 00:02:51,589
-Eli:
+ELI:
 Por que não?
 É só um almoço, Clare.
 
@@ -348,7 +348,7 @@ Que grosseria!
 
 77
 00:03:04,060 --> 00:03:05,353
-Clare:
+CLARE:
 O Eli está lidando
 com transtorno bipolar
 
@@ -363,7 +363,7 @@ desde que terminamos.
 
 80
 00:03:08,356 --> 00:03:09,941
-Connor:
+CONNOR:
 Ele parece equilibrado para mim.
 
 81
@@ -377,7 +377,7 @@ Você não entenderia.
 
 83
 00:03:13,319 --> 00:03:14,237
-Connor:
+CONNOR:
 Acho que não.
 
 84
@@ -387,7 +387,7 @@ fazem coisas pelo meu bem.
 
 85
 00:03:21,786 --> 00:03:23,955
-Imogen:
+IMOGEN:
 O carnaval do frostival de Degrassi
 está aberto!
 
@@ -403,7 +403,7 @@ O sr. Simpson está disponível?
 
 88
 00:03:29,043 --> 00:03:32,255
-Marisol:
+MARISOL:
 Olha só quem está se encontrando
 com o diretor.
 
@@ -508,7 +508,7 @@ Boa sorte!
 
 110
 00:04:16,299 --> 00:04:17,342
-Maya:
+MAYA:
 Oi, Tori!
 
 111
@@ -737,7 +737,7 @@ e sufocar sonhos.
 
 160
 00:05:44,721 --> 00:05:45,722
-O Senhor É UMA ENGREnagem
+O Senhor É UMA engrenagem
 na máquina!
 
 161
@@ -1024,7 +1024,7 @@ uma visita.
 
 223
 00:08:40,021 --> 00:08:41,523
-Imogen:
+IMOGEN:
 Oi, Holly J!
 
 224
@@ -1039,7 +1039,7 @@ a tempo-
 
 226
 00:08:46,528 --> 00:08:48,613
-Fiona:
+FIONA:
 Imogen! Há coisas mais
 importantes na vida
 
@@ -1050,7 +1050,7 @@ OK?
 
 228
 00:08:50,323 --> 00:08:52,784
-Imogen:
+IMOGEN:
 Por que você está gritando comigo?
 
 229
@@ -1162,7 +1162,7 @@ Seja uma desistente.
 
 253
 00:09:59,893 --> 00:10:04,105
-Sr. Matlin:
+SR. MATLIN:
 Onde você pensa
 que está indo?
 
@@ -1177,7 +1177,7 @@ estavam dormindo.
 
 256
 00:10:07,692 --> 00:10:08,610
-Sr. Matlin:
+SR. MATLIN:
 Bom, mesmo que estivéssemos,
 
 257
@@ -1196,7 +1196,7 @@ no LEE'S palace!
 
 260
 00:10:13,031 --> 00:10:14,657
-Sr. Matlin:
+SR. MATLIN:
 Aquilo é um bar!
 
 261
@@ -1262,7 +1262,7 @@ Certo. Cama.
 
 274
 00:10:59,577 --> 00:11:04,082
-Holly J:
+HOLLY J:
 (Suspiros) Espero que você não espere
 que eu dobre tudo isso.
 
@@ -1390,7 +1390,7 @@ ser épico.
 
 302
 00:12:03,099 --> 00:12:07,437
-Fiona:
+FIONA:
 Ei, Imogen, sou eu de novo.
 Terceira vez!
 
@@ -1440,7 +1440,7 @@ um elogio!
 
 312
 00:12:32,253 --> 00:12:36,424
-Holly J:
+HOLLY J:
 Ah, acabamos de receber um lance de
 600 dólares nos seus louboutins!
 
@@ -1497,7 +1497,7 @@ Vamos lá, pessoal!
 
 324
 00:13:15,922 --> 00:13:17,090
-Marisol:
+MARISOL:
 Você veio!
 
 325
@@ -1507,7 +1507,7 @@ que lidar com carnies furiosos.
 
 326
 00:13:19,634 --> 00:13:20,927
-Fiona:
+FIONA:
 Está tudo aí,
 
 327
@@ -1593,12 +1593,12 @@ as quatro maçãs do amor.
 
 344
 00:13:58,590 --> 00:13:59,591
-Fiona:
+FIONA:
 Eca!
 
 345
 00:14:02,260 --> 00:14:05,388
-Imogen:
+IMOGEN:
 Com licença, qual o caminho
 para o show de horrores?
 
@@ -1720,11 +1720,11 @@ antes?
 371
 00:14:58,399 --> 00:15:00,527
 Só quando eu conseguia pegar
-EScondido DA MINHA IRMÃ.
+ESCONDIDO DA MINHA IRMÃ.
 
 372
 00:15:04,364 --> 00:15:06,449
-Tori:
+TORI:
 Maya, o que você está fazendo aqui?
 
 373
@@ -1738,13 +1738,13 @@ Graças a Deus.
 
 375
 00:15:12,372 --> 00:15:14,123
-Tori:
+TORI:
 O que aconteceu
 com sua audição?
 
 376
 00:15:14,207 --> 00:15:16,209
-Maya:
+MAYA:
 Ah, não aconteceu.
 
 377
@@ -1779,7 +1779,7 @@ vergonha juntos?
 
 383
 00:15:30,890 --> 00:15:33,685
-Srta. Oh:
+SRTA. OH:
 OK. Um, dois, três, quatro.
 
 384
@@ -1802,13 +1802,13 @@ Maya toca mal)
 
 388
 00:15:48,408 --> 00:15:51,536
-Eli:
+ELI:
 OK, a última está revisada
 e... a caminho.
 
 389
 00:15:52,579 --> 00:15:55,707
-Connor:
+CONNOR:
 OK, entendi.
 E terminamos.
 
@@ -1826,7 +1826,7 @@ Editora interina.
 
 393
 00:16:08,094 --> 00:16:10,346
-Alli:
+ALLI:
 Ah, deixa ela ter isso.
 
 394
@@ -1836,7 +1836,7 @@ um bilhão de cópias.
 
 395
 00:16:12,932 --> 00:16:14,350
-Clare:
+CLARE:
 Ainda não.
 
 396
@@ -1854,7 +1854,7 @@ Sempre!
 
 399
 00:16:25,111 --> 00:16:28,156
-Jenna:
+JENNA:
 Vamos fazer uma festa!
 
 400
@@ -1887,7 +1887,7 @@ e frango com barbecue.
 
 406
 00:16:49,135 --> 00:16:51,554
-Eli:
+ELI:
 Me dê um segundo,
 já volto.
 
@@ -1919,12 +1919,12 @@ Espere! Não!
 
 413
 00:17:02,148 --> 00:17:03,149
-Eli:
+ELI:
 Você tem que me alcançar!
 
 414
 00:17:05,652 --> 00:17:08,738
-Imogen:
+IMOGEN:
 Eu sei! Frio na barriga agora!
 
 415
@@ -2046,7 +2046,7 @@ Isso me assustou.
 
 440
 00:18:41,706 --> 00:18:43,958
-Holly J:
+HOLLY J:
 Olha vocês duas,
 de mãos dadas.
 
@@ -2056,35 +2056,35 @@ de mãos dadas.
 
 442
 00:18:45,418 --> 00:18:48,838
-Imogen:
+IMOGEN:
 Ooh! Algodão-doce!
 Já volto.
 
 443
 00:18:50,381 --> 00:18:52,300
-Fiona:
+FIONA:
 Tivemos uma conversa interessante
 no topo da roda-gigante.
 
 444
 00:18:52,383 --> 00:18:54,469
-Holly J:
+HOLLY J:
 Ah, interessante.
 
 445
 00:18:54,552 --> 00:18:56,012
-Fiona:
+FIONA:
 Pode ter havido beijos.
 
 446
 00:18:56,095 --> 00:18:58,932
-Holly J:
+HOLLY J:
 Fiona Coyne,
 sua sedutora de língua macia!
 
 447
 00:18:59,015 --> 00:19:00,600
-Fiona:
+FIONA:
 Tudo o que eu tinha que fazer
 era dizer a ela como eu me sentia,
 
@@ -2154,7 +2154,7 @@ então fique.
 
 462
 00:19:33,424 --> 00:19:34,717
-Fiona:
+FIONA:
 Bom, eu vou fazer dezoito logo.
 
 463
@@ -2202,7 +2202,7 @@ você esperaria?
 
 472
 00:20:05,290 --> 00:20:06,374
-Eli:
+ELI:
 Oitocentas cópias,
 
 473
@@ -2212,7 +2212,7 @@ de invadir o carnaval.
 
 474
 00:20:08,293 --> 00:20:09,210
-Clare:
+CLARE:
 Sabia, eu nunca teria te considerado
 
 475
@@ -2221,7 +2221,7 @@ o tipo de algodão-doce.
 
 476
 00:20:10,461 --> 00:20:11,838
-Eli:
+ELI:
 Ah, Clare, ainda há tanta coisa
 que você não sabe sobre mim!
 
@@ -2301,7 +2301,7 @@ Vá, se divirta.
 
 493
 00:20:57,884 --> 00:20:59,636
-Eli:
+ELI:
 Clare, eu só...
 
 494

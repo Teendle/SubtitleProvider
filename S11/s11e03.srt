@@ -13,7 +13,7 @@ e ainda ingênuos ♪
 
 4
 00:00:15,524 --> 00:00:18,068
-Sra. Edwards:
+SRA. EDWARDS:
 Não se atrasem
 para o jantar hoje!
 
@@ -109,13 +109,13 @@ mas tinha que terminar.
 
 26
 00:00:57,691 --> 00:01:00,319
-Alli:
+ALLI:
 Ele estava te sufocando, Clare,
 você não tinha escolha.
 
 27
 00:01:00,402 --> 00:01:02,196
-Clare:
+CLARE:
 Eu só... espero que ele esteja bem,
 sabe?
 
@@ -274,7 +274,7 @@ nos visite em: teendle.win
 
 65
 00:02:47,718 --> 00:02:48,844
-Garota:
+GAROTA:
 Ei! Ai, senti sua falta!
 
 66
@@ -288,13 +288,13 @@ As melhores!
 
 68
 00:02:51,096 --> 00:02:52,181
-Wesley:
+WESLEY:
 Você tem aula no terceiro horário
 com a sra. Oh?
 
 69
 00:02:52,264 --> 00:02:53,182
-Connor:
+CONNOR:
 Sim.
 
 70
@@ -304,12 +304,12 @@ E no segundo horário?
 
 71
 00:02:54,266 --> 00:02:55,184
-Connor:
+CONNOR:
 Sr. Betankamp.
 
 72
 00:02:55,267 --> 00:02:57,394
-Wesley:
+WESLEY:
 Legal! Toca aqui!
 
 73
@@ -333,7 +333,7 @@ Posso contar com vocês?
 
 77
 00:03:03,025 --> 00:03:03,942
-Sadie:
+SADIE:
 Terá nachos!
 
 78
@@ -390,13 +390,13 @@ na vida.
 
 89
 00:03:22,503 --> 00:03:24,088
-Dave:
+DAVE:
 Olha, meu pai disse
 que ele fez a coisa certa.
 
 90
 00:03:24,171 --> 00:03:25,464
-Holly J:
+HOLLY J:
 A prioridade é o comitê do baile.
 
 91
@@ -434,13 +434,13 @@ não vão se ler sozinhos.
 
 98
 00:03:40,145 --> 00:03:43,315
-Holly J:
+HOLLY J:
 Reta final do ensino médio...
 estamos bem?
 
 99
 00:03:43,399 --> 00:03:44,608
-Sav:
+SAV:
 Estamos, se você estiver.
 
 100
@@ -465,7 +465,7 @@ estamos prontos?
 
 104
 00:03:51,448 --> 00:03:52,449
-Garota:
+GAROTA:
 Sim, vamos.
 
 105
@@ -488,7 +488,7 @@ nossa saúde, nossa paixão.
 
 109
 00:04:00,541 --> 00:04:02,084
-Holly J:
+HOLLY J:
 Visitem a mesa de informações
 no saguão para se inscreverem...
 
@@ -498,7 +498,7 @@ ah, Jenna!
 
 111
 00:04:03,544 --> 00:04:04,545
-Jenna:
+JENNA:
 Alli!
 
 112
@@ -589,7 +589,7 @@ OK.
 
 131
 00:04:39,997 --> 00:04:41,290
-Alli:
+ALLI:
 Uau! (Ri)
 
 132
@@ -660,19 +660,19 @@ você e eu.
 
 147
 00:05:11,028 --> 00:05:12,237
-Cara: Oi.
-Adam: Oi!
+CARA: Oi.
+ADAM: Oi!
 
 148
 00:05:13,238 --> 00:05:15,532
-Adam:
+ADAM:
 Bom, aqui estamos nós,
 a assustadora aula de educação cidadã.
 
 149
 00:05:15,616 --> 00:05:17,242
 Você está pronta?
-Clare: Sim.
+CLARE: Sim.
 
 150
 00:05:17,326 --> 00:05:19,286
@@ -763,7 +763,7 @@ Precisa de ajuda?
 
 171
 00:06:06,542 --> 00:06:08,711
-Jenna:
+JENNA:
 Ah! Kyle, você ainda está aqui!
 
 172
@@ -791,7 +791,7 @@ antes da aula.
 
 177
 00:06:16,135 --> 00:06:17,970
-Kyle:
+KYLE:
 (Zomba) Cara de sorte.
 Ele vai para a escola,
 
@@ -856,7 +856,7 @@ da nossa casa.
 
 191
 00:06:37,031 --> 00:06:38,782
-Kyle:
+KYLE:
 Tudo bem, tudo bem,
 não vou te encher o saco.
 
@@ -871,7 +871,7 @@ Tchau, pequeno t.
 
 194
 00:06:46,123 --> 00:06:47,708
-Alli:
+ALLI:
 Talvez o Adam tenha razão.
 
 195
@@ -930,7 +930,7 @@ que você quer?
 
 207
 00:07:12,858 --> 00:07:15,152
-Sra. Edwards:
+SRA. EDWARDS:
 Hmm. Você se arrumou toda
 para o jantar.
 
@@ -1005,7 +1005,7 @@ Ei, chegamos cedo?
 
 224
 00:07:50,854 --> 00:07:52,356
-Sra. Edwards:
+SRA. EDWARDS:
 Claro que não, Glenn.
 Entrem!
 
@@ -1202,17 +1202,17 @@ para a galera.
 
 269
 00:09:24,865 --> 00:09:26,325
-Glenn:
+GLENN:
 Helen, obrigado por nos receber.
 
 270
 00:09:26,408 --> 00:09:29,078
-Jake:
+JAKE:
 Mmm! O frango está ótimo!
 
 271
 00:09:31,038 --> 00:09:32,373
-Sra. Edwards:
+SRA. EDWARDS:
 Quer mais um pouco?
 
 272
@@ -1225,7 +1225,7 @@ Hum, as duas, por favor.
 
 274
 00:09:35,417 --> 00:09:36,627
-Sra. Edwards:
+SRA. EDWARDS:
 Clare, você deveria contar
 ao Glenn e ao Jake
 
@@ -1258,7 +1258,7 @@ Eu acho.
 
 281
 00:09:48,222 --> 00:09:50,307
-Sra. Edwards:
+SRA. EDWARDS:
 Desculpem, a Clare não está
 muito bem hoje à noite.
 
@@ -1269,12 +1269,12 @@ um término difícil.
 
 283
 00:09:52,393 --> 00:09:53,310
-Clare:
+CLARE:
 Mãe!
 
 284
 00:09:53,394 --> 00:09:55,187
-Sra. Edwards:
+SRA. EDWARDS:
 Não há nada
 do que se envergonhar!
 
@@ -1285,7 +1285,7 @@ com as melhores pessoas.
 
 286
 00:09:56,981 --> 00:09:58,440
-Clare:
+CLARE:
 Eu terminei com o Eli.
 
 287
@@ -1303,7 +1303,7 @@ o que causou a mudança?
 
 290
 00:10:05,072 --> 00:10:08,158
-Glenn:
+GLENN:
 Ah, bom, o, ah, negócio
 de construção no norte está parado.
 
@@ -1326,7 +1326,7 @@ Não é minha praia.
 
 295
 00:10:17,084 --> 00:10:18,085
-Clare:
+CLARE:
 Ah.
 
 296
@@ -1335,7 +1335,7 @@ E a escola?
 
 297
 00:10:20,796 --> 00:10:22,172
-Sra. Edwards:
+SRA. EDWARDS:
 Ah, é mesmo, Jake!
 
 298
@@ -1384,7 +1384,7 @@ meio do jantar.
 
 307
 00:10:40,274 --> 00:10:42,026
-Jake:
+JAKE:
 Não, tudo bem, eu vou.
 
 308
@@ -1398,8 +1398,8 @@ Divirtam-se, crianças.
 
 310
 00:10:46,530 --> 00:10:48,032
-Clare: Vamos!
-Jake: Ah!
+CLARE: Vamos!
+JAKE: Ah!
 
 311
 00:10:50,284 --> 00:10:51,285
@@ -1424,7 +1424,7 @@ e nos arriscar no amor... ♪
 
 316
 00:11:10,679 --> 00:11:12,348
-Alli:
+ALLI:
 I-isso não é tão difícil.
 
 317
@@ -1446,7 +1446,7 @@ Jake.
 
 321
 00:11:18,437 --> 00:11:19,355
-Clare:
+CLARE:
 Ele acabou de se transferir
 para Degrassi,
 
@@ -1475,7 +1475,7 @@ e Sadie.
 
 327
 00:11:29,365 --> 00:11:31,283
-Dave:
+DAVE:
 E aí?
 
 328
@@ -1484,13 +1484,13 @@ E aí?
 
 329
 00:11:32,368 --> 00:11:33,869
-Jake:
+JAKE:
 Esses são nachos havaianos?
 
 330
 00:11:33,952 --> 00:11:35,287
-Dave: Sirva-se.
-Jake: Ah, obrigado!
+DAVE: Sirva-se.
+JAKE: Ah, obrigado!
 
 331
 00:11:35,371 --> 00:11:36,455
@@ -1532,7 +1532,7 @@ Ouvi muito falar de você.
 
 340
 00:11:52,221 --> 00:11:53,472
-Eli:
+ELI:
 Coisas boas,
 espero.
 
@@ -1547,7 +1547,7 @@ Com certeza.
 
 343
 00:12:00,688 --> 00:12:03,107
-Jake:
+JAKE:
 Então, quer ficar?
 
 344
@@ -1579,7 +1579,7 @@ com o bebê?
 
 350
 00:12:22,084 --> 00:12:23,877
-Jenna:
+JENNA:
 Não, não está tudo bem!
 
 351
@@ -1660,22 +1660,22 @@ com meus amigos.
 
 368
 00:12:56,201 --> 00:12:58,120
-Alli: Jenna! Ei!
-Dave: Ei!
+ALLI: Jenna! Ei!
+DAVE: Ei!
 
 369
 00:12:58,203 --> 00:12:59,580
-Alli:
+ALLI:
 E aí, Jenna?
 
 370
 00:12:59,663 --> 00:13:00,581
-Sadie:
+SADIE:
 Você está bem.
 
 371
 00:13:00,664 --> 00:13:01,665
-Jenna:
+JENNA:
 Obrigada.
 
 372
@@ -1708,7 +1708,7 @@ Obrigada.
 
 379
 00:13:31,320 --> 00:13:32,488
-Alli:
+ALLI:
 Eu tenho o cardápio de sobremesas.
 
 380
@@ -1903,8 +1903,8 @@ vamos-vamos.
 
 424
 00:15:17,134 --> 00:15:19,637
-Clare: Me solta!
-Jake: Clare, vamos!
+CLARE: Me solta!
+JAKE: Clare, vamos!
 
 425
 00:15:22,181 --> 00:15:25,434
@@ -1925,7 +1925,7 @@ buzinas)
 
 429
 00:15:33,067 --> 00:15:34,652
-Jenna:
+JENNA:
 O Tyson está bem?
 
 430
@@ -2062,7 +2062,7 @@ com você.
 
 459
 00:16:55,649 --> 00:16:57,735
-Clare:
+CLARE:
 Mas não faz sentido!
 
 460
@@ -2209,12 +2209,12 @@ oh!
 
 492
 00:18:31,370 --> 00:18:32,579
-Lisa:
+LISA:
 Alguém está feliz.
 
 493
 00:18:32,663 --> 00:18:33,872
-Jenna:
+JENNA:
 Ah! Mega feliz.
 
 494
@@ -2348,7 +2348,7 @@ Sim!
 
 522
 00:19:40,064 --> 00:19:42,066
-Lisa:
+LISA:
 Que tipo de avó
 eu seria, hein?
 
@@ -2379,8 +2379,8 @@ Então, isso é um sim?
 
 529
 00:20:03,045 --> 00:20:03,962
-Jenna: Sim!
-Lisa: Eba!
+JENNA: Sim!
+LISA: Eba!
 
 530
 00:20:04,046 --> 00:20:04,963
@@ -2392,7 +2392,7 @@ Lisa: Eba!
 
 532
 00:20:09,176 --> 00:20:10,761
-Alli:
+ALLI:
 Então, ele te beijou?
 
 533
@@ -2489,7 +2489,7 @@ Eu lhe devo um pedido de desculpas.
 
 553
 00:20:50,634 --> 00:20:53,012
-Alli:
+ALLI:
 (Suspiro exasperado)
 
 554
@@ -2498,7 +2498,7 @@ Alli:
 
 555
 00:20:56,765 --> 00:20:58,559
-Clare:
+CLARE:
 Eu sei que você provavelmente
 não quer me ver agora,
 

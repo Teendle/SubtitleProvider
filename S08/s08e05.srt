@@ -9,29 +9,29 @@
 3
 00:00:12,471 --> 00:00:14,431
 PETER:
-TANTO FAZ, CARA.
+Tanto faz, cara.
 
 4
 00:00:14,515 --> 00:00:16,058
 RILEY:
-CALMA, CAMPEÃO.
+Calma, campeão.
 
 5
 00:00:16,141 --> 00:00:18,227
 ARMSTRONG:
-ÓTIMO RITMO, PESSOAL.
-DOIS QUILÔMETROS PARA O FIM.
+Ótimo ritmo, pessoal.
+Dois quilômetros para o fim.
 
 6
 00:00:18,310 --> 00:00:19,686
 RILEY:
-DESISTE.
-VOCÊ NÃO CONSEGUE ME VENCER!
+Desiste.
+Você não consegue me vencer!
 
 7
 00:00:19,770 --> 00:00:21,396
 PETER:
-AH, É? ME OBSERVE.
+Ah, é? Me observe.
 
 8
 00:00:21,480 --> 00:00:22,481
@@ -47,7 +47,7 @@ AH, É? ME OBSERVE.
 
 11
 00:00:27,945 --> 00:00:28,946
-AI!
+Ai!
 
 12
 00:00:29,947 --> 00:00:31,740
@@ -63,27 +63,27 @@ AI!
 
 15
 00:00:35,035 --> 00:00:36,495
-VOCÊ ESTÁ BEM,
-CARA?
+Você está bem,
+cara?
 
 16
 00:00:36,578 --> 00:00:38,580
-TERMINE SUA CORRIDA, CARA,
-EU ESTOU BEM.
+Termine sua corrida, cara,
+eu estou bem.
 
 17
 00:00:38,664 --> 00:00:39,957
 É,
-VOCÊ PARECE BEM.
+você parece bem.
 
 18
 00:00:40,040 --> 00:00:40,958
-AQUI, DEIXA EU AJUDAR.
+Aqui, deixa eu ajudar.
 
 19
 00:00:41,041 --> 00:00:43,043
-É TIPO UM QUILÔMETRO E MEIO
-ATÉ A ESCOLA.
+É tipo um quilômetro e meio
+até a escola.
 
 20
 00:00:48,382 --> 00:00:50,592
@@ -92,117 +92,117 @@ ALUNOS:
 
 21
 00:00:50,676 --> 00:00:51,385
-SE VOCÊ TIVESSE CORAGEM,
+Se você tivesse coragem,
 
 22
 00:00:51,468 --> 00:00:52,803
-VOCÊ FARIA O TESTE
-PARA O CROSS COUNTRY.
+você faria o teste
+para o cross country.
 
 23
 00:00:52,886 --> 00:00:55,055
-AHN. EU NÃO CURTO
-ESSA COISA DE ESPORTES.
+Ahn. Eu não curto
+essa coisa de esportes.
 
 24
 00:00:55,138 --> 00:00:56,598
-CHEIO DEMAIS DE CARAS
-COMO VOCÊ.
+Cheio demais de caras
+como você.
 
 25
 00:00:56,682 --> 00:00:58,600
-HA. BEM,
-SE MUDAR DE IDEIA,
+Ha. Bem,
+se mudar de ideia,
 
 26
 00:00:58,684 --> 00:01:00,978
-A PRIMEIRA REUNIÃO DA EQUIPE
-COMEÇA EM DEZ MINUTOS.
+a primeira reunião da equipe
+começa em dez minutos.
 
 27
 00:01:01,061 --> 00:01:02,062
 MIA:
-OI, RILEY.
+Oi, Riley.
 
 28
 00:01:02,145 --> 00:01:03,272
-PEGANDO NO PÉ DO PETER?
+Pegando no pé do Peter?
 
 29
 00:01:03,355 --> 00:01:04,398
-EU ESTOU AJUDANDO ELE.
+Eu estou ajudando ele.
 
 30
 00:01:04,481 --> 00:01:05,899
-O CAMPEÃO AQUI
-ENTROU NUMA BRIGA
+O campeão aqui
+entrou numa briga
 
 31
 00:01:05,983 --> 00:01:07,401
-COM UMA RAIZ DE ÁRVORE.
+com uma raiz de árvore.
 
 32
 00:01:07,484 --> 00:01:08,777
-A RAIZ GANHOU.
+A raiz ganhou.
 
 33
 00:01:08,861 --> 00:01:10,237
-VOCÊ ESTÁ BEM?
+Você está bem?
 
 34
 00:01:10,320 --> 00:01:11,864
-EU, AH, PENSEI QUE VOCÊ PODERIA
-ME ACOMPANHAR ATÉ EM CASA.
+Eu, ah, pensei que você poderia
+me acompanhar até em casa.
 
 35
 00:01:11,947 --> 00:01:13,615
-MINHA PROVA DE ROUPA NÃO É DAQUI A UMA HORA.
+Minha prova de roupa não é daqui a uma hora.
 
 36
 00:01:13,699 --> 00:01:16,702
-AH, NA VERDADE, EU IA
-PARA A REUNIÃO DE CROSS COUNTRY.
+Ah, na verdade, eu ia
+para a reunião de cross country.
 
 37
 00:01:16,785 --> 00:01:18,245
-AH. TUDO BEM.
+Ah. Tudo bem.
 
 38
 00:01:18,328 --> 00:01:21,999
-EU... TENHO CERTEZA DE QUE CONSIGO
-CHEGAR LÁ SOZINHO.
+Eu... tenho certeza de que consigo
+chegar lá sozinho.
 
 39
 00:01:26,003 --> 00:01:28,213
-REJEITANDO UMA MODELO GOSTOSA
-DESSAS?
+Rejeitando uma modelo gostosa
+dessas?
 
 40
 00:01:28,297 --> 00:01:29,756
-ISSO É FRIO.
+Isso é frio.
 
 41
 00:01:29,840 --> 00:01:31,592
-ACABARAM DE PISAR
-NO MEU CORAÇÃO, CARA.
+Acabaram de pisar
+no meu coração, cara.
 
 42
 00:01:31,675 --> 00:01:33,594
-NÃO TENHO CERTEZA SE ESTOU PRONTO
-PARA VOLTAR AO JOGO.
+Não tenho certeza se estou pronto
+para voltar ao jogo.
 
 43
 00:01:33,677 --> 00:01:35,220
-É, EU TE ENTENDO.
+É, eu te entendo.
 
 44
 00:01:35,304 --> 00:01:36,638
-O QUÊ,
-VOCÊ TEM PROBLEMAS COM GAROTAS?
+O quê,
+você tem problemas com garotas?
 
 45
 00:01:38,098 --> 00:01:39,099
-SEMPRE.
+Sempre.
 
 46
 00:01:40,392 --> 00:01:42,102
@@ -271,127 +271,127 @@ nos visite em: teendle.win
 
 62
 00:02:25,229 --> 00:02:28,982
-E AGORA, PARA ALGUNS
-EXPERIMENTOS VEGETAIS ELETRIZANTES.
+E agora, para alguns
+experimentos vegetais eletrizantes.
 
 63
 00:02:29,066 --> 00:02:30,984
-AGORA VOCÊS PODEM SE LEMBRAR
+Agora vocês podem se lembrar
 
 64
 00:02:31,068 --> 00:02:32,319
-DO SEU VALOR DE CHOQUE
-DO ENSINO FUNDAMENTAL,
+do seu valor de choque
+do ensino fundamental,
 
 65
 00:02:32,402 --> 00:02:33,320
-MAS PARA NOSSA PRÓXIMA UNIDADE,
+mas para nossa próxima unidade,
 
 66
 00:02:33,403 --> 00:02:35,489
-VAMOS EXPLORAR
-A CIÊNCIA POR TRÁS DELES.
+vamos explorar
+a ciência por trás deles.
 
 67
 00:02:35,572 --> 00:02:37,157
-FORMEM DUPLAS.
+Formem duplas.
 
 68
 00:02:37,241 --> 00:02:39,117
-DANNY, DUPLAS?
+Danny, duplas?
 
 69
 00:02:39,201 --> 00:02:40,118
-E DEIXAR VOCÊ ABANDONAR
-A TAREFA
+E deixar você abandonar
+a tarefa
 
 70
 00:02:40,202 --> 00:02:41,328
-PARA SUA NOVA NAMORADA?
+para sua nova namorada?
 
 71
 00:02:41,411 --> 00:02:43,080
-CARA,
-ELA NÃO É MINHA NAMORADA.
+Cara,
+ela não é minha namorada.
 
 72
 00:02:43,163 --> 00:02:44,081
-DE QUALQUER FORMA, ELA TEM UMA SESSÃO DE FOTOS
-ESTA SEMANA.
+De qualquer forma, ela tem uma sessão de fotos
+esta semana.
 
 73
 00:02:44,164 --> 00:02:46,333
-EU NÃO TENHO NADA ALÉM DE TEMPO LIVRE.
+Eu não tenho nada além de tempo livre.
 
 74
 00:02:46,416 --> 00:02:47,334
-TARDE DEMAIS DE QUALQUER FORMA, CARA,
+Tarde demais de qualquer forma, cara,
 
 75
 00:02:47,417 --> 00:02:50,879
-MEU RECEPTOR JÁ ME DEU
-O ACENO DE CABEÇA.
+meu receptor já me deu
+o aceno de cabeça.
 
 76
 00:02:50,963 --> 00:02:51,964
 PETER:
-DEREK.
+Derek.
 
 77
 00:02:52,047 --> 00:02:53,590
-PROJETO NA CASA DE FESTAS?
+Projeto na casa de festas?
 
 78
 00:02:53,674 --> 00:02:55,342
-AH, DUPLA COM O BRUCE.
+Ah, dupla com o Bruce.
 
 79
 00:02:55,425 --> 00:02:56,426
-IRMÃOS DA BALADA!
+Irmãos da balada!
 
 80
 00:02:59,221 --> 00:03:01,098
 RILEY:
-BEM, PARECE QUE FICAMOS
-PRESOS UM AO OUTRO.
+Bem, parece que ficamos
+presos um ao outro.
 
 81
 00:03:02,099 --> 00:03:04,059
-VOCÊ É TÃO RUIM EM CIÊNCIAS
-QUANTO É CORRENDO?
+Você é tão ruim em ciências
+quanto é correndo?
 
 82
 00:03:04,142 --> 00:03:05,269
-CIÊNCIAS?
+Ciências?
 
 83
 00:03:05,352 --> 00:03:07,187
-É COMO UMA FLORESTA INTEIRA
-DE RAÍZES DE ÁRVORES
+É como uma floresta inteira
+de raízes de árvores
 
 84
 00:03:07,271 --> 00:03:08,188
-ESPERANDO PARA ME DERRUBAR.
+esperando para me derrubar.
 
 85
 00:03:08,272 --> 00:03:11,275
-OH, ÓTIMO.
-DOIS IDIOTAS JUNTOS.
+Oh, ótimo.
+Dois idiotas juntos.
 
 86
 00:03:11,358 --> 00:03:12,818
-NÓS VAMOS FALHAR
-TOTALMENTE.
+Nós vamos falhar
+totalmente.
 
 87
 00:03:12,901 --> 00:03:14,486
 BINCE:
-AQUI ESTÁ SEU PICLES,
-SENHORES.
+Aqui está seu picles,
+senhores.
 
 88
 00:03:14,570 --> 00:03:16,321
-VOCÊS APRESENTARÃO NA QUARTA.
+Vocês apresentarão na quarta.
 
 89
 00:03:17,573 --> 00:03:18,699
@@ -400,45 +400,45 @@ AMBOS:
 
 90
 00:03:19,700 --> 00:03:20,617
-TUDO BEM, PESSOAL,
+Tudo bem, pessoal,
 
 91
 00:03:20,701 --> 00:03:21,618
-O PRAZO PARA INSCREVER
-SEU ROBÔ
+o prazo para inscrever
+seu robô
 
 92
 00:03:21,702 --> 00:03:23,287
-NAS GUERRAS DE ROBÔS
-É ESTA SEXTA.
+nas guerras de robôs
+é esta sexta.
 
 93
 00:03:23,370 --> 00:03:25,289
-(ANIMADA) OOH!
-DEDOS CRUZADOS!
+(ANIMADA) Ooh!
+Dedos cruzados!
 
 94
 00:03:27,624 --> 00:03:30,794
-TUDO BEM.
-ESTE É O MOMENTO DA VERDADE.
+Tudo bem.
+Este é o momento da verdade.
 
 95
 00:03:30,878 --> 00:03:32,045
 ALLI:
-ENTÃO, KC, ESTE ARTIGO DIZ
+Então, KC, este artigo diz
 
 96
 00:03:32,129 --> 00:03:33,297
-QUE VOCÊ PODE SABER TUDO
-SOBRE UM CARA
+que você pode saber tudo
+sobre um cara
 
 97
 00:03:33,380 --> 00:03:34,298
-PELA CUECA DELE.
+pela cueca dele.
 
 98
 00:03:34,381 --> 00:03:35,674
-SAMBA-CANÇÃO OU CUECA?
+Samba-canção ou cueca?
 
 99
 00:03:35,757 --> 00:03:37,384
@@ -446,51 +446,51 @@ SAMBA-CANÇÃO OU CUECA?
 
 100
 00:03:37,467 --> 00:03:38,385
-(RISADINHA ABafada)
+(RISADINHA ABAFADA)
 
 101
 00:03:38,468 --> 00:03:40,429
-A MENTE OBSCENA DA ALLI
-ATACA NOVAMENTE.
+A mente obscena da Alli
+ataca novamente.
 
 102
 00:03:40,512 --> 00:03:41,430
 ALLI:
-NÃO É MINHA CULPA
+Não é minha culpa
 
 103
 00:03:41,513 --> 00:03:42,472
-QUE A MERA MENÇÃO
-DE ROUPAS ÍNTIMAS
+que a mera menção
+de roupas íntimas
 
 104
 00:03:42,556 --> 00:03:44,099
-FAÇA A CLARE TREMER.
+faça a Clare tremer.
 
 105
 00:03:44,183 --> 00:03:46,143
-VOCÊ ESTÁ FALANDO DE ROUPA ÍNTIMA
-NA IMERSÃO NA MÍDIA
+Você está falando de roupa íntima
+na imersão na mídia
 
 106
 00:03:46,226 --> 00:03:48,103
-E EU SOU A ÚNICA
-COM O PROBLEMA?
+e eu sou a única
+com o problema?
 
 107
 00:03:48,187 --> 00:03:50,397
-NOSSO ROBÔ NÃO ESTARÁ PRONTO
-ATÉ SEXTA,
+Nosso robô não estará pronto
+até sexta,
 
 108
 00:03:50,480 --> 00:03:53,984
-A MENOS QUE... TRABALHEMOS TODAS AS NOITES
-DESTA SEMANA.
+a menos que... trabalhemos todas as noites
+desta semana.
 
 109
 00:03:54,067 --> 00:03:55,485
-MINHA CASA?
-DEPOIS DA AULA?
+Minha casa?
+Depois da aula?
 
 110
 00:03:55,569 --> 00:03:56,904
@@ -498,55 +498,55 @@ DEPOIS DA AULA?
 
 111
 00:03:56,987 --> 00:03:59,323
-OU PODEMOS TRABALHAR
-NA CASA DO CONNOR?
+Ou podemos trabalhar
+na casa do Connor?
 
 112
 00:03:59,406 --> 00:04:00,324
-NÃO.
+Não.
 
 113
 00:04:00,407 --> 00:04:01,450
-POR QUE NÃO?
+Por que não?
 
 114
 00:04:01,533 --> 00:04:03,035
-SEMPRE TRABALHAMOS NA CASA DA CLARE.
+Sempre trabalhamos na casa da Clare.
 
 115
 00:04:03,118 --> 00:04:05,579
-POR ISSO QUE DEVEMOS
-MUDAR.
+Por isso que devemos
+mudar.
 
 116
 00:04:05,662 --> 00:04:07,956
-MAS SEMPRE TRABALHAMOS
-NA CASA DA CLARE.
+Mas sempre trabalhamos
+na casa da Clare.
 
 117
 00:04:08,040 --> 00:04:09,917
-TE PEGUEI DA PRIMEIRA VEZ,
-CONNOR.
+Te peguei da primeira vez,
+Connor.
 
 118
 00:04:10,000 --> 00:04:12,419
-AGORA, POR QUE VOCÊ NÃO VAI PERGUNTAR
-AO SEU PADRINHO, SR. SIMPSON,
+Agora, por que você não vai perguntar
+ao seu padrinho, Sr. Simpson,
 
 119
 00:04:12,503 --> 00:04:14,922
-SE PODEMOS VISITAR
-SUA CASA HOJE À NOITE?
+se podemos visitar
+sua casa hoje à noite?
 
 120
 00:04:18,217 --> 00:04:19,593
-VOCÊS NÃO ESTÃO NEM UM POUCO
-CURIOSAS
+Vocês não estão nem um pouco
+curiosas
 
 121
 00:04:19,676 --> 00:04:21,011
-PARA SABER COMO É A CASA
-DE UM PROFESSOR?
+para saber como é a casa
+de um professor?
 
 122
 00:04:23,180 --> 00:04:24,181
@@ -554,105 +554,105 @@ DE UM PROFESSOR?
 
 123
 00:04:27,309 --> 00:04:29,269
-NÃO FIQUE BRAVA, CLARE.
-EU ESTAVA BRINCANDO.
+Não fique brava, Clare.
+Eu estava brincando.
 
 124
 00:04:29,353 --> 00:04:30,812
-VOCÊ NÃO É CARETA.
+Você não é careta.
 
 125
 00:04:30,896 --> 00:04:32,773
-PELO MENOS
-NÃO TOTALMENTE CARETA.
+Pelo menos
+não totalmente careta.
 
 126
 00:04:32,856 --> 00:04:34,233
-ESTÁ TUDO PERDOADO?
+Está tudo perdoado?
 
 127
 00:04:34,316 --> 00:04:35,651
-NÃO ESTÁ SEMPRE?
+Não está sempre?
 
 128
 00:04:39,655 --> 00:04:40,822
 ANÚNCIO:
-ATENÇÃO, ALUNOS.
+Atenção, alunos.
 
 129
 00:04:40,906 --> 00:04:43,283
-TODOS OS TROMPETISTAS,
-FAVOR COMPARECER À BANDA...
+Todos os trompetistas,
+favor comparecer à banda...
 
 130
 00:04:43,367 --> 00:04:44,368
 PETER:
-BAH!
+Bah!
 
 131
 00:04:45,369 --> 00:04:46,703
 MIA:
-EU TE DISSE PARA NÃO FAZER ISSO.
+Eu te disse para não fazer isso.
 
 132
 00:04:46,787 --> 00:04:48,330
-EU SÓ ESTOU TENTANDO COLORIR
-SUAS BOCHECHAS
+Eu só estou tentando colorir
+suas bochechas
 
 133
 00:04:48,413 --> 00:04:49,957
-PARA A GRANDE SESSÃO DE FOTOS.
+para a grande sessão de fotos.
 
 134
 00:04:50,040 --> 00:04:50,958
-BEM,
-FOI ADIADA.
+Bem,
+foi adiada.
 
 135
 00:04:51,041 --> 00:04:53,418
-ENTÃO, QUER IR AO CINEMA
-OU ALGO ASSIM?
+Então, quer ir ao cinema
+ou algo assim?
 
 136
 00:04:53,502 --> 00:04:54,878
-SIM. CLARO.
+Sim. Claro.
 
 137
 00:04:55,587 --> 00:04:56,755
-OH... OH, EU ESQUECI.
+Oh... oh, eu esqueci.
 
 138
 00:04:56,839 --> 00:04:58,882
-EU TENHO QUE FAZER UM PROJETO
-COM O RILEY.
+Eu tenho que fazer um projeto
+com o Riley.
 
 139
 00:04:58,966 --> 00:05:00,133
-EU DEVERIA FICAR COM CIÚMES?
+Eu deveria ficar com ciúmes?
 
 140
 00:05:00,217 --> 00:05:01,802
 (SARCASTICAMENTE)
-HA. É. CERTO.
+Ha. É. Certo.
 
 141
 00:05:01,885 --> 00:05:02,886
-POR QUE VOCÊ
-NÃO SAI COM A GENTE?
+Por que você
+não sai com a gente?
 
 142
 00:05:02,970 --> 00:05:04,429
-ENCONTRE A GENTE NA SALA DE DESCANSO
-DEPOIS DO TREINO.
+Encontre a gente na sala de descanso
+depois do treino.
 
 143
 00:05:04,513 --> 00:05:06,431
-E ENTÃO VOCÊ PODE ME ACOMPANHAR ATÉ EM CASA
-DEPOIS?
+E então você pode me acompanhar até em casa
+depois?
 
 144
 00:05:06,515 --> 00:05:07,683
-DEFINITIVAMENTE.
+Definitivamente.
 
 145
 00:05:07,766 --> 00:05:08,767
@@ -661,75 +661,75 @@ OK.
 146
 00:05:17,401 --> 00:05:18,527
 CLARE:
-APERTE PARA A ESQUERDA, CONNOR.
+Aperte para a esquerda, Connor.
 
 147
 00:05:18,610 --> 00:05:20,237
 CONNOR:
-EU ESTOU APERTANDO PARA A ESQUERDA.
+Eu estou apertando para a esquerda.
 
 148
 00:05:20,320 --> 00:05:22,698
-DA ÚLTIMA VEZ QUE APERTEI PARA A ESQUERDA,
-ELE FOI PARA A ESQUERDA.
+Da última vez que apertei para a esquerda,
+ele foi para a esquerda.
 
 149
 00:05:22,781 --> 00:05:24,241
-POR QUE NÃO ESTÁ FUNCIONANDO?
+Por que não está funcionando?
 
 150
 00:05:24,324 --> 00:05:25,576
-O MOTOR DEVE ESTAR
-AO CONTRÁRIO.
+O motor deve estar
+ao contrário.
 
 151
 00:05:25,659 --> 00:05:26,577
-VAMOS TER
-QUE ABRI-LO
+Vamos ter
+que abri-lo
 
 152
 00:05:26,660 --> 00:05:27,661
-E COMEÇAR DO ZERO.
+e começar do zero.
 
 153
 00:05:29,329 --> 00:05:31,331
-ENTÃO EU PRECISO
-DE COMIDA PARA O CÉREBRO.
+Então eu preciso
+de comida para o cérebro.
 
 154
 00:05:31,415 --> 00:05:32,791
-POR QUE VOCÊ NÃO ME MOSTRA ONDE
-VOCÊ GUARDA A PASTA DE AMENDOIM?
+Por que você não me mostra onde
+você guarda a pasta de amendoim?
 
 155
 00:05:37,754 --> 00:05:39,464
-EI, CONNOR,
-ONDE FICA SEU BANHEIRO?
+Ei, Connor,
+onde fica seu banheiro?
 
 156
 00:05:40,465 --> 00:05:42,593
-LÁ EM CIMA.
-SEGUNDA PORTA À SUA DIREITA.
+Lá em cima.
+Segunda porta à sua direita.
 
 157
 00:05:50,309 --> 00:05:53,604
-EU TENHO QUE IR
-AO BANHEIRO TAMBÉM.
+Eu tenho que ir
+ao banheiro também.
 
 158
 00:05:55,480 --> 00:05:57,900
-É A SEGUNDA PORTA
-À DIREITA.
+É a segunda porta
+à direita.
 
 159
 00:05:57,983 --> 00:06:00,152
-O QUE VOCÊ ESTÁ FAZENDO?
-VOCÊ NÃO PODE ENTRAR AÍ!
+O que você está fazendo?
+Você não pode entrar aí!
 
 160
 00:06:00,235 --> 00:06:03,030
-É O QUARTO DO NOSSO PROFESSOR.
-VOCÊ NÃO ESTÁ CURIOSA?
+É o quarto do nosso professor.
+Você não está curiosa?
 
 161
 00:06:03,113 --> 00:06:04,114
@@ -737,34 +737,34 @@ VOCÊ NÃO ESTÁ CURIOSA?
 
 162
 00:06:05,324 --> 00:06:07,326
-PARECE QUALQUER OUTRO QUARTO
-QUE EU JÁ VI.
+Parece qualquer outro quarto
+que eu já vi.
 
 163
 00:06:07,409 --> 00:06:09,077
-AGORA, FECHE A PORTA.
+Agora, feche a porta.
 
 164
 00:06:10,829 --> 00:06:12,789
-OPS! EU DEIXEI MINHA CANETA CAIR.
+Ops! Eu deixei minha caneta cair.
 
 165
 00:06:14,124 --> 00:06:15,459
-ALI ESTÁ ELA.
+Ali está ela.
 
 166
 00:06:15,542 --> 00:06:17,211
-RÁPIDO
-OU SEREMOS PEGAs.
+Rápido
+ou seremos pegas.
 
 167
 00:06:21,965 --> 00:06:25,302
-EU NÃO TENHO UM DESSES
-NO MEU QUARTO.
+Eu não tenho um desses
+no meu quarto.
 
 168
 00:06:28,138 --> 00:06:29,181
-UM VIBRADOR.
+Um vibrador.
 
 169
 00:06:29,264 --> 00:06:32,184
@@ -772,35 +772,35 @@ UM VIBRADOR.
 
 170
 00:06:36,188 --> 00:06:37,105
-AH, NÓS ESTÁVAMOS...
+Ah, nós estávamos...
 
 171
 00:06:37,189 --> 00:06:38,148
-PROCURANDO O BANHEIRO.
+Procurando o banheiro.
 
 172
 00:06:40,734 --> 00:06:43,487
 (MEIO RI)
-EU JÁ TIVE QUATORZE ANOS.
+Eu já tive quatorze anos.
 
 173
 00:06:43,570 --> 00:06:47,032
-ENTÃO? VOCÊS ENCONTRARAM
-ALGUM DOS SEGREDOS PROFUNDOS
+Então? Vocês encontraram
+algum dos segredos profundos
 
 174
 00:06:47,115 --> 00:06:48,450
-E OBSCUROS DO SR. SIMPSON?
+e obscuros do Sr. Simpson?
 
 175
 00:06:49,451 --> 00:06:51,411
-VENHAM, POR QUE VOCÊS, GAROTAS,
-NÃO VÊM AQUI EMBAIXO
+Venham, por que vocês, garotas,
+não vêm aqui embaixo
 
 176
 00:06:51,495 --> 00:06:54,081
-E EU DOU ALGO
-PARA VOCÊS COMEREM.
+e eu dou algo
+para vocês comerem.
 
 177
 00:06:54,164 --> 00:06:55,082
@@ -809,89 +809,89 @@ PARA VOCÊS COMEREM.
 178
 00:06:55,165 --> 00:06:56,875
 RILEY:
-OH! PREPARE-SE PARA PERDER
-NOVAMENTE.
+Oh! Prepare-se para perder
+novamente.
 
 179
 00:06:56,959 --> 00:06:58,252
-HEH.
+Heh.
 
 180
 00:06:58,335 --> 00:07:01,421
-ME LEMBRA, O QUE ISSO TEM A VER
-COM SEU PROJETO DE CIÊNCIAS?
+Me lembra, o que isso tem a ver
+com seu projeto de ciências?
 
 181
 00:07:01,505 --> 00:07:03,423
 PETER:
-ESTAMOS JOGANDO PARA VER QUEM
-TEM QUE FAZER A APRESENTAÇÃO.
+Estamos jogando para ver quem
+tem que fazer a apresentação.
 
 182
 00:07:03,507 --> 00:07:04,925
 MIA:
-VOCÊS ESTÃO JOGANDO
-HÁ UMA HORA.
+Vocês estão jogando
+há uma hora.
 
 183
 00:07:05,008 --> 00:07:06,260
 RILEY:
-BEM, É UMA MELHOR
-DE SETE SÉRIES
+Bem, é uma melhor
+de sete séries
 
 184
 00:07:06,343 --> 00:07:08,262
-E ESTAMOS EMPATADOS EM TRÊS.
+e estamos empatados em três.
 
 185
 00:07:08,345 --> 00:07:10,848
-VAI. SUA VEZ,
-CAMPEÃO.
+Vai. Sua vez,
+campeão.
 
 186
 00:07:11,849 --> 00:07:13,308
-VOCÊS NÃO DEVERIAM, NA VERDADE,
-FAZER O PROJETO,
+Vocês não deveriam, na verdade,
+fazer o projeto,
 
 187
 00:07:13,392 --> 00:07:14,309
-PARA PODERMOS IR EMBORA?
+para podermos ir embora?
 
 188
 00:07:14,393 --> 00:07:15,477
-É, É,
-É.
+É, é,
+é.
 
 189
 00:07:15,561 --> 00:07:16,979
 MIA:
-SEM QUERER SER CLICHÊ
-NEM NADA,
+Sem querer ser clichê
+nem nada,
 
 190
 00:07:17,062 --> 00:07:19,648
-MAS EU REALMENTE PRECISO
-DAS MINHAS HORAS DE BELEZA.
+mas eu realmente preciso
+das minhas horas de beleza.
 
 191
 00:07:19,731 --> 00:07:21,316
-É, É,
-A GENTE JÁ FAZ ISSO.
+É, é,
+a gente já faz isso.
 
 192
 00:07:21,400 --> 00:07:23,944
-EU SÓ TENHO QUE MOSTRAR AO RILEY
-QUEM MANDA.
+Eu só tenho que mostrar ao Riley
+quem manda.
 
 193
 00:07:24,027 --> 00:07:27,531
-OK, ENTÃO, BOLA OITO,
-CAÇAPA DO CANTO.
+OK, então, bola oito,
+caçapa do canto.
 
 194
 00:07:29,199 --> 00:07:31,368
 (TACADA,
-BOLAS DE SINUCA BATENDO)
+Bolas de sinuca batendo)
 
 195
 00:07:31,451 --> 00:07:32,578
@@ -899,17 +899,17 @@ BOLAS DE SINUCA BATENDO)
 
 196
 00:07:32,661 --> 00:07:34,955
-TUDO BEM,
-HORA DA CIÊNCIA?
+Tudo bem,
+hora da ciência?
 
 197
 00:07:35,038 --> 00:07:36,415
-AH, QUAL É,
-MELHOR DE NOVE?
+Ah, qual é,
+melhor de nove?
 
 198
 00:07:36,498 --> 00:07:37,958
-VOCÊ NUNCA APRENDE.
+Você nunca aprende.
 
 199
 00:07:38,041 --> 00:07:39,042
@@ -922,13 +922,13 @@ VOCÊ NUNCA APRENDE.
 201
 00:07:47,342 --> 00:07:50,262
 PETER:
-POR QUE O PESCOÇO DA GIRAFA
-É TÃO COMPRIDO?
+Por que o pescoço da girafa
+é tão comprido?
 
 202
 00:07:50,345 --> 00:07:52,306
-PORQUE A CABEÇA DELA
-ESTÁ MUITO LONGE DOS PÉS.
+Porque a cabeça dela
+está muito longe dos pés.
 
 203
 00:07:52,389 --> 00:07:53,348
@@ -937,167 +937,167 @@ GAROTOS:
 
 204
 00:07:53,432 --> 00:07:54,850
-ISSO NÃO TEM GRAÇA, CARA.
+Isso não tem graça, cara.
 
 205
 00:07:54,933 --> 00:07:56,894
-NÃO TEM GRAÇA.
-PAREM COM ISSO.
+Não tem graça.
+Parem com isso.
 
 206
 00:07:56,977 --> 00:07:58,979
-EI, VOCÊ QUER
-ALMOÇAR JUNTOS?
+Ei, você quer
+almoçar juntos?
 
 207
 00:07:59,062 --> 00:08:01,481
-AH, EU IA ALMOÇAR
-COM OS CARAS.
+Ah, eu ia almoçar
+com os caras.
 
 208
 00:08:01,565 --> 00:08:03,317
-O RILEY É BEM ENGRAÇADO.
-VOCÊ PODE VIR COM A GENTE.
+O Riley é bem engraçado.
+Você pode vir com a gente.
 
 209
 00:08:03,400 --> 00:08:04,818
-E SER A EMPATA FIOS
-DE NOVO?
+E ser a empata fios
+de novo?
 
 210
 00:08:04,902 --> 00:08:06,278
-EU PENSEI QUE TALVEZ
-PUDÉSSEMOS ALMOÇAR...
+Eu pensei que talvez
+pudéssemos almoçar...
 
 211
 00:08:06,361 --> 00:08:08,739
-SÓ NÓS.
-JUNTOS.
+Só nós.
+Juntos.
 
 212
 00:08:08,822 --> 00:08:09,990
-OU SE VOCÊ QUISER PASSAR
-MAIS TEMPO COM O RILEY,
+Ou se você quiser passar
+mais tempo com o Riley,
 
 213
 00:08:10,073 --> 00:08:11,074
-NÃO DEIXE QUE EU TE IMPEÇA.
+não deixe que eu te impeça.
 
 214
 00:08:11,158 --> 00:08:12,576
-NÃO, É SÓ QUE...
+Não, é só que...
 
 215
 00:08:12,659 --> 00:08:13,994
-NÓS NÃO SOMOS OFICIAIS,
-CERTO?
+Nós não somos oficiais,
+certo?
 
 216
 00:08:14,077 --> 00:08:16,747
-TIPO, PODEMOS ALMOÇAR
-COM OUTRAS PESSOAS.
+Tipo, podemos almoçar
+com outras pessoas.
 
 217
 00:08:16,830 --> 00:08:19,166
-CLARO.
-O QUE VOCÊ QUISER.
+Claro.
+O que você quiser.
 
 218
 00:08:19,249 --> 00:08:21,293
-MIA...
+Mia...
 
 219
 00:08:21,376 --> 00:08:23,754
-EU NÃO TENHO
-MUITOS AMIGOS HOMENS.
+Eu não tenho
+muitos amigos homens.
 
 220
 00:08:23,837 --> 00:08:24,880
-EU ENTENDO.
+Eu entendo.
 
 221
 00:08:24,963 --> 00:08:26,757
-É MAIS DIVERTIDO SAIR
-COM OS GAROTOS.
+É mais divertido sair
+com os garotos.
 
 222
 00:08:26,840 --> 00:08:28,675
-ME LIGA
-QUANDO A BRINCADEIRA ACABAR,
+Me liga
+quando a brincadeira acabar,
 
 223
 00:08:28,759 --> 00:08:29,760
-TUDO BEM?
+tudo bem?
 
 224
 00:08:38,477 --> 00:08:40,145
-PEGA ESSA COISA.
-EU NÃO QUERO.
+Pega essa coisa.
+Eu não quero.
 
 225
 00:08:40,229 --> 00:08:42,397
-E SE VOCÊ ESTIVESSE COM UM CARA
-E ELE QUISESSE TE DAR UM?
+E se você estivesse com um cara
+e ele quisesse te dar um?
 
 226
 00:08:42,481 --> 00:08:43,398
-ISSO NÃO VAI ACONTECER
+Isso não vai acontecer
 
 227
 00:08:43,482 --> 00:08:44,525
-PORQUE EU NÃO VOU FAZER SEXO
-ATÉ ME CASAR
+porque eu não vou fazer sexo
+até me casar
 
 228
 00:08:44,608 --> 00:08:45,609
-E EU NUNCA
-CASARIA COM ALGUÉM
+e eu nunca
+casaria com alguém
 
 229
 00:08:45,692 --> 00:08:47,945
-QUE QUISESSE TER
-ALGO ASSIM.
+que quisesse ter
+algo assim.
 
 230
 00:08:48,028 --> 00:08:48,946
-O QUE VOCÊ ESTÁ FAZENDO?
+O que você está fazendo?
 
 231
 00:08:49,029 --> 00:08:50,113
-TEMOS QUE ENCONTRAR UM JEITO
-DE DEVOLVER ISSO ESCONDIDO.
+Temos que encontrar um jeito
+de devolver isso escondido.
 
 232
 00:08:50,197 --> 00:08:51,323
-EU SÓ QUERO VER
-COMO FUNCIONA.
+Eu só quero ver
+como funciona.
 
 233
 00:08:51,406 --> 00:08:52,533
-FINJA QUE É UM ROBÔ.
+Finja que é um robô.
 
 234
 00:08:52,616 --> 00:08:55,118
 (LIGA O VIBRADOR,
-ZUMBIDO SUAVE)
+Zumbido suave)
 
 235
 00:08:55,202 --> 00:08:56,662
-EU NÃO ENTENDI.
-É SÓ ISSO QUE ELE FAZ?
+Eu não entendi.
+É só isso que ele faz?
 
 236
 00:08:56,745 --> 00:08:58,372
-COMO ISSO É UM BRINQUEDO SEXUAL?
+Como isso é um brinquedo sexual?
 
 237
 00:08:58,455 --> 00:09:00,791
-VOCÊ REALMENTE NÃO SABE?
+Você realmente não sabe?
 
 238
 00:09:03,627 --> 00:09:06,463
 (VIBRADOR CAI E BATE
-NO CHÃO)
+No chão)
 
 239
 00:09:07,673 --> 00:09:09,007
@@ -1106,48 +1106,48 @@ NO CHÃO)
 240
 00:09:12,636 --> 00:09:15,973
 JANE:
-AH, ISTO PERTENCE A VOCÊ?
+Ah, isto pertence a você?
 
 241
 00:09:20,894 --> 00:09:23,230
 ALLI E CLARE:
-É DELA.
+É dela.
 
 242
 00:09:23,313 --> 00:09:24,690
-VOCÊ TEM
-UM DESSES?
+Você tem
+um desses?
 
 243
 00:09:24,773 --> 00:09:26,066
 CLARE:
-ALLI!
+Alli!
 
 244
 00:09:26,149 --> 00:09:27,067
-IGNORE ELA.
+Ignore ela.
 
 245
 00:09:27,150 --> 00:09:28,735
-AH... NÃO ESSE MODELO.
+Ah... não esse modelo.
 
 246
 00:09:31,113 --> 00:09:33,115
-EI, SEXO SOLO É NORMAL.
+Ei, sexo solo é normal.
 
 247
 00:09:33,198 --> 00:09:35,409
-MUITA GENTE FAZ ISSO.
-NÃO PRECISA SE SENTIR CULPADA.
+Muita gente faz isso.
+Não precisa se sentir culpada.
 
 248
 00:09:41,290 --> 00:09:43,458
-VOCÊ JÁ...
-VOCÊ SABE?
+Você já...
+você sabe?
 
 249
 00:09:43,542 --> 00:09:45,252
-EU JÁ O QUÊ?
+Eu já o quê?
 
 250
 00:09:45,335 --> 00:09:47,171
@@ -1155,8 +1155,8 @@ EU JÁ O QUÊ?
 
 251
 00:09:47,254 --> 00:09:50,048
-ECAAA!
-POR QUE ALGUÉM FARIA ISSO?
+Ecaaa!
+Por que alguém faria isso?
 
 252
 00:09:50,132 --> 00:09:52,467
@@ -1165,122 +1165,122 @@ POR QUE ALGUÉM FARIA ISSO?
 253
 00:09:53,927 --> 00:09:55,762
 RILEY:
-UAU! CALMA COM O PESO.
+Uau! Calma com o peso.
 
 254
 00:09:55,846 --> 00:09:57,472
-NÃO QUERO TORCER NADA.
+Não quero torcer nada.
 
 255
 00:09:58,807 --> 00:10:01,101
-PRECISO ENTRAR EM FORMA
-PARA O CROSS COUNTRY.
+Preciso entrar em forma
+para o cross country.
 
 256
 00:10:01,185 --> 00:10:02,269
-QUERIA VER
-SE TODOS OS CARAS DO ESPORTE
+Queria ver
+se todos os caras do esporte
 
 257
 00:10:02,352 --> 00:10:04,313
-SÃO TÃO CHATOS
-QUANTO VOCÊ.
+são tão chatos
+quanto você.
 
 258
 00:10:04,396 --> 00:10:06,940
-ME DÁ MAIS OPORTUNIDADES
-DE TE DEIXAR COMENDO POEIRA.
+Me dá mais oportunidades
+de te deixar comendo poeira.
 
 259
 00:10:07,024 --> 00:10:10,527
-CARA, EU ESTAVA A UMA RAIZ
-DA VITÓRIA.
+Cara, eu estava a uma raiz
+da vitória.
 
 260
 00:10:10,611 --> 00:10:11,612
-VOCÊ SÓ PODE ESTAR BRINCANDO.
+Você só pode estar brincando.
 
 261
 00:10:11,695 --> 00:10:13,906
-EU NUNCA TE VI AQUI
-FORA DA AULA DE EDUCAÇÃO FÍSICA.
+Eu nunca te vi aqui
+fora da aula de educação física.
 
 262
 00:10:13,989 --> 00:10:16,742
-A MIA ESTAVA PEGANDO NO MEU PÉ.
-TINHA QUE DESCONTAR UM POUCO.
+A Mia estava pegando no meu pé.
+Tinha que descontar um pouco.
 
 263
 00:10:16,825 --> 00:10:18,619
-PENSEI EM COLOCAR ESSA ENERGIA
-NO TREINAMENTO.
+Pensei em colocar essa energia
+no treinamento.
 
 264
 00:10:18,702 --> 00:10:20,329
-TIPO, EU CONVIDEI ELA PARA SAIR
-ONTEM À NOITE, CERTO?
+Tipo, eu convidei ela para sair
+ontem à noite, certo?
 
 265
 00:10:20,412 --> 00:10:21,413
-MAS APARENTEMENTE NÃO CONTOU
+Mas aparentemente não contou
 
 266
 00:10:21,496 --> 00:10:23,165
-PORQUE NÃO ESTÁVAMOS SOZINHOS
-OU SEJA LÁ O QUE FOR.
+porque não estávamos sozinhos
+ou seja lá o que for.
 
 267
 00:10:23,248 --> 00:10:24,166
-MAS TUDO VALE A PENA
+Mas tudo vale a pena
 
 268
 00:10:24,249 --> 00:10:26,335
-PORQUE ELA É UMA
-MODELO SUPER GOSTOSA.
+porque ela é uma
+modelo super gostosa.
 
 269
 00:10:26,418 --> 00:10:27,711
-AH... EU ACHO.
+Ah... eu acho.
 
 270
 00:10:27,794 --> 00:10:30,214
-MAS RELACIONAMENTOS,
-VOCÊ SABE...
+Mas relacionamentos,
+você sabe...
 
 271
 00:10:30,297 --> 00:10:32,382
-NÃO TENHO CERTEZA
-SE PRECISO DESSE TRANSTORNO.
+Não tenho certeza
+se preciso desse transtorno.
 
 272
 00:10:36,845 --> 00:10:38,472
-EI, VOCÊ QUER LUTAR?
+Ei, você quer lutar?
 
 273
 00:10:38,555 --> 00:10:39,973
-VOCÊ GOSTA DE BOXE?
+Você gosta de boxe?
 
 274
 00:10:40,057 --> 00:10:41,350
-EU TENHO BOXE
-NO MEU VÍDEO GAME.
+Eu tenho boxe
+no meu vídeo game.
 
 275
 00:10:41,433 --> 00:10:42,559
-VOCÊ QUER SAIR DAQUI?
+Você quer sair daqui?
 
 276
 00:10:42,643 --> 00:10:44,144
-VOCÊ QUER DIZER MATAR AULA?
+Você quer dizer matar aula?
 
 277
 00:10:44,228 --> 00:10:45,437
-A MENOS QUE VOCÊ ESTEJA COM MEDO.
+A menos que você esteja com medo.
 
 278
 00:10:45,521 --> 00:10:47,606
-EI...
-EU NASCI PARA MATAR AULA.
+Ei...
+eu nasci para matar aula.
 
 279
 00:10:47,689 --> 00:10:49,066
@@ -1289,91 +1289,91 @@ PETER:
 
 280
 00:10:52,903 --> 00:10:53,987
-TIVE AULAS QUANDO CRIANÇA.
+Tive aulas quando criança.
 
 281
 00:10:54,071 --> 00:10:55,989
-MEU PAI ACHOU
-QUE ISSO ME FORTALECERIA.
+Meu pai achou
+que isso me fortaleceria.
 
 282
 00:10:56,073 --> 00:10:57,241
-QUALQUER AULA
-QUE MEU PAI ME LEVAVA
+Qualquer aula
+que meu pai me levava
 
 283
 00:10:57,324 --> 00:10:58,617
-ERA PARA ME TIRAR
-DE CASA.
+era para me tirar
+de casa.
 
 284
 00:10:58,700 --> 00:11:01,411
-ELE NÃO PODE SER TÃO TERRÍVEL,
-ESSE LUGAR É ANIMAL.
+Ele não pode ser tão terrível,
+esse lugar é animal.
 
 285
 00:11:01,495 --> 00:11:02,412
 É,
-ELE PAGA POR ESSE LUGAR
+ele paga por esse lugar
 
 286
 00:11:02,496 --> 00:11:04,331
-ESPECIFICAMENTE PARA ME MANTER
-LONGE DA CASA DELE.
+especificamente para me manter
+longe da casa dele.
 
 287
 00:11:04,414 --> 00:11:05,582
-OH, ISSO É DURO.
+Oh, isso é duro.
 
 288
 00:11:05,666 --> 00:11:07,709
-AHN, TEM SUAS VANTAGENS,
-EU ACHO.
+Ahn, tem suas vantagens,
+eu acho.
 
 289
 00:11:07,793 --> 00:11:10,504
-OH-HO!
-OH! CINCO A ZERO.
+Oh-ho!
+Oh! Cinco a zero.
 
 290
 00:11:10,587 --> 00:11:11,839
-TALVEZ VOCÊ DEVA
-SE ATENTAR À SINUCA
+Talvez você deva
+se atentar à sinuca
 
 291
 00:11:11,922 --> 00:11:12,965
-OU À CORRIDA.
+ou à corrida.
 
 292
 00:11:13,048 --> 00:11:14,716
-EU CONSIGO FAZER ISSO.
+Eu consigo fazer isso.
 
 293
 00:11:15,717 --> 00:11:17,177
-EU NÃO SEI,
-TALVEZ COM UM POUCO DE TREINAMENTO
+Eu não sei,
+talvez com um pouco de treinamento
 
 294
 00:11:17,261 --> 00:11:18,387
-DE UM ESPECIALISTA.
+de um especialista.
 
 295
 00:11:18,470 --> 00:11:19,471
-AH, É?
+Ah, é?
 
 296
 00:11:20,764 --> 00:11:23,058
-AQUI, VAMOS COMEÇAR
-COM O BÁSICO.
+Aqui, vamos começar
+com o básico.
 
 297
 00:11:23,141 --> 00:11:24,017
-AGORA VOCÊ FICA...
+Agora você fica...
 
 298
 00:11:24,101 --> 00:11:25,519
-COM OS PÉS
-NA LARGURA DOS OMBROS.
+Com os pés
+na largura dos ombros.
 
 299
 00:11:25,602 --> 00:11:26,854
@@ -1381,29 +1381,29 @@ OK.
 
 300
 00:11:26,937 --> 00:11:27,855
-TUDO BEM.
+Tudo bem.
 
 301
 00:11:27,938 --> 00:11:30,190
-AGORA MOVA SEU PÉ ESQUERDO
-PARA FRENTE.
+Agora mova seu pé esquerdo
+para frente.
 
 302
 00:11:30,274 --> 00:11:32,067
-LEMBRE-SE,
-MANTENHA SEUS QUADRIS ALINHADOS
+Lembre-se,
+mantenha seus quadris alinhados
 
 303
 00:11:32,150 --> 00:11:34,194
-COMO SEUS OMBROS.
+como seus ombros.
 
 304
 00:11:34,278 --> 00:11:36,238
-ENTÃO, TIPO... ASSIM?
+Então, tipo... assim?
 
 305
 00:11:37,447 --> 00:11:38,490
-OOH-HOO.
+Ooh-hoo.
 
 306
 00:11:40,868 --> 00:11:41,869
@@ -1416,27 +1416,27 @@ AMBOS:
 
 308
 00:11:46,832 --> 00:11:47,749
-VIU,
-É POR ISSO QUE VOCÊ ESTÁ PERDENDO.
+Viu,
+é por isso que você está perdendo.
 
 309
 00:11:47,833 --> 00:11:49,293
-VOCÊ TEM QUE MANTER AS MÃOS
-LEVANTADAS PERTO DO ROSTO.
+Você tem que manter as mãos
+levantadas perto do rosto.
 
 310
 00:11:51,712 --> 00:11:52,713
-MAIS PERTO.
+Mais perto.
 
 311
 00:11:52,796 --> 00:11:54,214
-ELAS TÊM QUE QUASE
-TOCAR SUA BOCHECHA.
+Elas têm que quase
+tocar sua bochecha.
 
 312
 00:11:57,718 --> 00:11:59,219
 PETER:
-UAU! CARA?!
+Uau! Cara?!
 
 313
 00:12:01,180 --> 00:12:02,389
@@ -1452,79 +1452,79 @@ UAU! CARA?!
 
 316
 00:12:16,236 --> 00:12:17,529
-EI. EU REALMENTE QUERIA
-TE VER.
+Ei. Eu realmente queria
+te ver.
 
 317
 00:12:17,613 --> 00:12:19,615
-O QUE ACONTECEU
-COM SEU NAMORADO?
+O que aconteceu
+com seu namorado?
 
 318
 00:12:19,698 --> 00:12:22,075
-EU ACHO QUE NÃO TE MOSTREI
-O QUANTO EU ESTOU A FIM DE VOCÊ.
+Eu acho que não te mostrei
+o quanto eu estou a fim de você.
 
 319
 00:12:22,159 --> 00:12:23,243
-UAU,
-NÃO CHUPE MUITO FORTE,
+Uau,
+não chupe muito forte,
 
 320
 00:12:23,327 --> 00:12:24,912
-ELA PRECISA DESSES PULMÕES
-PARA TORCER.
+ela precisa desses pulmões
+para torcer.
 
 321
 00:12:24,995 --> 00:12:27,581
 MIA:
 (GAGUEJA)
-O QUE VOCÊ...
+O que você...
 
 322
 00:12:29,875 --> 00:12:32,211
 (MEIO RI)
-O QUE DEU EM VOCÊ?
+O que deu em você?
 
 323
 00:12:32,294 --> 00:12:33,378
-EU SÓ PERCEBI...
+Eu só percebi...
 
 324
 00:12:33,462 --> 00:12:34,421
-EU ESTOU MEIO QUE PRONTO
-PARA SER OFICIAL,
+Eu estou meio que pronto
+para ser oficial,
 
 325
 00:12:34,505 --> 00:12:35,964
-SE VOCÊ ESTIVER.
+se você estiver.
 
 326
 00:12:36,048 --> 00:12:37,341
-VOCÊ QUER SAIR?
+Você quer sair?
 
 327
 00:12:37,424 --> 00:12:39,718
-TIPO AGORA?
-A AULA COMEÇA EM DEZ MINUTOS.
+Tipo agora?
+A aula começa em dez minutos.
 
 328
 00:12:39,801 --> 00:12:41,845
-MAS PODEMOS SAIR
-PARA ALMOÇAR.
+Mas podemos sair
+para almoçar.
 
 329
 00:12:41,929 --> 00:12:43,430
-PARECE BOM.
+Parece bom.
 
 330
 00:12:45,224 --> 00:12:47,184
-VOCÊ TEM CERTEZA QUE ESTÁ BEM?
+Você tem certeza que está bem?
 
 331
 00:12:47,267 --> 00:12:49,728
-UM CARA NÃO PODE BEIJAR
-SUA NOVA NAMORADA?
+Um cara não pode beijar
+sua nova namorada?
 
 332
 00:12:49,811 --> 00:12:51,897
@@ -1537,12 +1537,12 @@ OK.
 
 334
 00:13:04,284 --> 00:13:07,204
-O "I" INDICA
-UM NÚMERO IMAGINÁRIO.
+O "i" indica
+um número imaginário.
 
 335
 00:13:07,287 --> 00:13:09,289
-OBRIGADO, CONNOR.
+Obrigado, Connor.
 
 336
 00:13:11,291 --> 00:13:13,460
@@ -1550,17 +1550,17 @@ OBRIGADO, CONNOR.
 
 337
 00:13:25,639 --> 00:13:27,015
-SRTA. EDWARDS,
-VOCÊ SABE A POLÍTICA DA ESCOLA
+Srta. Edwards,
+você sabe a política da escola
 
 338
 00:13:27,099 --> 00:13:29,142
-SOBRE CELULARES,
-CERTO?
+sobre celulares,
+certo?
 
 339
 00:13:31,353 --> 00:13:33,105
-EU NÃO TENHO UM CELULAR, SENHOR.
+Eu não tenho um celular, senhor.
 
 340
 00:13:33,188 --> 00:13:34,815
@@ -1568,8 +1568,8 @@ EU NÃO TENHO UM CELULAR, SENHOR.
 
 341
 00:13:42,030 --> 00:13:43,365
-BEM,
-ENTÃO O QUE É...
+Bem,
+então o que é...
 
 342
 00:13:43,448 --> 00:13:44,449
@@ -1578,18 +1578,18 @@ TURMA:
 
 343
 00:13:46,368 --> 00:13:48,912
-É UM ROBÔ
-PARA O NOSSO PROJETO.
+É um robô
+para o nosso projeto.
 
 344
 00:13:49,913 --> 00:13:51,123
-QUANDO VOCÊ ACHA
-QUE EU NASCI?
+Quando você acha
+que eu nasci?
 
 345
 00:13:52,749 --> 00:13:54,543
-DEPENDE.
-QUANTOS ANOS VOCÊ TEM?
+Depende.
+Quantos anos você tem?
 
 346
 00:13:54,626 --> 00:13:56,003
@@ -1598,88 +1598,88 @@ TURMA:
 
 347
 00:13:59,006 --> 00:14:00,591
-ELES PASSAM PELA LÂMPADA,
-ALIMENTANDO-A,
+Eles passam pela lâmpada,
+alimentando-a,
 
 348
 00:14:00,674 --> 00:14:02,342
-E DEPOIS PARA O ZINCO
-DO OUTRO LADO,
+e depois para o zinco
+do outro lado,
 
 349
 00:14:02,426 --> 00:14:04,428
-PARA REINICIAR A REAÇÃO.
+para reiniciar a reação.
 
 350
 00:14:04,511 --> 00:14:07,556
-UM, ISSO SE REPETE,
-CRIANDO UMA CORRENTE.
+Um, isso se repete,
+criando uma corrente.
 
 351
 00:14:08,849 --> 00:14:11,768
-OBRIGADA.
-ISSO FOI REVELADOR.
+Obrigada.
+Isso foi revelador.
 
 352
 00:14:11,852 --> 00:14:14,938
-E AGORA VEMOS O POTENCIAL
-PARA FONTES DE ENERGIA ALTERNATIVAS.
+E agora vemos o potencial
+para fontes de energia alternativas.
 
 353
 00:14:15,022 --> 00:14:17,274
-TALVEZ UM DIA
-UM CAMPO DE BATATAS
+Talvez um dia
+um campo de batatas
 
 354
 00:14:17,357 --> 00:14:19,651
-POSSA SER UMA FONTE IMPORTANTE
-DE ELETRICIDADE.
+possa ser uma fonte importante
+de eletricidade.
 
 355
 00:14:19,735 --> 00:14:21,028
-COISA EMPOLGANTE!
+Coisa empolgante!
 
 356
 00:14:22,029 --> 00:14:25,365
-TUDO BEM, SR. STONE.
-SR. STAVROS.
+Tudo bem, Sr. Stone.
+Sr. Stavros.
 
 357
 00:14:28,869 --> 00:14:30,746
-VOCÊS TÊM CERCA DE UM MINUTO
-ATÉ O SINAL.
+Vocês têm cerca de um minuto
+até o sinal.
 
 358
 00:14:30,829 --> 00:14:32,789
-ENTÃO VÃO PARA A PARTE BOA.
+Então vão para a parte boa.
 
 359
 00:14:32,873 --> 00:14:34,208
-TUDO BEM.
+Tudo bem.
 
 360
 00:14:34,833 --> 00:14:38,128
-AH, O PICLES É IMPREGNADO
-COM CLORETO DE SÓDIO,
+Ah, o picles é impregnado
+com cloreto de sódio,
 
 361
 00:14:38,212 --> 00:14:40,631
-ENTÃO, QUANDO A ELETRICIDADE
-PASSA PELO PICLES,
+então, quando a eletricidade
+passa pelo picles,
 
 362
 00:14:40,714 --> 00:14:43,425
-ELA EXCITA OS ÍONS DE SÓDIO.
+ela excita os íons de sódio.
 
 363
 00:14:44,051 --> 00:14:46,887
-QUANDO OS ELÉTRONS VOLTAM
-PARA UMA ÓRBITA ESTÁVEL,
+Quando os elétrons voltam
+para uma órbita estável,
 
 364
 00:14:46,970 --> 00:14:49,765
-O SÓDIO EMITE
-UMA LUZ AMARELA...
+o sódio emite
+uma luz amarela...
 
 365
 00:14:49,848 --> 00:14:50,349
@@ -1687,13 +1687,13 @@ E...
 
 366
 00:14:51,475 --> 00:14:52,893
-O PICLES BRILHA.
+O picles brilha.
 
 367
 00:14:54,186 --> 00:14:56,855
 DEREK:
-HA! O RILEY FEZ O PICLES
-DO PETER BRILHAR.
+Ha! O Riley fez o picles
+do Peter brilhar.
 
 368
 00:14:56,939 --> 00:14:58,357
@@ -1707,135 +1707,135 @@ TURMA:
 370
 00:15:04,571 --> 00:15:05,864
 BINCE:
-AMANHÃ? MAIS...
+Amanhã? Mais...
 
 371
 00:15:05,948 --> 00:15:07,366
 PETER:
-CARA...
+Cara...
 
 372
 00:15:07,449 --> 00:15:09,117
-TALVEZ DEVEMOS CONVERSAR.
+Talvez devemos conversar.
 
 373
 00:15:09,201 --> 00:15:10,744
-EU NÃO TENHO
-NADA A DIZER PARA VOCÊ.
+Eu não tenho
+nada a dizer para você.
 
 374
 00:15:16,583 --> 00:15:19,336
 SHEP:
-AGORA, NÃO HÁ NENHUMA POLÍTICA ESCOLAR
-PARA COBRIR ESSE CASO,
+Agora, não há nenhuma política escolar
+para cobrir esse caso,
 
 375
 00:15:19,419 --> 00:15:20,587
-ENTÃO, A BOA NOTÍCIA?
+então, a boa notícia?
 
 376
 00:15:20,671 --> 00:15:24,132
-TODOS PODEMOS DEIXAR ESSE INCIDENTE
-PARA TRÁS.
+Todos podemos deixar esse incidente
+para trás.
 
 377
 00:15:24,216 --> 00:15:26,218
-MINHA FILHA PEGA ESSA SUJEIRA
+Minha filha pega essa sujeira
 
 378
 00:15:26,301 --> 00:15:28,804
-E ESPERAM QUE A GENTE
-ESQUEÇA ISSO?
+e esperam que a gente
+esqueça isso?
 
 379
 00:15:28,887 --> 00:15:29,847
-EU QUERO SABER QUE ALUNOS
+Eu quero saber que alunos
 
 380
 00:15:29,930 --> 00:15:31,682
-TRARIAM ALGO ASSIM
-PARA A ESCOLA!
+trariam algo assim
+para a escola!
 
 381
 00:15:31,765 --> 00:15:33,851
-NÃO É SEU?
+Não é seu?
 
 382
 00:15:33,934 --> 00:15:35,727
 (GAGUEJA DESCONCERTADA)
-CLARO QUE... NÃO É MEU!
+Claro que... não é meu!
 
 383
 00:15:35,811 --> 00:15:37,229
-OH, PELO AMOR DE DEUS!
+Oh, pelo amor de Deus!
 
 384
 00:15:46,029 --> 00:15:47,030
-EU, HUM...
+Eu, hum...
 
 385
 00:15:48,282 --> 00:15:51,118
-EU COMPREI.
-É MEU.
+Eu comprei.
+É meu.
 
 386
 00:15:52,119 --> 00:15:56,290
-PARECE QUE VOCÊS DUAS
-TÊM MUITO O QUE CONVERSAR.
+Parece que vocês duas
+têm muito o que conversar.
 
 387
 00:16:01,795 --> 00:16:02,796
-VAMOS.
+Vamos.
 
 388
 00:16:11,638 --> 00:16:12,723
-MÃE, POR QUE VOCÊ
-NÃO OLHA PARA MIM?
+Mãe, por que você
+não olha para mim?
 
 389
 00:16:12,806 --> 00:16:16,226
-EU NÃO QUERO
-DISCUTIR ISSO AGORA.
+Eu não quero
+discutir isso agora.
 
 390
 00:16:16,310 --> 00:16:17,311
-ME DESCULPE.
+Me desculpe.
 
 391
 00:16:18,937 --> 00:16:20,647
-VOCÊ NÃO ESTÁ FAZENDO SEXO,
-ESTÁ?
+Você não está fazendo sexo,
+está?
 
 392
 00:16:20,731 --> 00:16:21,732
-CLARO QUE NÃO.
+Claro que não.
 
 393
 00:16:21,815 --> 00:16:22,774
-ENTÃO POR QUE VOCÊ
-ESTARIA INTERESSADA
+Então por que você
+estaria interessada
 
 394
 00:16:22,858 --> 00:16:24,318
-EM UMA COISA DESSAS?
+em uma coisa dessas?
 
 395
 00:16:24,401 --> 00:16:26,403
-EU MAL SEI PARA QUE SERVE,
+Eu mal sei para que serve,
 
 396
 00:16:26,486 --> 00:16:28,780
-MAS TODO MUNDO NA ESCOLA SABE.
+mas todo mundo na escola sabe.
 
 397
 00:16:28,864 --> 00:16:32,367
-EU ESTOU CANSADA DE SER
-A DIFERENTE.
+Eu estou cansada de ser
+a diferente.
 
 398
 00:16:35,537 --> 00:16:37,164
-HORA DE VOCÊ
-VOLTAR PARA A AULA.
+Hora de você
+voltar para a aula.
 
 399
 00:16:50,093 --> 00:16:51,428
@@ -1844,54 +1844,54 @@ VOLTAR PARA A AULA.
 400
 00:16:54,765 --> 00:16:57,434
 PETER:
-ENTÃO VOCÊ ESTÁ BEM EM SERMOS
-MAIS OFICIAIS AGORA?
+Então você está bem em sermos
+mais oficiais agora?
 
 401
 00:16:57,518 --> 00:16:59,603
 MIA:
-CLARO. SE VOCÊ NÃO FOR
-MUDAR DE IDEIA NOVAMENTE.
+Claro. Se você não for
+mudar de ideia novamente.
 
 402
 00:16:59,686 --> 00:17:00,687
-EU NÃO VOU.
+Eu não vou.
 
 403
 00:17:00,771 --> 00:17:02,523
-E SE SEU NAMORADO
-NÃO SE IMPORTAR...
+E se seu namorado
+não se importar...
 
 404
 00:17:02,606 --> 00:17:03,607
-ECA!
+Eca!
 
 405
 00:17:04,858 --> 00:17:06,109
-O QUÊ?
+O quê?
 
 406
 00:17:06,193 --> 00:17:07,778
-ME DESCULPE,
-EU SÓ ESTAVA BRINCANDO.
+Me desculpe,
+eu só estava brincando.
 
 407
 00:17:07,861 --> 00:17:10,405
-EU SEI,
-É SÓ QUE...
+Eu sei,
+é só que...
 
 408
 00:17:10,489 --> 00:17:12,824
-O RILEY MEIO QUE ME BEIJOU.
+O Riley meio que me beijou.
 
 409
 00:17:14,701 --> 00:17:17,162
-ESPERE, O RILEY DO FUTEBOL?
-TIPO...
+Espere, o Riley do futebol?
+Tipo...
 
 410
 00:17:17,246 --> 00:17:18,622
-NOS LÁBIOS?
+Nos lábios?
 
 411
 00:17:18,705 --> 00:17:19,706
@@ -1899,54 +1899,54 @@ NOS LÁBIOS?
 
 412
 00:17:20,707 --> 00:17:22,584
-VOCÊ FALOU
-COM ELE DESDE ENTÃO?
+Você falou
+com ele desde então?
 
 413
 00:17:22,668 --> 00:17:23,961
-NÃO, E EU CONTINUO ME PERGUNTANDO
+Não, e eu continuo me perguntando
 
 414
 00:17:24,044 --> 00:17:26,922
-O QUE EU FIZ
-PARA DAR A ENTENDER A ELE.
+o que eu fiz
+para dar a entender a ele.
 
 415
 00:17:27,005 --> 00:17:30,092
-TALVEZ NÃO SEJA SOBRE VOCÊ,
-TALVEZ SEJA SOBRE O RILEY.
+Talvez não seja sobre você,
+talvez seja sobre o Riley.
 
 416
 00:17:30,175 --> 00:17:31,593
-O QUE TEM ELE?
+O que tem ele?
 
 417
 00:17:31,677 --> 00:17:34,304
-VOCÊ GOSTAVA DE SER AMIGA DELE,
-CERTO?
+Você gostava de ser amiga dele,
+certo?
 
 418
 00:17:34,388 --> 00:17:36,557
-ISSO NÃO DEVERIA MUDAR
-PORQUE ELE É GAY.
+Isso não deveria mudar
+porque ele é gay.
 
 419
 00:17:36,640 --> 00:17:38,642
-TALVEZ ELE PRECISE QUE VOCÊ
-SEJA UM AMIGO.
+Talvez ele precise que você
+seja um amigo.
 
 420
 00:17:38,725 --> 00:17:39,726
-MM.
+Mm.
 
 421
 00:17:41,270 --> 00:17:42,271
-EU ACHO.
+Eu acho.
 
 422
 00:17:44,565 --> 00:17:48,360
-ENTÃO, SE SOMOS OFICIAIS,
-EU ACHO QUE DEMONSTRAÇÕES PÚBLICAS DE AFETO ESTÃO OK?
+Então, se somos oficiais,
+eu acho que demonstrações públicas de afeto estão OK?
 
 423
 00:17:48,443 --> 00:17:49,945
@@ -1958,47 +1958,47 @@ EU ACHO QUE DEMONSTRAÇÕES PÚBLICAS DE AFETO ESTÃO OK?
 
 425
 00:18:02,708 --> 00:18:05,752
-VOCÊ NÃO É UMA PESSOA RUIM,
-CLARE.
+Você não é uma pessoa ruim,
+Clare.
 
 426
 00:18:12,759 --> 00:18:15,596
-ME DESCULPE
-SE EU REAGI MAL.
+Me desculpe
+se eu reagi mal.
 
 427
 00:18:15,679 --> 00:18:18,432
-DEPOIS DO QUE ACONTECEU
-COM A DARCY,
+Depois do que aconteceu
+com a Darcy,
 
 428
 00:18:18,515 --> 00:18:21,185
 (SUSPIRA)
-EU ME PREOCUPO COM VOCÊS, GAROTAS.
+Eu me preocupo com vocês, garotas.
 
 429
 00:18:22,186 --> 00:18:25,856
-MAS VOCÊ NÃO ESTÁ ME PROTEGENDO
-AO NÃO FALAR SOBRE ISSO.
+Mas você não está me protegendo
+ao não falar sobre isso.
 
 430
 00:18:25,939 --> 00:18:31,111
-ACHO QUE EU NUNCA ESPEREI QUE VOCÊ
-SE INTERESSASSE POR BRINQUEDOS SEXUAIS.
+Acho que eu nunca esperei que você
+se interessasse por brinquedos sexuais.
 
 431
 00:18:32,279 --> 00:18:34,448
-MAS EU NÃO ESTOU.
-EU SÓ...
+Mas eu não estou.
+Eu só...
 
 432
 00:18:35,449 --> 00:18:37,451
-NÃO EM USÁ-LOS.
+Não em usá-los.
 
 433
 00:18:39,119 --> 00:18:41,538
-MAS EU ESTOU CURIOSA
-SOBRE OUTRAS COISAS.
+Mas eu estou curiosa
+sobre outras coisas.
 
 434
 00:18:43,582 --> 00:18:44,583
@@ -2006,69 +2006,69 @@ OK.
 
 435
 00:18:45,626 --> 00:18:48,337
-ENTÃO VAMOS FALAR SOBRE ELAS.
+Então vamos falar sobre elas.
 
 436
 00:19:01,308 --> 00:19:03,477
-EI, CARA,
-ESTÁ TUDO BEM.
+Ei, cara,
+está tudo bem.
 
 437
 00:19:04,603 --> 00:19:06,063
-AQUELA COISA DO OUTRO DIA,
-ESTÁ TUDO BEM.
+Aquela coisa do outro dia,
+está tudo bem.
 
 438
 00:19:07,064 --> 00:19:08,690
-QUER DIZER, EU NÃO ESTOU A FIM DE VOCÊ
-DESSE JEITO,
+Quer dizer, eu não estou a fim de você
+desse jeito,
 
 439
 00:19:08,774 --> 00:19:09,691
-MAS, VOCÊ SABE,
+mas, você sabe,
 
 440
 00:19:09,775 --> 00:19:11,985
-EU GOSTO DE SAIR COM VOCÊ,
-ENTÃO...
+eu gosto de sair com você,
+então...
 
 441
 00:19:12,069 --> 00:19:15,322
-SE VOCÊ É GAY,
-ESTÁ TUDO BEM PARA MIM.
+Se você é gay,
+está tudo bem para mim.
 
 442
 00:19:15,405 --> 00:19:18,242
-EU NÃO SEI
-DO QUE VOCÊ ESTÁ FALANDO.
+Eu não sei
+do que você está falando.
 
 443
 00:19:18,325 --> 00:19:21,161
-NA MINHA CASA?
-O BEIJO?
+Na minha casa?
+O beijo?
 
 444
 00:19:22,663 --> 00:19:24,998
-NADA ACONTECEU, CARA.
-EU SOU HÉTERO.
+Nada aconteceu, cara.
+Eu sou hétero.
 
 445
 00:19:26,875 --> 00:19:28,252
-TALVEZ VOCÊ DEVA CONVERSAR
-COM ALGUÉM.
+Talvez você deva conversar
+com alguém.
 
 446
 00:19:28,335 --> 00:19:30,754
-MINHA MÃE ESTAVA DIZENDO...
-EU TE DISSE!
+Minha mãe estava dizendo...
+eu te disse!
 
 447
 00:19:30,838 --> 00:19:32,965
-NADA ACONTECEU!
+Nada aconteceu!
 
 448
 00:19:33,048 --> 00:19:34,466
-ENTENDEU?!
+Entendeu?!
 (SOCA O ARMÁRIO)
 
 449
@@ -2077,98 +2077,98 @@ ENTENDEU?!
 
 450
 00:19:46,562 --> 00:19:47,312
-ADIVINHA?!
+Adivinha?!
 
 451
 00:19:47,396 --> 00:19:51,066
-TEM UMA POSTAGEM SOBRE VOCÊ
-NO ANTI-FOFOCA.
+Tem uma postagem sobre você
+no anti-fofoca.
 
 452
 00:19:51,149 --> 00:19:53,110
-COMO FOI
-COM A UNIDADE PARENTAL?
+Como foi
+com a unidade parental?
 
 453
 00:19:53,193 --> 00:19:54,570
-MINHA MÃE RESPONDEU
-A MAIORIA DAS MINHAS PERGUNTAS.
+Minha mãe respondeu
+a maioria das minhas perguntas.
 
 454
 00:19:54,653 --> 00:19:55,737
-FOI INFORMATIVO.
+Foi informativo.
 
 455
 00:19:55,821 --> 00:19:57,072
-E DESCONCERTANTE?
+E desconcertante?
 
 456
 00:19:58,073 --> 00:19:59,283
-SEM DÚVIDA.
+Sem dúvida.
 
 457
 00:19:59,366 --> 00:20:01,743
-MINHA MÃE NUNCA CONVERSARIA COMIGO
-SOBRE ESSAS COISAS.
+Minha mãe nunca conversaria comigo
+sobre essas coisas.
 
 458
 00:20:01,827 --> 00:20:03,161
-NUNCA.
+Nunca.
 
 459
 00:20:03,245 --> 00:20:06,331
-VOCÊ REALMENTE NUNCA,
-VOCÊ SABE...?
+Você realmente nunca,
+você sabe...?
 
 460
 00:20:07,332 --> 00:20:09,126
-EU ACHO QUE ISSO É ALGO
-QUE SÓ EU PRECISO SABER.
+Eu acho que isso é algo
+que só eu preciso saber.
 
 461
 00:20:09,209 --> 00:20:10,419
-SE NÃO HÁ NADA DE ERRADO
-EM FAZER ISSO,
+Se não há nada de errado
+em fazer isso,
 
 462
 00:20:10,502 --> 00:20:13,172
-ENTÃO POR QUE NÃO PODEMOS
-FALAR SOBRE ISSO?
+então por que não podemos
+falar sobre isso?
 
 463
 00:20:13,255 --> 00:20:14,590
-EU NÃO SEI.
+Eu não sei.
 
 464
 00:20:14,673 --> 00:20:17,342
-COMEÇANDO COM BRINQUEDOS SEXUAIS CEDO,
-PEQUENA EDWARDS?
+Começando com brinquedos sexuais cedo,
+pequena Edwards?
 
 465
 00:20:17,426 --> 00:20:19,636
-O QUE JESUS DIRIA?
+O que Jesus diria?
 
 466
 00:20:19,720 --> 00:20:20,804
-QUE A MASTURBAÇÃO É NORMAL
+Que a masturbação é normal
 
 467
 00:20:20,888 --> 00:20:24,016
-E NINGUÉM DEVERIA
-SE ENVERGONHAR DISSO.
+e ninguém deveria
+se envergonhar disso.
 
 468
 00:20:24,099 --> 00:20:25,392
-SÉRIO.
+Sério.
 
 469
 00:20:26,393 --> 00:20:28,061
-E, SE VOCÊ TENTASSE DE VEZ EM QUANDO,
+E, se você tentasse de vez em quando,
 
 470
 00:20:28,145 --> 00:20:29,855
-TALVEZ VOCÊ NÃO SERIA
-TÃO MÁ.
+talvez você não seria
+tão má.
 
 471
 00:20:29,938 --> 00:20:31,648
@@ -2178,36 +2178,36 @@ ALUNOS:
 472
 00:20:37,696 --> 00:20:39,698
 ANÚNCIO:
-ATENÇÃO, ALUNOS...
+Atenção, alunos...
 
 473
 00:20:41,617 --> 00:20:43,410
 BRUCE:
-VAI DAR UMA CORRIDINHA,
-É?
+Vai dar uma corridinha,
+é?
 
 474
 00:20:43,493 --> 00:20:45,287
-UM PASSEIO PELO BOSQUE?
+Um passeio pelo bosque?
 
 475
 00:20:45,370 --> 00:20:46,288
-BEM,
-É, EU VOU.
+Bem,
+é, eu vou.
 
 476
 00:20:46,371 --> 00:20:47,206
-ME MANTÉM EM FORMA
-PARA O FUTEBOL,
+Me mantém em forma
+para o futebol,
 
 477
 00:20:47,289 --> 00:20:49,499
-PARA QUE EU POSSA COMPENSAR
-TODOS OS SEUS FUMBLES.
+para que eu possa compensar
+todos os seus fumbles.
 
 478
 00:20:49,583 --> 00:20:51,001
-OH, MANDOU BEM.
+Oh, mandou bem.
 
 479
 00:20:51,084 --> 00:20:52,294
@@ -2215,59 +2215,59 @@ OH, MANDOU BEM.
 
 480
 00:20:52,377 --> 00:20:54,880
-ENTÃO EU DECIDI
-FAZER O TESTE.
+Então eu decidi
+fazer o teste.
 
 481
 00:20:56,632 --> 00:20:58,342
-ALGUMA DICA?
+Alguma dica?
 
 482
 00:20:58,425 --> 00:21:00,135
-É. CORRA RÁPIDO.
+É. Corra rápido.
 
 483
 00:21:01,136 --> 00:21:02,554
-TUDO BEM.
+Tudo bem.
 
 484
 00:21:02,638 --> 00:21:05,224
-BEM, SE VOCÊ OUVIR
-ALGUM PASSO ATRÁS DE VOCÊ,
+Bem, se você ouvir
+algum passo atrás de você,
 
 485
 00:21:05,307 --> 00:21:06,725
-TOME CUIDADO.
+tome cuidado.
 
 486
 00:21:06,808 --> 00:21:07,809
-FAÇA O TESTE SE QUISER,
+Faça o teste se quiser,
 
 487
 00:21:07,893 --> 00:21:10,354
-MAS NÃO FIQUE ME SEGUINDO
-SORRATEIRAMENTE NO BOSQUE,
+mas não fique me seguindo
+sorrateiramente no bosque,
 
 488
 00:21:10,437 --> 00:21:11,939
-TUDO BEM, BICHA?
+tudo bem, bicha?
 
 489
 00:21:12,022 --> 00:21:13,565
-EI,
-VOCÊ É QUEM ESTÁ...
+Ei,
+você é quem está...
 
 490
 00:21:17,277 --> 00:21:19,530
-QUEM VAI COMER MINHA POEIRA
-DE QUALQUER JEITO,
+Quem vai comer minha poeira
+de qualquer jeito,
 
 491
 00:21:19,613 --> 00:21:21,281
-ENTÃO NEM
-SE PREOCUPE COM ISSO.
+então nem
+se preocupe com isso.
 
 492
 00:21:23,325 --> 00:21:26,203
-TUDO BEM.
-TE VEJO LÁ.
+Tudo bem.
+Te vejo lá.

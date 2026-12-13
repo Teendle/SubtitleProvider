@@ -4,7 +4,7 @@
 
 2
 00:00:09,977 --> 00:00:12,813
-Katie:
+KATIE:
 Nossa... Este lugar
 não é lindo?
 
@@ -50,7 +50,7 @@ para o baile com a gente.
 
 12
 00:00:43,510 --> 00:00:44,428
-Adam:
+ADAM:
 É, e o problema dela não é
 
 13
@@ -349,12 +349,12 @@ baixo zum-zum de conversa)
 
 78
 00:03:33,013 --> 00:03:34,848
-Eli:
+ELI:
 Mais pão?
 
 79
 00:03:36,016 --> 00:03:39,019
-Adam:
+ADAM:
 Não comam tudo.
 
 80
@@ -446,18 +446,18 @@ namorado.
 
 100
 00:04:42,041 --> 00:04:45,753
-Anya:
+ANYA:
 Hã... ei, pessoal,
 tenho uma surpresa para nós.
 
 101
 00:04:47,504 --> 00:04:49,131
-Amigos:
+AMIGOS:
 Ei! Holly J!
 
 102
 00:04:49,214 --> 00:04:50,466
-Holly J: (No tablet)
+HOLLY J: (No tablet)
 Feliz baile, pessoal!
 
 103
@@ -466,7 +466,7 @@ Feliz baile!
 
 104
 00:04:51,592 --> 00:04:53,260
-Sav:
+SAV:
 Como está se sentindo com o novo rim,
 Holly J?
 
@@ -492,12 +492,12 @@ o banner está torto.
 
 109
 00:05:04,647 --> 00:05:05,856
-Anya:
+ANYA:
 Ah, hã...
 
 110
 00:05:05,939 --> 00:05:07,816
-Holly J:
+HOLLY J:
 Brincadeira.
 Está tudo perfeito.
 
@@ -521,7 +521,7 @@ Desculpe, Holly J.
 
 115
 00:05:13,489 --> 00:05:14,740
-Holly J:
+HOLLY J:
 Tudo bem.
 
 116
@@ -530,13 +530,13 @@ Eu sobrevivo.
 
 117
 00:05:16,283 --> 00:05:18,327
-Anya:
+ANYA:
 Holly J, você recebeu
 as flores que eu enviei?
 
 118
 00:05:18,410 --> 00:05:19,411
-Holly J:
+HOLLY J:
 Recebi.
 
 119
@@ -731,7 +731,7 @@ Ou matado alguém.
 
 161
 00:07:36,924 --> 00:07:39,259
-Drew:
+DREW:
 Está vendo?
 Ela está tentando.
 
@@ -897,13 +897,13 @@ Eu... te vejo mais tarde.
 
 197
 00:09:23,697 --> 00:09:25,616
-Sav:
+SAV:
 A escola fica meio romântica
 quando está vazia, né?
 
 198
 00:09:25,699 --> 00:09:28,243
-Srta. Oh:
+SRTA. OH:
 Acho que sim.
 As coroas estão aqui dentro?
 
@@ -970,7 +970,7 @@ quando está vazia.
 
 213
 00:10:19,253 --> 00:10:21,839
-Bianca:
+BIANCA:
 Ei, obrigada por tudo isso.
 
 214
@@ -1037,7 +1037,7 @@ Fique comigo, por favor.
 
 228
 00:11:02,796 --> 00:11:04,131
-Bianca:
+BIANCA:
 Vince, podemos conversar sobre
 isso mais tarde.
 
@@ -1088,22 +1088,22 @@ Drew!
 
 240
 00:11:28,656 --> 00:11:30,074
-Multidão:
+MULTIDÃO:
 Ohh!
 
 241
 00:11:30,157 --> 00:11:31,617
-Katie:
+KATIE:
 Drew!
 
 242
 00:11:31,700 --> 00:11:33,494
-Vince:
+VINCE:
 Ungh!
 
 243
 00:11:33,577 --> 00:11:34,578
-Drew:
+DREW:
 Ungh!
 
 244
@@ -1141,7 +1141,7 @@ Agora, saia daqui!
 
 252
 00:12:03,232 --> 00:12:04,650
-Acompanhante:
+ACOMPANHANTE:
 Por favor, mantenham a calma!
 
 253
@@ -1151,7 +1151,7 @@ A polícia está a caminho.
 
 254
 00:12:06,235 --> 00:12:07,277
-Drew:
+DREW:
 Katie?!
 
 255
@@ -1160,7 +1160,7 @@ Katie!
 
 256
 00:12:12,700 --> 00:12:13,909
-Katie:
+KATIE:
 Estou bem.
 Estou bem.
 
@@ -1170,7 +1170,7 @@ Pessoal!
 
 258
 00:12:16,787 --> 00:12:18,330
-Drew:
+DREW:
 Ah, Adam!
 
 259
@@ -1197,17 +1197,17 @@ um pouco de espaço.
 
 264
 00:12:26,422 --> 00:12:29,008
-Katie:
+KATIE:
 Drew, me dê alguma coisa!
 
 265
 00:12:29,091 --> 00:12:30,175
-Drew:
+DREW:
 Aqui.
 
 266
 00:12:30,259 --> 00:12:32,094
-Adam:
+ADAM:
 Ai!
 
 267
@@ -1221,7 +1221,7 @@ Preciso fazer isso.
 
 269
 00:12:44,189 --> 00:12:45,357
-Drew:
+DREW:
 Bianca, o que você está fazendo?
 
 270
@@ -1235,18 +1235,18 @@ Aggghhhhhhhh!
 
 272
 00:12:48,360 --> 00:12:51,822
-Katie:
+KATIE:
 Isso vai estancar o sangramento
 até a ambulância chegar.
 
 273
 00:12:51,905 --> 00:12:54,116
-Adam:
+ADAM:
 (Choramingando)
 
 274
 00:12:54,199 --> 00:12:55,617
-Drew:
+DREW:
 Adam...
 
 275
@@ -1271,12 +1271,12 @@ Acho que é você.
 
 280
 00:13:15,554 --> 00:13:17,389
-Ambos:
+AMBOS:
 Ai meu Deus.
 
 281
 00:13:17,473 --> 00:13:18,891
-Paramédico:
+PARAMÉDICO:
 Vítima de tiro,
 dezesseis anos.
 
@@ -1310,7 +1310,7 @@ Você vai com ele?
 
 288
 00:13:29,693 --> 00:13:31,028
-Drew:
+DREW:
 Ei!
 
 289
@@ -1335,7 +1335,7 @@ tá?
 
 293
 00:13:52,508 --> 00:13:53,258
-Katie:
+KATIE:
 Onde você vai?
 
 294
@@ -1592,7 +1592,7 @@ Aqui.
 
 350
 00:16:42,136 --> 00:16:44,513
-Clare:
+CLARE:
 Doeu quando você levou um tiro?
 
 351
@@ -1617,7 +1617,7 @@ quando eu tirar a camisa.
 
 355
 00:16:55,024 --> 00:16:56,025
-Ambos:
+AMBOS:
 (Riem)
 
 356
@@ -1626,8 +1626,8 @@ Filho?!
 
 357
 00:17:00,029 --> 00:17:01,572
-Adam: Mãe!
-Sra. Torres: Filho!
+ADAM: Mãe!
+SRA. TORRES: Filho!
 
 358
 00:17:01,655 --> 00:17:03,449
@@ -1747,13 +1747,13 @@ conversa policial no rádio)
 
 385
 00:18:49,221 --> 00:18:51,223
-Drew:
+DREW:
 Ah, me desculpe, me desculpe, me desculpe,
 irmãozinho.
 
 386
 00:18:51,307 --> 00:18:53,309
-Adam:
+ADAM:
 Ai! Cuidado,
 ainda está doendo muito.
 
@@ -1773,7 +1773,7 @@ A culpa é toda minha.
 
 390
 00:18:58,981 --> 00:19:00,149
-Audra:
+AUDRA:
 A culpa não é toda dela?
 
 391
@@ -1814,7 +1814,7 @@ Obrigada.
 
 399
 00:19:46,445 --> 00:19:49,531
-Srta. Oh:
+SRTA. OH:
 Eu carreguei um modelador molecular,
 um mapa do céu,
 
@@ -1834,7 +1834,7 @@ Spalding.
 
 403
 00:19:54,203 --> 00:19:55,829
-Alli:
+ALLI:
 Obrigada, Srta. Oh.
 
 404

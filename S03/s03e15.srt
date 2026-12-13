@@ -1,11 +1,11 @@
 1
 00:00:02,377 --> 00:00:04,129
-Craig:
+CRAIG:
 Então, o que você acha que é?
 
 2
 00:00:04,213 --> 00:00:05,881
-Manny:
+MANNY:
 Eu não sei.
 
 3
@@ -32,7 +32,7 @@ Com sete anos?
 
 8
 00:00:15,307 --> 00:00:16,725
-Ellie:
+ELLIE:
 Estou passando.
 
 9
@@ -41,12 +41,12 @@ Desculpa.
 
 10
 00:00:26,610 --> 00:00:27,986
-Craig:
+CRAIG:
 Cuidado na aula de ciências.
 
 11
 00:00:28,070 --> 00:00:29,655
-Manny:
+MANNY:
 Não se preocupe.
 
 12
@@ -55,7 +55,7 @@ Está bem.
 
 13
 00:00:38,288 --> 00:00:40,624
-Paige:
+PAIGE:
 Aquilo pareceu bem íntimo.
 
 14
@@ -69,7 +69,7 @@ pergunta sobre a camisinha?
 
 16
 00:00:45,963 --> 00:00:46,463
-Manny:
+MANNY:
 Não.
 
 17
@@ -78,13 +78,13 @@ Bem, mais ou menos.
 
 18
 00:00:56,682 --> 00:00:58,600
-Paige:
+PAIGE:
 Hum... Nós temos ensaio
 das líderes de torcida esta ta-
 
 19
 00:00:58,684 --> 00:00:59,852
-Manny:
+MANNY:
 Eu não acho que-
 
 20
@@ -93,17 +93,17 @@ Eu não posso.
 
 21
 00:01:09,236 --> 00:01:10,404
-Ashley:
+ASHLEY:
 Como ele pôde fazer isso?
 
 22
 00:01:10,487 --> 00:01:12,155
-Ellie:
+ELLIE:
 Eu não sei.
 
 23
 00:01:13,156 --> 00:01:15,617
-Ashley:
+ASHLEY:
 Você nunca vai acreditar
 no que a Ellie acabou de me contar.
 
@@ -182,7 +182,7 @@ Nos visite em: Teendle.Win
 
 41
 00:02:17,262 --> 00:02:18,472
-Perino:
+PERINO:
 Na gíria dos anos 50,
 
 42
@@ -192,13 +192,13 @@ super legal.
 
 43
 00:02:22,935 --> 00:02:24,853
-Liberty:
+LIBERTY:
 E nós temos que trabalhar
 em duplas?
 
 44
 00:02:24,937 --> 00:02:25,771
-Perino:
+PERINO:
 Desculpe, Liberty.
 
 45
@@ -208,7 +208,7 @@ sobre 1958 com-
 
 46
 00:02:28,482 --> 00:02:29,816
-Jt:
+JT:
 Por favor, qualquer um menos eu,
 
 47
@@ -217,7 +217,7 @@ Qualquer um menos eu, por favor?
 
 48
 00:02:31,735 --> 00:02:33,487
-Perino:
+PERINO:
 Com o Sean Cameron.
 
 49
@@ -274,7 +274,7 @@ cutucar o nariz e comer cola.
 
 61
 00:03:11,275 --> 00:03:14,653
-Ashley:
+ASHLEY:
 O que vocês estão lendo?
 
 62
@@ -328,7 +328,7 @@ que você dormiu com ela.
 
 73
 00:03:50,439 --> 00:03:52,566
-Terri:
+TERRI:
 A Manny tem tanta sorte.
 
 74
@@ -341,18 +341,18 @@ Estou quase com inveja.
 
 76
 00:03:56,195 --> 00:03:59,823
-Paige:
+PAIGE:
 Ter, você deveria ser internada
 só de pensar nisso.
 
 77
 00:03:59,907 --> 00:04:01,241
-Terri:
+TERRI:
 O quê?
 
 78
 00:04:01,325 --> 00:04:02,159
-Paige:
+PAIGE:
 Eu gosto da Manny,
 
 79
@@ -383,7 +383,7 @@ O que é, melancia?
 
 85
 00:04:26,350 --> 00:04:29,728
-Emma:
+EMMA:
 Manny, eu sei que você está aí.
 
 86
@@ -420,7 +420,7 @@ Traz ele se você quiser.
 
 93
 00:05:05,389 --> 00:05:07,558
-Liberty:
+LIBERTY:
 Fez boa viagem?
 
 94
@@ -447,7 +447,7 @@ Eu pago?
 
 99
 00:05:17,568 --> 00:05:19,152
-Jt:
+JT:
 Eu não estou no clima.
 
 100
@@ -492,12 +492,12 @@ Está ficando um pouco chata.
 
 109
 00:05:48,182 --> 00:05:50,601
-Craig:
+CRAIG:
 Ele é lindo, né?
 
 110
 00:05:51,268 --> 00:05:53,937
-Manny:
+MANNY:
 É, ele parece um anjo.
 
 111
@@ -506,7 +506,7 @@ Vem cá.
 
 112
 00:06:04,615 --> 00:06:05,407
-Emma:
+EMMA:
 Viu?
 
 113
@@ -553,29 +553,29 @@ só para me ter.
 
 122
 00:06:42,277 --> 00:06:44,780
-Emma:
+EMMA:
 Argh! A gente nunca vai
 conseguir acalmá-lo de novo.
 
 123
 00:06:47,407 --> 00:06:48,367
-Craig:
+CRAIG:
 Moleza.
 
 124
 00:06:48,450 --> 00:06:49,660
-Emma:
+EMMA:
 Aham, sei.
 
 125
 00:06:49,743 --> 00:06:51,453
-Craig:
+CRAIG:
 Bem, bebês não são
 exatamente física quântica.
 
 126
 00:06:53,163 --> 00:06:56,291
-Emma:
+EMMA:
 Por que você não cuida dessa
 "moleza" então, papai?
 
@@ -593,39 +593,39 @@ De nada.
 
 130
 00:07:16,144 --> 00:07:17,479
-Craig:
+CRAIG:
 Eca. Eu não vou tocar nisso.
 
 131
 00:07:17,563 --> 00:07:18,605
-Manny:
+MANNY:
 Você tem que limpar ele!
 
 132
 00:07:18,689 --> 00:07:20,107
-Craig:
+CRAIG:
 Mas está verde!
 
 133
 00:07:20,190 --> 00:07:22,568
-Chris:
+CHRIS:
 Ooh, o que vocês
 estão ouvindo?
 
 134
 00:07:22,651 --> 00:07:24,820
-Emma:
+EMMA:
 "Pais em treinamento".
 
 135
 00:07:27,406 --> 00:07:28,824
-Manny:
+MANNY:
 Você não deveria segurá-lo assim
 até que a fralda dele esteja-
 
 136
 00:07:28,907 --> 00:07:31,660
-Chris:
+CHRIS:
 "Pais em treinamento básico"?
 
 137
@@ -634,22 +634,22 @@ Oi, oi, bebê.
 
 138
 00:07:37,249 --> 00:07:39,084
-Emma:
+EMMA:
 Como foi?
 
 139
 00:07:39,168 --> 00:07:41,170
-Craig:
+CRAIG:
 Ah, ótimo. Foi ótimo.
 
 140
 00:07:42,629 --> 00:07:44,047
-Manny:
+MANNY:
 Obrigada.
 
 141
 00:07:46,383 --> 00:07:49,344
-Emma:
+EMMA:
 Pega uma fralda,
 eu te mostro.
 
@@ -669,12 +669,12 @@ Você quer isso, querido?
 
 145
 00:08:25,506 --> 00:08:26,757
-Liberty:
+LIBERTY:
 Você pegou livros para nós?
 
 146
 00:08:26,840 --> 00:08:29,676
-Sean:
+SEAN:
 Não pareça tão surpresa.
 
 147
@@ -731,7 +731,7 @@ Sinto muito.
 
 159
 00:09:02,501 --> 00:09:03,544
-Sean:
+SEAN:
 Tudo bem.
 
 160
@@ -745,12 +745,12 @@ você tem que fazer com o j.T..
 
 162
 00:09:21,311 --> 00:09:23,230
-Craig:
+CRAIG:
 Você viu a Manny?
 
 163
 00:09:23,313 --> 00:09:24,439
-Spinner:
+SPINNER:
 Não.
 
 164
@@ -769,17 +769,17 @@ Claro.
 
 167
 00:09:33,115 --> 00:09:34,741
-Spinner:
+SPINNER:
 Você está usando crack?
 
 168
 00:09:34,825 --> 00:09:36,076
-Craig:
+CRAIG:
 Por que isso?
 
 169
 00:09:36,159 --> 00:09:37,744
-Spinner:
+SPINNER:
 Cara, você engravidou uma garota!
 
 170
@@ -798,7 +798,7 @@ Não, você não vai.
 
 173
 00:09:43,000 --> 00:09:44,668
-Spinner:
+SPINNER:
 Onde está o seu futuro, cara?
 
 174
@@ -859,18 +859,18 @@ Eles são para mim.
 
 186
 00:10:36,803 --> 00:10:38,555
-Spike:
+SPIKE:
 Manny. Déjà vu.
 
 187
 00:10:39,348 --> 00:10:42,893
-Manny:
+MANNY:
 Eu não consegui me concentrar
 na aula.
 
 188
 00:10:42,976 --> 00:10:45,312
-Spike:
+SPIKE:
 Arruma um lugar para você.
 
 189
@@ -884,7 +884,7 @@ Uma mãe solteira?
 
 191
 00:10:54,071 --> 00:10:57,658
-Spike:
+SPIKE:
 Talvez como fazer malabarismo com
 seis coisas ao mesmo tempo...
 
@@ -909,7 +909,7 @@ Parece
 
 196
 00:11:07,751 --> 00:11:10,754
-Spike:
+SPIKE:
 Mas você ganha beijos
 grudados de bala
 
@@ -956,12 +956,12 @@ Parece maravilhoso.
 
 206
 00:11:43,620 --> 00:11:45,789
-Manny:
+MANNY:
 Mas o Craig quer que eu fique com o bebê.
 
 207
 00:11:49,168 --> 00:11:51,795
-Spike:
+SPIKE:
 E ele vai estar sempre presente?
 
 208
@@ -993,7 +993,7 @@ Hum...
 
 214
 00:12:26,038 --> 00:12:27,456
-Jt:
+JT:
 Bem, bem, bem.
 
 215
@@ -1015,7 +1015,7 @@ grease?
 
 219
 00:12:35,214 --> 00:12:38,550
-Liberty:
+LIBERTY:
 Na verdade, eu não estava tentando
 fazer uma homenagem aos anos 50.
 
@@ -1044,7 +1044,7 @@ Você é o meu amor de rebote.
 
 225
 00:12:56,818 --> 00:12:57,486
-Sean:
+SEAN:
 O quê?
 
 226
@@ -1091,7 +1091,7 @@ Eu não quero um sanduíche.
 
 236
 00:13:36,984 --> 00:13:41,154
-Julietta:
+JULIETTA:
 Queijo e tomate.
 Você adora.
 
@@ -1101,7 +1101,7 @@ A gente pode esperar o papai?
 
 238
 00:13:42,698 --> 00:13:43,866
-Manny:
+MANNY:
 Não, não.
 
 239
@@ -1133,7 +1133,7 @@ Manuela.
 
 245
 00:14:06,722 --> 00:14:09,641
-Manny:
+MANNY:
 Eu não sou mais
 uma menininha.
 
@@ -1144,7 +1144,7 @@ como a mary teve que fazer.
 
 247
 00:14:12,352 --> 00:14:14,313
-Julietta:
+JULIETTA:
 Pare, por favor.
 
 248
@@ -1188,13 +1188,13 @@ Me desculpe...
 
 257
 00:14:59,107 --> 00:15:01,693
-Jay:
+JAY:
 Aquele suporte de placa neon
 é muito legal.
 
 258
 00:15:01,777 --> 00:15:05,280
-Liberty:
+LIBERTY:
 Todos os seus favoritos, Sean.
 
 259
@@ -1209,13 +1209,13 @@ na ravina?
 
 261
 00:15:08,617 --> 00:15:09,284
-Liberty:
+LIBERTY:
 Eu consigo um desconto
 de cinco dedos em um maço de cigarros.
 
 262
 00:15:09,826 --> 00:15:12,204
-Sean:
+SEAN:
 Um desconto de cinco dedos?
 
 263
@@ -1225,7 +1225,7 @@ Sou demais.
 
 264
 00:15:14,456 --> 00:15:16,625
-Sean:
+SEAN:
 Liberty, você é tão
 radical quanto uma faca de manteiga.
 
@@ -1243,7 +1243,7 @@ Entendeu?
 
 268
 00:15:29,555 --> 00:15:31,056
-Jay:
+JAY:
 Cara, você devia ir em frente.
 
 269
@@ -1294,7 +1294,7 @@ Ela até vai me levar.
 
 279
 00:16:12,848 --> 00:16:13,348
-Emma:
+EMMA:
 Para onde?
 
 280
@@ -1321,7 +1321,7 @@ E seu filho também acharia.
 
 285
 00:16:31,909 --> 00:16:34,286
-Manny:
+MANNY:
 Só estou tentando fazer
 o que é certo...
 
@@ -1359,7 +1359,7 @@ com ótimos conselheiros.
 
 293
 00:16:50,552 --> 00:16:54,097
-Manny:
+MANNY:
 Eu sei, mas eu não consigo
 passar por um parto.
 
@@ -1382,7 +1382,7 @@ tudo isso.
 
 298
 00:16:59,394 --> 00:17:01,021
-Manny:
+MANNY:
 Eu não consigo.
 
 299
@@ -1409,7 +1409,7 @@ em um minuto.
 
 304
 00:17:26,839 --> 00:17:27,923
-Kwan:
+KWAN:
 Mais alguém tem
 um exemplo
 
@@ -1428,18 +1428,18 @@ Que tal você, sr. Mason?
 
 308
 00:17:35,264 --> 00:17:38,141
-Spinner:
+SPINNER:
 Bem, hum... Tem o oceano.
 
 309
 00:17:38,225 --> 00:17:42,354
-Kwan:
+KWAN:
 Certo. Por que você não
 desenvolve isso para a gente?
 
 310
 00:17:42,437 --> 00:17:45,524
-Spinner:
+SPINNER:
 Hum... Certo,
 a água representa a vida.
 
@@ -1463,7 +1463,7 @@ Não, Craig.
 
 315
 00:18:05,127 --> 00:18:06,837
-Craig:
+CRAIG:
 O que foi?
 
 316
@@ -1517,7 +1517,7 @@ Não, eu não vou deixar!
 
 327
 00:18:41,830 --> 00:18:42,414
-Manny:
+MANNY:
 Por favor!
 
 328
@@ -1526,7 +1526,7 @@ Craig!
 
 329
 00:18:45,000 --> 00:18:46,668
-Craig:
+CRAIG:
 Emma, não se intromete.
 
 330
@@ -1559,13 +1559,13 @@ Mas é meu filho!
 
 337
 00:19:02,059 --> 00:19:05,479
-Emma:
+EMMA:
 E o corpo da Manny?
 E ela?
 
 338
 00:19:05,562 --> 00:19:07,397
-Manny:
+MANNY:
 Eu só... Eu só...
 
 339
@@ -1591,7 +1591,7 @@ Ei...
 
 344
 00:19:53,193 --> 00:19:54,611
-Liberty:
+LIBERTY:
 Eu devia saber.
 
 345
@@ -1642,7 +1642,7 @@ Ele gostou de você ter falado
 
 355
 00:20:37,404 --> 00:20:39,114
-Conselheira:
+CONSELHEIRA:
 Certo, então.
 
 356
@@ -1651,7 +1651,7 @@ Você tem mais alguma pergunta?
 
 357
 00:20:43,827 --> 00:20:45,162
-Manny:
+MANNY:
 Hum... Vai-
 
 358
@@ -1677,7 +1677,7 @@ Ela vai ficar bem?
 
 363
 00:20:54,505 --> 00:20:55,631
-Conselheira:
+CONSELHEIRA:
 Como o termo de consentimento declara,
 
 364
@@ -1701,7 +1701,7 @@ Depois?
 
 368
 00:21:19,780 --> 00:21:21,365
-Conselheira:
+CONSELHEIRA:
 Cada pessoa se sente de um jeito.
 
 369
@@ -1724,7 +1724,7 @@ Eu vou ficar bem.
 
 373
 00:21:29,539 --> 00:21:31,207
-Conselheira:
+CONSELHEIRA:
 Então, eu vou pedir para a enfermeira
 preparar tudo.
 

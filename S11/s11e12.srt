@@ -1,6 +1,6 @@
 1
 00:00:01,093 --> 00:00:05,055
-Clare:
+CLARE:
 Alli, eu só disse que ele é alto
 e tem uma caminhonete.
 
@@ -48,7 +48,7 @@ com a reforma.
 
 11
 00:00:38,339 --> 00:00:39,715
-Jake:
+JAKE:
 Há quanto tempo você
 está aí?
 
@@ -175,13 +175,13 @@ nos visite em: teendle.win
 
 40
 00:02:01,046 --> 00:02:04,258
-Alli:
+ALLI:
 Então, o Jake estava bonito?
 Aposto que sim.
 
 41
 00:02:04,341 --> 00:02:06,677
-Clare:
+CLARE:
 Alli, eu tenho uma hora
 para terminar meu artigo
 
@@ -217,7 +217,7 @@ me desenhar uma figura depois.
 
 48
 00:02:21,233 --> 00:02:24,361
-Katie:
+KATIE:
 Jake, fico feliz que você
 possa fazer parte
 
@@ -237,18 +237,18 @@ em Degrassi foram fáceis?
 
 52
 00:02:31,285 --> 00:02:32,703
-Jake:
+JAKE:
 (Suspira) Bem, algumas pessoas
 me surpreenderam.
 
 53
 00:02:32,786 --> 00:02:35,164
-Katie:
+KATIE:
 Isso é bom, não é?
 
 54
 00:02:35,247 --> 00:02:36,498
-Jake:
+JAKE:
 Com certeza!
 Porque, como um novo aluno,
 
@@ -268,18 +268,18 @@ Sem conseguir desviar o olhar.
 
 58
 00:02:42,129 --> 00:02:43,130
-Katie:
+KATIE:
 Parece meu pior pesadelo.
 
 59
 00:02:43,130 --> 00:02:45,800
-Jake:
+JAKE:
 Bem, depende de
 quem está olhando.
 
 60
 00:02:46,258 --> 00:02:48,636
-Alli:
+ALLI:
 Ah... Primeira noite de cinema
 do semestre.
 
@@ -441,7 +441,7 @@ de volta à escola desde...
 
 94
 00:03:56,912 --> 00:03:58,789
-Adam:
+ADAM:
 Aqueles membros de gangue
 roubaram seu traseiro.
 
@@ -515,7 +515,7 @@ e voltar para a escola
 
 110
 00:04:34,116 --> 00:04:36,118
-Aluno:
+ALUNO:
 Cuidado!
 
 111
@@ -621,7 +621,7 @@ vou tentar.
 
 133
 00:05:22,164 --> 00:05:24,708
-Betenkamp:
+BETENKAMP:
 Certo, já falamos
 sobre o coração.
 
@@ -631,7 +631,7 @@ Vamos para os órgãos reprodutores.
 
 135
 00:05:38,722 --> 00:05:41,684
-Drew:
+DREW:
 Capitães de queimada intramural,
 conheçam seu novo MVP.
 
@@ -647,7 +647,7 @@ no nosso último jogo.
 
 138
 00:05:44,436 --> 00:05:45,896
-Marisol:
+MARISOL:
 Você, ah...
 tem certeza de que está pronto para isso?
 
@@ -741,7 +741,7 @@ eu não sou você.
 
 158
 00:06:35,738 --> 00:06:37,781
-Clare:
+CLARE:
 Mãe, cheguei!
 
 159
@@ -782,7 +782,7 @@ Com a minha mãe.
 
 167
 00:06:54,256 --> 00:06:55,632
-Sra. Edwards:
+SRA. EDWARDS:
 Oh. Parece adorável,
 Clare querida,
 
@@ -803,7 +803,7 @@ Eu não tenho certeza.
 
 171
 00:07:03,515 --> 00:07:05,309
-Clare:
+CLARE:
 Um encontro?
 
 172
@@ -935,7 +935,7 @@ Ah... você é a melhor.
 
 200
 00:08:14,878 --> 00:08:16,714
-Clare:
+CLARE:
 Alli, você precisa vir aqui.
 
 201
@@ -959,7 +959,7 @@ outro aniversário no ano que vem.
 
 205
 00:08:25,472 --> 00:08:27,224
-Jake:
+JAKE:
 Clare? A pizza chegou.
 
 206
@@ -1067,7 +1067,7 @@ Eu também não.
 
 230
 00:09:26,116 --> 00:09:27,618
-Clare:
+CLARE:
 Eu vou direto para o inferno.
 
 231
@@ -1191,7 +1191,7 @@ Ei!
 
 257
 00:10:20,129 --> 00:10:22,256
-Adam:
+ADAM:
 Então, é verdade?
 
 258
@@ -1353,7 +1353,7 @@ te deixar ir... ♪
 
 294
 00:12:02,439 --> 00:12:03,983
-Adam:
+ADAM:
 Cinco minutos para o show.
 
 295
@@ -1377,7 +1377,7 @@ Principalmente agora.
 
 299
 00:12:11,573 --> 00:12:12,992
-Ambos:
+AMBOS:
 (Riem)
 
 300
@@ -1475,7 +1475,7 @@ te deixar ir ♪
 
 320
 00:12:56,201 --> 00:12:58,329
-Katie:
+KATIE:
 Clare, você terminou a cobertura
 desta semana da peça?
 
@@ -1589,7 +1589,7 @@ Sejam agressivos!
 
 344
 00:13:53,217 --> 00:13:55,970
-Drew:
+DREW:
 Tem lugar
 para mais um?
 
@@ -1642,7 +1642,7 @@ fazer essas coisas comigo ♪
 
 356
 00:14:31,005 --> 00:14:32,214
-Clare:
+CLARE:
 Posso ter
 aquele bilhete de volta?
 
@@ -1755,7 +1755,7 @@ você sabe onde me encontrar.
 
 380
 00:15:42,993 --> 00:15:44,244
-Multidão:
+MULTIDÃO:
 (Gritos)
 
 381
@@ -1764,7 +1764,7 @@ Pronto? Atira! Agora!
 
 382
 00:15:48,707 --> 00:15:50,000
-Multidão:
+MULTIDÃO:
 (Gritos)
 
 383
@@ -1775,18 +1775,18 @@ ele é um.
 
 384
 00:15:54,463 --> 00:15:57,174
-Drew:
+DREW:
 Tudo bem,
 vamos acabar com ele.
 
 385
 00:15:57,257 --> 00:15:58,258
-Multidão:
+MULTIDÃO:
 (Gritos)
 
 386
 00:16:05,557 --> 00:16:07,601
-Drew:
+DREW:
 Ei, cara,
 por que o pai do Dave está aqui?
 
@@ -1798,7 +1798,7 @@ na escola hoje.
 
 388
 00:16:08,769 --> 00:16:10,938
-Drew:
+DREW:
 E se ele souber de algo
 sobre a gangue?
 
@@ -1875,7 +1875,7 @@ Sim, eu também.
 
 403
 00:17:02,281 --> 00:17:03,824
-Marisol:
+MARISOL:
 Dave e Alli, certo?
 
 404
@@ -1956,7 +1956,7 @@ fazendo isso.
 
 421
 00:18:19,566 --> 00:18:21,110
-Ambos:
+AMBOS:
 (Suspiro)
 
 422
@@ -2155,7 +2155,7 @@ Ei...
 
 465
 00:20:48,966 --> 00:20:50,259
-Clare:
+CLARE:
 Obrigada por ter vindo.
 
 466

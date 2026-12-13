@@ -1,6 +1,6 @@
 1
 00:00:26,777 --> 00:00:28,362
-Raditch:
+RADITCH:
 Bom dia, alunos.
 
 2
@@ -67,7 +67,7 @@ Sou todo olhos, todo ouvidos.
 
 16
 00:01:13,782 --> 00:01:16,702
-Raditch:
+RADITCH:
 Eu ouvi isso, sr. Cameron.
 
 17
@@ -117,12 +117,12 @@ Nos visite em: Teendle.Win
 
 28
 00:02:15,344 --> 00:02:16,470
-Jimmy:
+JIMMY:
 Para de ser idiota?
 
 29
 00:02:16,553 --> 00:02:17,930
-Sean:
+SEAN:
 Eu perdi a parte
 
 30
@@ -131,18 +131,18 @@ Em que você virou o Raditch.
 
 31
 00:02:22,935 --> 00:02:25,771
-Ellie:
+ELLIE:
 Em cima da minha bolsa.
 Valeu.
 
 32
 00:02:25,854 --> 00:02:28,440
-Sean:
+SEAN:
 Quebrou alguma coisa?
 
 33
 00:02:47,584 --> 00:02:49,795
-Hazel:
+HAZEL:
 Isso, um pouco para a esquerda.
 
 34
@@ -151,12 +151,12 @@ Não, a outra esquerda.
 
 35
 00:02:51,922 --> 00:02:53,298
-Sean:
+SEAN:
 Quer fazer isso, princesa?
 
 36
 00:02:53,382 --> 00:02:54,174
-Jimmy:
+JIMMY:
 Ela está tentando ajudar.
 
 37
@@ -165,7 +165,7 @@ Isso aí, cai fora.
 
 38
 00:02:55,425 --> 00:02:57,010
-Toby:
+TOBY:
 Ah, eu não gosto muito
 de altura.
 
@@ -175,37 +175,38 @@ Cala a boca e faz logo.
 
 40
 00:02:59,179 --> 00:03:00,180
-Toby:
+TOBY:
 Uou...
 
 41
 00:03:00,264 --> 00:03:00,931
-Sean:
+SEAN:
 Cuidado.
 
 42
 00:03:01,014 --> 00:03:02,349
-Toby:
+TOBY:
 Uou...
 
 43
 00:03:08,063 --> 00:03:08,730
-Todos:
+TODOS:
 Ai!
 
 44
 00:03:11,942 --> 00:03:13,068
-Hazel:
+HAZEL:
 Você está bem?
 
 45
 00:03:13,151 --> 00:03:16,488
-Jimmy:
+JIMMY:
 Pelo menos está consertado, né?
 
 46
 00:03:26,748 --> 00:03:28,417
-Raditch:
+RADITCH:
+(LIMPA A GARGANTA)
 
 47
 00:03:28,500 --> 00:03:30,836
@@ -242,7 +243,7 @@ Cai fora, Sean.
 
 54
 00:04:03,493 --> 00:04:04,745
-Sean:
+SEAN:
 Mesmo assim, um cara tem que se perguntar
 
 55
@@ -269,7 +270,7 @@ Por comportamento anti-social.
 
 60
 00:04:17,508 --> 00:04:19,218
-Hazel:
+HAZEL:
 Surpresa, surpresa.
 
 61
@@ -287,18 +288,18 @@ Eu não estava a fim de ir.
 
 64
 00:04:27,518 --> 00:04:30,896
-Jimmy:
+JIMMY:
 Nossa, que história incrível,
 Ellie.
 
 65
 00:04:30,979 --> 00:04:32,231
-Sean:
+SEAN:
 A sua é melhor?
 
 66
 00:04:32,314 --> 00:04:35,734
-Jimmy:
+JIMMY:
 Eu deveria estar no show
 do ano hoje. Mas...
 
@@ -332,7 +333,7 @@ combinavam com a bolsa?
 
 73
 00:04:48,747 --> 00:04:51,166
-Hazel:
+HAZEL:
 É, foi isso.
 
 74
@@ -361,28 +362,28 @@ Certo.
 
 80
 00:05:41,508 --> 00:05:44,261
-Raditch:
+RADITCH:
 O que você está fazendo aqui?
 
 81
 00:05:47,347 --> 00:05:49,183
-Hazel:
+HAZEL:
 Até mais, Senhor.
 
 82
 00:05:57,524 --> 00:05:59,276
-Jimmy:
+JIMMY:
 Faz aquela imitação do Raditch
 de novo.
 
 83
 00:05:59,359 --> 00:06:01,445
-Sean:
+SEAN:
 É uma bola suiça.
 
 84
 00:06:02,487 --> 00:06:03,864
-Hazel:
+HAZEL:
 Estou de saco cheio de fazer isso.
 
 85
@@ -431,7 +432,7 @@ aden.
 
 95
 00:06:28,805 --> 00:06:31,266
-Ellie:
+ELLIE:
 É isso ou pagar um desafio.
 
 96
@@ -451,17 +452,17 @@ a beijar o Toby.
 
 99
 00:06:41,652 --> 00:06:42,319
-Toby:
+TOBY:
 Jimmy!
 
 100
 00:06:42,402 --> 00:06:42,903
-Hazel:
+HAZEL:
 Jimmy!
 
 101
 00:06:43,570 --> 00:06:46,990
-Sean:
+SEAN:
 Isso! Na boca.
 De verdade.
 
@@ -491,7 +492,7 @@ Bem-vindo de volta, Simpson.
 
 108
 00:07:26,154 --> 00:07:27,614
-Toby:
+TOBY:
 Ele marcou!
 
 109
@@ -508,13 +509,13 @@ Ele vai ficar morrendo de ciúmes.
 
 112
 00:07:35,706 --> 00:07:37,666
-Hazel:
+HAZEL:
 Não. Porque você
 não vai contar a ele.
 
 113
 00:07:37,749 --> 00:07:38,709
-Sean:
+SEAN:
 Por que não?
 
 114
@@ -538,7 +539,7 @@ Mesmo sendo brincadeira.
 
 118
 00:07:47,843 --> 00:07:49,136
-Sean:
+SEAN:
 Parabéns, Hazel.
 
 119
@@ -547,12 +548,12 @@ Muito madura.
 
 120
 00:07:50,095 --> 00:07:51,889
-Hazel:
+HAZEL:
 Ei, eu não fiz as regras.
 
 121
 00:07:51,972 --> 00:07:54,057
-Sean:
+SEAN:
 Não, você só as segue.
 
 122
@@ -588,7 +589,7 @@ fazer nada.
 
 129
 00:08:13,911 --> 00:08:16,580
-Sean:
+SEAN:
 Seja lá o que for.
 
 130
@@ -602,11 +603,11 @@ pornografia, tá bom?
 
 132
 00:08:19,750 --> 00:08:21,043
-Todos:
+TODOS:
 
 133
 00:08:21,126 --> 00:08:26,131
-Hazel:
+HAZEL:
 Eu recebi uns spams no meu e-mail
 e fiquei curiosa.
 
@@ -616,12 +617,12 @@ Ah.
 
 135
 00:08:53,283 --> 00:08:55,327
-Simpson:
+SIMPSON:
 O que está acontecendo aqui?
 
 136
 00:08:56,745 --> 00:09:00,040
-Jimmy:
+JIMMY:
 É a redada de crianças
 malcomportadas do Raditch.
 
@@ -655,7 +656,7 @@ de vocês, pestes.
 
 143
 00:09:16,390 --> 00:09:17,891
-Toby:
+TOBY:
 Então, vamos jogar?
 
 144
@@ -665,33 +666,33 @@ Vocês podem ir na frente.
 
 145
 00:09:21,019 --> 00:09:22,312
-Toby:
+TOBY:
 Certo, vamos lá.
 
 146
 00:09:22,396 --> 00:09:24,565
-Hazel:
+HAZEL:
 Certo, eu topo.
 
 147
 00:09:27,901 --> 00:09:30,070
-Ellie:
+ELLIE:
 Quer um pouco?
 
 148
 00:09:30,153 --> 00:09:32,114
-Sean:
+SEAN:
 Obrigado.
 
 149
 00:09:32,197 --> 00:09:34,324
-Toby:
+TOBY:
 Você vai ser morto
 pela Hazel. Nossa.
 
 150
 00:09:34,408 --> 00:09:36,410
-Hazel:
+HAZEL:
 Meu sapato...
 
 151
@@ -734,13 +735,13 @@ os boatos.
 
 159
 00:10:03,061 --> 00:10:05,814
-Ellie:
+ELLIE:
 Tenho certeza de que os boatos
 são mais interessantes.
 
 160
 00:10:05,898 --> 00:10:07,649
-Sean:
+SEAN:
 Duvido.
 
 161
@@ -749,7 +750,7 @@ Então por que você se corta?
 
 162
 00:10:09,026 --> 00:10:10,611
-Ellie:
+ELLIE:
 O quê, você não vai me fazer
 falar por medo
 
@@ -763,7 +764,7 @@ Não.
 
 165
 00:10:14,281 --> 00:10:15,991
-Ellie:
+ELLIE:
 Eu acho que...
 
 166
@@ -791,7 +792,7 @@ Porque as coisas são roubadas?
 
 171
 00:10:35,135 --> 00:10:36,303
-Ellie:
+ELLIE:
 É.
 
 172
@@ -813,17 +814,18 @@ Porque sou eu que estou roubando.
 
 176
 00:10:50,317 --> 00:10:52,152
-Jimmy:
+JIMMY:
 Lá vem bomba!
 
 177
 00:10:54,196 --> 00:10:55,822
-Hazel:
+HAZEL:
 Toma essa, Toby!
 
 178
 00:10:55,906 --> 00:10:57,616
-Raditch:
+RADITCH:
+(LIMPA A GARGANTA)
 
 179
 00:10:58,408 --> 00:11:00,452
@@ -868,651 +870,647 @@ Vamos lá.
 
 188
 00:11:43,495 --> 00:11:45,998
-Você é mu
-
-189
-00:11:43,495 --> 00:11:45,998
 Você é muito legal,
 srta. Nash.
 
-190
+189
 00:11:48,125 --> 00:11:49,710
-Toby:
+TOBY:
 Vamos ser pegos.
 
-191
+190
 00:11:49,793 --> 00:11:51,170
-Hazel:
+HAZEL:
 Viva um pouco, Toby.
 
-192
+191
 00:11:51,253 --> 00:11:52,379
-Jimmy:
+JIMMY:
 Precisamos mesmo do Sean?
 
-193
+192
 00:11:52,462 --> 00:11:55,591
-Ellie:
+ELLIE:
 Ninguém é deixado para trás,
 certo?
 
-194
+193
 00:11:56,925 --> 00:11:58,260
-Hazel:
+HAZEL:
 Vamos dar uma volta.
 
-195
+194
 00:11:58,343 --> 00:12:00,012
-Jimmy:
+JIMMY:
 E aí, Cameron,
 está com medo?
 
-196
+195
 00:12:00,095 --> 00:12:03,056
 Não sou chegado a grupos.
 Não faço atividades em grupo.
 
-197
+196
 00:12:03,140 --> 00:12:04,141
-Jimmy:
+JIMMY:
 Certo.
 
-198
+197
 00:12:04,725 --> 00:12:07,895
 Fala isso pro Jay da próxima vez
 que vocês resolverem roubar alguma coisa.
 
-199
+198
 00:12:07,978 --> 00:12:09,563
-Hazel:
+HAZEL:
 E se a Ellie quiser que você
 vá?
 
-200
+199
 00:12:09,646 --> 00:12:10,689
-Ellie:
+ELLIE:
 Hazel!
 
-201
+200
 00:12:12,191 --> 00:12:28,749
 ♪♪♪
 
-202
+201
 00:12:28,832 --> 00:12:30,417
-Ellie:
+ELLIE:
 Eu não sabia que tinha
 um elevador.
 
-203
+202
 00:12:30,501 --> 00:12:34,171
-Jimmy:
+JIMMY:
 Eu nem sabia
 que a gente tinha um porão.
 
-204
+203
 00:12:37,007 --> 00:12:38,467
-Sean:
+SEAN:
 Chee-chee-chee cuh-cuh-cuh.
 
-205
+204
 00:12:38,550 --> 00:12:40,636
-Toby:
+TOBY:
 Você está me dando medo, Sean.
 
-206
+205
 00:12:40,719 --> 00:12:41,136
 Legal.
 
-207
+206
 00:12:41,678 --> 00:12:44,640
 Ellie e Hazel:
 Chee-chee-chee cuh-cuh-cuh.
 
-208
+207
 00:12:44,723 --> 00:12:45,891
-Toby:
+TOBY:
 Parem com isso.
 
-209
+208
 00:12:48,227 --> 00:12:50,521
-Hazel:
+HAZEL:
 Precisamos de uma chave.
 
-210
+209
 00:12:51,438 --> 00:12:52,940
-Jimmy:
+JIMMY:
 Espera um pouco.
 
-211
+210
 00:12:55,359 --> 00:12:57,861
 Eu... Eu acho que é um sinal.
 Devíamos voltar.
 
-212
+211
 00:12:57,945 --> 00:12:58,529
 De jeito nenhum.
 
-213
+212
 00:12:59,238 --> 00:12:59,863
 De jeito nenhum.
 
-214
+213
 00:13:09,581 --> 00:13:11,834
-Hazel:
+HAZEL:
 Certo, esse elevador
 está possesso.
 
-215
+214
 00:13:11,917 --> 00:13:12,751
-Sean:
+SEAN:
 Maneiro!
 
-216
+215
 00:13:22,678 --> 00:13:25,389
-Toby:
+TOBY:
 Gente? Acho que isso
 não é uma boa ideia.
 
-217
+216
 00:13:25,472 --> 00:13:27,391
 Para de reclamar e sobe.
 
-218
+217
 00:13:31,937 --> 00:13:33,939
 Uou!
 Estamos no telhado.
 
-219
+218
 00:13:41,071 --> 00:13:41,780
 Ei, gente?
 
-220
+219
 00:13:42,573 --> 00:13:45,075
 Eu tenho acrofobia,
 lembram?
 
-221
+220
 00:13:45,158 --> 00:13:46,660
 M-medo de altura?
 
-222
+221
 00:13:49,663 --> 00:13:51,081
 Gente, estou com medo.
 
-223
+222
 00:13:52,958 --> 00:13:54,501
 O-onde vocês estão indo?
 
-224
+223
 00:13:55,794 --> 00:13:59,506
-Hazel:
+HAZEL:
 Será que somos os únicos
 alunos que já vieram aqui?
 
-225
+224
 00:13:59,590 --> 00:14:01,592
-Jimmy:
+JIMMY:
 Acho que não.
 
-226
+225
 00:14:04,887 --> 00:14:06,889
-Hazel:
+HAZEL:
 Nossa! Que lindo!
 
-227
+226
 00:14:09,308 --> 00:14:12,895
 Bem, você achou,
 então deveria ficar com ele.
 
-228
+227
 00:14:12,978 --> 00:14:14,396
-Jimmy:
+JIMMY:
 Não. Sabe de uma coisa?
 
-229
+228
 00:14:14,479 --> 00:14:17,774
 Eu acho que ficaria
 muito melhor em você.
 
-230
+229
 00:14:18,817 --> 00:14:19,818
 Obrigada.
 
-231
+230
 00:14:19,902 --> 00:14:24,281
 E obrigada por ter me defendido
 do Sean hoje de manhã também.
 
-232
+231
 00:14:31,330 --> 00:14:33,332
 Por que fez isso?
 
-233
+232
 00:14:33,957 --> 00:14:37,628
 Por ter te feito
 beijar o Toby, eu acho.
 
-234
+233
 00:14:37,711 --> 00:14:40,380
 Eu beijei o Toby!
 Ai, meu Deus.
 
-235
+234
 00:14:42,758 --> 00:14:46,094
-Ellie:
+ELLIE:
 Eu não esperava tanto...
 Espaço.
 
-236
+235
 00:14:51,308 --> 00:14:53,644
 Você carrega essa bolsa
 para todo lugar, é?
 
-237
+236
 00:14:53,727 --> 00:14:56,021
 É coisa de garota
 maluca.
 
-238
+237
 00:14:56,104 --> 00:14:58,148
 Com ênfase em maluca.
 
-239
+238
 00:15:01,318 --> 00:15:03,487
 Eu acho você bonita.
 
-240
+239
 00:15:06,073 --> 00:15:07,741
 Acho que te conquistei?
 
-241
+240
 00:15:07,824 --> 00:15:09,117
 Sonha.
 
-242
+241
 00:15:21,004 --> 00:15:23,507
 Você não parece
 ter medo de mim.
 
-243
+242
 00:15:23,590 --> 00:15:24,341
 Não.
 
-244
+243
 00:15:28,637 --> 00:15:31,098
 Você não parece
 ter nojo de mim.
 
-245
+244
 00:15:31,181 --> 00:15:32,140
 Não.
 
-246
+245
 00:15:42,651 --> 00:15:44,820
 Está com nojo agora?
 
-247
+246
 00:16:40,083 --> 00:16:41,502
-Raditch:
+RADITCH:
 Então você volta
 semana que vem?
 
-248
+247
 00:16:41,585 --> 00:16:42,920
-Simpson:
+SIMPSON:
 E fico feliz com isso.
 
-249
+248
 00:16:43,003 --> 00:16:45,005
-Raditch:
+RADITCH:
 Muitos problemas de
 comportamento por aqui ultimamente.
 
-250
+249
 00:16:45,088 --> 00:16:47,090
 Estamos reprimindo
 com força total.
 
-251
+250
 00:16:47,174 --> 00:16:48,926
 Te conto tudo
 na segunda.
 
-252
+251
 00:16:49,009 --> 00:16:51,303
-Simpson:
+SIMPSON:
 As detenções aos sábados
 são parte dessa repressão?
 
-253
+252
 00:16:51,386 --> 00:16:53,847
-Raditch:
+RADITCH:
 Sim, Senhor. Tolerância zero.
 
-254
+253
 00:16:53,931 --> 00:16:56,350
-Simpson:
+SIMPSON:
 Então agora somos a polícia.
 
-255
+254
 00:16:56,433 --> 00:16:59,353
-Raditch:
+RADITCH:
 Você com certeza acredita que
 precisamos controlar essas crianças.
 
-256
+255
 00:16:59,436 --> 00:17:00,687
-Simpson:
+SIMPSON:
 Educá-las, sim.
 
-257
+256
 00:17:00,771 --> 00:17:02,564
 Discipliná-las?
 Claro.
 
-258
+257
 00:17:02,648 --> 00:17:03,607
 Mas controlar?
 
-259
+258
 00:17:03,690 --> 00:17:04,399
-Raditch:
+RADITCH:
 Archie...
 
-260
+259
 00:17:04,483 --> 00:17:05,192
 Qual é, vai.
 
-261
+260
 00:17:05,275 --> 00:17:07,194
 Qual a pior coisa que algum
 deles já fez?
 
-262
+261
 00:17:07,277 --> 00:17:08,862
 Você tem o Jimmy,
 a Hazel e o Toby?
 
-263
+262
 00:17:08,946 --> 00:17:09,696
 E o Sean.
 
-264
+263
 00:17:10,280 --> 00:17:11,323
 Este é o primeiro sábado
 em meses
 
-265
+264
 00:17:11,406 --> 00:17:14,326
 Que eu não me sinto
 com vontade de morrer, dan.
 
-266
+265
 00:17:14,409 --> 00:17:16,787
 E a vida?
 É muito curta.
 
-267
+266
 00:17:38,559 --> 00:17:41,061
-Toby:
+TOBY:
 Gente! Gente, ele está vindo!
 
-268
+267
 00:17:54,658 --> 00:17:55,158
 Jimmy!
 
-269
+268
 00:17:56,702 --> 00:17:57,661
 Você trancou?
 
-270
+269
 00:17:57,744 --> 00:17:58,829
-Sean:
+SEAN:
 Eu... Eu não sei!
 
-271
+270
 00:17:58,912 --> 00:18:00,163
 Jimmy, vamos!
 
-272
+271
 00:18:06,753 --> 00:18:10,841
-Sean:
+SEAN:
 Ele está vindo, ele está vindo.
 Vão logo. Vão logo.
 
-273
+272
 00:18:13,343 --> 00:18:13,969
 Obrigado.
 
-274
+273
 00:18:29,193 --> 00:18:31,778
 Só me digam
 quem pegou as chaves.
 
-275
+274
 00:18:35,199 --> 00:18:36,116
 Certo, tudo bem.
 
-276
+275
 00:18:36,200 --> 00:18:40,954
 Vocês todos estão de detenção
 pelas próximas três semanas.
 
-277
+276
 00:18:46,418 --> 00:18:48,462
 Estou tentando fazer
 a coisa certa aqui.
 
-278
+277
 00:18:48,545 --> 00:18:50,047
 Me ajudem.
 
-279
+278
 00:18:51,965 --> 00:18:52,966
 Sr. Raditch...
 
-280
+279
 00:18:53,509 --> 00:18:54,843
-Toby:
+TOBY:
 Fui eu.
 
-281
+280
 00:18:54,927 --> 00:18:56,762
 Eu peguei as chaves.
 
-282
+281
 00:18:59,056 --> 00:19:00,891
 Toby, estou decepcionado,
 
-283
+282
 00:19:02,184 --> 00:19:04,520
 Mas gostei da
 honestidade.
 
-284
+283
 00:19:04,603 --> 00:19:06,271
 Vão para casa... Todos vocês.
 
-285
+284
 00:19:07,064 --> 00:19:08,482
 Aproveitem o fim de semana.
 
-286
+285
 00:19:08,565 --> 00:19:10,067
 A detenção acabou.
 
-287
+286
 00:19:10,817 --> 00:19:13,111
 Ele nem ficou
 nervoso com você.
 
-288
+287
 00:19:13,195 --> 00:19:14,988
-Jimmy:
+JIMMY:
 Toby, isso foi legal.
 
-289
+288
 00:19:15,072 --> 00:19:16,698
 Eu não esperava por isso.
 
-290
+289
 00:19:18,700 --> 00:19:20,494
-Hazel:
+HAZEL:
 Aaah! Que tal um abraço
 coletivo?
 
-291
+290
 00:19:20,577 --> 00:19:20,953
 Espera.
 
-292
+291
 00:19:21,703 --> 00:19:24,331
 Tenho uma câmera instantânea
 aqui em algum lugar para posteridade.
 
-293
+292
 00:19:24,414 --> 00:19:26,333
 Sean na gravação:
 Acho que te conquistei.
 
-294
+293
 00:19:26,416 --> 00:19:28,919
 Ellie na gravação:
 Sonha.
 
-295
+294
 00:19:29,586 --> 00:19:31,672
 Sean na gravação:
 Você não parece ter medo de mim.
 
-296
+295
 00:19:31,755 --> 00:19:36,301
 Ellie na gravação:
 Não. Você não parece
 ter nojo de mim.
 
-297
+296
 00:19:36,385 --> 00:19:37,511
 Sean na gravação:
 Não.
 
-298
+297
 00:19:37,594 --> 00:19:41,014
 Ellie na gravação:
 Está com nojo agora?
 
-299
+298
 00:19:42,558 --> 00:19:44,935
 Por que você nos gravaou
 desse jeito?
 
-300
+299
 00:19:45,018 --> 00:19:47,312
-Ellie:
+ELLIE:
 É para uma matéria de tv...
 Para o estágio.
 
-301
+300
 00:19:47,396 --> 00:19:50,148
 Mas eu não ia usar
 nome nenhum!
 
-302
+301
 00:19:50,232 --> 00:19:51,525
-Toby:
+TOBY:
 Uma matéria sobre o quê?
 
-303
+302
 00:19:51,608 --> 00:19:52,776
 Nós? Detenção?
 
-304
+303
 00:19:55,445 --> 00:19:56,154
-Sean:
+SEAN:
 Não.
 
-305
+304
 00:19:57,239 --> 00:19:59,366
 Sobre roubos na Degrassi.
 
-306
+305
 00:19:59,449 --> 00:20:01,285
 Não foi legal, Ellie.
 
-307
+306
 00:20:26,351 --> 00:20:27,769
-Hazel:
+HAZEL:
 Oi, Toby.
 
-308
+307
 00:20:27,853 --> 00:20:28,812
-Toby:
+TOBY:
 Oi, gente.
 
-309
+308
 00:20:28,896 --> 00:20:30,856
-Jt:
+JT:
 O que aconteceu aqui
 no sábado?
 
-310
+309
 00:20:30,939 --> 00:20:32,191
-Toby:
+TOBY:
 Gostaria de saber, né?
 
-311
+310
 00:20:32,274 --> 00:20:34,067
-Jimmy:
+JIMMY:
 E aí, Sean, tudo bem?
 
-312
+311
 00:20:34,151 --> 00:20:35,986
-Sean:
+SEAN:
 Bom te ver.
 
-313
+312
 00:20:37,529 --> 00:20:38,864
-Ellie:
+ELLIE:
 Oi.
 
-314
+313
 00:20:40,199 --> 00:20:42,951
 Escuta...
 Sei que eu errei.
 
-315
+314
 00:20:45,537 --> 00:20:49,541
 Mas o que aconteceu
 entre nós no telhado...
 
-316
+315
 00:20:49,625 --> 00:20:52,294
 Eu quero muito,
 muito mesmo, que
 
-317
+316
 00:20:54,087 --> 00:20:56,340
 Isso seja a verdade.
 
-318
+317
 00:20:57,966 --> 00:21:00,594
 Aqui está a gravação que você
 quer destruir.
 
-319
+318
 00:21:00,677 --> 00:21:02,638
 Não há história.
 
-320
+319
 00:21:09,561 --> 00:21:12,731
-Sean:
+SEAN:
 Então eu não te dou nojo
 também?
 
-321
+320
 00:21:14,066 --> 00:21:14,316
 Não.
 
-322
+321
 00:21:16,527 --> 00:21:17,528
 Nada.

@@ -119,7 +119,7 @@ Sim.
 
 27
 00:01:05,032 --> 00:01:07,451
-Mary Kate:
+MARY KATE:
 Holly J?
 
 28
@@ -334,7 +334,7 @@ Legal.
 
 75
 00:03:12,159 --> 00:03:13,661
-Holly J:
+HOLLY J:
 Está chamando.
 
 76
@@ -460,7 +460,7 @@ isso é tão incrível!
 
 103
 00:04:33,574 --> 00:04:35,367
-Sra. Dawes:
+SRA. DAWES:
 Para aqueles esperançosos
 que fizeram o teste,
 
@@ -471,7 +471,7 @@ no quadro.
 
 105
 00:04:40,789 --> 00:04:43,876
-Garota:
+GAROTA:
 (Suspira animada)
 Consegui!
 
@@ -491,7 +491,7 @@ Eli!
 
 109
 00:04:52,843 --> 00:04:55,888
-Eli:
+ELI:
 Você mereceu.
 Você foi incrível!
 
@@ -576,23 +576,23 @@ Você entende.
 
 127
 00:05:39,848 --> 00:05:41,850
-Fiona:
+FIONA:
 Parabéns, Imogen.
 
 128
 00:05:46,647 --> 00:05:49,441
-Katie:
+KATIE:
 Não acredito que Ryan Lynch
 conversou comigo por tanto tempo.
 
 129
 00:05:49,525 --> 00:05:51,902
-Adam:
+ADAM:
 O que ele escreveu no seu livro?
 
 130
 00:05:51,986 --> 00:05:53,612
-Katie:
+KATIE:
 "Para Katie,
 não desista dos seus sonhos
 
@@ -607,7 +607,7 @@ de me tornar uma jornalista.
 
 133
 00:05:59,702 --> 00:06:01,829
-Adam:
+ADAM:
 Esse é o meu sonho.
 
 134
@@ -621,7 +621,7 @@ em jornalismo de rádio.
 
 136
 00:06:04,873 --> 00:06:06,291
-Katie:
+KATIE:
 Sério?
 
 137
@@ -702,7 +702,7 @@ Achei que você nunca perguntaria.
 
 153
 00:06:43,704 --> 00:06:45,831
-Fiona:
+FIONA:
 Aposto que ela te deu para adoção
 para seguir essa carreira brilhante,
 
@@ -723,7 +723,7 @@ por que estamos aqui, OK?
 
 157
 00:06:52,838 --> 00:06:54,631
-Holly J:
+HOLLY J:
 Vamos fazer isso.
 
 158
@@ -753,7 +753,7 @@ Eu te conheço?
 
 164
 00:07:16,111 --> 00:07:18,155
-Dawn:
+DAWN:
 Holly J?
 
 165
@@ -872,7 +872,7 @@ Excelente.
 
 191
 00:08:12,334 --> 00:08:13,877
-Dawn:
+DAWN:
 Foi no meu primeiro ano
 de universidade
 
@@ -928,7 +928,7 @@ para decidir te entregar.
 
 203
 00:08:43,907 --> 00:08:47,578
-Holly J:
+HOLLY J:
 Só para constar,
 eu não te culpo.
 
@@ -1034,7 +1034,7 @@ E hum...
 
 226
 00:09:35,834 --> 00:09:40,506
-Fiona:
+FIONA:
 Holly J tem algo importante
 para te perguntar.
 
@@ -1138,7 +1138,7 @@ de aconselhamento!
 
 248
 00:10:45,362 --> 00:10:46,947
-Audra:
+AUDRA:
 Querido, só queremos
 ter certeza.
 
@@ -1162,7 +1162,7 @@ essa garota!
 
 253
 00:10:52,786 --> 00:10:55,456
-Audra:
+AUDRA:
 É por causa de uma garota?
 
 254
@@ -1217,12 +1217,12 @@ Dr. Stoddard, linha dois. Dr. Stoddard, linha dois.
 
 265
 00:11:29,573 --> 00:11:30,866
-Holly J:
+HOLLY J:
 Sou tão perdedora.
 
 266
 00:11:30,949 --> 00:11:33,202
-Fiona:
+FIONA:
 Você não é uma perdedora.
 
 267
@@ -1339,7 +1339,7 @@ lá atrás?
 
 291
 00:12:51,864 --> 00:12:53,032
-Eli:
+ELI:
 Uh, tá.
 
 292
@@ -1364,7 +1364,7 @@ pensar sobre isso.
 
 296
 00:13:06,503 --> 00:13:07,963
-Imogen:
+IMOGEN:
 Oh, desculpa!
 
 297
@@ -1437,7 +1437,7 @@ para conseguir o que quer.
 
 312
 00:14:00,099 --> 00:14:01,517
-Adam:
+ADAM:
 Ei, Katie.
 
 313
@@ -1491,12 +1491,12 @@ Você entendeu mal.
 
 324
 00:14:34,842 --> 00:14:37,511
-Dr. Mitch:
+DR. MITCH:
 Ooh, de volta, né?
 
 325
 00:14:37,594 --> 00:14:40,306
-Holly J:
+HOLLY J:
 Você me conhece,
 não me canso de diálise.
 
@@ -1525,7 +1525,7 @@ para passar por isso de qualquer maneira.
 
 331
 00:14:52,276 --> 00:14:55,654
-Dr. Mitch:
+DR. MITCH:
 E tem mais uma coisa.
 
 332
@@ -1598,7 +1598,7 @@ tá?
 
 347
 00:15:52,252 --> 00:15:53,295
-Dave:
+DAVE:
 Ei!
 
 348
@@ -1726,7 +1726,7 @@ nunca mais.
 
 375
 00:16:49,852 --> 00:16:51,729
-Holly J:
+HOLLY J:
 (Suspiro nervoso)
 
 376
@@ -1858,7 +1858,7 @@ a partir daí.
 
 404
 00:18:23,195 --> 00:18:24,822
-Fiona:
+FIONA:
 Alguém quer te ver.
 
 405
@@ -1890,7 +1890,7 @@ emocionalmente.
 
 411
 00:18:49,430 --> 00:18:51,473
-Jake:
+JAKE:
 Uh, vou pegar mais madeira
 na oficina.
 
@@ -1986,7 +1986,7 @@ Dedos cruzados.
 
 432
 00:19:48,947 --> 00:19:50,866
-Holly J:
+HOLLY J:
 Sim, dedos cruzados.
 
 433
@@ -1995,28 +1995,28 @@ Sim, dedos cruzados.
 
 434
 00:19:58,374 --> 00:20:00,167
-Dave:
+DAVE:
 E aí, meu amigo?
 
 435
 00:20:00,250 --> 00:20:01,585
-Adam:
+ADAM:
 Rápido, qual é um bom
 nome de usuário?
 
 436
 00:20:01,669 --> 00:20:02,503
-Dave:
+DAVE:
 Para...
 
 437
 00:20:02,586 --> 00:20:04,713
-Adam:
+ADAM:
 Estou entrando em um site FTM.
 
 438
 00:20:04,797 --> 00:20:08,300
-Dave:
+DAVE:
 Oh, para encontros?
 Esse é meu garoto, certo.
 
@@ -2037,7 +2037,7 @@ por coisas semelhantes.
 
 442
 00:20:15,182 --> 00:20:16,433
-Dave:
+DAVE:
 Nossa!
 
 443
@@ -2051,13 +2051,13 @@ Essa é a minha vida.
 
 445
 00:20:20,270 --> 00:20:22,106
-Dave:
+DAVE:
 Aquele cara começou
 como uma garota?
 
 446
 00:20:22,189 --> 00:20:24,108
-Adam:
+ADAM:
 Fisicamente, sim.
 
 447
@@ -2089,19 +2089,19 @@ queira você ou não.
 
 453
 00:20:36,870 --> 00:20:38,956
-Fiona:
+FIONA:
 De ficar olhando, a água
 não ferve mais rápido.
 
 454
 00:20:39,039 --> 00:20:40,457
-Holly J:
+HOLLY J:
 Bem, ela também não ferve
 mais devagar.
 
 455
 00:20:40,541 --> 00:20:42,292
-Fiona:
+FIONA:
 Ela vai te ligar quando souber.
 
 456

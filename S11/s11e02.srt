@@ -12,7 +12,7 @@
 
 4
 00:00:14,481 --> 00:00:15,566
-Audra:
+AUDRA:
 Tchau!
 
 5
@@ -80,12 +80,12 @@ do que a sua mãe.
 
 19
 00:00:47,890 --> 00:00:48,807
-Bianca:
+BIANCA:
 É ele.
 
 20
 00:00:48,891 --> 00:00:51,644
-Drew:
+DREW:
 "Levado às pressas para o hospital
 com ferimentos na cabeça,
 
@@ -315,7 +315,7 @@ vá!
 
 71
 00:02:57,478 --> 00:02:58,395
-Policial Turner:
+POLICIAL TURNER:
 Depois que terminar com isso,
 
 72
@@ -330,12 +330,12 @@ certo?
 
 74
 00:03:01,398 --> 00:03:02,441
-Dave:
+DAVE:
 Certo.
 
 75
 00:03:03,442 --> 00:03:04,610
-Drew:
+DREW:
 Dave!
 
 76
@@ -354,7 +354,7 @@ mal-entendido, meu amigo.
 
 79
 00:03:10,366 --> 00:03:12,117
-Bianca:
+BIANCA:
 Ele é tão paranoico.
 
 80
@@ -427,7 +427,7 @@ sem dúvida.
 
 95
 00:03:40,980 --> 00:03:42,272
-Dave:
+DAVE:
 É, eles provavelmente vão encontrar
 os caras que fizeram isso
 
@@ -494,7 +494,7 @@ Tão chato.
 
 109
 00:04:10,843 --> 00:04:11,844
-Charlie:
+CHARLIE:
 Certo...
 
 110
@@ -553,7 +553,7 @@ quer dizer, se você for.
 
 122
 00:04:37,911 --> 00:04:39,163
-Charlie:
+CHARLIE:
 Ah, certo.
 
 123
@@ -591,7 +591,7 @@ Você está indo ótimo!
 
 131
 00:05:02,895 --> 00:05:04,146
-Drew:
+DREW:
 Vai ficar tudo bem.
 
 132
@@ -648,7 +648,7 @@ Precisamos ir.
 
 144
 00:05:37,471 --> 00:05:38,973
-Sav:
+SAV:
 Ei, Keke.
 
 145
@@ -729,7 +729,7 @@ Corra. Agora!
 
 162
 00:06:22,308 --> 00:06:23,642
-Fiona:
+FIONA:
 E agora? Café?
 
 163
@@ -743,7 +743,7 @@ Claro.
 
 165
 00:06:35,904 --> 00:06:38,365
-Charlie:
+CHARLIE:
 Então, você tem uma namorada?
 
 166
@@ -823,7 +823,7 @@ que eu quero estar ♪
 
 183
 00:07:29,249 --> 00:07:32,002
-Vince:
+VINCE:
 Desculpe não poder te ajudar.
 
 184
@@ -990,7 +990,7 @@ Celular GPS estúpido.
 
 221
 00:08:54,793 --> 00:08:56,420
-Segurança:
+SEGURANÇA:
 Sim, eu a levarei
 para o ensaio.
 
@@ -1014,7 +1014,7 @@ meu autógrafo.
 
 226
 00:09:25,491 --> 00:09:26,659
-Bianca:
+BIANCA:
 Esqueça!
 
 227
@@ -1028,7 +1028,7 @@ só para ter certeza.
 
 229
 00:09:34,249 --> 00:09:37,211
-Vince:
+VINCE:
 Procurando alguma coisa?
 
 230
@@ -1045,7 +1045,7 @@ Esse não é o meu nome.
 
 233
 00:09:46,011 --> 00:09:49,848
-Vince:
+VINCE:
 Você não deveria colocar tantas
 informações pessoais online, Bianca!
 
@@ -1177,17 +1177,17 @@ Eu também.
 
 262
 00:11:10,679 --> 00:11:12,306
-Holly J:
+HOLLY J:
 Qual é a emergência?
 
 263
 00:11:12,389 --> 00:11:14,058
-Fiona:
+FIONA:
 Não é bonita?
 
 264
 00:11:14,141 --> 00:11:16,268
-Holly J:
+HOLLY J:
 Ah, certo.
 Sua nova obsessão.
 
@@ -1287,7 +1287,7 @@ mudar minha ideia.
 
 286
 00:12:17,746 --> 00:12:19,164
-Vince:
+VINCE:
 E aí, carne morta?
 
 287
@@ -1297,7 +1297,7 @@ meu tempo.
 
 288
 00:12:22,084 --> 00:12:23,627
-Drew:
+DREW:
 Então vou ser breve.
 
 289
@@ -1340,7 +1340,7 @@ Tudo bem.
 
 297
 00:12:37,016 --> 00:12:39,143
-Vince:
+VINCE:
 Eu poderia usar alguém como você...
 
 298
@@ -1390,7 +1390,7 @@ Você topa ou não?
 
 308
 00:13:14,303 --> 00:13:16,180
-Vince:
+VINCE:
 Vai acontecer amanhã.
 
 309
@@ -1417,7 +1417,7 @@ Bela casa você tem aqui.
 
 314
 00:13:37,660 --> 00:13:39,453
-Fiona:
+FIONA:
 É confortável.
 
 315
@@ -1452,7 +1452,7 @@ você vai posar?
 
 322
 00:13:55,844 --> 00:13:57,012
-Charlie:
+CHARLIE:
 Sim!
 
 323
@@ -1483,7 +1483,7 @@ tão pontiagudos assim?
 
 329
 00:14:24,248 --> 00:14:25,916
-Fiona:
+FIONA:
 Ah não, você não gostou?
 
 330
@@ -1515,7 +1515,7 @@ A suspense está me matando.
 
 336
 00:14:52,359 --> 00:14:53,360
-Fiona:
+FIONA:
 (Ri)
 
 337
@@ -1626,7 +1626,7 @@ Não, sou eu!
 
 362
 00:16:25,911 --> 00:16:28,998
-Alli:
+ALLI:
 Você está compondo músicas de novo?
 
 363
@@ -1700,7 +1700,7 @@ e trabalhando na minha demo.
 
 378
 00:17:01,697 --> 00:17:04,867
-Keke:
+KEKE:
 Eu também tenho trabalhado
 em alguma coisa!
 
@@ -1716,7 +1716,7 @@ que eu estava brincando com você.
 
 381
 00:17:10,164 --> 00:17:11,790
-Sav:
+SAV:
 Não, tudo bem.
 
 382
@@ -1731,12 +1731,12 @@ eu precisava de uma distração.
 
 384
 00:17:16,879 --> 00:17:18,589
-Keke:
+KEKE:
 Eu também.
 
 385
 00:17:19,882 --> 00:17:22,593
-Sav:
+SAV:
 Então, posso ouvir?
 Sua nova faixa?
 
@@ -1807,7 +1807,7 @@ Pode desligar isso?!
 
 401
 00:18:01,965 --> 00:18:04,635
-Adam:
+ADAM:
 Sem chance!
 Estou massacrando esses caras!
 
@@ -1821,7 +1821,7 @@ Não.
 
 404
 00:18:17,022 --> 00:18:19,358
-Holly J:
+HOLLY J:
 Então, como foi seu encontro
 de desenho? Desconfortável?
 
@@ -1840,7 +1840,7 @@ Nós nos beijamos.
 
 408
 00:18:24,905 --> 00:18:26,991
-Holly J:
+HOLLY J:
 Fiona celestine arabella Coyne,
 
 409
@@ -2029,7 +2029,7 @@ que eu conheci ♪
 
 449
 00:20:26,568 --> 00:20:27,611
-Dave:
+DAVE:
 Ei, Drew, e aí?
 
 450

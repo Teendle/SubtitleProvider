@@ -1,6 +1,6 @@
 1
 00:00:01,251 --> 00:00:04,671
-Spinner:
+SPINNER:
 Uau! Quem diria que dava pra
 comprar tanta coisa com um dólar?
 
@@ -20,7 +20,7 @@ Em uma blusa usada.
 
 5
 00:00:13,055 --> 00:00:13,847
-Craig:
+CRAIG:
 Ei, foram oitenta dólares
 
 6
@@ -30,7 +30,7 @@ dos ramones de 79, tá?
 
 7
 00:00:17,267 --> 00:00:18,435
-Spinner:
+SPINNER:
 Tá.
 
 8
@@ -53,7 +53,7 @@ Sim, Senhor garanhão.
 
 12
 00:00:28,737 --> 00:00:29,863
-Caitlin:
+CAITLIN:
 Com licença. Desculpa.
 
 13
@@ -75,7 +75,7 @@ O que você está fazendo aqui?
 
 17
 00:00:38,580 --> 00:00:40,332
-Caitlin:
+CAITLIN:
 Eu precisava falar com você.
 
 18
@@ -93,7 +93,7 @@ Eu fiquei me revirando...
 
 21
 00:00:44,419 --> 00:00:45,921
-Duende:
+DUENDE:
 Moça, moça, estamos quase
 tirando a foto,
 
@@ -112,7 +112,7 @@ aqui.
 
 25
 00:00:50,300 --> 00:00:53,345
-Spike:
+SPIKE:
 Ah, ela pode sair na foto.
 
 26
@@ -131,7 +131,7 @@ ontem à noite.
 
 29
 00:01:02,938 --> 00:01:04,940
-Duende:
+DUENDE:
 Obrigada!
 Feliz Natal.
 
@@ -191,7 +191,7 @@ releia.
 
 42
 00:01:35,179 --> 00:01:36,305
-Caitlin:
+CAITLIN:
 Por quê?
 
 43
@@ -214,7 +214,7 @@ O quê?
 
 47
 00:01:54,364 --> 00:01:57,451
-Spike:
+SPIKE:
 Você não pode ver o bebê jack.
 
 48
@@ -268,7 +268,7 @@ Nos visite em: Teendle.Win
 
 60
 00:02:58,595 --> 00:03:00,764
-Caitlin:
+CAITLIN:
 
 61
 00:03:10,524 --> 00:03:11,275
@@ -298,19 +298,19 @@ Certo, talvez...
 
 67
 00:03:38,135 --> 00:03:40,345
-Sydney:
+SYDNEY:
 Por que você espera até a
 véspera do Natal?
 
 68
 00:03:40,429 --> 00:03:43,557
-Joey:
+JOEY:
 Porque eu não estou a fim de
 fazer compras em junho.
 
 69
 00:03:43,640 --> 00:03:45,184
-Caitlin:
+CAITLIN:
 Socorro!
 
 70
@@ -319,7 +319,7 @@ Presa...
 
 71
 00:03:47,352 --> 00:03:48,937
-Joey:
+JOEY:
 Caitlin?
 
 72
@@ -328,7 +328,7 @@ O que você está fazendo?
 
 73
 00:03:51,398 --> 00:03:53,233
-Caitlin:
+CAITLIN:
 É meu palm pilot.
 
 74
@@ -338,7 +338,7 @@ que eu trabalhei de babá ontem à noite.
 
 75
 00:03:58,363 --> 00:04:00,782
-Joey:
+JOEY:
 Então você invade a casa dos outros?
 
 76
@@ -414,13 +414,13 @@ Um chocolate quente?
 
 92
 00:05:53,312 --> 00:05:55,439
-Sydney:
+SYDNEY:
 Acho que não está aqui,
 Caitlin.
 
 93
 00:05:55,522 --> 00:05:57,608
-Caitlin:
+CAITLIN:
 Que estranho.
 
 94
@@ -462,7 +462,7 @@ Sydney...
 
 102
 00:06:16,126 --> 00:06:18,212
-Sydney:
+SYDNEY:
 Mas aqui está o que eu também sei.
 
 103
@@ -485,7 +485,7 @@ Eu.
 
 107
 00:06:29,181 --> 00:06:30,432
-Joey:
+JOEY:
 Sydney, eu não consigo encontrar.
 
 108
@@ -502,7 +502,7 @@ Craig, me dá isso.
 
 111
 00:06:42,069 --> 00:06:43,570
-Craig:
+CRAIG:
 É para o Joey.
 
 112
@@ -515,12 +515,12 @@ Onde você vai?
 
 114
 00:06:47,991 --> 00:06:50,619
-Caitlin:
+CAITLIN:
 Feliz Natal!
 
 115
 00:07:03,048 --> 00:07:06,426
-Simpson:
+SIMPSON:
 Certo, pessoal, a assembleia de
 hoje será muito divertida.
 
@@ -576,7 +576,8 @@ Muito obrigado.
 
 127
 00:07:47,176 --> 00:07:49,219
-Turma:
+TURMA:
+(RISOS E APLAUSOS)
 
 128
 00:07:50,971 --> 00:07:53,807
@@ -585,7 +586,7 @@ do mundo.
 
 129
 00:07:59,062 --> 00:08:02,441
-Caitlin:
+CAITLIN:
 É, eu sei, a festa já
 começou, eu vou...
 
@@ -636,7 +637,7 @@ Certo.
 
 140
 00:08:28,842 --> 00:08:31,094
-Tomas:
+TOMAS:
 Certo, Caitlin. Ei.
 
 141
@@ -664,13 +665,13 @@ Feliz Natal.
 
 146
 00:08:43,732 --> 00:08:46,443
-Caitlin:
+CAITLIN:
 Ah, você é demais.
 Obrigada.
 
 147
 00:08:46,527 --> 00:08:46,985
-Tomas:
+TOMAS:
 Quero que você descanse
 
 148
@@ -684,7 +685,7 @@ Obrigada.
 
 150
 00:08:51,698 --> 00:08:53,617
-Tomas:
+TOMAS:
 Feliz Natal.
 
 151
@@ -726,7 +727,7 @@ Feliz Natal.
 
 160
 00:09:43,959 --> 00:09:46,336
-Manny:
+MANNY:
 Oi. Então, pronta para
 sua grande apresentação?
 
@@ -859,7 +860,7 @@ Apenas deixe-as ir.
 
 189
 00:11:20,681 --> 00:11:23,767
-Ashley:
+ASHLEY:
 Que pulseira bonita.
 
 190
@@ -912,7 +913,7 @@ Nós ainda estamos juntos.
 
 201
 00:12:16,069 --> 00:12:18,822
-Toby:
+TOBY:
 E enquanto nós brincamos, as velas
 brilham intensamente,
 
@@ -928,7 +929,7 @@ há muito esquecidos.
 
 204
 00:12:22,701 --> 00:12:23,994
-Craig:
+CRAIG:
 Não se preocupe.
 
 205
@@ -937,14 +938,14 @@ Vamos nos sair bem.
 
 206
 00:12:25,162 --> 00:12:28,498
-Toby:
+TOBY:
 ...Elas emitem uma luz suave
 para nos lembrar de dias
 há muito esquecidos.
 
 207
 00:12:28,582 --> 00:12:30,250
-Plateia:
+PLATEIA:
 
 208
 00:12:33,754 --> 00:12:35,923
@@ -975,11 +976,11 @@ Ash? É a nossa vez.
 
 214
 00:13:15,462 --> 00:13:16,797
-Plateia:
+PLATEIA:
 
 215
 00:13:26,807 --> 00:13:29,226
-Jt:
+JT:
 Ah, talvez eles não
 passem o Natal juntos.
 
@@ -1000,11 +1001,11 @@ do dragão do ano novo chinês.
 
 219
 00:13:36,900 --> 00:13:38,569
-Plateia:
+PLATEIA:
 
 220
 00:13:41,446 --> 00:13:42,656
-Craig:
+CRAIG:
 O que você está fazendo?
 
 221
@@ -1077,7 +1078,7 @@ eu ia descobrir sobre suas mentiras.
 
 237
 00:14:55,354 --> 00:14:56,855
-Joey:
+JOEY:
 Craig.
 
 238
@@ -1222,11 +1223,11 @@ está falando?
 
 269
 00:16:52,513 --> 00:16:54,014
-Plateia:
+PLATEIA:
 
 270
 00:16:54,848 --> 00:16:56,934
-Jt:
+JT:
 Certo, este é o fim
 do nosso show.
 
@@ -1242,7 +1243,7 @@ a todos!
 
 273
 00:17:10,197 --> 00:17:11,740
-Sydney:
+SYDNEY:
 Ei, joe, aqui está você.
 
 274
@@ -1266,7 +1267,7 @@ lá fora, por favor?
 
 278
 00:17:18,372 --> 00:17:19,998
-Sydney:
+SYDNEY:
 Claro.
 
 279
@@ -1370,22 +1371,22 @@ Certo.
 
 301
 00:19:03,685 --> 00:19:05,896
-Piloto:
+PILOTO:
 Seu celular deve estar desligado.
 
 302
 00:19:05,979 --> 00:19:06,647
-Caitlin:
+CAITLIN:
 Ah, eu sei.
 
 303
 00:19:06,730 --> 00:19:07,773
-Piloto:
+PILOTO:
 Seja breve.
 
 304
 00:19:07,856 --> 00:19:09,483
-Caitlin:
+CAITLIN:
 Me desculpe.
 
 305
@@ -1394,7 +1395,7 @@ Alô, Caitlin Ryan.
 
 306
 00:19:11,360 --> 00:19:13,779
-Joey:
+JOEY:
 Alô, Caitlin Ryan.
 
 307
@@ -1408,12 +1409,12 @@ Não posso falar.
 
 309
 00:19:18,700 --> 00:19:21,870
-Joey:
+JOEY:
 Só olhe pela janela.
 
 310
 00:19:43,141 --> 00:19:45,310
-Caitlin:
+CAITLIN:
 Eles me deram três minutos.
 
 311
@@ -1422,13 +1423,13 @@ Eles me deram três minutos.
 
 312
 00:19:46,770 --> 00:19:50,941
-Joey:
+JOEY:
 Eu não quero passar
 o Natal sem você.
 
 313
 00:19:52,359 --> 00:19:53,735
-Caitlin:
+CAITLIN:
 Mas a Sydney...
 
 314
@@ -1450,13 +1451,13 @@ Vamos ver o papai noel.
 
 318
 00:20:12,254 --> 00:20:15,215
-Angela:
+ANGELA:
 Talvez o papai noel tenha
 alguns presentes para o papai.
 
 319
 00:20:15,299 --> 00:20:17,050
-Craig:
+CRAIG:
 Bem, parece que ele vai ganhar
 o presente de Natal
 

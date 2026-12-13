@@ -1,7 +1,8 @@
 1
 00:00:01,877 --> 00:00:04,004
 ALEX:
-Você poderia estar em um desses guias universitários.
+Você poderia estar em um
+desses guias universitários.
 
 2
 00:00:04,087 --> 00:00:06,006
@@ -350,7 +351,7 @@ Alex? Cala a boca.
 78
 00:03:22,411 --> 00:03:23,871
 PERINO:
-Ok.
+OK.
 
 79
 00:03:23,954 --> 00:03:25,706
@@ -407,7 +408,7 @@ Oh... (SUSPIRA)
 91
 00:04:00,407 --> 00:04:02,951
 JIMMY:
-Ok, pessoal,
+OK, pessoal,
 reúnam-se aqui. Vamos lá!
 
 92
@@ -472,7 +473,7 @@ Não assim, certo?
 
 105
 00:04:38,529 --> 00:04:40,531
-Ok, você firma os pés -
+OK, você firma os pés -
 isso é legal -
 
 106
@@ -767,7 +768,7 @@ neste verão.
 
 170
 00:08:00,898 --> 00:08:02,274
-Ok, aqui.
+OK, aqui.
 
 171
 00:08:02,858 --> 00:08:04,985
@@ -1487,12 +1488,12 @@ Paige.
 327
 00:15:22,840 --> 00:15:27,010
 JIMMY:
-Ok, cavalheiros,
+OK, cavalheiros,
 reúnam-se aqui para mim, por favor.
 
 328
 00:15:29,346 --> 00:15:31,974
-Ok, vocês não podem vencer
+OK, vocês não podem vencer
 sem fundamentos,
 
 329
@@ -1502,7 +1503,7 @@ em nossos arremessos de três pontos.
 
 330
 00:15:34,852 --> 00:15:36,770
-Ok.
+OK.
 Me passa a bola.
 
 331
@@ -1805,7 +1806,7 @@ Vamos lá.
 
 398
 00:19:58,949 --> 00:19:59,908
-Ok.
+OK.
 
 399
 00:20:00,576 --> 00:20:02,703
@@ -1899,7 +1900,7 @@ Alex.
 419
 00:21:01,553 --> 00:21:04,473
 Paige, eu não tenho
-futuro, ok?
+futuro, OK?
 
 420
 00:21:04,556 --> 00:21:07,100

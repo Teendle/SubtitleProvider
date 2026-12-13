@@ -1,11 +1,11 @@
 1
 00:00:01,210 --> 00:00:02,169
-Angela:
+ANGELA:
 Papai, deixa eu ajudar!
 
 2
 00:00:02,252 --> 00:00:05,589
-Joey:
+JOEY:
 Tudo bem, espera só um pouco
 que eu já coloco isso no lugar.
 
@@ -15,7 +15,7 @@ Está perfeito.
 
 4
 00:00:11,845 --> 00:00:13,680
-Sydney:
+SYDNEY:
 Quase. Craig?
 
 5
@@ -50,7 +50,7 @@ Joe, cuidado.
 
 11
 00:00:35,619 --> 00:00:37,204
-Joey:
+JOEY:
 Ótimo. Tudo bem.
 
 12
@@ -59,7 +59,7 @@ Está bem, está bem.
 
 13
 00:00:39,122 --> 00:00:40,541
-Caitlin:
+CAITLIN:
 Bem, eu tenho que admitir,
 Sydney,
 
@@ -70,12 +70,12 @@ muito melhor.
 
 15
 00:00:42,960 --> 00:00:43,293
-Sydney:
+SYDNEY:
 É.
 
 16
 00:00:43,377 --> 00:00:47,214
-Joey: A Sydney tem um olhar
+JOEY: A Sydney tem um olhar
 apurado para tudo.
 
 17
@@ -85,7 +85,7 @@ sem ela.
 
 18
 00:00:48,632 --> 00:00:49,716
-Simpson:
+SIMPSON:
 Bem, a casa dos Jeremiah
 
 19
@@ -95,12 +95,12 @@ incríveis ultimamente.
 
 20
 00:00:51,927 --> 00:00:54,638
-Ashley:
+ASHLEY:
 E dois homens de muita sorte.
 
 21
 00:00:57,099 --> 00:00:58,141
-Craig:
+CRAIG:
 Com licença.
 
 22
@@ -281,7 +281,7 @@ Obrigada.
 
 62
 00:02:54,341 --> 00:02:56,844
-Spike:
+SPIKE:
 Um brinde - ao Joey e à Sydney,
 
 63
@@ -291,12 +291,12 @@ decoração de árvore de Natal de todos os tempos.
 
 64
 00:02:59,555 --> 00:03:00,180
-Emma:
+EMMA:
 É isso aí.
 
 65
 00:03:00,264 --> 00:03:02,182
-Spike:
+SPIKE:
 E a muitas e muitas outras.
 
 66
@@ -306,8 +306,8 @@ Feliz Natal.
 
 67
 00:03:15,696 --> 00:03:17,406
-Joey:
-Ok, desastre evitado.
+JOEY:
+OK, desastre evitado.
 
 68
 00:03:17,489 --> 00:03:19,825
@@ -316,7 +316,7 @@ de cabelo da sorte da angie.
 
 69
 00:03:19,908 --> 00:03:22,077
-Sydney:
+SYDNEY:
 Ótimo. Sem tombos hoje à noite.
 
 70
@@ -325,7 +325,7 @@ E voilà, c'est fini.
 
 71
 00:03:24,955 --> 00:03:27,749
-Angela:
+ANGELA:
 Nossa. Está lindo.
 
 72
@@ -363,13 +363,13 @@ sentir sua falta.
 
 79
 00:03:40,429 --> 00:03:43,056
-Sydney:
+SYDNEY:
 Eu sei, e é por isso que eu vou
 levá-la às compras no boxing day,
 
 80
 00:03:43,140 --> 00:03:45,726
-Para me desculpar, ok?
+Para me desculpar, OK?
 Está tudo bem.
 
 81
@@ -384,17 +384,17 @@ não traz felicidade?
 
 83
 00:03:57,779 --> 00:03:58,906
-Joey:
+JOEY:
 Vamos, querida.
 
 84
 00:03:58,989 --> 00:04:00,407
-Angela:
+ANGELA:
 Já vou.
 
 85
 00:04:13,337 --> 00:04:14,254
-Ok, você vai ter que me fazer
+OK, você vai ter que me fazer
 
 86
 00:04:14,338 --> 00:04:16,256
@@ -408,13 +408,13 @@ bordas brancas também.
 
 88
 00:04:18,967 --> 00:04:20,761
-Craig:
+CRAIG:
 Vocês têm certeza de que
 já não são casados?
 
 89
 00:04:20,844 --> 00:04:22,971
-Joey:
+JOEY:
 Ei, me dê um tempo,
 está bem?
 
@@ -424,27 +424,27 @@ Olha ela chegando!
 
 91
 00:04:39,655 --> 00:04:40,906
-Caitlin:
+CAITLIN:
 Desculpe.
 
 92
 00:04:42,324 --> 00:04:43,242
-Joey:
+JOEY:
 Oi!
 
 93
 00:04:43,325 --> 00:04:44,618
-Caitlin:
+CAITLIN:
 Desculpe.
 
 94
 00:04:44,701 --> 00:04:46,495
-Joey:
+JOEY:
 Olha quem está aqui.
 
 95
 00:04:46,578 --> 00:04:48,580
-Caitlin:
+CAITLIN:
 Me desculpe o atraso!
 
 96
@@ -464,24 +464,24 @@ Intervalo para ir ao banheiro.
 
 99
 00:04:59,132 --> 00:05:00,050
-Caitlin:
+CAITLIN:
 Obrigada, Craig.
 
 100
 00:05:00,133 --> 00:05:03,011
-Craig:
+CRAIG:
 Sim, sem problemas.
 Com licença.
 
 101
 00:05:05,472 --> 00:05:07,224
-Joey:
+JOEY:
 Ela é aquela no meio.
 Bem ali. Bem ali.
 
 102
 00:05:09,560 --> 00:05:12,396
-Caitlin:
+CAITLIN:
 Ah, a angie está tão adorável
 que chega a dar dor.
 
@@ -514,7 +514,7 @@ eu vou pegar.
 
 109
 00:05:26,535 --> 00:05:28,912
-Joey:
+JOEY:
 Ah, olha só!
 
 110
@@ -528,7 +528,7 @@ Problema dela.
 
 112
 00:05:37,713 --> 00:05:40,299
-Manny:
+MANNY:
 Vocês foram incríveis
 lá fora.
 
@@ -568,12 +568,12 @@ Depois do concurso. 19H30?
 
 121
 00:06:07,618 --> 00:06:08,785
-Spinner:
+SPINNER:
 Aham.
 
 122
 00:06:11,246 --> 00:06:14,625
-Manny:
+MANNY:
 Hum, eu tenho que voltar
 para minha aula.
 
@@ -584,7 +584,7 @@ me perseguindo ou o quê?
 
 124
 00:06:21,798 --> 00:06:25,844
-Spinner:
+SPINNER:
 Não, cara, minha irmã está
 no time de patinação sincronizada e...
 
@@ -607,23 +607,23 @@ Eu preciso, eu preciso de detalhes.
 
 129
 00:06:38,023 --> 00:06:38,732
-Craig:
+CRAIG:
 Tipo?
 
 130
 00:06:38,815 --> 00:06:41,902
-Spinner:
+SPINNER:
 Tipo, como é
 ser um garanhão?
 
 131
 00:06:41,985 --> 00:06:43,070
-Craig:
+CRAIG:
 De partir o coração.
 
 132
 00:06:43,153 --> 00:06:44,821
-Spinner:
+SPINNER:
 De partir o...? Qual é.
 
 133
@@ -748,13 +748,13 @@ Isso vai dar bolha.
 
 159
 00:07:53,682 --> 00:07:54,683
-Caitlin:
+CAITLIN:
 É, bem, sabe de uma coisa?
 Você precisa ir, hum...
 
 160
 00:07:54,766 --> 00:07:56,393
-Sydney:
+SYDNEY:
 Ho, ho, ho.
 
 161
@@ -800,7 +800,7 @@ da angie, a propósito.
 
 170
 00:08:22,377 --> 00:08:23,378
-Sydney:
+SYDNEY:
 Obrigada.
 
 171
@@ -823,11 +823,11 @@ me esquentar.
 
 175
 00:08:40,270 --> 00:08:42,940
-Craig: Eu posso fazer isso.
+CRAIG: Eu posso fazer isso.
 
 176
 00:08:51,281 --> 00:08:53,408
-Ok, eu sei que é cedo
+OK, eu sei que é cedo
 mas...
 
 177
@@ -918,830 +918,836 @@ essa escolha.
 Eu acho que você acabou de fazer.
 
 197
+00:10:05,731 --> 00:10:07,774
+LOCUTOR:
+Atenção todos os funcionários
+e alunos.
+
+198
 00:10:07,858 --> 00:10:10,360
 O ginásio estará fechado
 pelo resto da semana
 
-198
+199
 00:10:10,444 --> 00:10:15,282
 Enquanto nos preparamos
 para o festival festas de fim de ano ao redor do mundo.
 
-199
+200
 00:10:15,365 --> 00:10:18,702
-Ashley:
+ASHLEY:
 ♪ Você é cada presente
 que eu nunca ganhei ♪
 
-200
+201
 00:10:21,121 --> 00:10:24,875
-Craig:
+CRAIG:
 ♪ Você é cada desejo
 que nunca se realizou ♪
 
-201
+202
 00:10:26,960 --> 00:10:30,797
-Ambos:
+AMBOS:
 ♪ Você é cada oração
 que ficou sem resposta ♪
 
-202
+203
 00:10:32,007 --> 00:10:35,302
 ♪ Então, querida,
 eu vou passar o Natal com você ♪
 
-203
+204
 00:10:36,011 --> 00:10:37,304
 ♪ Com você ♪
 
-204
+205
 00:10:38,013 --> 00:10:41,683
-Ambos:
+AMBOS:
 ♪ Então, querida,
 eu vou passar o Natal com você ♪
 
-205
+206
 00:10:48,440 --> 00:10:50,025
 Esta porcaria de violão!
 
-206
+207
 00:10:52,486 --> 00:10:54,738
 É, isso vai
 melhorar as coisas.
 
-207
+208
 00:10:54,821 --> 00:10:56,823
 O que há de errado com você
 hoje?
 
-208
+209
 00:10:56,907 --> 00:10:58,075
 Nada.
 
-209
+210
 00:10:59,284 --> 00:11:00,536
 Estou bem.
 
-210
+211
 00:11:10,504 --> 00:11:11,421
-Caitlin:
+CAITLIN:
 Oi.
 
-211
+212
 00:11:11,505 --> 00:11:13,632
-Sydney:
+SYDNEY:
 Oi. Eu estava aqui na área
 e...
 
-212
+213
 00:11:13,715 --> 00:11:15,592
 Feliz Natal.
 
-213
+214
 00:11:15,676 --> 00:11:16,260
 Obrigada.
 
-214
+215
 00:11:16,844 --> 00:11:19,263
-Sydney:
+SYDNEY:
 Então esta é sua sala.
 
-215
+216
 00:11:19,346 --> 00:11:20,848
 É bem...
 
-216
+217
 00:11:20,931 --> 00:11:21,765
 Bagunçada?
 
-217
+218
 00:11:21,849 --> 00:11:25,018
 Emocionante. Você sabe,
 televisão, o show business.
 
-218
+219
 00:11:25,811 --> 00:11:27,563
 Caitlin?
 As folhas de contato chegaram.
 
-219
+220
 00:11:27,646 --> 00:11:28,522
 Quer dar uma olhada?
 
-220
+221
 00:11:28,605 --> 00:11:29,606
 Ah, sim, com certeza.
 
-221
+222
 00:11:29,690 --> 00:11:34,111
 Hum, te encontro na sua
 sala em, digamos, cinco minutos?
 
-222
+223
 00:11:35,279 --> 00:11:38,407
 Os caras não são tão bonitos
 assim na bay street.
 
-223
+224
 00:11:38,490 --> 00:11:39,199
 E daí?
 
-224
+225
 00:11:41,827 --> 00:11:44,079
 Então, ele é meu chefe,
 ele é gay,
 
-225
+226
 00:11:44,955 --> 00:11:47,416
 E eu não saio com caras
 do show business.
 
-226
+227
 00:11:47,499 --> 00:11:49,960
 Não desde o meu ex-noivo,
 o diretor.
 
-227
+228
 00:11:50,043 --> 00:11:51,295
 Ênfase no ex.
 
-228
+229
 00:11:53,046 --> 00:11:55,382
 Então, hum, com quem você sai
 então?
 
-229
+230
 00:11:56,717 --> 00:11:59,386
 Estritamente caras
 do mundo real para mim.
 
-230
+231
 00:12:02,931 --> 00:12:05,350
 Então, preciso de um grande
 favor seu, cait.
 
-231
+232
 00:12:05,434 --> 00:12:07,769
 O joe e eu temos a minha festa
 de trabalho hoje à noite
 
-232
+233
 00:12:07,853 --> 00:12:11,315
 E o Craig está ocupado
 e nossa babá deu um bolo.
 
-233
+234
 00:12:11,398 --> 00:12:12,649
 A que horas você quer
 que eu chegue aí?
 
-234
+235
 00:12:12,733 --> 00:12:14,067
 Ah, você tem certeza?
 
-235
+236
 00:12:14,860 --> 00:12:16,486
 A qualquer hora antes das seis.
 
-236
+237
 00:12:16,570 --> 00:12:18,071
 Você é um anjo de Deus.
 
-237
+238
 00:12:18,697 --> 00:12:19,364
 Sem problemas.
 
-238
+239
 00:12:20,157 --> 00:12:21,491
 Obrigada pela planta.
 
-239
+240
 00:12:21,575 --> 00:12:23,577
 Ah, e se você pudesse pegar
 um dvd para a angie,
 
-240
+241
 00:12:23,660 --> 00:12:25,162
 Seria fabuloso.
 
-241
+242
 00:12:31,043 --> 00:12:33,003
 "Que dia é hoje?",
 Gritou scrooge,
 
-242
+243
 00:12:33,086 --> 00:12:35,839
 Chamando lá de cima para um
 menino em roupas domingueiras
 
-243
+244
 00:12:35,923 --> 00:12:38,842
 Que talvez tivesse parado ali
 para observá-lo.
 
-244
+245
 00:12:38,926 --> 00:12:42,846
 "Hã?", Respondeu o menino
 com toda a sua capacidade de espanto.
 
-245
+246
 00:12:42,930 --> 00:12:43,889
 "Que dia é hoje, meu jovem?",
 Disse scrooge.
 
-246
+247
 00:12:43,972 --> 00:12:46,475
-Craig:
+CRAIG:
 Posso ir ao banheiro?
 
-247
+248
 00:12:47,059 --> 00:12:51,772
-Jimmy:
+JIMMY:
 "Hoje", respondeu o menino...
 "É Natal."
 
-248
+249
 00:12:54,024 --> 00:12:55,025
 Manny.
 
-249
+250
 00:12:55,901 --> 00:12:57,528
 Manny, espere!
 
-250
+251
 00:12:57,611 --> 00:12:58,779
 Espera!
 
-251
+252
 00:13:00,781 --> 00:13:01,782
 É que...
 
-252
+253
 00:13:02,991 --> 00:13:04,493
 Eu te amo, Craig.
 
-253
+254
 00:13:06,411 --> 00:13:09,414
 E eu pensei que você sentisse
 o mesmo.
 
-254
+255
 00:13:10,123 --> 00:13:11,792
 Mas eu sinto.
 Eu sinto, é que...
 
-255
+256
 00:13:11,875 --> 00:13:13,627
 Ashley, eu sei.
 
-256
+257
 00:13:14,753 --> 00:13:17,130
 E ela pode até te amar,
 
-257
+258
 00:13:17,714 --> 00:13:20,217
 Mas não tanto quanto eu.
 
-258
+259
 00:13:46,326 --> 00:13:47,995
-Angela:
+ANGELA:
 Isso é um cachimbo para o papai.
 
-259
+260
 00:13:48,078 --> 00:13:49,413
-Caitlin:
+CAITLIN:
 Ah, legal.
 
-260
+261
 00:13:49,496 --> 00:13:53,375
 Então o papai ganha um cachimbo,
 o Craig ganha um violão novo.
 
-261
+262
 00:13:53,458 --> 00:13:55,627
 E agora algo
 para a Sydney.
 
-262
+263
 00:13:55,711 --> 00:13:57,671
 Ah, é,
 a Sydney.
 
-263
+264
 00:13:58,380 --> 00:13:59,506
 Ela fez um vestido para mim.
 
-264
+265
 00:13:59,590 --> 00:14:01,508
 Posso ir usá-lo?
 Por favor?
 
-265
-00:14:01,592 --> 00:14:04,094
-Ok, mas seja bem
-cuidadosa, ok?
-
 266
+00:14:01,592 --> 00:14:04,094
+OK, mas seja bem
+cuidadosa, OK?
+
+267
 00:14:04,178 --> 00:14:07,764
 Lave as mãos antes de
 colocá-lo.
 
-267
+268
 00:14:09,600 --> 00:14:10,601
 Ah, oi.
 
-268
+269
 00:14:10,684 --> 00:14:12,394
 Problema com a babá.
 
-269
+270
 00:14:12,895 --> 00:14:15,063
 Eu pensei que você fosse passar
 a noite na casa da Ashley.
 
-270
+271
 00:14:15,147 --> 00:14:16,982
 Sim, ah, eu vou, mais tarde.
 
-271
+272
 00:14:21,612 --> 00:14:23,488
 E talvez você possa me ajudar.
 
-272
+273
 00:14:23,572 --> 00:14:24,865
 Claro, eu tento.
 
-273
-00:14:25,449 --> 00:14:26,366
-Ok, ah...
-
 274
+00:14:25,449 --> 00:14:26,366
+OK, ah...
+
+275
 00:14:27,910 --> 00:14:31,747
 Se você está com alguém
 realmente incrível, como a ash,
 
-275
+276
 00:14:32,372 --> 00:14:33,874
 Isso deve ser o bastante,
 certo?
 
-276
+277
 00:14:33,957 --> 00:14:36,376
 Então eu devo me sentir
 sortudo.
 
-277
+278
 00:14:36,919 --> 00:14:39,671
-Ok, acredite em mim,
+OK, acredite em mim,
 eu não sou nenhum especialista.
 
-278
+279
 00:14:39,755 --> 00:14:41,924
 Mas o amor não se resume à sorte.
 
-279
+280
 00:14:43,509 --> 00:14:46,762
 É sobre estar com
 a pessoa certa.
 
-280
+281
 00:14:52,684 --> 00:14:54,269
 Espero ter ajudado.
 
-281
+282
 00:15:29,930 --> 00:15:30,430
 Manny!
 
-282
+283
 00:15:40,023 --> 00:15:41,859
 Eu cometi um grande erro!
 
-283
+284
 00:15:41,942 --> 00:15:44,278
 Você é a pessoa certa para mim.
 
-284
-00:15:44,903 --> 00:15:46,071
-Ok, escuta.
-
 285
+00:15:44,903 --> 00:15:46,071
+OK, escuta.
+
+286
 00:15:46,154 --> 00:15:48,323
 Não é a Ashley e eu vou
 contar isso para ela.
 
-286
-00:15:48,407 --> 00:15:50,242
-Ok? É você.
-
 287
+00:15:48,407 --> 00:15:50,242
+OK? É você.
+
+288
 00:15:50,325 --> 00:15:52,619
 Sempre foi você.
 
-288
+289
 00:16:17,603 --> 00:16:18,729
-Joey:
+JOEY:
 Eu te disse que eu não ia
 me enturmar.
 
-289
+290
 00:16:18,812 --> 00:16:20,564
-Sydney:
+SYDNEY:
 Joe, você foi ótimo.
 
-290
+291
 00:16:20,647 --> 00:16:21,648
-Joey:
+JOEY:
 É, claro.
 
-291
+292
 00:16:21,732 --> 00:16:22,774
 Eu conversei com o barman
 a noite toda.
 
-292
+293
 00:16:22,858 --> 00:16:24,651
 Ele sabe a história
 da minha vida inteira.
 
-293
+294
 00:16:24,735 --> 00:16:25,736
 Seus amigos,
 eles acham que eu sou um...
 
-294
+295
 00:16:25,819 --> 00:16:28,197
-Sydney:
+SYDNEY:
 Meus amigos adoraram você.
 
-295
+296
 00:16:29,072 --> 00:16:29,990
 Quanto mais você for
 a esses eventos de trabalho,
 
-296
+297
 00:16:30,073 --> 00:16:31,742
 Mais confortável
 você vai ficar
 
-297
+298
 00:16:31,825 --> 00:16:34,745
 E melhor você vai se sair
 neles.
 
-298
+299
 00:16:37,206 --> 00:16:38,749
-Joey:
+JOEY:
 Peguei você.
 
-299
+300
 00:16:38,832 --> 00:16:39,833
 Papai!
 
-300
+301
 00:16:40,626 --> 00:16:42,002
 Dormindo no trabalho?
 
-301
+302
 00:16:42,085 --> 00:16:44,338
 Nós nos divertimos tanto,
 e nós...
 
-302
+303
 00:16:45,797 --> 00:16:47,799
 Angela, por que você
 está usando isso?
 
-303
+304
 00:16:47,883 --> 00:16:50,594
 Porque é meu vestido.
 Você que fez.
 
-304
+305
 00:16:50,677 --> 00:16:52,304
 Eu sei que eu fiz -
 para seu concurso,
 
-305
+306
 00:16:52,387 --> 00:16:55,224
 Não para você assistir tv
 e derrubar coisas nele.
 
-306
+307
 00:16:55,307 --> 00:16:57,059
 Ah, Sydney,
 não fique brava com ela...
 
-307
+308
 00:16:57,142 --> 00:16:59,186
 Eu não estou brava com ela.
 
-308
+309
 00:17:15,202 --> 00:17:18,789
-Joey:
+JOEY:
 Caitlin, de novo,
 me desculpe por aquilo.
 
-309
+310
 00:17:18,872 --> 00:17:20,541
 É, eu estraguei tudo
 como de costume.
 
-310
+311
 00:17:20,624 --> 00:17:22,292
 Sabe? Era para eu ir para a
 esquerda, eu vou para a direita.
 
-311
+312
 00:17:22,376 --> 00:17:23,043
 Eu sou impulsiva.
 
-312
+313
 00:17:23,126 --> 00:17:24,294
 Você é louca.
 
-313
+314
 00:17:24,378 --> 00:17:25,712
 Vamos levar o vestido
 para a lavanderia
 
-314
+315
 00:17:25,796 --> 00:17:27,589
 E tudo vai
 ficar bem.
 
-315
+316
 00:17:27,673 --> 00:17:29,007
 A Sydney me odeia.
 
-316
+317
 00:17:29,508 --> 00:17:30,425
-Joey:
+JOEY:
 Ela não te odeia,
 
-317
+318
 00:17:30,509 --> 00:17:33,554
 Ela só gosta que as coisas
 sejam... Exatamente como ela quer.
 
-318
+319
 00:17:34,555 --> 00:17:37,391
 Eu sou tão dramática.
 Me desculpe.
 
-319
+320
 00:17:37,474 --> 00:17:38,934
 Não tem nada
 pelo que se desculpar.
 
-320
+321
 00:17:39,017 --> 00:17:41,061
 São as festas de fim de ano.
 
-321
+322
 00:17:41,144 --> 00:17:43,647
 Pode ser difícil.
 Eu sei.
 
-322
+323
 00:18:09,548 --> 00:18:12,426
 Ei, Craig.
 Feliz hanukkah.
 
-323
+324
 00:18:12,509 --> 00:18:14,178
 Tire suas botas.
 
-324
+325
 00:18:16,263 --> 00:18:18,599
-Ashley:
+ASHLEY:
 Ei, você finalmente chegou.
 
-325
+326
 00:18:18,682 --> 00:18:19,600
 É.
 
-326
+327
 00:18:20,934 --> 00:18:22,686
-Ashley:
+ASHLEY:
 Está tudo bem?
 
-327
+328
 00:18:22,769 --> 00:18:27,149
 Hum, na verdade eu queria
 conversar com você sobre uma coisa.
 
-328
-00:18:27,691 --> 00:18:29,026
-Ok, mas primeiro?
-
 329
+00:18:27,691 --> 00:18:29,026
+OK, mas primeiro?
+
+330
 00:18:31,612 --> 00:18:35,282
 Eu sei que parece
 um pouco surrado, mas abra.
 
-330
+331
 00:18:38,368 --> 00:18:39,536
 Vamos lá.
 
-331
+332
 00:18:49,963 --> 00:18:51,590
 Era do meu avô.
 
-332
+333
 00:18:51,673 --> 00:18:55,010
 Ele tocou nos anos 40
 com o django reinhardt.
 
-333
+334
 00:18:55,093 --> 00:18:56,011
 Ele deixou para mim,
 
-334
+335
 00:18:56,094 --> 00:18:58,597
 E agora eu quero que você fique com ele.
 
-335
+336
 00:19:02,476 --> 00:19:04,561
 Isso é incrível.
 
-336
+337
 00:19:04,645 --> 00:19:06,772
 Bem, é porque
 você é incrível.
 
-337
+338
 00:19:06,855 --> 00:19:08,065
 E você teve um ano
 tão difícil
 
-338
+339
 00:19:08,148 --> 00:19:10,234
 E você merece.
 
-339
+340
 00:19:11,318 --> 00:19:13,153
 Então você queria conversar?
 
-340
+341
 00:19:16,323 --> 00:19:16,949
 Só...
 
-341
+342
 00:19:21,203 --> 00:19:22,162
 Eu te amo.
 
-342
+343
 00:19:35,425 --> 00:19:38,637
-Paige:
-Ok, o Natal podia aprender
+PAIGE:
+OK, o Natal podia aprender
 uma coisa ou duas com o ramadã.
 
-343
+344
 00:19:38,720 --> 00:19:39,847
-Hazel:
+HAZEL:
 Do que você está falando?
 
-344
+345
 00:19:39,930 --> 00:19:42,474
-Paige:
+PAIGE:
 Bem, com o ataque constante
 de varenyky,
 
-345
+346
 00:19:42,558 --> 00:19:44,434
 Holubtsi e kielbasa?
 
-346
+347
 00:19:44,518 --> 00:19:45,936
 Eu podia muito bem
 fazer um jejum.
 
-347
+348
 00:19:53,569 --> 00:19:57,447
 É como se ele soubesse o som
 que eu estou tentando fazer, sabe?
 
-348
+349
 00:19:57,531 --> 00:19:58,907
 Então você gostou?
 
-349
+350
 00:19:58,991 --> 00:20:01,285
-Craig:
+CRAIG:
 Gostei? Eu adorei.
 
-350
+351
 00:20:09,418 --> 00:20:11,503
-Manny:
+MANNY:
 Hum... Craig.
 
-351
+352
 00:20:14,381 --> 00:20:15,591
 Ensaio geral -
 
-352
+353
 00:20:15,674 --> 00:20:18,719
 Eu preciso finalizar
 sua maquiagem, então...
 
-353
-00:20:20,179 --> 00:20:21,096
-Claro. Ok.
-
 354
+00:20:20,179 --> 00:20:21,096
+Claro. OK.
+
+355
 00:20:25,017 --> 00:20:25,934
 Pode fazer isso.
 
-355
+356
 00:20:26,018 --> 00:20:26,935
 Eu vou perguntar
 para a Liberty
 
-356
+357
 00:20:27,019 --> 00:20:30,856
 Quando vamos realmente
 nos apresentar amanhã.
 
-357
+358
 00:20:37,070 --> 00:20:38,280
 Locução p.A.:
 O grupo do palco do festival
 festas de fim de ano
 
-358
+359
 00:20:38,363 --> 00:20:39,573
 Ao redor do mundo
 
-359
+360
 00:20:39,656 --> 00:20:42,993
 Deve se reunir nos bastidores
 imediatamente.
 
-360
+361
 00:20:44,745 --> 00:20:45,662
 Ei, Manny.
 
-361
-00:20:48,916 --> 00:20:49,291
-Ok.
-
 362
+00:20:48,916 --> 00:20:49,291
+OK.
+
+363
 00:20:50,459 --> 00:20:52,544
 Você deveria ter conversado
 com ela.
 
-363
+364
 00:20:52,628 --> 00:20:55,589
 E aí, você
 conversou com ela?
 
-364
+365
 00:20:58,091 --> 00:21:00,719
-Ok, sabe de uma coisa?
+OK, sabe de uma coisa?
 Eu vou falar com ela.
 
-365
+366
 00:21:00,802 --> 00:21:02,012
 Não, por favor.
 
-366
+367
 00:21:02,095 --> 00:21:04,515
 Eu terminei com ela,
-ok?
+OK?
 
-367
+368
 00:21:04,598 --> 00:21:06,391
 Como eu disse que faria.
 Eu só... Eu ainda não...
 
-368
+369
 00:21:06,475 --> 00:21:09,436
 Eu ainda não contei a ela sobre
 você e eu.
 
-369
-00:21:09,520 --> 00:21:11,188
-Ok. Por que não?
-
 370
+00:21:09,520 --> 00:21:11,188
+OK. Por que não?
+
+371
 00:21:12,147 --> 00:21:15,025
 Bem, porque ainda temos
 que nos apresentar amanhã.
 
-371
+372
 00:21:15,108 --> 00:21:18,028
 Sabe, deixar que ela me odeie
 quando não importar mais.
 
-372
+373
 00:21:18,111 --> 00:21:19,947
 Olha, eu prometo.
 
-373
+374
 00:21:21,365 --> 00:21:25,536
-Ok, no próximo semestre isso
+OK, no próximo semestre isso
 tudo vai estar resolvido.
 
-374
+375
 00:21:32,292 --> 00:21:33,293
-Ok.
+OK.

@@ -80,7 +80,7 @@ para o trabalho.
 
 19
 00:00:55,022 --> 00:00:56,440
-Pam:
+PAM:
 Anya, eu estou indo.
 
 20
@@ -174,7 +174,7 @@ o time está esperando.
 
 41
 00:02:05,175 --> 00:02:06,260
-Anya:
+ANYA:
 Certo, ontem à noite foi ruim.
 
 42
@@ -334,12 +334,12 @@ Obrigada.
 
 76
 00:03:26,757 --> 00:03:28,509
-Ambos:
+AMBOS:
 (Riso)
 
 77
 00:03:28,592 --> 00:03:30,552
-Simpson: (No sistema de som)
+SIMPSON: (No sistema de som)
 um homem foi visto no vestiário
 feminino ontem.
 
@@ -373,7 +373,7 @@ se for algum exhibicionista?!
 
 84
 00:03:39,353 --> 00:03:40,270
-Ambos:
+AMBOS:
 (Riso)
 
 85
@@ -445,7 +445,7 @@ Vamos apresentar.
 
 99
 00:04:06,839 --> 00:04:07,881
-Hannah:
+HANNAH:
 Quantos de vocês
 já passaram horas
 
@@ -480,7 +480,7 @@ usando a câmera do celular.
 
 106
 00:04:16,932 --> 00:04:17,850
-Wesley:
+WESLEY:
 No campo de entrada de dados,
 
 107
@@ -494,7 +494,7 @@ ou para onde está indo.
 
 109
 00:04:19,893 --> 00:04:22,646
-Connor:
+CONNOR:
 O algoritmo calcula
 e você tem uma roupa!
 
@@ -505,18 +505,18 @@ pessoal.
 
 111
 00:04:24,648 --> 00:04:25,774
-Wesley:
+WESLEY:
 Tudo graças ao Connor.
 
 112
 00:04:25,858 --> 00:04:27,234
-Sra. Oh:
+SRA. OH:
 Então ele merece
 uma rodada de aplausos.
 
 113
 00:04:27,318 --> 00:04:29,236
-Turma:
+TURMA:
 (Aplaude)
 
 114
@@ -636,7 +636,7 @@ na minha própria vida,
 139
 00:05:20,120 --> 00:05:21,372
 fazer minhas próprias coisas,
-SAbe?
+SABE?
 
 140
 00:05:21,455 --> 00:05:23,165
@@ -900,7 +900,7 @@ Champanhe.
 
 198
 00:07:48,394 --> 00:07:50,229
-Charlie:
+CHARLIE:
 Eu sei que você é menor de idade,
 
 199
@@ -914,7 +914,7 @@ para molhar nossos lábios.
 
 201
 00:07:54,566 --> 00:07:56,360
-Charlie:
+CHARLIE:
 Você nunca experimentou.
 
 202
@@ -1029,7 +1029,7 @@ Não toque em nada.
 
 227
 00:09:30,621 --> 00:09:31,914
-Anya: (Falando rapidamente)
+ANYA: (Falando rapidamente)
 e então eu passei por essa fase
 de larp...
 
@@ -1254,7 +1254,7 @@ Eu não empurrei!
 
 274
 00:11:28,322 --> 00:11:29,239
-EU ENTrei NO VESTIÁRIO
+EU ENTREI NO VESTIÁRIO
 
 275
 00:11:29,323 --> 00:11:30,240
@@ -1349,7 +1349,7 @@ Desculpe por ter gritado.
 
 294
 00:12:27,047 --> 00:12:28,549
-Sra. Dawes:
+SRA. DAWES:
 A técnica meisner.
 
 295
@@ -1555,7 +1555,7 @@ para lidar com seus sentimentos.
 
 338
 00:14:21,245 --> 00:14:22,162
-Holly J:
+HOLLY J:
 Se você conseguir encontrar
 dois números
 
@@ -2013,7 +2013,7 @@ Obrigada pelo seu tempo.
 
 437
 00:19:02,318 --> 00:19:04,320
-Pam:
+PAM:
 Anya? (Batidas)
 
 438
@@ -2022,7 +2022,7 @@ ah, sim.
 
 439
 00:19:05,362 --> 00:19:06,739
-Pam:
+PAM:
 Você está chorando?
 
 440
@@ -2036,7 +2036,7 @@ Abra.
 
 442
 00:19:08,991 --> 00:19:10,909
-Anya:
+ANYA:
 Só um segundo.
 
 443

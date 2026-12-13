@@ -1,6 +1,6 @@
 1
 00:00:03,421 --> 00:00:04,756
-Adam:
+ADAM:
 Ei, a Imogen
 retornou sua ligação?
 
@@ -47,7 +47,7 @@ Acho que estamos terminando.
 
 11
 00:00:19,562 --> 00:00:22,398
-Adam:
+ADAM:
 Bem, se você ainda gosta dela,
 apenas relaxe;
 
@@ -57,7 +57,7 @@ Avalie, seja tranquilo.
 
 13
 00:00:25,985 --> 00:00:27,820
-Eli:
+ELI:
 Eu consigo ser tranquilo.
 
 14
@@ -128,7 +128,7 @@ algum dia!
 
 28
 00:01:00,395 --> 00:01:01,646
-Eli:
+ELI:
 Isso explica tudo.
 
 29
@@ -372,7 +372,7 @@ de queijo?
 
 83
 00:03:28,168 --> 00:03:29,919
-Jake:
+JAKE:
 A propósito, suas anotações de
 espanhol foram a minha salvação.
 
@@ -382,7 +382,7 @@ Obrigada.
 
 85
 00:03:31,004 --> 00:03:32,797
-Imogen:
+IMOGEN:
 Acho que você quer dizer
 "Muchas gracias".
 
@@ -420,7 +420,7 @@ Não, me desculpa.
 
 93
 00:03:50,857 --> 00:03:53,109
-Ambos:
+AMBOS:
 Talvez devêssemos...
 
 94
@@ -504,7 +504,7 @@ OK.
 
 112
 00:04:32,524 --> 00:04:35,151
-Armstrong:
+ARMSTRONG:
 OK. Hoje é o dia
 que todos vocês estavam esperando.
 
@@ -620,7 +620,7 @@ os pais dele!
 
 136
 00:05:26,369 --> 00:05:27,871
-Sra. Cohen:
+SRA. COHEN:
 Turma!
 
 137
@@ -633,18 +633,18 @@ Jenna.
 
 139
 00:05:33,501 --> 00:05:34,836
-Tori:
+TORI:
 Roaaaaar!
 
 140
 00:05:35,837 --> 00:05:38,089
-Marisol:
+MARISOL:
 Vamos lá, Niner,
 vamos ouvir outro rugido.
 
 141
 00:05:38,173 --> 00:05:39,799
-Tori:
+TORI:
 Roaaaaar!
 
 142
@@ -653,7 +653,7 @@ Acho que isso vale uma moeda.
 
 143
 00:05:46,764 --> 00:05:50,643
-Maya:
+MAYA:
 Uau. Isso é algum tipo de ritual
 bizarro de iniciação?
 
@@ -758,13 +758,13 @@ que você esteja feliz...
 
 165
 00:06:35,480 --> 00:06:36,773
-Adam:
+ADAM:
 Casas de penhores têm um cheiro
 estranho.
 
 166
 00:06:36,856 --> 00:06:39,317
-Eli:
+ELI:
 Ah, o cheiro de
 comportamento impulsivo e arrependimento.
 
@@ -868,7 +868,7 @@ com que me preocupar.
 
 188
 00:07:18,273 --> 00:07:19,274
-Adam:
+ADAM:
 Bem, no momento em que você
 passar por aquela porta,
 
@@ -889,13 +889,13 @@ Ei, Powell!
 
 192
 00:07:27,991 --> 00:07:30,243
-Ed:
+ED:
 KC, o que você
 está fazendo aqui?
 
 193
 00:07:30,326 --> 00:07:32,036
-Cathy:
+CATHY:
 Você esqueceu alguma coisa
 ontem à noite?
 
@@ -915,7 +915,7 @@ para me acostumar.
 
 197
 00:07:38,793 --> 00:07:40,086
-Ed:
+ED:
 É, eu gostaria que você tivesse
 ligado.
 
@@ -1010,7 +1010,7 @@ Eu ouço um cara.
 
 216
 00:08:33,848 --> 00:08:35,433
-Imogen:
+IMOGEN:
 Ele quebrou minha câmera,
 foi na minha casa,
 
@@ -1035,7 +1035,7 @@ nada sobre bipolaridade.
 
 221
 00:08:44,317 --> 00:08:46,694
-Fiona:
+FIONA:
 Então é por isso que você
 está se escondendo aqui?
 
@@ -1097,7 +1097,7 @@ ou não?
 
 234
 00:09:12,762 --> 00:09:14,305
-Imogen:
+IMOGEN:
 Essa é sua seleção de armas?!
 
 235
@@ -1110,8 +1110,8 @@ Aaahhh!
 
 237
 00:09:26,901 --> 00:09:27,986
-Imogen: Eli!
-Fiona: Adam?
+IMOGEN: Eli!
+FIONA: Adam?
 
 238
 00:09:28,987 --> 00:09:31,990
@@ -1130,7 +1130,7 @@ e dizer oi.
 
 241
 00:09:35,785 --> 00:09:37,620
-Adam:
+ADAM:
 Oi.
 
 242
@@ -1139,13 +1139,13 @@ Então, onde está o francês?
 
 243
 00:09:39,372 --> 00:09:41,749
-Fiona:
+FIONA:
 O quê? Estamos assistindo
 a um filme francês.
 
 244
 00:09:41,833 --> 00:09:43,793
-Imogen:
+IMOGEN:
 Vocês estavam nos espionando?
 
 245
@@ -1241,7 +1241,7 @@ e rangendo alto)
 
 265
 00:10:32,258 --> 00:10:33,968
-Bullfrog:
+BULLFROG:
 São 4 da manhã.
 Que diabos você está fazendo?
 
@@ -1345,7 +1345,7 @@ Nós precisamos de um advogado.
 
 287
 00:11:38,616 --> 00:11:39,909
-Lisa:
+LISA:
 Um advogado?
 
 288
@@ -1773,7 +1773,7 @@ a lidar com isso.
 
 379
 00:15:16,042 --> 00:15:20,296
-Sra. Cohen:
+SRA. COHEN:
 E amanhã começamos nosso módulo
 sobre equações orgânicas, pessoal.
 
@@ -1867,7 +1867,7 @@ quando estarei pronta.
 
 399
 00:16:17,145 --> 00:16:19,230
-Sra. Cohen:
+SRA. COHEN:
 KC, posso falar
 com você?
 
@@ -1917,7 +1917,7 @@ Claro.
 
 410
 00:16:47,217 --> 00:16:48,468
-Tori:
+TORI:
 Desculpa o atraso.
 
 411
@@ -1931,7 +1931,7 @@ Eu procurei em todo lugar...
 
 413
 00:16:51,304 --> 00:16:53,765
-Marisol:
+MARISOL:
 Tudo bem,
 eu encontrei uma substituta.
 
@@ -2163,7 +2163,7 @@ também?
 
 464
 00:19:32,048 --> 00:19:34,092
-Connor:
+CONNOR:
 Bola de beisebol de 0,14 kg
 
 465
@@ -2238,12 +2238,12 @@ ele pense isso.
 
 480
 00:20:08,543 --> 00:20:10,170
-Sra. Cohen:
+SRA. COHEN:
 Connor?
 
 481
 00:20:10,253 --> 00:20:11,754
-Connor:
+CONNOR:
 Vocês estão prontos
 para a próxima pergunta?
 
@@ -2305,7 +2305,7 @@ Super solteiro.
 
 494
 00:20:47,123 --> 00:20:49,334
-Bullfrog:
+BULLFROG:
 (Suspira, desculpa) Ah...
 Você tem certeza?
 
@@ -2324,13 +2324,13 @@ Má hora?
 
 498
 00:20:57,091 --> 00:20:59,969
-Eli:
+ELI:
 Não. Não,
 só fique longe.
 
 499
 00:21:00,053 --> 00:21:01,346
-Imogen:
+IMOGEN:
 Então, eu recebi uma ligação
 
 500
@@ -2438,7 +2438,7 @@ Engraçado!
 
 522
 00:21:41,261 --> 00:21:42,262
-Ambos:
+AMBOS:
 (Rindem)
 
 523

@@ -235,7 +235,7 @@ pare com isso!
 
 55
 00:02:41,879 --> 00:02:44,089
-Jake:
+JAKE:
 Então, você acabou de acordar
 
 56
@@ -451,7 +451,7 @@ perder o contato com o ensino médio.
 
 102
 00:04:48,047 --> 00:04:52,509
-Jenna:
+JENNA:
 ♪ Estou correndo pelos
 corredores do meu coração ♪
 
@@ -494,7 +494,7 @@ mais mágica!
 
 111
 00:05:24,958 --> 00:05:26,251
-Jenna:
+JENNA:
 Eu tenho que ir também.
 
 112
@@ -671,7 +671,7 @@ Arrebentamos!
 
 150
 00:07:05,100 --> 00:07:07,311
-Alli:
+ALLI:
 É, você parece
 seu velho eu.
 
@@ -707,7 +707,7 @@ Ah.
 
 158
 00:07:22,076 --> 00:07:23,869
-Jenna:
+JENNA:
 O que ele está fazendo
 com a Marisol?
 
@@ -846,7 +846,7 @@ com alguém.
 
 189
 00:08:42,656 --> 00:08:45,909
-Sav:
+SAV:
 ♪ Você fica tão fofa com
 aqueleas botas de couro altas ♪
 
@@ -994,7 +994,7 @@ Ah, lisa guthrie?
 222
 00:10:19,169 --> 00:10:21,922
 De acordo com meu arquivo,
-ELA FOI RECentemente ENCARCERADA.
+ELA FOI RECENTEMENTE ENCARCERADA.
 
 223
 00:10:22,006 --> 00:10:23,173
@@ -1118,7 +1118,7 @@ meu relacionamento com a sra. Oh?
 
 249
 00:11:23,525 --> 00:11:25,069
-ARruinou? EU ESTAVA TENTANDO
+ARRUINOU? EU ESTAVA TENTANDO
 fazer acontecer!
 
 250
@@ -1349,7 +1349,7 @@ O quê?
 299
 00:13:19,808 --> 00:13:21,393
 Ari se vira,
-SUSsurrando PARA CLARA:
+SUSSURRANDO PARA CLARA:
 
 300
 00:13:21,477 --> 00:13:22,394
@@ -1399,7 +1399,7 @@ Claire.
 
 310
 00:13:37,826 --> 00:13:38,744
-Imogen:
+IMOGEN:
 Nossa,
 
 311
@@ -1576,7 +1576,7 @@ e escreve peças.
 
 348
 00:15:37,696 --> 00:15:38,781
-Ambos:
+AMBOS:
 (Riem)
 
 349
@@ -1610,7 +1610,7 @@ através de uma cortina ♪
 
 355
 00:16:14,817 --> 00:16:15,943
-Mo:
+MO:
 Você nem vai
 dizer oi?
 

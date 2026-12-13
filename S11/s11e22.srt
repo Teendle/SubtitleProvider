@@ -5,12 +5,12 @@ O Dave disse que sente minha falta.
 
 2
 00:00:04,305 --> 00:00:05,222
-Jenna:
+JENNA:
 Desde ontem à noite?
 
 3
 00:00:05,306 --> 00:00:07,224
-Alli:
+ALLI:
 Ei, doze horas é uma eternidade
 quando se está apaixonado.
 
@@ -24,7 +24,7 @@ Talvez.
 
 6
 00:00:10,894 --> 00:00:12,146
-Jenna:
+JENNA:
 Então, como o Dave reagiu
 quando você contou a ele
 
@@ -39,7 +39,7 @@ naquele programa de ciências?
 
 9
 00:00:14,982 --> 00:00:16,150
-Alli:
+ALLI:
 Hã, bem...
 
 10
@@ -71,7 +71,7 @@ Eu prometo.
 
 16
 00:00:26,952 --> 00:00:29,079
-Dave:
+DAVE:
 Ei, vocês duas
 estão ótimas!
 
@@ -109,7 +109,7 @@ Talvez uma.
 
 24
 00:00:38,339 --> 00:00:39,715
-Dave:
+DAVE:
 É, tá vendo, eu sabia!
 
 25
@@ -124,7 +124,7 @@ de perder para mim?
 
 27
 00:00:43,052 --> 00:00:44,386
-Dave:
+DAVE:
 Para você? Nunca.
 
 28
@@ -134,8 +134,8 @@ para você o verão inteiro.
 
 29
 00:00:46,180 --> 00:00:47,765
-Alli: (Ri sem graça)
-Dave: De qualquer forma, até mais.
+ALLI: (Ri sem graça)
+DAVE: De qualquer forma, até mais.
 
 30
 00:00:47,848 --> 00:00:49,475
@@ -143,7 +143,7 @@ Meus ouvintes aguardam.
 
 31
 00:00:50,976 --> 00:00:52,895
-Jenna:
+JENNA:
 Então eu acho que você vai contar
 para o Dave em outra hora, né?
 
@@ -228,7 +228,7 @@ nos visite em: teendle.win
 
 51
 00:01:45,531 --> 00:01:47,783
-Técnico Armstrong:
+TÉCNICO ARMSTRONG:
 Certo, pessoal, estamos resolvendo para X.
 
 52
@@ -331,7 +331,7 @@ tão ruim.
 
 73
 00:02:31,285 --> 00:02:33,537
-Técnico Armstrong:
+TÉCNICO ARMSTRONG:
 Srta. Bhandari?
 
 74
@@ -366,7 +366,7 @@ Claro.
 
 81
 00:02:49,428 --> 00:02:52,056
-Sr. Betenkamp:
+SR. BETENKAMP:
 O que é uma máquina de Rube Goldberg?
 
 82
@@ -434,7 +434,7 @@ Claro!
 
 95
 00:03:21,460 --> 00:03:23,420
-Liam:
+LIAM:
 Ótimo! Festa da física!
 
 96
@@ -461,7 +461,7 @@ juntas?
 
 101
 00:03:35,516 --> 00:03:37,393
-Técnico Armstrong:
+TÉCNICO ARMSTRONG:
 Bem-vindas ao vôlei, meninas.
 
 102
@@ -552,7 +552,7 @@ eu queria poder.
 
 120
 00:04:31,238 --> 00:04:32,614
-Wesley:
+WESLEY:
 Certo, vamos trocar ideias.
 
 121
@@ -567,7 +567,7 @@ hum, gravidade?
 
 123
 00:04:36,869 --> 00:04:38,746
-Wesley:
+WESLEY:
 Há! Ou, hã, algo bom.
 
 124
@@ -602,7 +602,7 @@ mármore com dominós?
 
 130
 00:04:50,174 --> 00:04:51,342
-Wesley:
+WESLEY:
 Hã, não sei quanto a você, Liam,
 
 131
@@ -674,7 +674,7 @@ Definitivamente basquete.
 
 145
 00:05:18,535 --> 00:05:20,037
-Adam:
+ADAM:
 É, o Dave leva jeito.
 
 146
@@ -684,7 +684,7 @@ sabe?
 
 147
 00:05:21,747 --> 00:05:22,748
-Dave:
+DAVE:
 (Ri)
 
 148
@@ -783,7 +783,7 @@ Nossa.
 
 169
 00:06:10,713 --> 00:06:11,630
-Liam:
+LIAM:
 Então, até o final da semana
 
 170
@@ -793,8 +793,8 @@ incrível, né?
 
 171
 00:06:13,215 --> 00:06:15,759
-Wesley: (Ri)
-Liam: O que é tão engraçado?
+WESLEY: (Ri)
+LIAM: O que é tão engraçado?
 
 172
 00:06:15,843 --> 00:06:16,802
@@ -857,7 +857,7 @@ sobre a máquina!
 
 185
 00:06:33,485 --> 00:06:36,113
-Hannah:
+HANNAH:
 Sua casa não é
 para o outro lado?
 
@@ -881,7 +881,7 @@ número um.
 
 190
 00:06:43,996 --> 00:06:45,122
-Sr. Betenkamp:
+SR. BETENKAMP:
 Entra aí, Wes!
 
 191
@@ -942,7 +942,7 @@ começarmos.
 
 203
 00:07:18,781 --> 00:07:19,698
-Adam:
+ADAM:
 Me explica de novo
 
 204
@@ -952,7 +952,7 @@ sua própria proteção?
 
 205
 00:07:21,325 --> 00:07:22,993
-Dave:
+DAVE:
 Não sei,
 é constrangedor.
 
@@ -1042,7 +1042,7 @@ seja perfeito.
 
 225
 00:08:05,160 --> 00:08:07,871
-Vince:
+VINCE:
 O que foi?
 Sente falta de ser líder de torcida?
 
@@ -1229,7 +1229,7 @@ para... Coisas.
 
 266
 00:09:40,214 --> 00:09:43,592
-Alli:
+ALLI:
 Você realmente achou
 que a gente ia transar hoje à noite?
 
@@ -1328,7 +1328,7 @@ Obrigada por me contar.
 
 287
 00:10:21,922 --> 00:10:22,840
-Alli:
+ALLI:
 Sabe de uma coisa?
 
 288
@@ -1347,7 +1347,7 @@ Isso...
 
 291
 00:10:36,478 --> 00:10:37,396
-Alli:
+ALLI:
 Eu não sei,
 
 292
@@ -1357,7 +1357,7 @@ fosse diferente, sabe?
 
 293
 00:10:40,065 --> 00:10:41,650
-Jenna:
+JENNA:
 Ele é igual a todos os caras.
 
 294
@@ -1381,7 +1381,7 @@ Adam!
 
 298
 00:10:52,870 --> 00:10:54,747
-Adam:
+ADAM:
 Ele estava inseguro
 por ser a primeira vez dele.
 
@@ -1429,7 +1429,7 @@ na cabeça de um cara?
 
 308
 00:11:14,350 --> 00:11:16,352
-Adam:
+ADAM:
 Bem, se esse cara for o Dave?
 
 309
@@ -1447,12 +1447,12 @@ Eu topo.
 
 312
 00:11:22,608 --> 00:11:23,817
-Jenna:
+JENNA:
 Eu desisto.
 
 313
 00:11:23,901 --> 00:11:27,112
-Adam:
+ADAM:
 Eu não!
 Chore por mim!
 
@@ -1463,12 +1463,12 @@ que você queria.
 
 315
 00:11:28,739 --> 00:11:30,115
-Adam:
+ADAM:
 Como você sabe o que eu queria?
 
 316
 00:11:30,199 --> 00:11:31,909
-Alli:
+ALLI:
 Eu só lembrei.
 
 317
@@ -1497,7 +1497,7 @@ que é uma coisa ruim.
 
 322
 00:11:40,542 --> 00:11:42,503
-Adam:
+ADAM:
 Se eu pudesse contar cartas,
 eu faria isso funcionar para mim.
 
@@ -1567,12 +1567,12 @@ Essa é sua tarefa?
 
 337
 00:12:26,630 --> 00:12:29,008
-Bianca:
+BIANCA:
 Sim. Quase terminando.
 
 338
 00:12:29,091 --> 00:12:30,342
-Imogen:
+IMOGEN:
 Não, você não está!
 
 339
@@ -1585,7 +1585,7 @@ Um favor.
 
 341
 00:12:33,137 --> 00:12:35,597
-Técnico Armstrong:
+TÉCNICO ARMSTRONG:
 Vocês terminaram
 suas tarefas?
 
@@ -1635,7 +1635,7 @@ Vocês comeram pizza?
 
 352
 00:12:59,496 --> 00:13:01,040
-Liam:
+LIAM:
 É, e conversamos
 e essas coisas.
 
@@ -1650,7 +1650,7 @@ Eu e a Hannah estamos namorando.
 
 355
 00:13:04,043 --> 00:13:06,712
-Liam:
+LIAM:
 Sério? Desculpa, cara.
 Ela nunca mencionou isso,
 
@@ -1671,7 +1671,7 @@ você vai comprar um carro?
 
 359
 00:13:14,678 --> 00:13:16,430
-Liam:
+LIAM:
 Hã, algum dia.
 
 360
@@ -1709,7 +1709,7 @@ me contar?
 
 367
 00:13:28,942 --> 00:13:32,696
-Wesley:
+WESLEY:
 Bem, eu queria que
 fosse uma surpresa.
 
@@ -1876,12 +1876,12 @@ pneus cantam)
 
 404
 00:14:57,239 --> 00:14:58,282
-Wesley:
+WESLEY:
 Só um pouquinho fora.
 
 405
 00:14:58,365 --> 00:14:59,408
-Sr. Betenkamp:
+SR. BETENKAMP:
 Heh! Sem problemas.
 
 406
@@ -1895,7 +1895,7 @@ tente de novo.
 
 408
 00:15:03,871 --> 00:15:05,873
-Drew:
+DREW:
 Whoa! Ei, cuidado, cara!
 
 409
@@ -2042,7 +2042,7 @@ muito fazer xixi!
 
 440
 00:16:31,083 --> 00:16:32,418
-Sr. Armstrong:
+SR. ARMSTRONG:
 Seja rápida.
 
 441
@@ -2070,7 +2070,7 @@ essa conversa... ♪
 
 446
 00:17:10,414 --> 00:17:11,999
-Liam:
+LIAM:
 Então a bolinha desce
 por esta pista,
 
@@ -2114,7 +2114,7 @@ em algumas etapas interessantes.
 
 455
 00:17:24,887 --> 00:17:27,848
-Hannah:
+HANNAH:
 Eu adoraria,
 mas já são quase cinco horas.
 
@@ -2125,7 +2125,7 @@ então...
 
 457
 00:17:30,100 --> 00:17:31,018
-Liam:
+LIAM:
 É, é melhor a gente ir.
 
 458
@@ -2134,7 +2134,7 @@ Mas e a máquina?
 
 459
 00:17:32,186 --> 00:17:34,021
-Hannah:
+HANNAH:
 Ainda estará aqui amanhã.
 
 460
@@ -2187,8 +2187,8 @@ Hum, pronta para ir?
 
 470
 00:17:54,792 --> 00:17:57,044
-Hannah: Sim!
-Wesley: Legal!
+HANNAH: Sim!
+WESLEY: Legal!
 
 471
 00:17:58,796 --> 00:17:59,797
@@ -2196,7 +2196,7 @@ Wesley: Legal!
 
 472
 00:18:01,131 --> 00:18:02,966
-Alli:
+ALLI:
 Dois ingressos,
 lugares centrais na área dos Raptors.
 
@@ -2206,7 +2206,7 @@ Isso serve como um pedido de desculpas?
 
 474
 00:18:04,885 --> 00:18:05,803
-Jenna:
+JENNA:
 Olha o telão.
 
 475
@@ -2398,7 +2398,7 @@ Você recebeu meu bilhete?
 
 516
 00:19:22,671 --> 00:19:24,965
-Dave:
+DAVE:
 Sim, eu ouvi dizer
 que tem uma "supresa".
 
@@ -2542,7 +2542,7 @@ Eu poderia me acostumar com isso.
 
 549
 00:20:34,785 --> 00:20:36,286
-Dave:
+DAVE:
 Certo, então deixa eu
 ver se entendi.
 
@@ -2726,7 +2726,7 @@ Mandando mensagem para alguém?
 
 589
 00:21:40,559 --> 00:21:43,228
-Alli:
+ALLI:
 Hã, não, não é nada.
 
 590

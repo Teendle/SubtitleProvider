@@ -17,8 +17,8 @@ Sim.
 
 5
 00:00:29,947 --> 00:00:30,864
-Armstrong:
-Ok, todos os seus lugares,
+ARMSTRONG:
+OK, todos os seus lugares,
 por favor.
 
 6
@@ -27,13 +27,13 @@ Vamos começar.
 
 7
 00:00:32,533 --> 00:00:33,408
-Amy:
+AMY:
 Parece uma boa ideia.
 
 8
 00:00:33,492 --> 00:00:35,035
-Armstrong:
-Ok, preciso de um voluntário
+ARMSTRONG:
+OK, preciso de um voluntário
 para vir aqui
 
 9
@@ -54,8 +54,8 @@ Emma?
 
 13
 00:00:50,050 --> 00:00:52,719
-Emma:
-Ok, a resposta
+EMMA:
+OK, a resposta
 para esse problema é...
 
 14
@@ -64,7 +64,7 @@ para esse problema é...
 
 15
 00:00:58,225 --> 00:00:59,059
-Armstrong:
+ARMSTRONG:
 Sean. Amy.
 
 16
@@ -82,7 +82,7 @@ Obrigada, Emma.
 
 19
 00:01:15,784 --> 00:01:16,577
-Armstrong:
+ARMSTRONG:
 Certo, turma.
 
 20
@@ -137,7 +137,7 @@ Nos visite em: Teendle.Win
 
 32
 00:02:09,796 --> 00:02:12,257
-Spike:
+SPIKE:
 Venha ver o presente de
 aniversário do Snake.
 
@@ -195,7 +195,7 @@ mais nada te impedindo?
 
 44
 00:02:40,160 --> 00:02:42,829
-Emma:
+EMMA:
 Sean? História antiga -
 jurássico.
 
@@ -240,7 +240,7 @@ Eu o superei totalmente.
 
 54
 00:03:03,183 --> 00:03:04,518
-Toby:
+TOBY:
 Mesmo ele continuando com a amy
 
 55
@@ -250,7 +250,7 @@ tivesse existido?
 
 56
 00:03:06,353 --> 00:03:06,687
-Emma:
+EMMA:
 Sim.
 
 57
@@ -260,7 +260,7 @@ todos os boatos?
 
 58
 00:03:09,898 --> 00:03:11,024
-Emma:
+EMMA:
 Que boatos?
 
 59
@@ -275,7 +275,7 @@ a torto e a direito?
 
 61
 00:03:13,986 --> 00:03:15,362
-Emma:
+EMMA:
 Karma ruim para ele.
 
 62
@@ -310,7 +310,7 @@ isso é maldade demais.
 
 68
 00:03:28,917 --> 00:03:30,043
-Jimmy:
+JIMMY:
 Sabia que você não vai aprender
 a estacionar paralelamente
 
@@ -321,7 +321,7 @@ mais dez vezes?
 
 70
 00:03:32,129 --> 00:03:33,881
-Hazel:
+HAZEL:
 Vou pegar o volante
 esta tarde.
 
@@ -336,7 +336,7 @@ na estrada.
 
 73
 00:03:36,633 --> 00:03:38,719
-Ok.
+OK.
 Um, pé no freio.
 
 74
@@ -353,7 +353,7 @@ Para! Não!
 
 77
 00:03:44,933 --> 00:03:46,059
-Ok,
+OK,
 agora é a parte
 
 78
@@ -369,7 +369,7 @@ etc...
 80
 00:03:48,896 --> 00:03:51,023
 É, mas eu estou pirando,
-ok?
+OK?
 
 81
 00:03:51,106 --> 00:03:52,399
@@ -413,7 +413,7 @@ tirarem suas carteiras?
 
 89
 00:04:07,372 --> 00:04:10,083
-Jimmy:
+JIMMY:
 Então, eu e a Paige
 vamos te levar para passear.
 
@@ -430,12 +430,12 @@ do livro da Paige
 92
 00:04:14,004 --> 00:04:16,256
 E tente uma marcha mais baixa,
-ok?
+OK?
 
 93
 00:04:19,343 --> 00:04:20,969
-Emma:
-Ok. Então eu estava pensando que
+EMMA:
+OK. Então eu estava pensando que
 poderíamos começar a reunião
 
 94
@@ -445,7 +445,7 @@ a poluição nos grandes lagos.
 
 95
 00:04:23,555 --> 00:04:26,975
-Ashley:
+ASHLEY:
 Parece bom.
 Vou colocar o dvd.
 
@@ -456,7 +456,7 @@ de dvd?
 
 97
 00:04:31,396 --> 00:04:32,356
-Emma:
+EMMA:
 O quê?
 
 98
@@ -505,7 +505,7 @@ O que foi?
 
 108
 00:05:20,362 --> 00:05:21,154
-Emma:
+EMMA:
 Eu só estava tentando
 me lembrar
 
@@ -516,7 +516,7 @@ nele.
 
 110
 00:05:24,408 --> 00:05:24,741
-Chris:
+CHRIS:
 Nele?
 
 111
@@ -535,7 +535,7 @@ milk-shake ou algo assim?
 
 114
 00:05:36,128 --> 00:05:37,004
-Emma:
+EMMA:
 Você quer dizer...
 
 115
@@ -561,13 +561,13 @@ Sim!
 
 120
 00:06:02,779 --> 00:06:04,781
-Spinner:
+SPINNER:
 Desculpe. É que eu estou,
 estou nervoso.
 
 121
 00:06:04,865 --> 00:06:05,949
-Jimmy:
+JIMMY:
 Tudo bem.
 
 122
@@ -589,7 +589,7 @@ Duas vezes.
 
 126
 00:06:16,752 --> 00:06:18,128
-Spinner:
+SPINNER:
 Cala a boca.
 
 127
@@ -607,7 +607,7 @@ música)
 
 130
 00:06:35,729 --> 00:06:37,022
-Falcone:
+FALCONE:
 Boa tarde, pessoal.
 
 131
@@ -625,7 +625,7 @@ Sou o sr. Falcone.
 
 134
 00:06:42,819 --> 00:06:44,821
-Paige:
+PAIGE:
 Hum, Paige Michalchuk.
 
 135
@@ -639,7 +639,7 @@ Aulas de direção com você.
 
 137
 00:06:54,122 --> 00:06:55,666
-Sr. Falcone:
+SR. FALCONE:
 Bem, é bom ouvir isso.
 
 138
@@ -649,22 +649,22 @@ Paige?
 
 139
 00:06:57,459 --> 00:06:57,835
-Ok.
+OK.
 
 140
 00:07:01,421 --> 00:07:04,383
-Spinner:
+SPINNER:
 Ah, você está bem, abelhinha?
 Você parece um pouco nervosa.
 
 141
 00:07:04,466 --> 00:07:06,635
-Paige:
+PAIGE:
 Eu? Nervosa? Imagina.
 
 142
 00:07:16,103 --> 00:07:17,604
-Falcone:
+FALCONE:
 Antes de colocar o carro
 em 'drive',
 
@@ -684,8 +684,8 @@ bem fechadas.
 
 146
 00:07:23,026 --> 00:07:25,529
-Paige:
-Ok. Hum, verificar espelho.
+PAIGE:
+OK. Hum, verificar espelho.
 
 147
 00:07:26,029 --> 00:07:29,116
@@ -694,7 +694,7 @@ e passageiros. Hum...
 
 148
 00:07:30,158 --> 00:07:34,663
-Falcone:
+FALCONE:
 Assuma a posição correta
 no volante.
 
@@ -705,12 +705,12 @@ O carro já está ligado!
 
 150
 00:07:38,834 --> 00:07:39,751
-Paige:
+PAIGE:
 Desculpe!
 
 151
 00:07:39,835 --> 00:07:40,252
-Falcone:
+FALCONE:
 Tudo bem.
 
 152
@@ -728,7 +728,7 @@ Você já terminou?
 
 155
 00:07:59,313 --> 00:08:00,189
-Chris:
+CHRIS:
 Sim.
 
 156
@@ -751,7 +751,7 @@ Ah, é mesmo?
 
 160
 00:08:08,655 --> 00:08:09,281
-Chris:
+CHRIS:
 É.
 
 161
@@ -761,7 +761,7 @@ traz o seu para cá?
 
 162
 00:08:11,074 --> 00:08:13,035
-Emma:
+EMMA:
 Acho que não.
 
 163
@@ -775,7 +775,7 @@ estragar isso.
 
 165
 00:08:29,259 --> 00:08:29,676
-Chris:
+CHRIS:
 Legal.
 
 166
@@ -803,34 +803,34 @@ pegar o que quiserem.
 
 171
 00:08:48,195 --> 00:08:48,612
-Chris:
+CHRIS:
 Emma.
 
 172
 00:08:52,199 --> 00:08:53,659
-Sean:
+SEAN:
 Vaza daqui, Emma.
 
 173
 00:08:53,742 --> 00:08:55,869
-Emma:
+EMMA:
 Você vai dizer ao gerente
 o que você tem na sua jaqueta?
 
 174
 00:08:59,206 --> 00:09:01,792
-Gerente:
+GERENTE:
 E o que seria?
 
 175
 00:09:04,670 --> 00:09:06,630
-Emma:
+EMMA:
 Então, o que você faz
 quando não está tocando?
 
 176
 00:09:06,713 --> 00:09:09,716
-Chris:
+CHRIS:
 Bem, eu leio, ouço música.
 
 177
@@ -844,7 +844,7 @@ A é?
 
 179
 00:09:15,305 --> 00:09:18,058
-Emma:
+EMMA:
 E eu estava me perguntando se
 você talvez quisesse ir.
 
@@ -868,18 +868,18 @@ vindo de um som de carro)
 
 184
 00:09:37,703 --> 00:09:39,663
-Jay:
+JAY:
 Por que você está sempre se
 metendo nos assuntos dos outros?
 
 185
 00:09:39,746 --> 00:09:40,414
-Emma:
+EMMA:
 Você estava pegando-
 
 186
 00:09:40,497 --> 00:09:42,082
-Jay:
+JAY:
 Apenas algumas barras de
 chocolate.
 
@@ -889,13 +889,13 @@ Grande coisa.
 
 188
 00:09:45,043 --> 00:09:48,589
-Chris:
+CHRIS:
 Irmãos, então vão comer
 em outro lugar.
 
 189
 00:09:48,672 --> 00:09:50,257
-Sean:
+SEAN:
 Vamos, Jay.
 
 190
@@ -910,7 +910,7 @@ a deles.
 
 192
 00:09:54,595 --> 00:09:56,054
-Emma:
+EMMA:
 E qual é a sua ideia
 de diversão, Jay?
 
@@ -921,7 +921,7 @@ da escola?
 
 194
 00:09:58,015 --> 00:09:58,974
-Jay:
+JAY:
 Demais.
 
 195
@@ -934,12 +934,12 @@ Muito melhor.
 
 197
 00:10:03,520 --> 00:10:04,354
-Sean:
+SEAN:
 Jay.
 
 198
 00:10:06,523 --> 00:10:08,108
-Jay:
+JAY:
 O que ela vai fazer?
 
 199
@@ -978,7 +978,7 @@ Que tralha!
 
 207
 00:10:42,935 --> 00:10:44,353
-Simpson:
+SIMPSON:
 Ei, foi o melhor que
 sua mãe pôde comprar
 
@@ -997,7 +997,7 @@ Vou atualizar a memória ram.
 
 211
 00:10:51,777 --> 00:10:53,070
-Emma:
+EMMA:
 Ela não deveria ter que
 comprar um novo para você
 
@@ -1007,23 +1007,23 @@ Em primeiro lugar.
 
 213
 00:10:55,239 --> 00:10:57,699
-Simpson:
+SIMPSON:
 Bem, se eu não tivesse perdido
 o meu último.
 
 214
 00:10:57,783 --> 00:10:59,368
-Emma:
+EMMA:
 Você não o perdeu.
 
 215
 00:11:01,495 --> 00:11:02,704
-Simpson:
+SIMPSON:
 O que você quer dizer?
 
 216
 00:11:02,788 --> 00:11:05,207
-Emma:
+EMMA:
 Nada.
 Eu não quis dizer nada.
 
@@ -1034,16 +1034,16 @@ Estou apenas cansada.
 218
 00:11:06,875 --> 00:11:09,294
 Vou tomar um banho,
-ok?
+OK?
 
 219
 00:11:09,378 --> 00:11:11,046
-Simpson:
-Ok.
+SIMPSON:
+OK.
 
 220
 00:11:23,350 --> 00:11:26,687
-Chris:
+CHRIS:
 Emma, eu comprei o cd
 mais legal para o aniversário
 do Simpson-
@@ -1087,7 +1087,7 @@ pegar o Sean.
 
 229
 00:11:45,330 --> 00:11:48,584
-Spinner:
+SPINNER:
 Senhoras e senhores,
 apresento a vocês uma lenda
 da direção,
@@ -1098,7 +1098,7 @@ Paige Michalchuk.
 
 231
 00:11:49,793 --> 00:11:51,295
-Jimmy:
+JIMMY:
 Ela matou mais cones
 laranjas do que qualquer um
 
@@ -1108,7 +1108,7 @@ Na história de Degrassi.
 
 233
 00:11:53,046 --> 00:11:55,257
-Spinner:
+SPINNER:
 Assassina!
 
 234
@@ -1127,8 +1127,8 @@ Spin, para com isso!
 
 237
 00:12:03,765 --> 00:12:06,935
-Armstrong:
-Ok, hoje vamos discutir a
+ARMSTRONG:
+OK, hoje vamos discutir a
 fatoração de polinômios.
 
 238
@@ -1163,11 +1163,11 @@ tentando ter
 244
 00:12:21,408 --> 00:12:23,911
 Uma educação aqui,
-ok?
+OK?
 
 245
 00:12:29,666 --> 00:12:30,334
-Anúncio:
+ANÚNCIO:
 Um anúncio importante
 
 246
@@ -1189,7 +1189,7 @@ apreciadas...
 
 249
 00:13:14,253 --> 00:13:16,421
-Sean:
+SEAN:
 Nancy drew.
 
 250
@@ -1198,12 +1198,12 @@ Por que você está me seguindo?
 
 251
 00:13:17,756 --> 00:13:18,465
-Emma:
+EMMA:
 Eu não estava.
 
 252
 00:13:21,260 --> 00:13:22,636
-Sean:
+SEAN:
 São para a aula de oficina.
 
 253
@@ -1219,7 +1219,7 @@ foi ruim
 255
 00:13:31,520 --> 00:13:34,273
 E sinto muito que
-você tenha se machucado, ok?
+você tenha se machucado, OK?
 
 256
 00:13:35,440 --> 00:13:37,025
@@ -1236,12 +1236,12 @@ Não é da sua conta.
 
 259
 00:13:50,414 --> 00:13:52,875
-Spinner:
+SPINNER:
 Jimmy, coloque seu capacete!
 
 260
 00:13:52,958 --> 00:13:54,668
-Paige:
+PAIGE:
 Então eu arrebentei na minha
 primeira aula com o falcone.
 
@@ -1252,7 +1252,7 @@ qualquer um.
 
 262
 00:13:55,961 --> 00:13:56,837
-Jimmy:
+JIMMY:
 Ah, mas não aconteceu.
 
 263
@@ -1261,7 +1261,7 @@ Aconteceu com você.
 
 264
 00:13:58,130 --> 00:14:01,383
-Hazel:
+HAZEL:
 Por favor. Ela não teria
 problemas com a gonzalez.
 
@@ -1294,7 +1294,7 @@ O falcone é bonito, né?
 
 271
 00:14:16,190 --> 00:14:18,066
-Ok, Marco.
+OK, Marco.
 
 272
 00:14:18,150 --> 00:14:20,235
@@ -1335,7 +1335,7 @@ o coração dela, né?
 
 280
 00:14:55,562 --> 00:14:56,480
-Jt:
+JT:
 É.
 
 281
@@ -1358,7 +1358,7 @@ fazer alguma coisa.
 
 285
 00:15:11,620 --> 00:15:14,665
-Chris:
+CHRIS:
 Emma, eu te disse,
 o computador já era.
 
@@ -1369,7 +1369,7 @@ não está.
 
 287
 00:15:18,502 --> 00:15:20,087
-Ok.
+OK.
 Eu estava pensando.
 
 288
@@ -1393,7 +1393,7 @@ Eu prometo.
 
 292
 00:15:33,225 --> 00:15:35,561
-Raditch:
+RADITCH:
 Quero pegar quem é
 o responsável.
 
@@ -1412,18 +1412,18 @@ suas acusações?
 
 296
 00:15:41,733 --> 00:15:42,526
-Chris:
+CHRIS:
 Bem, sr. Raditch-
 
 297
 00:15:42,609 --> 00:15:43,777
-Emma:
+EMMA:
 Claro que podemos.
 
 298
 00:15:43,861 --> 00:15:46,238
-Raditch:
-Ok. O aparelho de dvd.
+RADITCH:
+OK. O aparelho de dvd.
 
 299
 00:15:46,321 --> 00:15:47,990
@@ -1432,13 +1432,13 @@ o crime acontecer?
 
 300
 00:15:48,073 --> 00:15:49,950
-Chris:
+CHRIS:
 Senhor. Nós não
 exatamente-
 
 301
 00:15:50,033 --> 00:15:51,535
-Emma:
+EMMA:
 Hum, ontem...
 
 302
@@ -1457,7 +1457,7 @@ equipamentos no civic do Jay.
 
 305
 00:16:05,090 --> 00:16:06,758
-Raditch:
+RADITCH:
 Srta. Smith?
 
 306
@@ -1471,18 +1471,18 @@ Obrigada.
 
 308
 00:16:18,854 --> 00:16:19,855
-Falcone:
+FALCONE:
 Tem uma placa de 'pare'
 à frente.
 
 309
 00:16:19,938 --> 00:16:21,899
 É, eu estou vendo,
-ok?
+OK?
 
 310
 00:16:21,982 --> 00:16:22,941
-Ok.
+OK.
 
 311
 00:16:23,692 --> 00:16:24,651
@@ -1501,7 +1501,7 @@ que é tão bom assim?
 
 314
 00:16:32,618 --> 00:16:34,119
-Paige:
+PAIGE:
 Spin, para.
 
 315
@@ -1535,13 +1535,13 @@ Gavin.
 
 321
 00:16:45,714 --> 00:16:46,715
-Spinner:
+SPINNER:
 Animal de estimação
 da professora.
 
 322
 00:16:46,798 --> 00:16:48,717
-Falcone:
+FALCONE:
 Gavin, olha-
 
 323
@@ -1563,13 +1563,13 @@ O carro.
 
 327
 00:17:08,570 --> 00:17:11,573
-Jay:
+JAY:
 Deixe-me adivinhar,
 nada aqui?
 
 328
 00:17:12,741 --> 00:17:15,410
-Raditch:
+RADITCH:
 Continuem procurando,
 oficiais.
 
@@ -1588,18 +1588,18 @@ eu estou em liberdade condicional.
 
 332
 00:17:35,055 --> 00:17:38,350
-Raditch:
+RADITCH:
 Quer dizer alguma coisa,
 sr. Cameron?
 
 333
 00:17:38,433 --> 00:17:40,352
-Sean:
+SEAN:
 É. Vai para o inferno!
 
 334
 00:17:41,186 --> 00:17:43,230
-Raditch:
+RADITCH:
 Vejo você na detenção
 
 335
@@ -1609,7 +1609,7 @@ próximos dois meses.
 
 336
 00:17:57,369 --> 00:17:58,495
-Emma:
+EMMA:
 Chris, onde você estava?
 
 337
@@ -1701,12 +1701,12 @@ perdendo meu tempo.
 
 356
 00:18:40,537 --> 00:18:42,039
-Spike:
+SPIKE:
 Aqui vamos nós.
 
 357
 00:18:42,789 --> 00:18:43,874
-Simpson:
+SIMPSON:
 Nossa.
 
 358
@@ -1715,7 +1715,7 @@ Isso é incrível.
 
 359
 00:18:49,630 --> 00:18:51,548
-Spike:
+SPIKE:
 Feliz aniversário.
 
 360
@@ -1734,12 +1734,12 @@ Obrigado por vir.
 
 363
 00:19:05,270 --> 00:19:06,396
-Homem:
+HOMEM:
 Ei cara, feliz aniversário.
 
 364
 00:19:06,480 --> 00:19:08,232
-Simpson:
+SIMPSON:
 Então, dizem as más línguas
 que seu novo amor
 
@@ -1772,7 +1772,7 @@ Ele vai te dar um desconto.
 371
 00:19:32,923 --> 00:19:34,550
 Eu estou trabalhando,
-ok?
+OK?
 
 372
 00:19:34,633 --> 00:19:36,260
@@ -1787,7 +1787,7 @@ aquele carro estúpido, então...
 374
 00:19:39,513 --> 00:19:42,307
 Então finja
-que sou um cliente, ok?
+que sou um cliente, OK?
 
 375
 00:19:42,391 --> 00:19:44,393
@@ -1800,7 +1800,7 @@ Com uma porção de -
 
 377
 00:19:45,477 --> 00:19:46,395
-Spinner:
+SPINNER:
 Falcone?
 
 378
@@ -1815,7 +1815,7 @@ lembra?
 
 380
 00:19:51,275 --> 00:19:53,277
-Paige:
+PAIGE:
 Mas você é o meu lava-pratos -
 
 381
@@ -1825,13 +1825,13 @@ insanamente ciumento.
 
 382
 00:19:55,946 --> 00:19:57,948
-Spinner:
+SPINNER:
 Só estou ciumento
 porque me importo.
 
 383
 00:19:58,031 --> 00:19:58,782
-Paige:
+PAIGE:
 Eu sei, querido.
 
 384
@@ -1841,7 +1841,7 @@ um carro por mim.
 
 385
 00:20:03,537 --> 00:20:04,955
-Spinner:
+SPINNER:
 Então, acho que você não vai
 ficar brava
 
@@ -1928,7 +1928,7 @@ sobre o Sean.
 
 403
 00:21:09,269 --> 00:21:11,188
-Ok, mais uma vez.
+OK, mais uma vez.
 
 404
 00:21:11,271 --> 00:21:15,317

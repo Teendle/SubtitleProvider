@@ -8,7 +8,7 @@
 
 3
 00:00:11,812 --> 00:00:14,773
-Glenn:
+GLENN:
 Então, Jake, quando vou conhecer
 essa namorada sua?
 
@@ -32,7 +32,7 @@ O quê... É...
 
 8
 00:00:20,237 --> 00:00:21,280
-Clare:
+CLARE:
 Ahn, a gente devia ir indo.
 
 9
@@ -46,7 +46,7 @@ no primeiro dia.
 
 11
 00:00:24,742 --> 00:00:25,909
-Glenn:
+GLENN:
 Tchau.
 
 12
@@ -81,7 +81,7 @@ Isso não devia ser ilegal?
 
 19
 00:00:45,054 --> 00:00:46,305
-Katie:
+KATIE:
 Não sei, não me importo.
 
 20
@@ -96,7 +96,7 @@ estou atrasada.
 
 22
 00:00:50,309 --> 00:00:51,518
-Marisol:
+MARISOL:
 Relaxe, Madame Presidente,
 
 23
@@ -151,7 +151,7 @@ no azul Degrassi?
 
 34
 00:01:15,709 --> 00:01:17,294
-Fiona:
+FIONA:
 Este é o meu recomeço.
 
 35
@@ -294,7 +294,7 @@ nos visite em: teendle.win
 
 67
 00:02:46,634 --> 00:02:47,885
-Katie:
+KATIE:
 Bem-vindos de volta, Degrassi!
 
 68
@@ -355,7 +355,7 @@ Ahn... Eu fui-
 
 80
 00:03:07,738 --> 00:03:09,198
-Fiona:
+FIONA:
 Vou pegar um lugar.
 
 81
@@ -377,7 +377,7 @@ prometi para aquela garota.
 
 85
 00:03:20,501 --> 00:03:23,420
-Marisol:
+MARISOL:
 E, ahn, não ouse me abandonar.
 (Ri)
 
@@ -388,12 +388,12 @@ Tchau.
 
 87
 00:03:29,885 --> 00:03:30,928
-Fiona:
+FIONA:
 Obrigada.
 
 88
 00:03:31,011 --> 00:03:32,596
-Marisol:
+MARISOL:
 De nada.
 
 89
@@ -403,7 +403,7 @@ com aquela perdedora?
 
 90
 00:03:39,144 --> 00:03:40,896
-Anúncio:
+ANÚNCIO:
 Lembrete aos alunos
 da banda do 9º ano:
 
@@ -479,7 +479,7 @@ Ah. Certo.
 
 106
 00:04:16,515 --> 00:04:17,766
-Maya:
+MAYA:
 (Suspira, frustrada)
 
 107
@@ -489,7 +489,7 @@ sala de música?
 
 108
 00:04:22,896 --> 00:04:25,316
-Zig:
+ZIG:
 Hum, se você pudesse salvar uma vida,
 salvaria?
 
@@ -579,7 +579,7 @@ que te vejo por aí.
 
 127
 00:05:10,152 --> 00:05:11,487
-Zig:
+ZIG:
 Hum, ei.
 
 128
@@ -709,7 +709,7 @@ você não é uma esquisita.
 
 155
 00:06:12,589 --> 00:06:13,590
-Katie:
+KATIE:
 Não se preocupe.
 
 156
@@ -737,7 +737,7 @@ Sim, nossa destemida presidente.
 
 161
 00:06:24,685 --> 00:06:27,896
-Marisol:
+MARISOL:
 E eu sou a vice!
 Somos melhores amigas!
 
@@ -753,7 +753,7 @@ Estudantil.
 
 164
 00:06:31,900 --> 00:06:33,360
-Fiona:
+FIONA:
 Bem, e hoje à noite?
 
 165
@@ -821,7 +821,7 @@ Vou organizar tudo.
 
 179
 00:07:01,221 --> 00:07:02,640
-Sra. Oh:
+SRA. OH:
 E, antes que percebam,
 
 180
@@ -872,13 +872,13 @@ Claro. Obrigada.
 
 190
 00:07:31,752 --> 00:07:34,463
-Tori:
+TORI:
 Ele não está nesta aula?
 Então onde ele está?
 
 191
 00:07:34,546 --> 00:07:35,798
-Tristan:
+TRISTAN:
 Relaxe.
 
 192
@@ -904,7 +904,7 @@ Zig Novak não é um amigo.
 
 197
 00:07:45,683 --> 00:07:48,686
-Tori:
+TORI:
 Ele é um idiota que USA as garotas
 e depois parte seus corações.
 
@@ -915,12 +915,12 @@ fique longe dele.
 
 199
 00:07:50,437 --> 00:07:52,606
-Tristan:
+TRISTAN:
 Bem longe.
 
 200
 00:07:52,690 --> 00:07:53,691
-Sra. Oh:
+SRA. OH:
 Tristan, certo?
 
 201
@@ -930,12 +930,12 @@ para a trompa.
 
 202
 00:07:56,944 --> 00:07:57,945
-Tristan:
+TRISTAN:
 Tá falando sério?
 
 203
 00:08:01,281 --> 00:08:02,366
-Fiona:
+FIONA:
 Sushi para vinte.
 
 204
@@ -995,7 +995,7 @@ adoraria ir.
 
 216
 00:08:23,304 --> 00:08:24,972
-Imogen:
+IMOGEN:
 Tudo bem, Eli.
 
 217
@@ -1046,7 +1046,7 @@ Sério?
 
 227
 00:08:43,657 --> 00:08:45,743
-Imogen:
+IMOGEN:
 A maioria das garotas da escola
 me trata mal.
 
@@ -1075,7 +1075,7 @@ Fiona Coyne?
 
 233
 00:08:55,252 --> 00:08:56,837
-Fiona:
+FIONA:
 É, foi... tão solitário,
 
 234
@@ -1151,7 +1151,7 @@ Ou não.
 
 249
 00:09:27,993 --> 00:09:31,038
-Drew:
+DREW:
 Parece que foi ontem
 que estávamos na sua cabana.
 
@@ -1171,7 +1171,7 @@ deve ter algo a ver com isso.
 
 253
 00:09:35,417 --> 00:09:37,252
-Owen:
+OWEN:
 Então, em quantos cômodos
 vocês já fizeram?
 
@@ -1181,7 +1181,7 @@ vocês já fizeram?
 
 255
 00:09:38,545 --> 00:09:40,214
-Clare:
+CLARE:
 É tão bom ver
 um rosto amigo
 
@@ -1196,7 +1196,7 @@ da Alli e da Jenna.
 
 258
 00:09:43,801 --> 00:09:45,970
-Owen:
+OWEN:
 Oi, Clare.
 
 259
@@ -1211,7 +1211,7 @@ para onde ir?
 
 261
 00:09:51,767 --> 00:09:53,102
-Drew:
+DREW:
 Ahn, é,
 a gente, ahn...
 
@@ -1221,8 +1221,8 @@ te encontra depois.
 
 263
 00:09:54,770 --> 00:09:57,189
-Owen: Te vejo depois, irmão.
-Drew: Valeu, cara.
+OWEN: Te vejo depois, irmão.
+DREW: Valeu, cara.
 
 264
 00:09:57,272 --> 00:09:59,692
@@ -1280,7 +1280,7 @@ Parece bom.
 
 276
 00:10:28,304 --> 00:10:29,555
-Fiona:
+FIONA:
 Então, quando se trata de festas,
 
 277
@@ -1323,7 +1323,7 @@ para equilibrar os números.
 
 285
 00:10:44,945 --> 00:10:46,071
-Fiona:
+FIONA:
 A Ramona parece legal,
 
 286
@@ -1371,13 +1371,13 @@ um experimento social.
 
 295
 00:11:10,638 --> 00:11:13,641
-Marisol:
+MARISOL:
 Bem, pelo menos não vamos precisar
 nos preocupar com entretenimento.
 
 296
 00:11:20,648 --> 00:11:23,192
-Katie:
+KATIE:
 Desculpe o atraso.
 Coisas do Conselho Estudantil.
 
@@ -1425,7 +1425,7 @@ De mim?
 
 306
 00:11:45,464 --> 00:11:48,133
-Katie:
+KATIE:
 Difícil de acreditar,
 não é?
 
@@ -1474,7 +1474,7 @@ Certo.
 
 316
 00:12:11,031 --> 00:12:12,074
-Katie:
+KATIE:
 Bem, é melhor a gente
 ir andando,
 
@@ -1500,7 +1500,7 @@ a vida dele num inferno.
 
 321
 00:12:23,002 --> 00:12:24,336
-Fiona:
+FIONA:
 Ah, não coloque
 o sushi ainda!
 
@@ -1528,12 +1528,12 @@ está e tanto!
 
 327
 00:12:37,891 --> 00:12:39,435
-Imogen:
+IMOGEN:
 Gostou?
 
 328
 00:12:39,518 --> 00:12:40,686
-Fiona:
+FIONA:
 Amei.
 
 329
@@ -1561,7 +1561,7 @@ com seu cabelo solto.
 
 334
 00:13:05,002 --> 00:13:06,545
-Imogen:
+IMOGEN:
 O que tem de errado com meu cabelo?
 
 335
@@ -1815,7 +1815,7 @@ get it, get it ♪
 
 390
 00:15:13,422 --> 00:15:15,090
-Marisol:
+MARISOL:
 Parece que achamos
 nossa presidente
 
@@ -1838,7 +1838,7 @@ em um dia!
 
 395
 00:15:20,471 --> 00:15:21,764
-Marisol:
+MARISOL:
 Meu Deus.
 
 396
@@ -1851,7 +1851,7 @@ Meu Deus.
 
 398
 00:15:27,770 --> 00:15:29,313
-Fiona:
+FIONA:
 Ela não está linda?
 
 399
@@ -1869,7 +1869,7 @@ Boa salva.
 
 402
 00:15:36,195 --> 00:15:38,447
-Imogen:
+IMOGEN:
 Saudações e cumprimentos.
 
 403
@@ -1878,7 +1878,7 @@ para começar a festa.
 
 404
 00:15:43,452 --> 00:15:44,787
-Imogen:
+IMOGEN:
 Que tal mímica?
 
 405
@@ -1906,7 +1906,7 @@ menos mímica.
 
 410
 00:15:57,216 --> 00:15:59,218
-Marisol:
+MARISOL:
 Ahn-hã... Tipo o quê?
 
 411
@@ -2128,16 +2128,16 @@ in five chance ♪
 458
 00:17:52,373 --> 00:17:56,377
 ♪ That you might make my heart
-a mess  ♪
+a mess ♪
 
 459
 00:17:58,587 --> 00:17:59,755
-Zig:
+ZIG:
 Ei!
 
 460
 00:17:59,838 --> 00:18:00,756
-Maya:
+MAYA:
 Ah!
 
 461
@@ -2166,7 +2166,7 @@ Esta mesa está ocupada.
 
 466
 00:18:13,727 --> 00:18:14,770
-Zig:
+ZIG:
 Ah. Certo.
 
 467
@@ -2238,7 +2238,7 @@ para a gente.
 
 482
 00:18:53,058 --> 00:18:54,435
-Owen:
+OWEN:
 Certo, ahn... Verdade.
 
 483
@@ -2252,7 +2252,7 @@ quem você beijaria?
 
 485
 00:18:59,523 --> 00:19:02,318
-Owen:
+OWEN:
 Só uma?
 Certo, hum...
 
@@ -2272,7 +2272,7 @@ Ahn, tentador, mas...
 
 489
 00:19:07,906 --> 00:19:09,783
-Owen:
+OWEN:
 Certo.
 
 490
@@ -2286,7 +2286,7 @@ Você, verdade ou consequência?
 
 492
 00:19:12,953 --> 00:19:15,289
-Drew:
+DREW:
 As garotas sempre escolhem verdade.
 
 493
@@ -2340,7 +2340,7 @@ Alcoólatra?
 
 505
 00:19:37,895 --> 00:19:39,104
-Marisol:
+MARISOL:
 Isso não tem graça,
 Imogen!
 
@@ -2351,7 +2351,7 @@ por que você inventaria isso?
 
 507
 00:19:41,940 --> 00:19:44,693
-Owen:
+OWEN:
 Bem, se não for verdade,
 vire! Vire! Vire!
 
@@ -2376,7 +2376,7 @@ algo memorável.
 
 512
 00:19:53,118 --> 00:19:54,286
-Marisol:
+MARISOL:
 Tipo o quê?
 
 513
@@ -2477,7 +2477,7 @@ quando virem isso.
 
 535
 00:20:51,635 --> 00:20:52,553
-Marisol:
+MARISOL:
 Seremos lendas!
 
 536
@@ -2492,7 +2492,7 @@ que fomos nós.
 
 538
 00:20:56,432 --> 00:20:58,142
-Imogen:
+IMOGEN:
 Isso é mágico...
 
 539
@@ -2516,7 +2516,7 @@ A gente devia ficar junto.
 
 543
 00:21:06,900 --> 00:21:10,779
-Imogen:
+IMOGEN:
 Quem sabe que segredos
 a escola esconde à noite?
 
@@ -2554,7 +2554,7 @@ Eu também.
 
 551
 00:21:27,838 --> 00:21:28,756
-Drew:
+DREW:
 Pessoal, pessoal, pessoal!
 
 552
@@ -2564,18 +2564,18 @@ no prédio!
 
 553
 00:21:29,840 --> 00:21:30,758
-Drew: Vamos!
-Owen: Vamos!
+DREW: Vamos!
+OWEN: Vamos!
 
 554
 00:21:30,841 --> 00:21:31,759
-Fiona:
+FIONA:
 Imogen e Marisol!
 
 555
 00:21:31,842 --> 00:21:33,844
-Katie: Droga! Vou ligar para a Mare.
-Marisol: Não precisa. Estou aqui.
+KATIE: Droga! Vou ligar para a Mare.
+MARISOL: Não precisa. Estou aqui.
 
 556
 00:21:33,927 --> 00:21:34,845
@@ -2583,7 +2583,7 @@ Onde está a Imogen?
 
 557
 00:21:34,928 --> 00:21:36,138
-Marisol:
+MARISOL:
 Não sei!
 Ela saiu correndo pelo corredor!
 
@@ -2593,12 +2593,12 @@ Eu disse para ela não fazer isso.
 
 559
 00:21:37,222 --> 00:21:38,390
-Owen:
+OWEN:
 Temos que ir!
 
 560
 00:21:38,474 --> 00:21:40,100
-Katie:
+KATIE:
 Mare, Fiona... vamos!
 
 561
@@ -2607,7 +2607,7 @@ Precisamos encontrar a Imogen.
 
 562
 00:21:41,393 --> 00:21:43,771
-Katie:
+KATIE:
 Não temos tempo.
 Vamos!
 

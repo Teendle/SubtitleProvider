@@ -1,11 +1,11 @@
 1
 00:00:03,220 --> 00:00:04,513
-Summer:
+SUMMER:
 Então esta é sua escola.
 
 2
 00:00:04,596 --> 00:00:06,890
-Clare:
+CLARE:
 É. De volta à realidade.
 
 3
@@ -15,7 +15,7 @@ Summer.
 
 4
 00:00:08,058 --> 00:00:10,019
-Summer:
+SUMMER:
 Bem, você precisa de cafeína
 antes da escola, certo?
 
@@ -230,7 +230,7 @@ para a vovó!
 
 52
 00:02:00,754 --> 00:02:02,631
-Lara:
+LARA:
 Ela vai me culpar
 se você não mandar!
 
@@ -358,12 +358,12 @@ Vamos.
 
 79
 00:02:53,515 --> 00:02:55,684
-Jake:
+JAKE:
 Ei, você recebeu minha mensagem?
 
 80
 00:02:55,768 --> 00:02:56,852
-Clare:
+CLARE:
 Perdi, desculpa.
 
 81
@@ -606,7 +606,7 @@ Me desculpa também.
 
 132
 00:05:20,746 --> 00:05:24,333
-Helen:
+HELEN:
 Com o tempo, nós nos acostumaremos
 com a ideia.
 
@@ -675,13 +675,13 @@ OK.
 
 147
 00:06:00,411 --> 00:06:02,538
-Imogen:
+IMOGEN:
 Tive uma ideia brilhante.
 Painéis solares no telhado.
 
 148
 00:06:02,621 --> 00:06:04,915
-Fiona:
+FIONA:
 Uh, oi! Entra!
 
 149
@@ -704,7 +704,7 @@ com a mini-casa?
 
 153
 00:06:18,512 --> 00:06:19,638
-Fiona:
+FIONA:
 Fiona,
 você não contou a ela?
 
@@ -753,7 +753,7 @@ Legal.
 
 164
 00:06:41,201 --> 00:06:42,870
-Fiona:
+FIONA:
 Eli, espera.
 
 165
@@ -840,7 +840,7 @@ do mesmo jeito ♪
 
 183
 00:07:33,921 --> 00:07:36,799
-Summer:
+SUMMER:
 Clare, você deve saber
 que temos uma tradição no jantar.
 
@@ -922,18 +922,18 @@ Você tem a gente.
 
 201
 00:08:35,316 --> 00:08:38,736
-Cash:
+CASH:
 É. E, infelizmente,
 temos trabalho a fazer.
 
 202
 00:08:38,819 --> 00:08:39,945
-Clare:
+CLARE:
 Trabalho? Agora?
 
 203
 00:08:40,946 --> 00:08:45,617
-Cash:
+CASH:
 Mas se todos nós ajudarmos
 terminaremos rapidinho.
 
@@ -944,7 +944,7 @@ o que eu posso fazer para ajudar?
 
 205
 00:08:47,536 --> 00:08:49,204
-Summer:
+SUMMER:
 Você quer?
 
 206
@@ -957,12 +957,12 @@ Isso é maconha?
 
 208
 00:09:03,510 --> 00:09:04,595
-Cash:
+CASH:
 Ei, onde estão os saquinhos?
 
 209
 00:09:04,678 --> 00:09:05,679
-Summer:
+SUMMER:
 Hum...
 
 210
@@ -989,7 +989,7 @@ Bem, nesse caso.
 
 215
 00:09:16,690 --> 00:09:19,276
-Summer:
+SUMMER:
 É assim que pagamos as contas
 e colocamos comida na mesa
 
@@ -1026,7 +1026,7 @@ certo?
 
 223
 00:09:42,341 --> 00:09:43,676
-Summer:
+SUMMER:
 Oh, realmente não é.
 
 224
@@ -1044,7 +1044,7 @@ Bom.
 
 227
 00:09:56,855 --> 00:09:58,482
-Imogen:
+IMOGEN:
 Finalmente, e mais importante,
 
 228
@@ -1059,7 +1059,7 @@ próxima à estrutura.
 
 230
 00:10:03,070 --> 00:10:05,864
-Fiona:
+FIONA:
 Não queremos nenhum bichinho nojento
 entrando!
 
@@ -1073,7 +1073,7 @@ Obrigada!
 
 233
 00:10:07,950 --> 00:10:09,118
-Sr. Khanna:
+SR. KHANNA:
 Impressionante, meninas.
 
 234
@@ -1323,7 +1323,7 @@ Deixa pra lá.
 
 287
 00:12:07,194 --> 00:12:09,655
-Jake:
+JAKE:
 Olha, eu paro de sair
 com a Jenna.
 
@@ -1379,7 +1379,7 @@ você guardará.
 
 299
 00:12:45,524 --> 00:12:46,900
-Drew:
+DREW:
 Ataque! Fiquem atentos
 aos passes curtos.
 
@@ -1390,7 +1390,7 @@ Entenderam?!
 
 301
 00:12:49,737 --> 00:12:52,448
-Owen:
+OWEN:
 E defesa... muitas pancadas
 e persigam aquela bola!
 
@@ -1405,7 +1405,7 @@ Vocês me entenderam?!
 
 304
 00:12:54,783 --> 00:12:55,784
-Todos:
+TODOS:
 Sim.
 
 305
@@ -1424,7 +1424,7 @@ que você está nos abandonando, Mo?
 
 308
 00:13:03,792 --> 00:13:05,544
-Owen:
+OWEN:
 Oh, e essa "coisa" é
 mais importante que o jogo,
 
@@ -1440,7 +1440,7 @@ Você tem que estar lá.
 
 311
 00:13:09,715 --> 00:13:11,133
-Connor:
+CONNOR:
 Pessoal, se ele não pode vir,
 então ele não pode vir.
 
@@ -1468,7 +1468,7 @@ Panteras, vamos lá!
 
 317
 00:13:18,724 --> 00:13:19,683
-Todos:
+TODOS:
 Vamos lá!
 
 318
@@ -1512,7 +1512,7 @@ Boa sorte.
 
 327
 00:13:45,626 --> 00:13:46,627
-Mo:
+MO:
 Obrigado.
 
 328
@@ -1525,12 +1525,12 @@ Fions!
 
 330
 00:13:56,178 --> 00:13:57,179
-Eli:
+ELI:
 Devo contar a ela?
 
 331
 00:13:57,262 --> 00:13:59,014
-Imogen:
+IMOGEN:
 Hmm... eu quero contar a ela.
 
 332
@@ -1599,23 +1599,23 @@ vamos, vamos, vamos...
 
 346
 00:14:38,095 --> 00:14:39,638
-Clare:
+CLARE:
 O que está acontecendo?
 
 347
 00:14:40,639 --> 00:14:42,558
-Summer:
+SUMMER:
 Nós vamos nos mudar hoje à noite.
 Temos que ir.
 
 348
 00:14:42,641 --> 00:14:44,560
-Clare:
+CLARE:
 Eu pensei que esta fosse sua casa.
 
 349
 00:14:44,643 --> 00:14:46,687
-Summer:
+SUMMER:
 Lar é onde estão as pessoas
 que se importam com você.
 
@@ -1641,7 +1641,7 @@ apito soa)
 
 354
 00:15:04,079 --> 00:15:06,040
-Owen:
+OWEN:
 Ótimo.
 
 355
@@ -1661,7 +1661,7 @@ Sabe, o que quer que o Mo esteja fazendo
 
 358
 00:15:13,672 --> 00:15:15,799
-Connor:
+CONNOR:
 Ele está encontrando uma garota.
 
 359
@@ -1732,13 +1732,13 @@ idiota.
 
 373
 00:15:50,834 --> 00:15:53,337
-Jake:
+JAKE:
 Eu sei que ela está aqui!
 Clare!
 
 374
 00:15:53,420 --> 00:15:54,630
-Cash:
+CASH:
 Clare, você conhece esse cara?
 
 375
@@ -1752,7 +1752,7 @@ Sim, eu o conheço.
 
 377
 00:15:58,634 --> 00:16:00,803
-Summer:
+SUMMER:
 Não admira que os policiais estejam
 rondando o bairro.
 
@@ -1763,12 +1763,12 @@ Policiais?
 
 379
 00:16:02,137 --> 00:16:03,138
-Summer:
+SUMMER:
 O que você disse a eles?
 
 380
 00:16:03,222 --> 00:16:04,139
-Jake:
+JAKE:
 Eu não disse nada a eles!
 
 381
@@ -1778,7 +1778,7 @@ Vamos.
 
 382
 00:16:05,349 --> 00:16:06,684
-Cash:
+CASH:
 Você não vai a lugar nenhum!
 
 383
@@ -1788,7 +1788,7 @@ batendo na porta)
 
 384
 00:16:09,353 --> 00:16:10,312
-Policial:
+POLICIAL:
 Polícia! Temos um mandado!
 
 385
@@ -1927,7 +1927,7 @@ essa operação.
 
 414
 00:17:38,359 --> 00:17:39,610
-Policial:
+POLICIAL:
 Nós sabemos. Nós temos monitorado
 esta casa
 
@@ -1959,7 +1959,7 @@ para cortar essas amarras para você.
 
 421
 00:17:51,747 --> 00:17:53,082
-Jake:
+JAKE:
 Se importa se eu verificar
 suas próximas acomodações
 
@@ -2052,7 +2052,7 @@ minhas mãos estão amarradas, então...
 
 442
 00:18:40,212 --> 00:18:42,131
-Policial:
+POLICIAL:
 Vocês estão liberados.
 
 443
@@ -2076,12 +2076,12 @@ se associando com a gente em casa?
 
 447
 00:19:01,275 --> 00:19:02,985
-Owen: Prontos?
-Time: Intervalo!
+OWEN: Prontos?
+TIME: Intervalo!
 
 448
 00:19:03,986 --> 00:19:04,486
-Owen:
+OWEN:
 Última jogada do jogo.
 
 449
@@ -2096,7 +2096,7 @@ Aumentem o placar.
 
 451
 00:19:08,991 --> 00:19:10,326
-Connor:
+CONNOR:
 Nós deveríamos tentar algo, Mo.
 
 452
@@ -2124,7 +2124,7 @@ Podemos usar isso?
 
 457
 00:19:17,791 --> 00:19:19,793
-Mo:
+MO:
 Sabe, para um Cabeça de Cone,
 você é um gênio.
 
@@ -2165,18 +2165,18 @@ e feriu meus sentimentos!
 
 466
 00:19:37,936 --> 00:19:39,438
-Owen:
+OWEN:
 Pessoal, alô?
 
 467
 00:19:39,521 --> 00:19:40,606
-Mo:
+MO:
 Você brincou com meu coração,
 cara!
 
 468
 00:19:40,689 --> 00:19:42,483
-Owen:
+OWEN:
 Parem com essa briga de namorados!
 Foco!
 
@@ -2196,7 +2196,7 @@ da sua memória?
 
 472
 00:19:46,820 --> 00:19:48,489
-Mo:
+MO:
 Você já me amou alguma vez?
 
 473
@@ -2225,7 +2225,7 @@ Corre!
 
 479
 00:20:00,084 --> 00:20:01,669
-Mo:
+MO:
 Uhuuu!
 
 480
@@ -2290,7 +2290,7 @@ Não, mãe-
 
 494
 00:20:49,133 --> 00:20:53,304
-Jake:
+JAKE:
 Sofás-cama são horríveis.
 Né, Clare?
 
@@ -2343,7 +2343,7 @@ Tão chato.
 
 505
 00:21:39,475 --> 00:21:40,643
-Jake:
+JAKE:
 Você é chata.
 
 506

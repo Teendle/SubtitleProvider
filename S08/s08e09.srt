@@ -389,7 +389,7 @@ MULTIDÃO:
 
 87
 00:03:25,622 --> 00:03:27,332
-Ok, terminamos de
+OK, terminamos de
 descarregar o robô.
 
 88
@@ -1156,7 +1156,7 @@ cara.
 
 252
 00:10:34,218 --> 00:10:35,886
-Ok.
+OK.
 
 253
 00:10:44,144 --> 00:10:45,646
@@ -1228,7 +1228,7 @@ Você deveria tê-lo agradecido.
 267
 00:11:11,755 --> 00:11:13,006
 SHEP:
-Ok, time.
+OK, time.
 Escutem.
 
 268
@@ -1346,7 +1346,7 @@ Baile! Baile! Baile! Baile!
 292
 00:12:25,537 --> 00:12:26,538
 (NERVOSA)
-Ok.
+OK.
 
 293
 00:12:35,255 --> 00:12:36,256
@@ -1381,7 +1381,7 @@ dizendo isso a ela.
 
 300
 00:12:50,020 --> 00:12:50,979
-Ok, bem,
+OK, bem,
 
 301
 00:12:51,063 --> 00:12:53,023
@@ -1400,7 +1400,7 @@ você não foi para ela.
 
 304
 00:13:01,490 --> 00:13:03,242
-Ok, você não pode fazer com que
+OK, você não pode fazer com que
 todos gostem de você
 
 305
@@ -1455,7 +1455,7 @@ mas...
 
 316
 00:13:49,496 --> 00:13:50,497
-Ok.
+OK.
 
 317
 00:13:54,334 --> 00:13:56,628
@@ -1558,7 +1558,7 @@ Connor!
 340
 00:15:11,161 --> 00:15:13,872
 (PORTA ABRE,
-PASSOS RÁPIDOS ENQUANTO CLARE CORRE)
+Passos rápidos enquanto Clare corre)
 
 341
 00:15:19,670 --> 00:15:21,713
@@ -1680,7 +1680,7 @@ e implore.
 367
 00:16:55,849 --> 00:16:57,851
 (PIGARREA
-DESCONFORTAVELMENTE)
+Desconfortavelmente)
 
 368
 00:16:59,686 --> 00:17:00,687
@@ -1763,12 +1763,12 @@ eu vou embora.
 385
 00:17:45,691 --> 00:17:48,360
 (MOTOR LIGA,
-CAMINHONETE PARTE)
+Caminhonete parte)
 
 386
 00:17:54,950 --> 00:17:57,786
 (MÚSICA LENTA TOCA,
-BURBURINHO BAIXO DE CONVERSAS)
+Burburinho baixo de conversas)
 
 387
 00:18:00,247 --> 00:18:01,832

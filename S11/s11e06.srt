@@ -8,7 +8,7 @@
 
 3
 00:00:06,724 --> 00:00:08,267
-Sav:
+SAV:
 Aqui é a rádio Degrassi,
 
 4
@@ -100,13 +100,13 @@ apresentando-se para o serviço!
 
 23
 00:00:50,059 --> 00:00:52,436
-Adam:
+ADAM:
 Dave, você veio
 para a rádio também?
 
 24
 00:00:52,519 --> 00:00:53,520
-Dave:
+DAVE:
 Sim. O que você faz?
 
 25
@@ -147,7 +147,7 @@ Meio parecido, né?
 
 33
 00:01:07,576 --> 00:01:10,371
-Sav:
+SAV:
 É, vocês estão
 complicando minha vida.
 
@@ -187,7 +187,7 @@ tipo uma competição?
 
 41
 00:01:22,091 --> 00:01:23,008
-Sav:
+SAV:
 Exatamente!
 
 42
@@ -201,7 +201,7 @@ para o novo programa da rádio Degrassi,
 
 44
 00:01:27,471 --> 00:01:29,390
-Dave:
+DAVE:
 Certo, então...
 
 45
@@ -287,7 +287,7 @@ nos visite em: teendle.win
 
 65
 00:02:24,111 --> 00:02:26,113
-Sra. Dawes:
+SRA. DAWES:
 Bom, turma,
 temos uma adição de última hora.
 
@@ -298,7 +298,7 @@ do 11º ano, srta. Coyne.
 
 67
 00:02:30,367 --> 00:02:32,453
-Imogen:
+IMOGEN:
 Você não é do 12º ano?
 
 68
@@ -332,7 +332,7 @@ exatamente?
 
 74
 00:02:46,467 --> 00:02:47,635
-Sra. Dawes:
+SRA. DAWES:
 Essa é a primeira tarefa
 da turma,
 
@@ -383,7 +383,7 @@ então deve ser verdade!
 
 85
 00:03:16,205 --> 00:03:20,292
-Sra. Dawes:
+SRA. DAWES:
 Fiona, eu sei que deve ser difícil.
 
 86
@@ -420,7 +420,7 @@ Sim.
 
 93
 00:03:34,682 --> 00:03:37,226
-Sav: (No sistema de som)
+SAV: (No sistema de som)
 há dezenas de clubes
 ainda procurando membros.
 
@@ -522,7 +522,7 @@ a editora.
 
 115
 00:04:22,563 --> 00:04:23,939
-Katie:
+KATIE:
 Chego do treino
 por volta das sete.
 
@@ -615,7 +615,7 @@ Com certeza.
 
 135
 00:05:01,977 --> 00:05:03,437
-Holly J:
+HOLLY J:
 Quem fica bem
 nessas coisas?
 
@@ -625,7 +625,7 @@ Ah, você?
 
 137
 00:05:05,022 --> 00:05:05,939
-Holly J:
+HOLLY J:
 Eu sei. (Ri)
 
 138
@@ -697,7 +697,7 @@ eles vão te amar!
 
 152
 00:05:34,468 --> 00:05:36,261
-Fiona:
+FIONA:
 Holly J, você sabe que tenho
 dificuldade para fazer amigos.
 
@@ -763,7 +763,7 @@ você consegue!
 
 166
 00:06:02,621 --> 00:06:03,539
-Dave:
+DAVE:
 Eu preciso disso.
 
 167
@@ -807,7 +807,7 @@ O quê?
 
 176
 00:06:17,594 --> 00:06:18,512
-Sadie:
+SADIE:
 Meu armário é perto do do Adam,
 
 177
@@ -847,12 +847,12 @@ Quão difícil pode ser?
 
 185
 00:06:44,121 --> 00:06:45,247
-Fiona:
+FIONA:
 Surpresa!
 
 186
 00:06:45,331 --> 00:06:48,417
-Charlie:
+CHARLIE:
 Fiona? O que você está fazendo aqui?
 
 187
@@ -909,7 +909,7 @@ Mas podemos comer aqui.
 
 199
 00:07:11,523 --> 00:07:13,567
-Elise:
+ELISE:
 Até mais, Charlie.
 
 200
@@ -918,7 +918,7 @@ Viu algo que gostou?
 
 201
 00:07:14,902 --> 00:07:17,946
-Elise:
+ELISE:
 Ah! Ainda estou louca para fazer
 daquele stella preto brilhante meu.
 
@@ -933,7 +933,7 @@ Você meio que me deve uma.
 
 204
 00:07:23,118 --> 00:07:25,496
-Charlie:
+CHARLIE:
 Ah, Elise,
 esta é minha amiga, Fiona.
 
@@ -1026,7 +1026,7 @@ Eu quero me destacar!
 
 225
 00:08:03,993 --> 00:08:05,619
-Alli:
+ALLI:
 A Katie só pediu
 cem palavras.
 
@@ -1049,7 +1049,7 @@ eu sei que sim!
 
 230
 00:08:12,251 --> 00:08:14,503
-Alli:
+ALLI:
 Bom, você tira 10
 pelo esforço.
 
@@ -1078,8 +1078,8 @@ aos alunos?
 
 236
 00:08:27,057 --> 00:08:28,058
-Adam: Não.
-Dave: Entendi.
+ADAM: Não.
+DAVE: Entendi.
 
 237
 00:08:28,142 --> 00:08:30,602
@@ -1125,7 +1125,7 @@ Mostre o que você tem.
 
 246
 00:08:42,865 --> 00:08:43,991
-Dave:
+DAVE:
 Esse é meu cão de ataque.
 
 247
@@ -1135,7 +1135,7 @@ para querer fracos.
 
 248
 00:08:45,659 --> 00:08:47,328
-Adam:
+ADAM:
 Ei, eu vou dominar
 seu traseiro.
 
@@ -1145,7 +1145,7 @@ Eu vou te destruir!
 
 250
 00:08:48,495 --> 00:08:50,164
-Dave:
+DAVE:
 Você não pode me destruir, cara,
 eu tenho a mente de um ninja,
 
@@ -1156,7 +1156,7 @@ a coragem de um leão!
 
 252
 00:08:52,833 --> 00:08:56,003
-Adam:
+ADAM:
 O cérebro de um espantalho,
 e o coração de um homem de lata.
 
@@ -1166,13 +1166,13 @@ Boom!
 
 254
 00:08:57,087 --> 00:08:58,130
-Dave:
+DAVE:
 Ah, você não
 me deu um "boom"!
 
 255
 00:08:58,213 --> 00:08:59,298
-Adam:
+ADAM:
 Ah, eu te dei um boom, dorothy.
 
 256
@@ -1182,8 +1182,8 @@ e vou fazer de novo!
 
 257
 00:09:01,508 --> 00:09:03,427
-Dave: Ah, não, você-
-Adam: Boom!
+DAVE: Ah, não, você-
+ADAM: Boom!
 
 258
 00:09:03,510 --> 00:09:04,845
@@ -1236,7 +1236,7 @@ Boom!
 
 269
 00:09:26,742 --> 00:09:28,869
-Adam:
+ADAM:
 "Homem a homem"
 com Dave e Adam!
 
@@ -1246,7 +1246,7 @@ Isso vai ser incrível!
 
 271
 00:09:30,537 --> 00:09:31,622
-Dave:
+DAVE:
 Olha, eu queria
 te derrotar,
 
@@ -1287,7 +1287,7 @@ conversar amanhã?
 
 280
 00:10:04,613 --> 00:10:06,240
-Dave:
+DAVE:
 Ah... garotas? Música?
 
 281
@@ -1296,7 +1296,7 @@ O que quisermos.
 
 282
 00:10:10,577 --> 00:10:13,163
-Dave:
+DAVE:
 Ou podemos, ah,
 ser mais ousados,
 
@@ -1338,7 +1338,7 @@ Eu tenho aula.
 
 291
 00:10:45,237 --> 00:10:47,364
-Dave:
+DAVE:
 Presidente,
 tem um minuto?
 
@@ -1353,12 +1353,12 @@ Onde está sua outra metade?
 
 294
 00:10:51,910 --> 00:10:52,828
-Dave:
+DAVE:
 Você quer dizer o Adam?
 
 295
 00:10:52,911 --> 00:10:54,788
-Sav:
+SAV:
 É. Vocês dois são o assunto do momento.
 
 296
@@ -1454,7 +1454,7 @@ Você quer desistir disso?
 
 316
 00:11:32,451 --> 00:11:35,663
-Policial Turner:
+POLICIAL TURNER:
 Filho! Seu programa foi hilário!
 
 317
@@ -1497,7 +1497,7 @@ com Dave e Adam! ♪
 
 326
 00:12:00,145 --> 00:12:01,689
-Charlie:
+CHARLIE:
 Cheguei em casa sã e salva.
 
 327
@@ -1650,7 +1650,7 @@ um dia de spa.
 
 359
 00:13:05,461 --> 00:13:06,754
-Lara:
+LARA:
 Eu cancelei.
 
 360
@@ -1663,7 +1663,7 @@ Eu deveria ir.
 
 362
 00:13:10,591 --> 00:13:11,508
-Lara:
+LARA:
 Ótima ideia.
 
 363
@@ -1717,7 +1717,7 @@ de ler meu artigo?
 
 374
 00:13:57,554 --> 00:13:59,390
-Katie:
+KATIE:
 Eu tenho um tempo sexta-feira que vem.
 
 375
@@ -1840,7 +1840,7 @@ Que diabos é isso?!
 
 401
 00:15:08,584 --> 00:15:10,169
-Adam:
+ADAM:
 Um dispositivo para fazer xixi em pé.
 
 402
@@ -1863,7 +1863,7 @@ que funciona?
 
 406
 00:15:20,387 --> 00:15:22,723
-Eli:
+ELI:
 Socorro, dez horas.
 
 407
@@ -2051,18 +2051,18 @@ o próximo avião para la guardia.
 
 448
 00:16:51,603 --> 00:16:53,522
-Alli:
+ALLI:
 Então, basicamente, você arruinou tudo.
 
 449
 00:16:53,605 --> 00:16:56,150
-Clare:
+CLARE:
 A Katie nem leu
 meu artigo.
 
 450
 00:16:56,233 --> 00:16:58,694
-Alli:
+ALLI:
 Bom, talvez ela te dê
 uma segunda chance?
 
@@ -2286,7 +2286,7 @@ Só indo ao banheiro.
 
 500
 00:19:21,754 --> 00:19:24,048
-Adam:
+ADAM:
 Então, uma vez,
 
 501
@@ -2340,7 +2340,7 @@ isso é demais!
 
 512
 00:19:38,896 --> 00:19:40,314
-Adam:
+ADAM:
 Dave, qual é.
 Me desculpe!
 
@@ -2394,7 +2394,7 @@ me ligue de volta.
 
 524
 00:20:22,606 --> 00:20:23,774
-Lara:
+LARA:
 Não fique obsecada, ela vai ligar.
 
 525
@@ -2512,12 +2512,12 @@ no colégio?
 
 550
 00:21:20,456 --> 00:21:21,623
-Sav:
+SAV:
 Dave, sério, cuidado!
 
 551
 00:21:21,707 --> 00:21:23,208
-Dave:
+DAVE:
 Porque do jeito que eu vejo,
 quer dizer...
 
@@ -2537,7 +2537,7 @@ olhando para o seu negócio!
 
 555
 00:21:27,504 --> 00:21:28,881
-Sav:
+SAV:
 Dave!
 
 556
@@ -2551,7 +2551,7 @@ Chega, estou tirando vocês do ar.
 
 558
 00:21:32,468 --> 00:21:33,469
-Dave:
+DAVE:
 Me manda uma mensagem.
 
 559

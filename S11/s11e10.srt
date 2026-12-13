@@ -4,7 +4,7 @@
 
 2
 00:00:06,682 --> 00:00:07,683
-Owen:
+OWEN:
 Ótimo.
 
 3
@@ -14,7 +14,7 @@ e você nem está se divertindo.
 
 4
 00:00:10,644 --> 00:00:12,313
-Anya:
+ANYA:
 Não, eu estou. Sério.
 
 5
@@ -79,7 +79,7 @@ perseguindo meus sonhos...
 
 18
 00:00:36,170 --> 00:00:37,171
-Bianca:
+BIANCA:
 (Rindo)
 
 19
@@ -89,7 +89,7 @@ dançando?!
 
 20
 00:00:41,008 --> 00:00:41,925
-Owen:
+OWEN:
 Anya, você conhece a Bianca?
 
 21
@@ -107,7 +107,7 @@ de fora.
 
 24
 00:00:45,054 --> 00:00:45,304
-Bianca:
+BIANCA:
 Legal.
 
 25
@@ -121,7 +121,7 @@ Onde você comprou?
 
 27
 00:00:49,767 --> 00:00:50,684
-Anya:
+ANYA:
 Eu ganhei
 quando tinha uns dez anos.
 
@@ -140,7 +140,7 @@ Vocês querem uma carreirinha?
 
 31
 00:00:57,858 --> 00:01:00,361
-Owen:
+OWEN:
 Ah, eu não acho
 que ela esteja no clima.
 
@@ -304,7 +304,7 @@ Quem precisa acordar?
 
 69
 00:02:54,516 --> 00:02:56,894
-Fiona:
+FIONA:
 (Arfando) Sua primeira manhã,
 e você já levantou para pegar café?
 
@@ -444,12 +444,12 @@ Certo, amiguinho?
 
 100
 00:03:58,038 --> 00:03:59,623
-Ambas:
+AMBAS:
 (Riem)
 
 101
 00:04:01,291 --> 00:04:02,292
-Holly J:
+HOLLY J:
 Ainda dá tempo de se inscrever
 
 102
@@ -668,7 +668,7 @@ mãe.
 
 148
 00:05:38,472 --> 00:05:39,932
-Simpson:
+SIMPSON:
 Bem, eu conversei
 com a orientadora educacional
 
@@ -926,7 +926,7 @@ para sua universidade porque...
 
 204
 00:07:26,622 --> 00:07:29,166
-Bianca:
+BIANCA:
 Atenção!
 Perguntem-me como é...
 
@@ -1061,7 +1061,7 @@ Eu amo gatinhos.
 
 233
 00:08:23,470 --> 00:08:24,471
-Ambas:
+AMBAS:
 (Riem)
 
 234
@@ -1203,7 +1203,7 @@ Oi, secretaria de admissões?
 
 264
 00:09:25,866 --> 00:09:29,453
-Eli:
+ELI:
 Veja só,
 nós abrimos a peça com uma música,
 
@@ -1221,7 +1221,7 @@ Exatamente!
 
 268
 00:09:36,627 --> 00:09:37,795
-Eli:
+ELI:
 Anti-histamínico?
 
 269
@@ -1240,7 +1240,7 @@ E olha... urticária!
 
 272
 00:09:48,222 --> 00:09:49,974
-Eli:
+ELI:
 Parecem picadas.
 
 273
@@ -1254,7 +1254,7 @@ Que tipo de picadas?
 
 275
 00:09:59,566 --> 00:10:01,610
-Eli:
+ELI:
 Estranho. Você tem percevejos.
 
 276
@@ -1276,7 +1276,7 @@ Eca!
 
 280
 00:10:15,541 --> 00:10:18,669
-Anya:
+ANYA:
 Uma entrevista pessoal
 com o chefe do departamento de admissões!
 
@@ -1335,7 +1335,7 @@ E saindo hoje à noite.
 
 292
 00:10:40,232 --> 00:10:41,150
-Holly J:
+HOLLY J:
 Anya!
 
 293
@@ -1354,7 +1354,7 @@ então...
 
 296
 00:10:46,822 --> 00:10:47,740
-Holly J:
+HOLLY J:
 Você conseguiu!
 
 297
@@ -1654,13 +1654,13 @@ e estou muito instável ♪
 
 361
 00:13:55,511 --> 00:13:58,430
-Anya:
+ANYA:
 Uhuu! Continuem!
 Espalhem a notícia, pessoal!
 
 362
 00:13:58,514 --> 00:13:59,431
-Holly J:
+HOLLY J:
 E peguem alguns lanches.
 
 363
@@ -1713,7 +1713,7 @@ ele estará aqui.
 
 373
 00:14:24,540 --> 00:14:26,333
-Holly J:
+HOLLY J:
 Você finalmente está voltando
 aos trilhos.
 
@@ -1922,7 +1922,7 @@ Tem certeza disso?
 
 418
 00:16:26,328 --> 00:16:27,997
-Charlie:
+CHARLIE:
 Ei, cheguei.
 
 419
@@ -1983,7 +1983,7 @@ Isso é péssimo, Fiona.
 
 432
 00:16:54,398 --> 00:16:55,316
-Fiona:
+FIONA:
 Não é?
 
 433
@@ -2105,12 +2105,12 @@ que eu sou tão suja.
 
 458
 00:17:48,243 --> 00:17:50,788
-Chloe:
+CHLOE:
 Garota do colar bonito.
 
 459
 00:17:50,871 --> 00:17:53,082
-Bianca:
+BIANCA:
 Você está bem?
 
 460
@@ -2174,7 +2174,7 @@ exceto eu.
 
 473
 00:18:19,775 --> 00:18:21,026
-Chloe:
+CHLOE:
 Então prove que eles estão errados.
 
 474
