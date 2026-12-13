@@ -75,7 +75,7 @@ eu não te culparia.
 
 16
 00:00:29,364 --> 00:00:30,990
-Ok, hora do briefing diário?
+OK, hora do briefing diário?
 
 17
 00:00:31,074 --> 00:00:33,284
@@ -209,7 +209,7 @@ Eu conheço sua cara de mentira.
 
 43
 00:01:30,842 --> 00:01:33,970
-Ok, eu fiz isso uma vez,
+OK, eu fiz isso uma vez,
 mas depois parei.
 
 44
@@ -929,7 +929,7 @@ toda a culpa?
 
 188
 00:07:42,213 --> 00:07:44,215
-Ok.
+OK.
 
 189
 00:07:46,676 --> 00:07:48,303
@@ -1128,7 +1128,7 @@ ter que te mostrar isso.
 
 229
 00:09:30,738 --> 00:09:34,242
-FaceRange,
+Facerange,
 postado há alguns minutos?
 
 230
@@ -1217,8 +1217,8 @@ Eu fiz isso por você!
 
 248
 00:10:14,073 --> 00:10:15,200
-Ok, eu não criei
-aquela página do FaceRange.
+OK, eu não criei
+aquela página do Facerange.
 
 249
 00:10:15,283 --> 00:10:18,077
@@ -1273,7 +1273,7 @@ antes que alguém veja.
 
 260
 00:10:36,596 --> 00:10:37,805
-Ok, bem,
+OK, bem,
 então deixe-me te ajudar-
 
 261
@@ -1472,7 +1472,7 @@ que foi você.
 00:12:16,487 --> 00:12:17,655
 ZOE:
 E eu vou mostrar a eles
-aquela página do FaceRange
+aquela página do Facerange
 
 303
 00:12:17,739 --> 00:12:18,740
@@ -1691,7 +1691,7 @@ qualquer pergunta de vocês, eu...
 00:14:06,639 --> 00:14:07,515
 FRANKIE:
 Não tem alguém para quem você possa
-reclamar no FaceRange
+reclamar no Facerange
 
 347
 00:14:07,599 --> 00:14:09,142
@@ -1720,7 +1720,7 @@ da minha capacidade.
 
 352
 00:14:14,772 --> 00:14:16,191
-Ok, só me dê a lista
+OK, só me dê a lista
 de coisas que podemos fazer.
 
 353
@@ -2012,7 +2012,7 @@ pensaram de mim.
 
 411
 00:16:39,417 --> 00:16:41,836
-Ok. Então acho
+OK. Então acho
 que devemos conversar
 
 412
@@ -2036,7 +2036,7 @@ muito para trás aqui.
 
 416
 00:16:48,426 --> 00:16:49,928
-Ok, sim.
+OK, sim.
 
 417
 00:16:52,889 --> 00:16:55,225
@@ -2047,8 +2047,8 @@ o que estão dizendo.
 418
 00:16:55,308 --> 00:16:56,518
 SR. HOLLINGSWORTH:
-Ok. Vamos resolver isso,
-ok?
+OK. Vamos resolver isso,
+OK?
 
 419
 00:16:56,601 --> 00:16:58,728
@@ -2313,7 +2313,7 @@ a única pessoa no mundo.
 472
 00:19:02,310 --> 00:19:06,606
 Eu não me importo com o que essas
-outras pessoas pensam, ok?
+outras pessoas pensam, OK?
 
 473
 00:19:06,689 --> 00:19:08,566
@@ -2334,7 +2334,7 @@ comigo, você saberia disso.
 
 477
 00:19:19,285 --> 00:19:20,662
-Ok.
+OK.
 Ainda tem meu número?
 
 478

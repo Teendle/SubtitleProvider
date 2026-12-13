@@ -18,7 +18,7 @@ Alguma pergunta?
 
 5
 00:00:12,430 --> 00:00:15,141
-Sra. Oh:
+SRA. OH:
 Qual a coisa mais importante
 que seu mentor te ensinou?
 
@@ -28,7 +28,7 @@ O que você está fazendo?!
 
 7
 00:00:16,100 --> 00:00:18,645
-Asher:
+ASHER:
 Clare.
 
 8
@@ -38,12 +38,12 @@ Clare, ninguém precisa saber.
 
 9
 00:00:19,812 --> 00:00:21,147
-Clare:
+CLARE:
 Não, eu...
 
 10
 00:00:21,231 --> 00:00:23,525
-Asher:
+ASHER:
 Clare, você está exagerando!
 
 11
@@ -53,7 +53,7 @@ vai manter a boca fechada!
 
 12
 00:00:26,069 --> 00:00:27,570
-Sra. Oh:
+SRA. OH:
 Clare?
 
 13
@@ -63,7 +63,7 @@ a pergunta?
 
 14
 00:00:32,617 --> 00:00:34,744
-Sra. Oh:
+SRA. OH:
 O que você aprendeu
 com Asher Shostak?
 
@@ -83,13 +83,13 @@ para comprová-la.
 
 18
 00:00:45,588 --> 00:00:48,258
-Alli:
+ALLI:
 Bem, você conseguiu se safar
 dessa.
 
 19
 00:00:48,341 --> 00:00:50,802
-Clare:
+CLARE:
 Não posso contar para a Sra. Oh
 que fui demitida até ter provas
 
@@ -100,7 +100,7 @@ e a única maneira de fazer isso é...
 
 21
 00:00:54,055 --> 00:00:56,057
-Alli:
+ALLI:
 Encontrar outra vítima,
 mas e se você não encontrar?
 
@@ -111,7 +111,7 @@ cinco estagiárias!
 
 23
 00:00:57,934 --> 00:00:59,102
-Clare:
+CLARE:
 Talvez a número seis
 seja a sortuda.
 
@@ -122,7 +122,7 @@ que alguém me veja.
 
 25
 00:01:00,770 --> 00:01:01,646
-Alli:
+ALLI:
 Clare, isso não é você.
 
 26
@@ -285,7 +285,7 @@ nos visite em: teendle.win
 
 63
 00:02:33,571 --> 00:02:34,822
-Sra. Cohen:
+SRA. COHEN:
 Ou vocês podem usar etanol
 em vez de água.
 
@@ -312,7 +312,7 @@ sem sua identificação?
 
 69
 00:02:48,711 --> 00:02:49,879
-Drew:
+DREW:
 Bem, o segurança Turner e eu
 nos conhecemos há tempos.
 
@@ -330,13 +330,13 @@ Ligações iônicas e covalentes.
 
 73
 00:02:55,093 --> 00:02:57,512
-Bianca:
+BIANCA:
 É, mas meu colega de estudos
 palhaço está me entretendo.
 
 74
 00:02:57,595 --> 00:02:58,847
-Owen:
+OWEN:
 Ah, é.
 
 75
@@ -349,7 +349,7 @@ Ingressos para o Pistons?
 
 77
 00:03:03,977 --> 00:03:05,228
-Drew:
+DREW:
 Pensei que poderíamos dirigir
 até lá amanhã,
 
@@ -409,7 +409,7 @@ Isso conta?
 
 90
 00:03:30,461 --> 00:03:31,921
-Sra. Cohen:
+SRA. COHEN:
 Aham!
 
 91
@@ -423,7 +423,7 @@ tchau!
 
 93
 00:03:37,594 --> 00:03:39,512
-Owen:
+OWEN:
 Ei, cara, não se preocupe.
 
 94
@@ -437,7 +437,7 @@ enquanto estiver no trabalho.
 
 96
 00:03:41,556 --> 00:03:43,016
-Bianca:
+BIANCA:
 Para!
 
 97
@@ -446,7 +446,7 @@ Madame.
 
 98
 00:03:46,895 --> 00:03:48,188
-Clare:
+CLARE:
 Jennifer?
 
 99
@@ -475,7 +475,7 @@ sobre seu estágio no
 
 104
 00:03:57,197 --> 00:04:00,533
-Jogadores de hóquei:
+JOGADORES DE HÓQUEI:
 (Gritando e rindo)
 Eeeeee!
 
@@ -501,12 +501,12 @@ Cheguei primeiro.
 
 110
 00:04:13,338 --> 00:04:14,839
-Luke:
+LUKE:
 Ei, tanto faz.
 
 111
 00:04:16,174 --> 00:04:17,717
-Jogador:
+JOGADOR:
 Vamos, vamos.
 
 112
@@ -532,7 +532,7 @@ me ensinado a ver as horas!
 
 117
 00:04:27,477 --> 00:04:28,269
-Dallas:
+DALLAS:
 Isso aí, amigão!
 
 118
@@ -555,7 +555,7 @@ Quem sabe, quem sabe.
 
 122
 00:04:38,404 --> 00:04:39,364
-Luke:
+LUKE:
 Não é como se você tivesse
 sorte com as garotas de Degrassi.
 
@@ -584,12 +584,12 @@ um pouco.
 
 128
 00:04:48,665 --> 00:04:50,166
-Dallas:
+DALLAS:
 Ei, deixa ela em paz.
 
 129
 00:04:51,376 --> 00:04:52,877
-Clare:
+CLARE:
 Ah!
 
 130
@@ -622,7 +622,7 @@ vamos virar isso.
 
 136
 00:05:09,435 --> 00:05:11,688
-Dave e Tristan:
+DAVE E TRISTAN:
 ♪ Não vai demorar
 outro verão, ♪
 
@@ -637,17 +637,17 @@ outro outono, ♪
 
 139
 00:05:14,899 --> 00:05:16,276
-Dave e Tristan:
+DAVE E TRISTAN:
 ♪ E agora eu tenho você... ♪
 
 140
 00:05:16,359 --> 00:05:18,611
-Tori:
+TORI:
 ♪ Venha, devemos ir! ♪
 
 141
 00:05:18,695 --> 00:05:21,072
-Dave e Tristan:
+DAVE E TRISTAN:
 ♪ Não preciso de nada
 mesmo... ♪
 
@@ -662,7 +662,7 @@ Intervalo!
 
 144
 00:05:30,039 --> 00:05:30,665
-Tori:
+TORI:
 Dave, você está arrasando
 como Romeu hoje!
 
@@ -672,7 +672,7 @@ Você é muito talentoso.
 
 146
 00:05:32,458 --> 00:05:33,585
-Dave:
+DAVE:
 Você está flertando comigo?
 
 147
@@ -686,7 +686,7 @@ Eu tenho uma namorada.
 
 149
 00:05:37,172 --> 00:05:37,881
-Tori:
+TORI:
 Você ainda está saindo
 com Alli Bhandari?
 
@@ -864,7 +864,7 @@ no local de trabalho.
 
 188
 00:06:56,918 --> 00:06:58,378
-Jennifer:
+JENNIFER:
 Meu Deus,
 você é Clare Edwards.
 
@@ -896,7 +896,7 @@ no "The Interpreter".
 
 195
 00:07:15,144 --> 00:07:16,104
-Clare:
+CLARE:
 Jennifer foi a última
 estagiária de Asher.
 
@@ -906,7 +906,7 @@ Cheguei a um beco sem saída.
 
 197
 00:07:18,147 --> 00:07:20,233
-Alli:
+ALLI:
 Então, por favor, diga que vai
 contar para a Sra. Oh agora.
 
@@ -963,12 +963,12 @@ que você mentiu.
 
 209
 00:07:46,134 --> 00:07:48,052
-Clare:
+CLARE:
 Eu só quero muito isso.
 
 210
 00:07:50,680 --> 00:07:52,515
-Asher:
+ASHER:
 Bem, fico feliz em ensinar
 
 211
@@ -978,7 +978,7 @@ quanto você.
 
 212
 00:07:54,475 --> 00:07:55,977
-Clare:
+CLARE:
 Eu sou muito, muito dedicada.
 
 213
@@ -1126,7 +1126,7 @@ Ooh.
 
 245
 00:09:10,635 --> 00:09:11,970
-Dave:
+DAVE:
 Ei, Catherine,
 
 246
@@ -1242,7 +1242,7 @@ seus caminhos.
 
 270
 00:10:03,938 --> 00:10:06,524
-Dallas:
+DALLAS:
 Hmm. Isso parece intenso.
 
 271
@@ -1274,7 +1274,7 @@ né?
 
 277
 00:10:20,622 --> 00:10:22,123
-Clare:
+CLARE:
 Não, não... Nunca, não.
 
 278
@@ -1307,7 +1307,7 @@ Ah! O que...
 284
 00:10:41,017 --> 00:10:42,769
 Que diabos?!
-Clare: Você é tão nojento!
+CLARE: Você é tão nojento!
 
 285
 00:10:42,852 --> 00:10:44,270
@@ -1343,7 +1343,7 @@ e eu que sou inacreditável?!
 
 292
 00:10:57,325 --> 00:10:58,826
-Clare:
+CLARE:
 Ugh!
 
 293
@@ -1375,7 +1375,7 @@ as últimas sensações ♪
 
 299
 00:11:12,215 --> 00:11:14,092
-Jake:
+JAKE:
 Certo, então vou começar a varrer,
 
 300
@@ -1389,7 +1389,7 @@ que precisam ser replantadas.
 
 302
 00:11:17,345 --> 00:11:19,389
-Katie:
+KATIE:
 Ah, certo,
 mais alguma coisa, mandão?
 
@@ -1447,7 +1447,7 @@ ficando ♪
 
 315
 00:11:53,923 --> 00:11:54,966
-Clare:
+CLARE:
 E aí ele tentou
 me beijar,
 
@@ -1510,13 +1510,13 @@ depois que eu rearrumar a cara dele.
 
 328
 00:12:21,618 --> 00:12:23,286
-Katie:
+KATIE:
 Isso não vai fazer nada além
 de te colocar em encrenca.
 
 329
 00:12:23,369 --> 00:12:25,747
-Jake:
+JAKE:
 É, mas temos
 que fazer alguma coisa.
 
@@ -1549,7 +1549,7 @@ saibam disso.
 
 336
 00:12:37,050 --> 00:12:38,551
-Jake:
+JAKE:
 Como?
 
 337
@@ -1575,7 +1575,7 @@ Hmm.
 
 342
 00:12:50,563 --> 00:12:53,691
-Tori:
+TORI:
 ♪ Você não precisa
 fazer nada, ♪
 
@@ -1685,8 +1685,8 @@ Terminei!
 
 368
 00:14:12,020 --> 00:14:14,314
-Drew: E aí, pessoal!
-Imogen: Oi.
+DREW: E aí, pessoal!
+IMOGEN: Oi.
 
 369
 00:14:14,397 --> 00:14:16,649
@@ -1694,7 +1694,7 @@ Santo cannoli!
 
 370
 00:14:16,733 --> 00:14:18,401
-Fiona:
+FIONA:
 O que está acontecendo na minha parede?
 
 371
@@ -1713,7 +1713,7 @@ Cara, que demais!
 
 374
 00:14:25,408 --> 00:14:27,410
-Drew:
+DREW:
 É, eu sei.
 
 375
@@ -1757,13 +1757,13 @@ porque tenho muitos lanches!
 
 384
 00:14:41,216 --> 00:14:43,551
-Bianca:
+BIANCA:
 É tão incrível.
 É muito legal.
 
 385
 00:14:43,635 --> 00:14:45,303
-Owen:
+OWEN:
 Nossa, é como se a moto
 estivesse saindo da tela.
 
@@ -1799,7 +1799,7 @@ em terra de ninguém ♪
 
 393
 00:15:12,372 --> 00:15:13,915
-Eli:
+ELI:
 Obrigado por esperar eu terminar
 o ensaio técnico.
 
@@ -1814,7 +1814,7 @@ Quase terminando aqui.
 
 396
 00:15:18,461 --> 00:15:20,213
-Eli:
+ELI:
 Uau!
 
 397
@@ -1823,7 +1823,7 @@ Essas são acusações sérias.
 
 398
 00:15:22,298 --> 00:15:24,425
-Clare:
+CLARE:
 Com fatos à prova de balas
 para apoiá-las.
 
@@ -1849,7 +1849,7 @@ sérios com isso, Clare.
 
 403
 00:15:33,768 --> 00:15:36,229
-Clare:
+CLARE:
 Os Ice Hounds agem
 como se fossem intocáveis.
 

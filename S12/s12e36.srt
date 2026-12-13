@@ -4,7 +4,7 @@
 
 2
 00:00:00,835 --> 00:00:03,296
-SAI DE CIMA!
+Sai de cima!
 
 3
 00:00:03,379 --> 00:00:03,838
@@ -59,7 +59,7 @@ e tenho uma arma!
 14
 00:00:20,522 --> 00:00:23,233
 BIANCA:
-Ok. Talvez encenação de
+OK. Talvez encenação de
 autodefesa tenha sido uma má ideia.
 
 15
@@ -121,7 +121,7 @@ por aí.
 27
 00:00:47,799 --> 00:00:48,883
 BIANCA:
-Ok. Por que não tentamos esse
+OK. Por que não tentamos esse
 novo movimento de autodefesa
 
 28
@@ -269,7 +269,7 @@ mas...
 
 61
 00:02:02,290 --> 00:02:03,791
-(SUSPIRA) Ok.
+(SUSPIRA) OK.
 Obrigada por nada.
 
 62
@@ -547,52 +547,52 @@ esta música
 
 120
 00:04:19,677 --> 00:04:23,264
-♪ ZOU BISOU BISOU ♪
+♪ Zou Bisou Bisou ♪
 
 121
 00:04:23,348 --> 00:04:26,768
-♪ ZOU BISOU BISOU ♪
+♪ Zou Bisou Bisou ♪
 
 122
 00:04:26,851 --> 00:04:28,770
-♪ ZOU BISOU BISOU ♪
+♪ Zou Bisou Bisou ♪
 
 123
 00:04:28,853 --> 00:04:30,188
-♪ ZOU BISOU, ZOU BISOU,
-ZOU BISOU ♪
+♪ Zou Bisou, zou Bisou,
+zou Bisou ♪
 
 124
 00:04:30,271 --> 00:04:32,232
-♪ LE BRUIT DES BISOUS ♪
+♪ Le bruit des bisous ♪
 
 125
 00:04:35,985 --> 00:04:39,364
-♪ DANS LES BUISSONS
-SOUS LE CIEL DU MOIS A D'AOUT
+♪ Dans les buissons
+sous le ciel du mois a d'aout
 
 126
 00:04:39,447 --> 00:04:43,159
-♪ LES AMOUREUX GLISSENT
-A PAS DE LOUP ♪
+♪ Les amoureux glissent
+a pas de loup ♪
 
 127
 00:04:43,243 --> 00:04:46,454
-♪ COMME LES OISEAUX,
-ILS ONT RENDEZ-VOUS ♪
+♪ Comme les oiseaux,
+ils ont rendez-vous ♪
 
 128
 00:04:46,538 --> 00:04:48,915
-♪ ON L'ENTEND PARTOUT ♪
+♪ On l'entend partout ♪
 (ESTUDANTES RIM)
 
 129
 00:04:48,998 --> 00:04:53,253
-♪ ZOU BISOU BISOU ♪
+♪ Zou Bisou Bisou ♪
 
 130
 00:04:53,336 --> 00:04:55,463
-♪ ZOU BISOU BISOU... ♪
+♪ Zou Bisou Bisou... ♪
 (ESTUDANTES RIM E CONVERSAM)
 
 131
@@ -616,12 +616,12 @@ que estava cantando?
 135
 00:05:10,228 --> 00:05:12,313
 Eu a encontrei na internet,
-ok?
+OK?
 
 136
 00:05:12,397 --> 00:05:14,274
 MADAME JEAN-AUX:
-Ok, bem...
+OK, bem...
 
 137
 00:05:14,357 --> 00:05:15,984
@@ -741,7 +741,7 @@ Me desculpe.
 161
 00:06:07,827 --> 00:06:09,329
 Vamos lá.
-Voltamos já, ok?
+Voltamos já, OK?
 
 162
 00:06:10,872 --> 00:06:12,457
@@ -774,7 +774,7 @@ Incrível.
 168
 00:06:26,262 --> 00:06:28,056
 DAMON: (IMITANDO)
-♪ ZOU BISOU BISOU... ♪
+♪ Zou Bisou Bisou... ♪
 
 169
 00:06:28,139 --> 00:06:29,766
@@ -1198,7 +1198,7 @@ que eu possa pegar emprestada?
 259
 00:10:11,154 --> 00:10:14,324
 Deixe os tiros com a gente,
-ok?
+OK?
 
 260
 00:10:14,407 --> 00:10:15,408
@@ -1440,7 +1440,7 @@ Novecentos.
 312
 00:13:18,299 --> 00:13:20,552
 FIONA:
-Ok.
+OK.
 
 313
 00:13:20,635 --> 00:13:22,762
@@ -1586,7 +1586,7 @@ Definitivamente.
 
 344
 00:14:44,886 --> 00:14:46,387
-Ok.
+OK.
 
 345
 00:14:52,810 --> 00:14:54,812

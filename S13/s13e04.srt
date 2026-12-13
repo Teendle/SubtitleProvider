@@ -95,7 +95,7 @@ estão lá fora.
 
 22
 00:01:04,148 --> 00:01:07,151
-Você não está sozinha, ok?
+Você não está sozinha, OK?
 
 23
 00:01:07,235 --> 00:01:09,571
@@ -204,7 +204,7 @@ Hmm... romântico.
 
 47
 00:02:01,414 --> 00:02:02,332
-Jenna:
+JENNA:
 Você sabia que eles moveram
 seis milhões de ossos para lá
 
@@ -218,7 +218,7 @@ de toda Paris?
 
 50
 00:02:06,127 --> 00:02:07,337
-Ok, e você?
+OK, e você?
 
 51
 00:02:07,420 --> 00:02:09,756
@@ -278,12 +278,12 @@ Jenna!
 
 63
 00:02:31,110 --> 00:02:32,820
-Jenna:
+JENNA:
 Então, conheça-o melhor.
 
 64
 00:02:32,904 --> 00:02:34,364
-Alli:
+ALLI:
 Eu sei, estou tentando.
 Estou aqui o dia todo
 
@@ -298,7 +298,7 @@ chamá-lo para sair?
 
 67
 00:02:41,079 --> 00:02:42,163
-Alli:
+ALLI:
 (Pigarreia)
 
 68
@@ -312,7 +312,7 @@ pour la belle fille.
 
 70
 00:02:46,668 --> 00:02:48,169
-Alli:
+ALLI:
 Léo, espere!
 
 71
@@ -353,18 +353,18 @@ a pena esperar.
 
 79
 00:03:16,281 --> 00:03:18,366
-Tristan:
+TRISTAN:
 Espera, então como se diz "éclair"
 em francês?
 
 80
 00:03:18,449 --> 00:03:19,951
-Miles: Éclair.
-Tristan: Oh! (Ri)
+MILES: Éclair.
+TRISTAN: Oh! (Ri)
 
 81
 00:03:22,829 --> 00:03:24,789
-Tristan:
+TRISTAN:
 Ah, que dia lindo!
 
 82
@@ -465,7 +465,7 @@ o poder de Gatsby Garcia.
 
 103
 00:04:07,832 --> 00:04:10,043
-Mme. Cliquet:
+MME. CLIQUET:
 Bonjour, les élèves!
 
 104
@@ -493,7 +493,7 @@ Ici, votre liste de course!
 
 109
 00:04:29,103 --> 00:04:31,064
-Miles:
+MILES:
 (Pigarreia)
 
 110
@@ -511,7 +511,7 @@ para a turma experimentar.
 
 113
 00:04:36,444 --> 00:04:37,445
-Mme. Cliquet:
+MME. CLIQUET:
 Très bien.
 
 114
@@ -562,7 +562,7 @@ outra coisa.
 
 124
 00:05:04,848 --> 00:05:08,560
-Clare:
+CLARE:
 Radioterapia, até cirurgia,
 se o tumor for operável.
 
@@ -585,18 +585,18 @@ Eu trouxe "As Aventuras de Pi".
 
 129
 00:05:18,653 --> 00:05:20,613
-Marielle:
+MARIELLE:
 Toc, toc.
 A quimio acabou pelo dia de hoje.
 
 130
 00:05:20,697 --> 00:05:23,700
-Clare:
+CLARE:
 Então, sem resultados da ressonância?
 
 131
 00:05:23,783 --> 00:05:25,535
-Marielle:
+MARIELLE:
 Por último, ouvi dizer que o radiologista
 está revisando suas imagens
 
@@ -630,12 +630,12 @@ eu tenho o direito de saber!
 
 138
 00:05:36,921 --> 00:05:37,714
-Eli:
-Whoa! Ok, ninguém está morrendo aqui!
+ELI:
+Whoa! OK, ninguém está morrendo aqui!
 
 139
 00:05:37,797 --> 00:05:38,464
-Helen:
+HELEN:
 O Eli está certo.
 
 140
@@ -644,7 +644,7 @@ Você não sabe disso!
 
 141
 00:05:39,591 --> 00:05:40,508
-Eli:
+ELI:
 Clare!
 
 142
@@ -715,7 +715,7 @@ Deixa pra lá.
 
 157
 00:06:40,527 --> 00:06:43,321
-Ok, agora você tem
+OK, agora você tem
 que me contar!
 
 158
@@ -751,12 +751,12 @@ Eu fiz uma aula por um tempo.
 
 165
 00:06:58,503 --> 00:07:01,297
-Tristan:
+TRISTAN:
 Tipo, balé?
 
 166
 00:07:01,381 --> 00:07:03,508
-Miles:
+MILES:
 É, eu... eu fiz balé
 com essa música.
 
@@ -784,13 +784,13 @@ Eu aprendi.
 
 172
 00:07:13,434 --> 00:07:15,019
-Tristan:
+TRISTAN:
 O que você está esperando?
 Me mostre!
 
 173
 00:07:15,103 --> 00:07:17,689
-Miles:
+MILES:
 (Ri)
 Eu não lembro.
 
@@ -871,7 +871,7 @@ que tem um ótimo foie gras.
 
 190
 00:08:05,486 --> 00:08:07,572
-Alli:
+ALLI:
 Et en fait,
 j'ai vu la grande dame -
 
@@ -917,7 +917,7 @@ présentation?
 
 200
 00:08:30,428 --> 00:08:31,054
-Alli:
+ALLI:
 Assez bien?!
 
 201
@@ -963,7 +963,7 @@ como "grande".
 
 210
 00:08:54,494 --> 00:08:56,704
-Ok, veja, madame,
+OK, veja, madame,
 eu sei que errei,
 
 211
@@ -986,7 +986,7 @@ Pas de problème!
 
 215
 00:09:10,718 --> 00:09:12,846
-Jenna:
+JENNA:
 Na verdade,
 isso é um "très" grande problema.
 
@@ -1024,7 +1024,7 @@ Devo ter o quarto errado.
 
 223
 00:09:34,993 --> 00:09:36,494
-Marielle:
+MARIELLE:
 Este era o quarto da Paula.
 
 224
@@ -1038,7 +1038,7 @@ Quando?
 
 226
 00:09:54,929 --> 00:09:56,181
-Marielle:
+MARIELLE:
 Hoje de manhã cedo.
 
 227
@@ -1204,7 +1204,7 @@ Você sempre pode sair.
 
 263
 00:11:48,543 --> 00:11:50,420
-Léo:
+LEO:
 Et voilà!
 
 264
@@ -1213,19 +1213,19 @@ Uau! Que lindo.
 
 265
 00:11:54,799 --> 00:11:57,302
-Léo:
+LEO:
 É o meu lugar favorito
 em Paris.
 
 266
 00:11:57,385 --> 00:11:58,928
-Alli:
+ALLI:
 Você já foi
 ao Louvre?
 
 267
 00:11:59,012 --> 00:12:00,930
-Léo:
+LEO:
 Muitas vezes.
 
 268
@@ -1380,7 +1380,7 @@ estamos bem.
 
 300
 00:13:18,258 --> 00:13:20,009
-Ah. Ok.
+Ah. OK.
 
 301
 00:13:20,093 --> 00:13:21,135
@@ -1476,7 +1476,7 @@ já!
 
 321
 00:14:04,929 --> 00:14:06,973
-Ok, hã...
+OK, hã...
 Envolve o Miles?
 
 322
@@ -1540,12 +1540,12 @@ Eu não acredito.
 
 335
 00:14:39,088 --> 00:14:41,216
-Ok, girafas aqui
+OK, girafas aqui
 e iguanas aqui!
 
 336
 00:14:43,635 --> 00:14:45,386
-Drew:
+DREW:
 Bem-vinda ao Dia do Esporte, Clare!
 
 337
@@ -1578,7 +1578,7 @@ Eu não diria "deixaram".
 
 343
 00:14:57,482 --> 00:14:58,066
-Madison:
+MADISON:
 Eu não quero ser
 sua parceira, Colton!
 
@@ -1605,7 +1605,7 @@ Bem, eu sou mais rápida que ele.
 
 349
 00:15:15,875 --> 00:15:17,794
-Adam:
+ADAM:
 Tem certeza de que está bem?
 
 350
@@ -1615,7 +1615,7 @@ Agora, vamos com a corrida!
 
 351
 00:15:21,089 --> 00:15:24,050
-Ok, Colton, Madison,
+OK, Colton, Madison,
 e... Rosa,
 
 352
@@ -1633,7 +1633,7 @@ Preparar? Apontar?
 
 355
 00:15:30,014 --> 00:15:31,850
-Clare:
+CLARE:
 Vai, Colton!
 Você consegue!
 
@@ -1713,8 +1713,8 @@ no meio do encontro.
 
 373
 00:16:18,980 --> 00:16:21,274
-Jenna:
-Ok, comece do começo.
+JENNA:
+OK, comece do começo.
 
 374
 00:16:21,357 --> 00:16:22,734
@@ -1736,7 +1736,7 @@ Mais inveja ainda.
 
 378
 00:16:28,281 --> 00:16:29,407
-Alli:
+ALLI:
 Ele trouxe queijo
 e pão,
 
@@ -1751,7 +1751,7 @@ eu estava obviamente distraída.
 
 381
 00:16:33,203 --> 00:16:34,913
-Jenna:
+JENNA:
 A tarefa.
 
 382
@@ -1765,7 +1765,7 @@ para eu poder terminar.
 
 384
 00:16:37,999 --> 00:16:39,417
-Maya:
+MAYA:
 Sério?
 
 385
@@ -1794,7 +1794,7 @@ Bem, às vezes se ganha,
 
 390
 00:16:50,678 --> 00:16:53,556
-Alli:
+ALLI:
 É, mas o problema é que
 eu não quero perder o Léo.
 
@@ -1808,8 +1808,8 @@ eu não quero perder o Léo.
 
 393
 00:17:01,898 --> 00:17:04,526
-Colton: Como foi?
-Madison: Foi nojento.
+COLTON: Como foi?
+MADISON: Foi nojento.
 
 394
 00:17:06,861 --> 00:17:08,821
@@ -1827,7 +1827,7 @@ Todo mundo ganhou um troféu.
 
 397
 00:17:13,368 --> 00:17:14,452
-Colton:
+COLTON:
 Por que você vomitou?
 
 398
@@ -1836,7 +1836,7 @@ Você estava nervosa?
 
 399
 00:17:16,287 --> 00:17:17,747
-Clare:
+CLARE:
 Não, eu estou doente.
 
 400
@@ -1867,7 +1867,7 @@ Uma infecção pode me matar!
 
 406
 00:17:31,678 --> 00:17:32,971
-Drew:
+DREW:
 Ei, pessoal, por que vocês não vão
 procurar o Adam?
 
@@ -1896,7 +1896,7 @@ de volta para o hospital agora!
 
 412
 00:17:44,065 --> 00:17:45,650
-Ok.
+OK.
 Eu vou pegar o carro.
 
 413
@@ -1927,7 +1927,7 @@ até o toque de recolher.
 
 419
 00:18:06,880 --> 00:18:08,882
-Ok, ano passado,
+OK, ano passado,
 eu tive uma oportunidade incrível.
 
 420
@@ -1941,12 +1941,12 @@ eu joguei tudo fora.
 
 422
 00:18:13,178 --> 00:18:15,180
-Léo:
+LEO:
 O que isso tem a ver comigo?
 
 423
 00:18:15,263 --> 00:18:16,848
-Alli:
+ALLI:
 Porque eu deixo os caras me bagunçarem.
 
 424
@@ -2091,7 +2091,7 @@ E se você reagir
 
 454
 00:19:38,721 --> 00:19:40,807
-Foi estúpido, ok?
+Foi estúpido, OK?
 Eu sei.
 
 455
@@ -2167,7 +2167,7 @@ Eu vou vencer!
 
 471
 00:20:42,994 --> 00:20:45,038
-Ok, vem cá!
+OK, vem cá!
 
 472
 00:20:45,121 --> 00:20:46,623

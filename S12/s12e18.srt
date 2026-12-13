@@ -395,7 +395,7 @@ Isso é um problema.
 
 88
 00:03:06,312 --> 00:03:08,731
-Ok, mensagem recebida.
+OK, mensagem recebida.
 
 89
 00:03:08,815 --> 00:03:09,691
@@ -965,7 +965,7 @@ eu posso estar me mudando.
 
 212
 00:07:56,561 --> 00:07:58,438
-Ok, exagerado,
+OK, exagerado,
 
 213
 00:07:58,521 --> 00:08:00,190
@@ -1115,7 +1115,7 @@ IMOGEN: Oh, oi!
 
 245
 00:09:14,556 --> 00:09:16,307
-Ok, ela chegou!
+OK, ela chegou!
 Ela chegou!
 
 246
@@ -1134,7 +1134,7 @@ ele ainda não esteja aqui.
 
 249
 00:09:21,646 --> 00:09:22,981
-Ok, Immy,
+OK, Immy,
 luzes e confete?
 
 250
@@ -1185,7 +1185,7 @@ e ver o que está acontecendo.
 260
 00:09:45,086 --> 00:09:45,587
 FIONA:
-Ok, talvez não toque nesse assunto
+OK, talvez não toque nesse assunto
 hoje à noite?
 
 261
@@ -1314,7 +1314,7 @@ uma mesa de buffet?
 288
 00:11:06,960 --> 00:11:08,837
 ELI:
-Ok, o que está acontecendo?
+OK, o que está acontecendo?
 
 289
 00:11:08,920 --> 00:11:10,338
@@ -1348,7 +1348,7 @@ te deu cerveja?
 295
 00:11:20,098 --> 00:11:22,725
 Dallas só está sendo
-um idiota, ok?
+um idiota, OK?
 
 296
 00:11:22,809 --> 00:11:24,269
@@ -1489,7 +1489,7 @@ Eu acho que sim.
 
 326
 00:12:32,378 --> 00:12:34,964
-Ok.
+OK.
 
 327
 00:12:35,048 --> 00:12:37,717
@@ -1502,7 +1502,7 @@ Sente-se.
 329
 00:12:40,637 --> 00:12:42,138
 BIANCA:
-Ok...
+OK...
 
 330
 00:12:44,474 --> 00:12:46,476
@@ -1961,7 +1961,7 @@ a própria festa?!
 
 431
 00:18:10,049 --> 00:18:11,634
-Ok, você já não fez
+OK, você já não fez
 estragos suficientes?
 
 432

@@ -282,7 +282,7 @@ Certo. Entendi.
 
 65
 00:02:58,680 --> 00:03:00,181
-Ok, eca.
+OK, eca.
 
 66
 00:03:02,308 --> 00:03:03,601
@@ -378,7 +378,7 @@ Quem é bom em currículos?
 
 85
 00:03:40,763 --> 00:03:42,265
-Ok. Vocês estão ocupados.
+OK. Vocês estão ocupados.
 
 86
 00:03:44,142 --> 00:03:47,145
@@ -465,7 +465,7 @@ que eu mal conhecia.
 103
 00:04:39,322 --> 00:04:40,657
 MADAME JEAN-AUX:
-Ok. Arrête!
+OK. Arrête!
 
 104
 00:04:40,740 --> 00:04:43,201
@@ -600,7 +600,7 @@ mas eu posso cancelar.
 
 132
 00:05:57,275 --> 00:05:58,860
-Ok.
+OK.
 
 133
 00:05:58,943 --> 00:06:00,695
@@ -712,7 +712,7 @@ com uma dose de grama de trigo.
 
 157
 00:07:10,056 --> 00:07:11,558
-Ok. Já está preparando!
+OK. Já está preparando!
 
 158
 00:07:13,351 --> 00:07:15,436
@@ -1104,7 +1104,7 @@ Zumbis, certo.
 
 243
 00:10:44,896 --> 00:10:46,105
-Te vejo amanhã, ok?
+Te vejo amanhã, OK?
 
 244
 00:10:46,189 --> 00:10:47,440
@@ -1229,7 +1229,7 @@ aquele carro!
 270
 00:12:14,611 --> 00:12:16,821
 MADAME JEAN-AUX:
-Ok. Chega por hoje.
+OK. Chega por hoje.
 
 271
 00:12:16,905 --> 00:12:18,406
@@ -1325,7 +1325,7 @@ De mais ninguém.
 
 291
 00:13:13,378 --> 00:13:15,588
-Ok, um dos meus voluntários
+OK, um dos meus voluntários
 está doente
 
 292
@@ -1396,7 +1396,7 @@ Trinta e quatro!
 
 307
 00:14:05,263 --> 00:14:08,141
-Ok, você realmente
+OK, você realmente
 é viciada.
 
 308
@@ -1877,7 +1877,7 @@ porta fechando)
 
 412
 00:18:41,581 --> 00:18:43,082
-Fiona:
+FIONA:
 O quê...?
 
 413
@@ -1886,7 +1886,7 @@ O quê...?
 
 414
 00:18:54,802 --> 00:18:56,262
-Figura encapuzada:
+FIGURA ENCAPUZADA:
 Está vendo isso?
 
 415
@@ -1899,17 +1899,17 @@ Sabe o que ele faz?
 
 417
 00:19:01,059 --> 00:19:02,268
-Figura encapuzada:
+FIGURA ENCAPUZADA:
 Ajoelhe-se no chão.
 
 418
 00:19:02,352 --> 00:19:03,394
-Fiona:
+FIONA:
 P-Pegue o que você quiser.
 
 419
 00:19:03,478 --> 00:19:05,688
-Figura encapuzada:
+FIGURA ENCAPUZADA:
 Ajoelhe-se.
 No. Chão.
 
@@ -1927,7 +1927,7 @@ Conte até trinta.
 
 423
 00:19:16,032 --> 00:19:19,953
-Fiona:
+FIONA:
 (Tremendo)
 Um... Dois... Três...
 
@@ -1953,7 +1953,7 @@ Eu não sei.
 
 428
 00:19:35,009 --> 00:19:35,927
-Policial:
+POLICIAL:
 Quando ele a agarrou,
 
 429
@@ -1984,7 +1984,7 @@ na fechadura...
 
 435
 00:19:45,270 --> 00:19:46,145
-Policial:
+POLICIAL:
 Mas você não pode dizer com certeza
 que destrancou a porta.
 
@@ -1994,7 +1994,7 @@ Eu não sei!
 
 437
 00:19:50,525 --> 00:19:51,484
-Policial:
+POLICIAL:
 Alguém sabia que seu apartamento
 estaria vazio?
 
@@ -2009,7 +2009,7 @@ com a minha vida.
 
 440
 00:19:56,072 --> 00:19:56,739
-Policial:
+POLICIAL:
 Você não contou para
 mais ninguém?
 
@@ -2038,7 +2038,7 @@ Obrigada.
 
 446
 00:20:20,096 --> 00:20:21,556
-Imogen:
+IMOGEN:
 Meu Deus, Fiona, você está bem?
 
 447
@@ -2064,7 +2064,7 @@ Roubado. Claro.
 
 452
 00:20:48,625 --> 00:20:50,293
-Imogen:
+IMOGEN:
 Aqui. Você pode usar o meu.
 
 453

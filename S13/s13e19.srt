@@ -363,7 +363,7 @@ digam que fui assaltada, OK?
 
 79
 00:03:08,731 --> 00:03:10,066
-MME JEAN-AUX:
+MME. JEAN-AUX:
 Senhorita Moreno,
 você está atrasada!
 
@@ -374,7 +374,7 @@ meu despertador!
 
 81
 00:03:12,902 --> 00:03:13,778
-MME JEAN-AUX:
+MME. JEAN-AUX:
 Você está pronta
 para sua apresentação?
 
@@ -670,7 +670,7 @@ por concordar em me encontrar.
 142
 00:05:16,150 --> 00:05:17,110
 SR. SIMPSON:
-DEIXE-ME VER SE ENTENDI:
+Deixe-me ver se entendi:
 
 143
 00:05:17,193 --> 00:05:17,861

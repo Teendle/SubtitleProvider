@@ -849,7 +849,7 @@ Sim. OK, tchau.
 181
 00:06:36,314 --> 00:06:37,815
 TRISTAN:
-EU VEJO SUA CANALHICE:
+Eu vejo sua canalhice:
 
 182
 00:06:37,899 --> 00:06:40,902
@@ -1162,7 +1162,7 @@ Não vamos sair daqui!
 245
 00:08:58,748 --> 00:09:00,333
 TRISTAN:
-EU VEJO SUA CANALHICE:
+Eu vejo sua canalhice:
 
 246
 00:09:00,416 --> 00:09:02,585
@@ -2097,7 +2097,7 @@ Por que eles fogem?
 
 445
 00:17:07,320 --> 00:17:10,615
-EU VEJO SUA CANALHICE:
+Eu vejo sua canalhice:
 Isto é para me fazer de bobo;
 
 446

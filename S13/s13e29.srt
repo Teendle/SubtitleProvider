@@ -1419,7 +1419,7 @@ para você!
 
 297
 00:12:00,346 --> 00:12:01,723
-Se o Eli estivesse aqui…
+Se o Eli estivesse aqui...
 
 298
 00:12:01,806 --> 00:12:03,057
@@ -2412,7 +2412,7 @@ tarde demais para isso.
 
 508
 00:20:43,036 --> 00:20:45,163
-Maya:
+MAYA:
 ♪ O que eu farei ♪
 
 509

@@ -10,7 +10,7 @@ SOM DE PORTA ABRINDO)
 
 3
 00:00:08,968 --> 00:00:11,513
-A PORTA ESTAVA DESTRANCA!
+A porta estava destranca!
 
 4
 00:00:11,596 --> 00:00:13,723
@@ -545,12 +545,12 @@ Pretendo arrasar.
 121
 00:04:36,277 --> 00:04:38,404
 Minha mãe prometeu
-que sairia em um encontro se…
+que sairia em um encontro se...
 
 122
 00:04:38,488 --> 00:04:39,447
 Esquece!
-… quando a gente ganhar.
+... quando a gente ganhar.
 
 123
 00:04:39,531 --> 00:04:40,657
@@ -653,8 +653,8 @@ Obrigada.
 144
 00:05:42,719 --> 00:05:43,678
 E também,
-sobre ontem à noite…
-Clare…
+sobre ontem à noite...
+Clare...
 
 145
 00:05:43,761 --> 00:05:45,263
@@ -713,7 +713,7 @@ e complicado.
 157
 00:06:19,714 --> 00:06:20,840
 De repente,
-eu estava namorando meu meio-irmão…
+eu estava namorando meu meio-irmão...
 
 158
 00:06:20,924 --> 00:06:22,717
@@ -721,7 +721,7 @@ Mas essa é uma longa história.
 
 159
 00:06:22,800 --> 00:06:24,302
-A questão é…
+A questão é...
 
 160
 00:06:26,346 --> 00:06:28,806
@@ -1252,7 +1252,7 @@ Não! Não! Eu...
 271
 00:10:40,433 --> 00:10:41,893
 ASHER:
-Ok, espere.
+OK, espere.
 
 272
 00:10:41,976 --> 00:10:43,061
@@ -1267,8 +1267,8 @@ Eu quero ir embora.
 274
 00:10:44,312 --> 00:10:45,563
 ASHER:
-Ok, precisamos conversar
-sobre isso, ok?
+OK, precisamos conversar
+sobre isso, OK?
 
 275
 00:10:45,647 --> 00:10:46,940
@@ -1349,7 +1349,7 @@ dos meus amigos de novo?
 
 291
 00:11:17,971 --> 00:11:20,223
-Ok, desculpa, esqueci.
+OK, desculpa, esqueci.
 
 292
 00:11:20,306 --> 00:11:21,683
@@ -2194,7 +2194,7 @@ Sua irmã me deixou entrar.
 472
 00:19:15,490 --> 00:19:17,283
 (SUSPIRA ALTO)
-Ok, olha.
+OK, olha.
 
 473
 00:19:22,789 --> 00:19:25,834

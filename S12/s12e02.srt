@@ -354,7 +354,7 @@ que você me deu.
 
 80
 00:03:51,524 --> 00:03:53,610
-Eles parecem ok?
+Eles parecem OK?
 
 81
 00:03:53,693 --> 00:03:55,195
@@ -380,8 +380,8 @@ Posso?
 
 86
 00:04:00,533 --> 00:04:02,118
-Ok.
-Ok, mas se apresse.
+OK.
+OK, mas se apresse.
 
 87
 00:04:02,202 --> 00:04:04,162
@@ -714,7 +714,7 @@ Um segundo.
 
 158
 00:07:52,682 --> 00:07:53,391
-Ok, cara,
+OK, cara,
 eu preciso de um relato
 
 159
@@ -904,7 +904,7 @@ Como você pôde fazer isso?
 
 198
 00:09:49,340 --> 00:09:51,134
-Shhh! Ok.
+Shhh! OK.
 Eu não sei!
 
 199
@@ -1033,7 +1033,7 @@ que voltamos.
 
 225
 00:10:52,904 --> 00:10:54,822
-Ok.
+OK.
 Isso não faz sentido!
 
 226
@@ -1433,7 +1433,7 @@ Pode levar a mais.
 
 311
 00:14:13,813 --> 00:14:14,981
-Ok, mas e se ela estiver chorando?
+OK, mas e se ela estiver chorando?
 
 312
 00:14:15,064 --> 00:14:16,858
@@ -1535,7 +1535,7 @@ dos instrumentos de corda.
 
 333
 00:15:02,070 --> 00:15:03,738
-Ok.
+OK.
 Eu preciso de você nesta banda.
 
 334
@@ -1644,7 +1644,7 @@ ou nada de transporte público.
 357
 00:16:08,511 --> 00:16:10,013
 Agora sim.
-Ok, te vejo amanhã.
+OK, te vejo amanhã.
 
 358
 00:16:10,096 --> 00:16:11,347
@@ -1773,7 +1773,7 @@ Não!
 
 385
 00:17:04,275 --> 00:17:06,694
-Ok, esquisito.
+OK, esquisito.
 
 386
 00:17:06,778 --> 00:17:08,738
@@ -1790,7 +1790,7 @@ Precisamos conversar.
 
 389
 00:17:13,493 --> 00:17:15,745
-Ok. Bem, pode esperar
+OK. Bem, pode esperar
 até depois de pedirmos?
 
 390
@@ -2186,4 +2186,4 @@ do que aquelas garotas dizem.
 
 476
 00:21:39,008 --> 00:21:40,510
-Ok.
+OK.

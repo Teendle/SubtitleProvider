@@ -62,12 +62,12 @@ Você conhece os seios dela?
 
 14
 00:00:33,826 --> 00:00:35,245
-Imogen:
+IMOGEN:
 De onde são esses?
 
 15
 00:00:35,495 --> 00:00:37,622
-Hunter:
+HUNTER:
 "Degrassi Nudes."
 
 16
@@ -87,7 +87,7 @@ Muito impressionante, né?
 
 19
 00:00:43,878 --> 00:00:44,671
-Imogen:
+IMOGEN:
 Não, não é impressionante!
 
 20
@@ -108,8 +108,8 @@ Indo até o fundo disso.
 
 24
 00:00:54,013 --> 00:00:58,393
-Jack: É uma má ideia.
-Winston: É uma ótima ideia.
+JACK: É uma má ideia.
+WINSTON: É uma ótima ideia.
 
 25
 00:00:58,476 --> 00:01:00,103
@@ -168,13 +168,13 @@ nos visite em: teendle.win
 
 37
 00:01:26,880 --> 00:01:29,257
-Grace:
+GRACE:
 Qualquer superpoder?
 Eu escolheria invisibilidade.
 
 38
 00:01:29,340 --> 00:01:32,302
-Zig:
+ZIG:
 De jeito nenhum! Eu gostaria
 de voar.
 
@@ -190,7 +190,7 @@ SOM DE BATIDA)
 
 41
 00:01:36,055 --> 00:01:37,765
-Dallas:
+DALLAS:
 Então eu estacionei na Queen Street,
 
 42
@@ -200,7 +200,7 @@ e bam!
 
 43
 00:01:40,727 --> 00:01:41,895
-Zig:
+ZIG:
 E você, Maya?
 Voar ou invisibilidade?
 
@@ -210,7 +210,7 @@ Shhh! Bisbilhotando.
 
 45
 00:01:43,730 --> 00:01:45,481
-Dallas:
+DALLAS:
 Esse idiota arrancou minha porta!
 
 46
@@ -249,8 +249,8 @@ você está falando.
 
 53
 00:02:02,248 --> 00:02:04,834
-Zig: O riquinho bateu no jogador?!
-Maya: Falem baixo!
+ZIG: O riquinho bateu no jogador?!
+MAYA: Falem baixo!
 
 54
 00:02:04,918 --> 00:02:06,294
@@ -307,8 +307,8 @@ E "Bodie" é o yorkshire terrier dela.
 
 66
 00:02:35,240 --> 00:02:37,283
-Drew: Isso!
-Becky: E o que você acha
+DREW: Isso!
+BECKY: E o que você acha
 sobre a evolução?
 
 67
@@ -429,8 +429,8 @@ Tudo bem, eu anoto.
 
 92
 00:03:30,503 --> 00:03:31,880
-Becky: Então?
-Drew: Tudo livre.
+BECKY: Então?
+DREW: Tudo livre.
 
 93
 00:03:31,963 --> 00:03:35,091
@@ -470,12 +470,12 @@ são bonitas?
 
 101
 00:03:51,149 --> 00:03:52,442
-Dallas:
+DALLAS:
 Próxima pergunta.
 
 102
 00:03:52,525 --> 00:03:54,110
-Alli:
+ALLI:
 Isso objetifica totalmente as mulheres,
 
 103
@@ -504,8 +504,8 @@ peitos?
 
 108
 00:04:01,784 --> 00:04:02,785
-Alli: Uh...
-Dallas: Ei!
+ALLI: Uh...
+DALLAS: Ei!
 
 109
 00:04:02,869 --> 00:04:04,829
@@ -513,7 +513,7 @@ Não, eu não sei.
 
 110
 00:04:04,913 --> 00:04:07,081
-Imogen:
+IMOGEN:
 (SUSPIRA PROFUNDAMENTE) Droga!
 
 111
@@ -551,7 +551,7 @@ do "Degrassi Nudes", senhor.
 
 118
 00:04:25,391 --> 00:04:26,726
-Sr. Simpson:
+SR. SIMPSON:
 Degrassi o quê?
 
 119
@@ -565,8 +565,8 @@ Agora, por favor.
 
 121
 00:04:42,659 --> 00:04:45,995
-Miles:
-Ótimo, ok, eu levo o carro
+MILES:
+Ótimo, OK, eu levo o carro
 esta tarde. Obrigado.
 
 122
@@ -625,7 +625,7 @@ trabalhando?
 
 133
 00:05:13,481 --> 00:05:15,108
-Sr. Hollingsworth:
+SR. HOLLINGSWORTH:
 Perdi meu telefone.
 
 134
@@ -659,14 +659,14 @@ Estou mandando consertar.
 
 140
 00:05:25,743 --> 00:05:26,619
-Sr. Hollingsworth:
+SR. HOLLINGSWORTH:
 O que aconteceu?
-Miles: Vamos conversar sobre isso
+MILES: Vamos conversar sobre isso
 mais tarde.
 
 141
 00:05:26,703 --> 00:05:28,204
-Sr. Hollingsworth:
+SR. HOLLINGSWORTH:
 Ah, não, não, não, não.
 
 142
@@ -696,7 +696,7 @@ do seguro?
 147
 00:05:42,510 --> 00:05:45,180
 Eles fugiram.
-Sr. Hollingsworth: Eles-
+SR. HOLLINGSWORTH: Eles-
 
 148
 00:05:45,263 --> 00:05:46,890
@@ -724,7 +724,7 @@ Você não denunciou.
 
 153
 00:05:57,233 --> 00:05:58,484
-Ok, eu só pensei que-
+OK, eu só pensei que-
 
 154
 00:05:58,568 --> 00:06:02,155
@@ -733,7 +733,7 @@ você não pensou.
 
 155
 00:06:02,238 --> 00:06:04,699
-Ok, Maya e sua mãe
+OK, Maya e sua mãe
 vão se encontrar conosco
 
 156
@@ -779,7 +779,7 @@ soa, né?
 
 165
 00:06:31,226 --> 00:06:34,646
-Vovó Baker:
+VOVÓ BAKER:
 Agora, não minta,
 porque eu vou saber...
 
@@ -846,7 +846,7 @@ Oh, meu Deus!
 
 179
 00:07:15,895 --> 00:07:17,188
-Vovó Baker:
+VOVÓ BAKER:
 Oh! Com licença,
 jovem,
 
@@ -878,7 +878,7 @@ Heh.
 
 186
 00:07:38,585 --> 00:07:39,836
-Detetive Richards:
+DETETIVE RICHARDS:
 Então, quando você voltou
 para o carro,
 
@@ -890,7 +890,7 @@ bater na traseira do coupé dele
 188
 00:07:42,422 --> 00:07:44,507
 e fugir em alta velocidade?
-Maya: Sim.
+MAYA: Sim.
 
 189
 00:07:44,591 --> 00:07:45,800
@@ -903,7 +903,7 @@ vocês estavam lá?
 
 191
 00:07:47,802 --> 00:07:48,928
-Maya:
+MAYA:
 Não.
 
 192
@@ -917,7 +917,7 @@ comprando?
 
 194
 00:07:52,557 --> 00:07:54,309
-Maya:
+MAYA:
 Hum, eu não lembro.
 
 195
@@ -931,7 +931,7 @@ andar por aí.
 
 197
 00:08:02,483 --> 00:08:05,153
-Sra. Matlin:
+SRA. MATLIN:
 Você sabe como são os
 adolescentes, sempre na praça de
 alimentação.
@@ -943,7 +943,7 @@ Você disse que era uma SUV azul?
 199
 00:08:09,574 --> 00:08:11,618
 Preta.
-Detetive: Certo, meu erro.
+DETETIVE: Certo, meu erro.
 
 200
 00:08:16,122 --> 00:08:17,874
@@ -956,14 +956,14 @@ um pouco nervosa.
 
 202
 00:08:20,752 --> 00:08:23,171
-Sra. Matlin:
+SRA. MATLIN:
 Ela fica ansiosa,
 mas está fazendo terapia.
 
 203
 00:08:23,254 --> 00:08:24,339
-Maya: Mãe!
-Sra. Matlin: Desculpe,
+MAYA: Mãe!
+SRA. MATLIN: Desculpe,
 eu não quero que o detetive
 
 204
@@ -972,7 +972,7 @@ pense que você está mentindo!
 
 205
 00:08:26,466 --> 00:08:28,593
-Detetive Richards:
+DETETIVE RICHARDS:
 Relaxe, só mais alguns
 detalhes,
 
@@ -1016,7 +1016,7 @@ coincida, estamos bem.
 
 214
 00:08:58,206 --> 00:09:00,333
-Jack:
+JACK:
 O que há de errado?
 
 215
@@ -1066,8 +1066,8 @@ vão se safar!
 
 225
 00:09:26,401 --> 00:09:28,528
-Jack: Grande coisa.
-Imogen: É sim uma grande coisa!
+JACK: Grande coisa.
+IMOGEN: É sim uma grande coisa!
 
 226
 00:09:28,611 --> 00:09:30,196
@@ -1097,8 +1097,8 @@ Você é a "Degrassi Nudes?!"
 
 232
 00:09:44,919 --> 00:09:46,004
-Jack: Bem, não sou só eu.
-Imogen: Quem mais?
+JACK: Bem, não sou só eu.
+IMOGEN: Quem mais?
 
 233
 00:09:46,087 --> 00:09:48,006
@@ -1142,8 +1142,8 @@ Não me chame de ridícula!
 
 242
 00:10:06,274 --> 00:10:09,903
-Imogen: Traidora!
-Jack: Qual é!
+IMOGEN: Traidora!
+JACK: Qual é!
 
 243
 00:10:09,986 --> 00:10:12,071
@@ -1166,7 +1166,7 @@ sozinha.
 
 247
 00:10:19,996 --> 00:10:22,123
-Ok.
+OK.
 
 248
 00:10:23,625 --> 00:10:29,881
@@ -1174,7 +1174,7 @@ Ok.
 
 249
 00:10:29,964 --> 00:10:31,758
-Becky:
+BECKY:
 Como você pôde estragar
 o jantar da minha avó desse jeito?!
 
@@ -1209,7 +1209,7 @@ Vixe.
 
 257
 00:10:46,981 --> 00:10:48,566
-Drew:
+DREW:
 Quer dizer, não é minha culpa,
 certo?
 
@@ -1379,7 +1379,7 @@ Que a verdade viesse à tona?
 293
 00:12:07,979 --> 00:12:09,480
 Por favor, só fique sóbrio, nós
-vamos descobrir algo, ok?
+vamos descobrir algo, OK?
 
 294
 00:12:09,564 --> 00:12:12,817
@@ -1395,12 +1395,12 @@ Miles!
 
 297
 00:12:15,945 --> 00:12:17,488
-Dallas:
+DALLAS:
 O que você disse?!
 
 298
 00:12:17,572 --> 00:12:18,573
-Miles:
+MILES:
 Certo, bem,
 não era de lata antes
 
@@ -1411,17 +1411,17 @@ Mas agora, bem...
 
 300
 00:12:22,493 --> 00:12:24,245
-Dallas:
+DALLAS:
 E você fugiu depois?!
 
 301
 00:12:24,329 --> 00:12:26,164
-Miles:
+MILES:
 Relaxe, eu pago por isso.
 
 302
 00:12:26,247 --> 00:12:28,166
-Alli:
+ALLI:
 Dallas, querido, está tudo bem.
 
 303
@@ -1450,7 +1450,7 @@ né?
 
 308
 00:12:43,389 --> 00:12:44,015
-Maya:
+MAYA:
 Miles, não faça isso!
 
 309
@@ -1459,7 +1459,7 @@ Dallas! Dallas!
 
 310
 00:12:48,978 --> 00:12:50,063
-Dallas:
+DALLAS:
 Você é um idiota irresponsável.
 
 311
@@ -1481,7 +1481,7 @@ para a polícia.
 
 315
 00:13:04,953 --> 00:13:07,205
-Imogen:
+IMOGEN:
 As pessoas são tão burras!
 
 316
@@ -1523,21 +1523,21 @@ Eu não sei.
 324
 00:13:26,182 --> 00:13:28,726
 Sabe o que eu devia fazer?
-Eli: Hmm?
+ELI: Hmm?
 
 325
 00:13:28,810 --> 00:13:32,438
 Enviar uma foto dos meus peitos.
-Eli: Ah, não.
+ELI: Ah, não.
 
 326
 00:13:32,522 --> 00:13:35,066
 Para um monte de gente-
-Eli: Não!
+ELI: Não!
 
 327
 00:13:35,149 --> 00:13:37,735
-Imogen:
+IMOGEN:
 Para ver como ela gosta!
 Olho por olho, dente por dente.
 Literalmente.
@@ -1648,8 +1648,8 @@ Que nós precisamos terminar.
 
 350
 00:14:40,340 --> 00:14:42,675
-Becky: O quê?!
-Drew: O bebê tem
+BECKY: O quê?!
+DREW: O bebê tem
 que vir em primeiro lugar.
 
 351
@@ -1677,7 +1677,7 @@ baixar o volume?
 
 356
 00:14:51,851 --> 00:14:52,810
-Becky:
+BECKY:
 Não, eu não vou baixar
 o volume,
 
@@ -1698,8 +1698,8 @@ com um filho a caminho!
 
 360
 00:14:58,066 --> 00:14:59,150
-Drew: Becky-
-Becky: Depois de você me
+DREW: Becky-
+BECKY: Depois de você me
 envergonhar na frente da minha avó
 
 361
@@ -1735,8 +1735,8 @@ agora é uma vitamina de término!
 
 368
 00:15:13,706 --> 00:15:14,791
-Maya:
-Ok, eu sei que você
+MAYA:
+OK, eu sei que você
 está decepcionado.
 
 369
@@ -1782,7 +1782,7 @@ eu juro!
 
 377
 00:15:28,930 --> 00:15:30,598
-Sra. Matlin:
+SRA. MATLIN:
 Eu sei que você se importa com o
 Miles.
 
@@ -1842,7 +1842,7 @@ Eu cometi um erro.
 
 390
 00:15:59,919 --> 00:16:03,381
-Ok, Maya.
+OK, Maya.
 Vamos ouvir a verdade desta vez.
 
 391
@@ -1877,13 +1877,13 @@ O tempo está passando.
 
 398
 00:16:27,947 --> 00:16:29,073
-Maya:
+MAYA:
 Miles!
 
 399
 00:16:31,868 --> 00:16:34,412
-Miles: Oi.
-Maya: Oi.
+MILES: Oi.
+MAYA: Oi.
 
 400
 00:16:34,495 --> 00:16:36,831
@@ -1933,8 +1933,8 @@ Vamos, vamos embora.
 
 410
 00:16:59,812 --> 00:17:02,190
-Miles: Te vejo por aí?
-Sr. Hollingsworth: Agora!
+MILES: Te vejo por aí?
+SR. HOLLINGSWORTH: Agora!
 
 411
 00:17:02,273 --> 00:17:10,490
@@ -1976,7 +1976,7 @@ mas eu não consegui.
 
 420
 00:17:40,395 --> 00:17:41,980
-Ok.
+OK.
 
 421
 00:17:44,190 --> 00:17:45,859
@@ -2034,7 +2034,7 @@ Eu me importo com você.
 
 433
 00:18:11,968 --> 00:18:16,514
-Muito, ok? E...
+Muito, OK? E...
 
 434
 00:18:16,598 --> 00:18:18,725
@@ -2072,7 +2072,7 @@ direto no seu jogo ♪
 
 442
 00:18:44,250 --> 00:18:46,544
-Ok.
+OK.
 Eu aceito suas desculpas,
 
 443
@@ -2134,8 +2134,8 @@ com que se preocupar.
 
 456
 00:19:29,879 --> 00:19:31,381
-Obstetra:
-Ok, Clare e...
+OBSTETRA:
+OK, Clare e...
 
 457
 00:19:31,464 --> 00:19:33,424
@@ -2182,7 +2182,7 @@ saudável?
 
 467
 00:19:56,489 --> 00:19:59,701
-Obstetra:
+OBSTETRA:
 Bem, aqui está a cabeça,
 aqui estão as mãos.
 
@@ -2222,7 +2222,7 @@ Adam!
 
 476
 00:20:15,967 --> 00:20:18,011
-Obstetra:
+OBSTETRA:
 Agora para a próxima parte
 do exame.
 

@@ -346,7 +346,7 @@ Você riu de mim.
 
 78
 00:02:48,044 --> 00:02:48,878
-Ok, bem,
+OK, bem,
 isso foi antes da mamãe me contar
 
 79
@@ -559,7 +559,7 @@ ARMSTRONG:
 
 124
 00:04:29,395 --> 00:04:30,897
-Ok, juntem-se aqui.
+OK, juntem-se aqui.
 
 125
 00:04:33,942 --> 00:04:35,193
@@ -632,12 +632,12 @@ Não.
 
 140
 00:05:00,301 --> 00:05:01,261
-Ok, é melhor
+OK, é melhor
 pegarmos um pouco de gelo
 
 141
 00:05:01,344 --> 00:05:03,721
-e ligar para casa, ok?
+e ligar para casa, OK?
 
 142
 00:05:03,805 --> 00:05:04,681
@@ -794,7 +794,7 @@ dinheiro.
 
 175
 00:06:24,969 --> 00:06:27,347
-Ok, bem, se ele pedir,
+OK, bem, se ele pedir,
 não dê a ele.
 
 176
@@ -858,7 +858,7 @@ Eu encontrei as agulhas dele.
 
 189
 00:06:57,585 --> 00:07:00,630
-Ok, o Mo usa "uma" droga;
+OK, o Mo usa "uma" droga;
 
 190
 00:07:00,713 --> 00:07:02,215
@@ -874,7 +874,7 @@ Sim.
 
 193
 00:07:07,053 --> 00:07:08,847
-Ok,
+OK,
 isso é muito pior!
 
 194
@@ -893,7 +893,7 @@ não confia em mim.
 
 197
 00:07:16,229 --> 00:07:17,730
-Ah, ok.
+Ah, OK.
 
 198
 00:07:19,023 --> 00:07:20,525
@@ -1014,7 +1014,7 @@ nunca foi o problema.
 
 223
 00:08:09,324 --> 00:08:10,116
-Ok,
+OK,
 então qual é?
 
 224
@@ -1292,7 +1292,7 @@ que se preocupar
 283
 00:10:28,963 --> 00:10:31,216
 é com a parte da entrevista,
-ok?
+OK?
 
 284
 00:10:31,299 --> 00:10:32,800
@@ -1594,7 +1594,7 @@ Você poderia ter morrido.
 348
 00:13:46,035 --> 00:13:47,912
 Olha, eu não gosto
-de contar para as pessoas, ok?
+de contar para as pessoas, OK?
 
 349
 00:13:47,996 --> 00:13:49,497
@@ -2380,7 +2380,7 @@ Não, eu não estou.
 
 519
 00:21:30,500 --> 00:21:32,293
-Esquece, Zig, ok?
+Esquece, Zig, OK?
 Nunca aconteceu.
 
 520

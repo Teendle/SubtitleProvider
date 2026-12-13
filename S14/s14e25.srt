@@ -355,8 +355,9 @@ como um leilão silencioso.
 72
 00:02:46,042 --> 00:02:48,378
 CAT:
-Você sabe que a maioria das instituições de caridade perde
-20% do seu dinheiro com despesas administrativas.
+Você sabe que a maioria das instituições
+de caridade perde 20% do seu dinheiro
+com despesas administrativas.
 
 73
 00:02:48,461 --> 00:02:49,671

@@ -14,8 +14,8 @@ GRITOS DE PÂNICO)
 
 4
 00:00:18,186 --> 00:00:19,354
-MILES: FRANKIE!
-MAYA: FRANKIE!
+MILES: Frankie!
+MAYA: Frankie!
 
 5
 00:00:19,437 --> 00:00:23,566
@@ -161,7 +161,8 @@ só para garotas.
 34
 00:01:22,125 --> 00:01:24,377
 DALLAS:
-É nosso último semestre no ensino médio, vamos fazer valer a pena!
+É nosso último semestre no ensino médio,
+vamos fazer valer a pena!
 
 35
 00:01:24,460 --> 00:01:26,462
