@@ -229,7 +229,7 @@ Top 24, amor!
 
 54
 00:02:01,539 --> 00:02:03,458
-Jenna: Ah, me sinto tão sortuda.
+JENNA: Ah, me sinto tão sortuda.
 
 55
 00:02:03,541 --> 00:02:05,210
@@ -331,7 +331,7 @@ eu iria querer estragar isso?
 
 77
 00:02:54,425 --> 00:02:56,386
-Sr. Simpson: Connor, você tem sorte de ter
+SR. SIMPSON: Connor, você tem sorte de ter
 amigos como Dave e Wesley.
 
 78
@@ -340,7 +340,7 @@ Não, eu não tenho.
 
 79
 00:02:57,470 --> 00:02:58,471
-Sr. Simpson: Eles só estão preocupados com você!
+SR. SIMPSON: Eles só estão preocupados com você!
 
 80
 00:02:58,555 --> 00:02:59,764
@@ -453,7 +453,7 @@ são uma característica recessiva."
 
 104
 00:03:51,482 --> 00:03:52,400
-Jenna: Ai!
+JENNA: Ai!
 
 105
 00:03:52,483 --> 00:03:53,902
@@ -586,7 +586,7 @@ Qual é, Connor.
 
 134
 00:04:57,090 --> 00:04:58,508
-Wesley: Estamos tentando falar
+WESLEY: Estamos tentando falar
 com você.
 
 135
@@ -595,11 +595,11 @@ Entendeu?
 
 136
 00:05:00,134 --> 00:05:01,219
-Connor: Me deixem em paz.
+CONNOR: Me deixem em paz.
 
 137
 00:05:01,302 --> 00:05:02,679
-Dave: Olha, Connor,
+DAVE: Olha, Connor,
 eu sei que você está bravo,
 
 138
@@ -609,7 +609,7 @@ cuidar de você.
 
 139
 00:05:04,013 --> 00:05:06,516
-Wesley: É, a gente te ama, cara.
+WESLEY: É, a gente te ama, cara.
 
 140
 00:05:08,643 --> 00:05:10,395
@@ -643,7 +643,7 @@ com três pessoas.
 
 146
 00:05:21,614 --> 00:05:23,908
-Connor: Então encontrem outro jogo.
+CONNOR: Então encontrem outro jogo.
 
 147
 00:05:23,992 --> 00:05:24,909
@@ -665,7 +665,7 @@ para falar com ela.
 
 151
 00:05:35,170 --> 00:05:36,546
-Anya: (Ri)
+ANYA: (Ri)
 Não vai funcionar!
 
 152
@@ -674,7 +674,7 @@ Ele é muito ocupado.
 
 153
 00:05:37,630 --> 00:05:39,090
-Riley: Vai funcionar totalmente,
+RILEY: Vai funcionar totalmente,
 quem não tiraria alguns minutos
 
 154
@@ -747,7 +747,7 @@ Aí está você!
 
 169
 00:06:16,085 --> 00:06:18,338
-Connor: Oi. Desculpe por não ter
+CONNOR: Oi. Desculpe por não ter
 entrado no chat ontem à noite.
 
 170
@@ -757,7 +757,7 @@ o que aconteceu?
 
 171
 00:06:20,340 --> 00:06:22,383
-Connor: Meu padrinho tirou
+CONNOR: Meu padrinho tirou
 meu computador.
 
 172
@@ -793,7 +793,7 @@ de nós conversarmos!
 
 179
 00:06:32,894 --> 00:06:34,270
-Connor: Não estamos fazendo nada de errado.
+CONNOR: Não estamos fazendo nada de errado.
 
 180
 00:06:34,354 --> 00:06:36,564
@@ -816,7 +816,7 @@ quer conversar sobre isso?
 
 184
 00:06:42,820 --> 00:06:44,906
-Connor: Hum, você pode me buscar
+CONNOR: Hum, você pode me buscar
 na escola?
 
 185
@@ -853,7 +853,7 @@ aquele pacote de expansão.
 
 192
 00:06:59,462 --> 00:07:01,172
-Connor: Seria ótimo!
+CONNOR: Seria ótimo!
 
 193
 00:07:01,256 --> 00:07:02,257
@@ -884,7 +884,7 @@ Ah, que pena.
 
 199
 00:07:18,940 --> 00:07:20,525
-Riley: O que aconteceu?
+RILEY: O que aconteceu?
 
 200
 00:07:20,608 --> 00:07:22,277
@@ -910,7 +910,7 @@ Desculpe, minha ex-parceira.
 
 205
 00:07:30,034 --> 00:07:31,369
-Riley: E como se escreve isso?
+RILEY: E como se escreve isso?
 
 206
 00:07:31,452 --> 00:07:34,038
@@ -936,7 +936,7 @@ Nunca ouvi falar disso.
 
 211
 00:07:42,130 --> 00:07:43,339
-Riley: Bem, deve ter sido
+RILEY: Bem, deve ter sido
 faz um tempo
 
 212
@@ -964,7 +964,7 @@ Qual é a sua especialização?
 
 217
 00:07:52,307 --> 00:07:53,349
-Anya: Isso e aquilo.
+ANYA: Isso e aquilo.
 
 218
 00:07:53,433 --> 00:07:55,185
@@ -1001,7 +1001,7 @@ para conseguir uma namorada!
 
 225
 00:08:04,527 --> 00:08:06,905
-Anya: Uma namorada! Hã!
+ANYA: Uma namorada! Hã!
 
 226
 00:08:06,988 --> 00:08:08,615
@@ -1234,7 +1234,7 @@ tá?
 
 279
 00:10:45,146 --> 00:10:46,523
-Anya: Cosmo e Vogue?
+ANYA: Cosmo e Vogue?
 
 280
 00:10:46,606 --> 00:10:47,607
@@ -1400,7 +1400,7 @@ ele pensa que estou na universidade!
 
 316
 00:12:00,221 --> 00:12:01,723
-Meg: Autorizações, por favor!
+MEG: Autorizações, por favor!
 
 317
 00:12:02,724 --> 00:12:04,058
@@ -1421,7 +1421,7 @@ Tudo pronto?
 
 321
 00:12:12,025 --> 00:12:13,776
-Jenna: Acho que sim.
+JENNA: Acho que sim.
 
 322
 00:12:13,860 --> 00:12:15,069
@@ -1510,7 +1510,7 @@ Seria?
 
 341
 00:12:51,356 --> 00:12:53,650
-Meg: É! Quem não ama
+MEG: É! Quem não ama
 a pobre adolescente grávida
 
 342
@@ -1618,7 +1618,7 @@ somos amigos, certo?
 
 366
 00:13:49,706 --> 00:13:50,832
-Connor: (Arfando)
+CONNOR: (Arfando)
 
 367
 00:13:50,915 --> 00:13:51,875
@@ -1638,7 +1638,7 @@ Mais... íntimos.
 
 371
 00:13:56,421 --> 00:13:58,548
-Connor: Eu só quero jogar
+CONNOR: Eu só quero jogar
 "Reino da Perdição".
 
 372
@@ -1648,12 +1648,12 @@ Sério?
 373
 00:13:59,841 --> 00:14:01,259
 Só isso?
-Connor: Pare!
+CONNOR: Pare!
 
 374
 00:14:01,342 --> 00:14:03,761
 LoveQueen16: O quê?
-Connor: Pare com isso!
+CONNOR: Pare com isso!
 
 375
 00:14:03,845 --> 00:14:06,431
@@ -1665,7 +1665,7 @@ Eu-eu sinto muito!
 
 377
 00:14:07,849 --> 00:14:09,184
-Connor: Vá embora!
+CONNOR: Vá embora!
 
 378
 00:14:10,351 --> 00:14:11,853
@@ -1725,7 +1725,7 @@ Você é o pai do bebê?
 
 391
 00:14:51,309 --> 00:14:53,186
-Kyle: Oh, não,
+KYLE: Oh, não,
 eu sou o irmão dela.
 
 392
@@ -1734,7 +1734,7 @@ Ah, ele pode ficar?
 
 393
 00:14:54,687 --> 00:14:55,813
-Médica: Claro.
+MÉDICA: Claro.
 
 394
 00:14:55,897 --> 00:14:57,357
@@ -1756,7 +1756,7 @@ Nossa.
 
 398
 00:15:04,072 --> 00:15:05,990
-Médica: Você percebeu que estava
+MÉDICA: Você percebeu que estava
 sem menstruar?
 
 399
@@ -1784,7 +1784,7 @@ Então eu fiquei com medo.
 
 404
 00:15:18,086 --> 00:15:19,337
-Médica: Bem, com medo ou não, você colocou
+MÉDICA: Bem, com medo ou não, você colocou
 sua saúde,
 
 405
@@ -1803,11 +1803,11 @@ Eu... eu tomei algumas pílulas para emagrecer.
 
 408
 00:15:24,717 --> 00:15:25,718
-Médica: Foram prescritas?
+MÉDICA: Foram prescritas?
 
 409
 00:15:25,802 --> 00:15:28,137
-Jenna: Não. Eu só tomei
+JENNA: Não. Eu só tomei
 algumas vezes.
 
 410
@@ -1944,7 +1944,7 @@ Te vejo em um mês!
 
 439
 00:16:39,334 --> 00:16:41,544
-Anya: Então, se aumentarmos
+ANYA: Então, se aumentarmos
 o valor de Y,
 
 440
@@ -1988,16 +1988,15 @@ estou perdido.
 449
 00:17:07,487 --> 00:17:08,821
 É, parece que você tem alguma
-fatoração de polinômios aí.
 
 450
 00:17:08,905 --> 00:17:10,198
-Você pode resolver essa equação
-comigo?
+fatoração de polinômios aí.
 
 451
 00:17:10,281 --> 00:17:14,077
-Claro.
+Você pode resolver essa equação
+comigo?
 
 452
 00:17:14,160 --> 00:17:15,161
@@ -2039,7 +2038,7 @@ que você nos contou, Connor.
 461
 00:17:34,055 --> 00:17:36,099
 Nós vamos encontrá-la,
-de alguma forma, ok?
+de alguma forma, OK?
 
 462
 00:17:36,182 --> 00:17:38,810
@@ -2112,8 +2111,8 @@ Você conhece Frogger?
 
 477
 00:18:14,762 --> 00:18:17,140
-Connor: Frogger?!
-Sr. Simpson: É.
+CONNOR: Frogger?!
+SR. SIMPSON: É.
 
 478
 00:18:17,223 --> 00:18:18,516
@@ -2317,7 +2316,7 @@ Nós sentimos o amor.
 
 524
 00:20:23,349 --> 00:20:24,684
-Sr. Simpson: Oh-ho-ho-ho-ho!
+SR. SIMPSON: Oh-ho-ho-ho-ho!
 
 525
 00:20:24,767 --> 00:20:26,769

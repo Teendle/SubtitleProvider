@@ -4,7 +4,7 @@
 
 2
 00:00:14,599 --> 00:00:16,935
-OBRIGADA PELA ESCOLTA.
+Obrigada pela escolta.
 
 3
 00:00:17,018 --> 00:00:17,936
@@ -403,7 +403,7 @@ Ele é o diretor de
 
 93
 00:03:36,551 --> 00:03:37,719
-Ok, ele só está aqui
+OK, ele só está aqui
 para a premiação.
 
 94
@@ -824,7 +824,7 @@ caminhos separados.
 186
 00:07:11,266 --> 00:07:12,642
 (GAGUEJA)
-...O-ok.
+...O-OK.
 
 187
 00:07:12,725 --> 00:07:15,603
@@ -2084,7 +2084,7 @@ CLARE: Vamos lá, vamos lá!
 466
 00:16:56,392 --> 00:16:58,269
 CLARE: Eu quero ver!
-ELI: Ok, ok.
+ELI: OK, OK.
 
 467
 00:16:58,353 --> 00:16:59,395
@@ -2295,7 +2295,7 @@ um balde?
 
 513
 00:18:34,115 --> 00:18:35,033
-Oh, ok.
+Oh, OK.
 
 514
 00:18:35,116 --> 00:18:37,744
@@ -2426,7 +2426,7 @@ um piercing!
 
 543
 00:19:37,345 --> 00:19:38,847
-Ok.
+OK.
 
 544
 00:19:38,930 --> 00:19:40,056
@@ -2439,7 +2439,7 @@ nós tínhamos planos para esta noite!
 
 546
 00:19:41,558 --> 00:19:43,893
-Oh, sim. Ok,
+Oh, sim. OK,
 me conte a grande surpresa,
 
 547

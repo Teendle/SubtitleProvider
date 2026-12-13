@@ -455,7 +455,7 @@ Mostra para mim.
 
 102
 00:04:06,915 --> 00:04:08,166
-Ok, prós:
+OK, prós:
 
 103
 00:04:08,249 --> 00:04:09,167
@@ -550,7 +550,7 @@ Nós... jogamos Boggle.
 
 123
 00:04:56,297 --> 00:04:57,674
-Ok, na verdade não.
+OK, na verdade não.
 
 124
 00:04:57,757 --> 00:04:58,675
@@ -700,7 +700,7 @@ Estou bem.
 
 157
 00:06:07,035 --> 00:06:09,287
-Ok.
+OK.
 É meu trabalho verificar.
 
 158
@@ -1042,7 +1042,7 @@ estava todo pronto!
 
 231
 00:09:01,292 --> 00:09:02,794
-Ok, bem,
+OK, bem,
 ele-ele estará.
 
 232
@@ -1155,7 +1155,7 @@ se te perdesse.
 
 255
 00:10:13,990 --> 00:10:15,283
-Ah, ok.
+Ah, OK.
 
 256
 00:10:16,326 --> 00:10:18,494
@@ -1210,7 +1210,7 @@ como a primavera.
 
 267
 00:10:54,113 --> 00:10:55,490
-Ok, desculpe.
+OK, desculpe.
 
 268
 00:10:56,491 --> 00:10:58,910
@@ -1298,7 +1298,7 @@ que seria divertido.
 
 286
 00:11:38,783 --> 00:11:40,618
-Ok, eu vou.
+OK, eu vou.
 
 287
 00:11:42,161 --> 00:11:44,914
@@ -1775,7 +1775,7 @@ Isso não é para garotas?
 
 389
 00:15:25,510 --> 00:15:27,595
-Ok, pense nisso
+OK, pense nisso
 mais como uma despedida de solteiro?
 
 390
@@ -1815,7 +1815,7 @@ da vida dele.
 
 398
 00:15:38,898 --> 00:15:41,860
-Ok.
+OK.
 A melhor noite de sua vida.
 
 399
@@ -2185,7 +2185,7 @@ ter sido honesta.
 
 480
 00:19:08,358 --> 00:19:09,275
-Ok, então você fez
+OK, então você fez
 a coisa certa
 
 481
@@ -2386,7 +2386,7 @@ milhares de vezes.
 523
 00:20:31,482 --> 00:20:32,400
 Bem, você está errada,
-ok?
+OK?
 
 524
 00:20:32,483 --> 00:20:34,235
@@ -2402,7 +2402,7 @@ de nada, então...
 526
 00:20:36,029 --> 00:20:38,114
 Oh não.
-Ok, me desculpe.
+OK, me desculpe.
 
 527
 00:20:39,032 --> 00:20:40,867

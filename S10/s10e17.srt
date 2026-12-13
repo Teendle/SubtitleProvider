@@ -921,7 +921,7 @@ certo?
 
 204
 00:07:03,716 --> 00:07:05,385
-(CANDIDATOS CONVERSAM,
+(CANDIDATOS CONVERSAM, SE AQUECEM)
 
 205
 00:07:05,468 --> 00:07:06,761
@@ -1022,7 +1022,7 @@ Até mesmo coloquei o composto para fora.
 226
 00:08:01,482 --> 00:08:04,235
 Certo, eu quero você em casa
-em um horário decente, ok?
+em um horário decente, OK?
 
 227
 00:08:06,946 --> 00:08:07,947
@@ -1784,84 +1784,82 @@ essas são as regras do jogo.
 393
 00:13:54,878 --> 00:13:55,879
 Não é como se isso não fosse acontecer
-no mundo real, certo?
 
 394
+00:13:55,962 --> 00:13:57,547
+no mundo real, certo?
+
+395
 00:13:57,630 --> 00:14:00,008
 Claro, mas às vezes
 o mundo real
 
-395
+396
 00:14:00,091 --> 00:14:02,635
 te dá uma segunda chance?
 
-396
+397
 00:14:02,719 --> 00:14:03,887
 Olha,
 me desculpe, querida,
 
-397
+398
 00:14:03,970 --> 00:14:05,763
 nós temos que manter as coisas
 andando aqui, então...
 
-398
+399
 00:14:05,847 --> 00:14:07,265
 (TOCANDO VIOLÃO)
 
-399
+400
 00:14:07,348 --> 00:14:09,809
 ♪ Oh, Sr. Perfeito
 você me deu tudo ♪
 
-400
+401
 00:14:09,893 --> 00:14:11,728
 ♪ Parecia destino ♪
 
-401
+402
 00:14:11,811 --> 00:14:13,730
 ♪ E você me liga
 na hora certa ♪
 
-402
+403
 00:14:13,813 --> 00:14:14,731
 ♪ Você segurava minha mão ♪
 
-403
+404
 00:14:14,814 --> 00:14:16,399
 ♪ Passeava de carro ♪
 
-404
+405
 00:14:16,482 --> 00:14:18,651
 ♪ Ele gosta de tocar violão
 com o rádio ligado ♪
 
-405
+406
 00:14:20,528 --> 00:14:21,613
 ♪ Tem uma tatuagem ♪
 
-406
+407
 00:14:21,696 --> 00:14:23,698
 ♪ E meus pais
 também o amam ♪
 
-407
+408
 00:14:23,781 --> 00:14:25,074
 ♪ Nunca discutiram ♪
 
-408
+409
 00:14:25,158 --> 00:14:26,743
 ♪ Você dizia que estava tudo bem ♪
 
-409
-00:14:25,158 --> 00:14:26,743
-♪ Mas Sr. Perfeito
-você pode me chamar de louca ♪
-
 410
 00:14:26,826 --> 00:14:29,913
-♪ Porque eu sinto que
-algo está faltando... ♪
+♪ Mas Sr. Perfeito
+você pode me chamar de louca ♪
 
 411
 00:14:29,996 --> 00:14:32,790

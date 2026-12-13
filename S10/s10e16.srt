@@ -1064,7 +1064,7 @@ Eu vou para a escola
 235
 00:10:04,022 --> 00:10:05,356
 e vou terminar
-meu projeto, ok?
+meu projeto, OK?
 
 236
 00:10:05,440 --> 00:10:06,441
@@ -1717,7 +1717,7 @@ todos os outros precisam.
 379
 00:18:09,299 --> 00:18:11,801
 Aqui, deixa eu te ajudar
-a chegar em casa, ok?
+a chegar em casa, OK?
 
 380
 00:18:11,885 --> 00:18:12,802

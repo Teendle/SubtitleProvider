@@ -198,7 +198,7 @@ nos visite em: teendle.win
 
 46
 00:01:51,029 --> 00:01:54,032
-Aluno: (Som ambiente)
+ALUNO: (Som ambiente)
 As audições para o Power Squad continuam
 hoje depois da aula.
 
@@ -619,7 +619,7 @@ estou deixando para trás ♪
 
 138
 00:05:48,516 --> 00:05:50,727
-Alli:
+ALLI:
 Então, como estão?
 Está tudo embaçado?
 
@@ -719,7 +719,7 @@ que descobrir com certeza.
 
 159
 00:06:52,247 --> 00:06:53,790
-Holly J:
+HOLLY J:
 Agora, se ao menos o Declan
 viesse me visitar
 
@@ -785,7 +785,7 @@ O mesmo que minhas botas.
 
 173
 00:07:19,107 --> 00:07:20,775
-Fiona:
+FIONA:
 Pronto!
 
 174
@@ -835,11 +835,11 @@ Só preciso de uma nova senha.
 
 184
 00:07:42,547 --> 00:07:44,507
-"TEM-QUE-SER-FIONA-C."
+"Tem-que-ser-Fiona-C."
 
 185
 00:07:45,508 --> 00:07:46,968
-Holly J:
+HOLLY J:
 Adeus privacidade online.
 
 186
@@ -1002,12 +1002,12 @@ grávidos.
 
 221
 00:09:39,080 --> 00:09:40,039
-Alunos:
+ALUNOS:
 (Murmúrios surpresos)
 
 222
 00:09:40,123 --> 00:09:41,791
-Anya:
+ANYA:
 Eu...
 
 223
@@ -1030,7 +1030,7 @@ um pouco de espaço
 
 227
 00:09:58,683 --> 00:10:01,352
-para lidar com isso, ok?
+para lidar com isso, OK?
 
 228
 00:10:04,397 --> 00:10:05,648
@@ -1043,7 +1043,7 @@ aos seus anúncios.
 
 230
 00:10:11,112 --> 00:10:12,197
-Sav:
+SAV:
 Disputas por armários
 
 231
@@ -1138,7 +1138,7 @@ desta vez.
 
 251
 00:11:03,665 --> 00:11:05,500
-Declan:
+DECLAN:
 Achei que você estaria vendo apartamentos
 com a Fi.
 
@@ -1170,7 +1170,7 @@ Custe o que custar, certo?
 
 258
 00:11:15,009 --> 00:11:16,678
-Holly J:
+HOLLY J:
 É.
 
 259
@@ -1198,7 +1198,7 @@ do que essas outras faculdades.
 
 264
 00:11:26,813 --> 00:11:28,648
-Holly J:
+HOLLY J:
 (Suspira profundamente)
 
 265
@@ -1211,7 +1211,7 @@ E se eu não entrar?
 
 267
 00:11:31,317 --> 00:11:32,235
-Declan:
+DECLAN:
 Qual é.
 
 268
@@ -1234,7 +1234,7 @@ As outras garotas com dinheiro?
 
 272
 00:11:39,826 --> 00:11:41,953
-Declan:
+DECLAN:
 As interesseiras!
 
 273
@@ -1256,7 +1256,7 @@ Claro.
 
 277
 00:11:50,587 --> 00:11:52,505
-Pense positivo, ok?
+Pense positivo, OK?
 
 278
 00:11:52,589 --> 00:11:53,590
@@ -1309,7 +1309,7 @@ Compartilhando a riqueza.
 
 290
 00:12:44,098 --> 00:12:45,099
-Anya:
+ANYA:
 (Ri baixinho)
 
 291
@@ -1387,7 +1387,7 @@ Vai! Por favor!
 
 307
 00:13:19,300 --> 00:13:20,510
-Sra. Bhandari:
+SRA. BHANDARI:
 Savtaj?
 
 308
@@ -1635,13 +1635,13 @@ o que quiserem.
 
 361
 00:16:08,136 --> 00:16:11,639
-Sra. Dawes:
+SRA. DAWES:
 Certo, vamos terminar
 amanhã.
 
 362
 00:16:20,315 --> 00:16:22,358
-Sav:
+SAV:
 Anya! Espere.
 
 363
@@ -1898,7 +1898,7 @@ eu teria te dado o dinheiro.
 
 419
 00:19:08,149 --> 00:19:10,193
-Alli:
+ALLI:
 Te dou uma nota nove
 por fazer a Jenna se contorcer,
 
@@ -1909,7 +1909,7 @@ do rosto dela.
 
 421
 00:19:12,654 --> 00:19:15,198
-Clare:
+CLARE:
 Foi bem satisfatório.
 
 422
@@ -1942,7 +1942,7 @@ Me dá isso aqui.
 
 428
 00:19:26,543 --> 00:19:28,628
-Clare:
+CLARE:
 Oh! Meus óculos!
 
 429
@@ -1986,7 +1986,7 @@ Eu acho que sim.
 
 438
 00:20:08,334 --> 00:20:09,252
-Alli:
+ALLI:
 Uh-oh.
 
 439

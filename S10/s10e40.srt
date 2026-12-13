@@ -118,7 +118,7 @@ superá-los,
 25
 00:00:40,875 --> 00:00:44,045
 então, por favor, me deixe ir para algum lugar
-onde seja ok ser eu mesma.
+onde seja OK ser eu mesma.
 
 26
 00:00:46,256 --> 00:00:47,882
@@ -501,7 +501,7 @@ eu acho.
 
 110
 00:04:50,375 --> 00:04:54,045
-Ok, mas tipo, como eu encontro
+OK, mas tipo, como eu encontro
 um lugar para ficar?
 
 111
@@ -1815,7 +1815,7 @@ Me avisa quando.
 
 398
 00:18:25,899 --> 00:18:26,900
-Ok.
+OK.
 
 399
 00:18:30,987 --> 00:18:31,905
@@ -1965,7 +1965,7 @@ Eu estou realmente doente?
 
 430
 00:19:50,859 --> 00:19:51,776
-Ok, qual é a dessa?
+OK, qual é a dessa?
 
 431
 00:19:51,860 --> 00:19:53,278
@@ -1984,7 +1984,7 @@ para eu colocar isso.
 
 434
 00:19:57,615 --> 00:20:00,994
-Ok. Bem, você acha
+OK. Bem, você acha
 que eu estou bem para o que quer que seja?
 
 435

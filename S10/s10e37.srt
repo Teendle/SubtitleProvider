@@ -57,7 +57,7 @@ Como dar aulas de direção?
 
 14
 00:00:20,939 --> 00:00:23,024
-Ok, uma distração.
+OK, uma distração.
 
 15
 00:00:24,025 --> 00:00:25,652
@@ -156,7 +156,7 @@ vovô.
 
 35
 00:01:02,355 --> 00:01:03,565
-Ok, pé no freio,
+OK, pé no freio,
 
 36
 00:01:03,648 --> 00:01:05,316
@@ -511,7 +511,7 @@ merda, tá?
 
 114
 00:04:01,951 --> 00:04:02,869
-Ok, respira fundo.
+OK, respira fundo.
 
 115
 00:04:02,952 --> 00:04:04,495
@@ -812,7 +812,7 @@ papai.
 
 180
 00:06:27,222 --> 00:06:28,223
-Ok.
+OK.
 
 181
 00:06:30,558 --> 00:06:32,644
@@ -1475,7 +1475,7 @@ gravação de música ao vivo?
 
 325
 00:12:42,055 --> 00:12:43,014
-Ok, sim.
+OK, sim.
 Desculpa.
 
 326
@@ -1778,7 +1778,7 @@ Eu tento.
 
 393
 00:15:31,432 --> 00:15:32,350
-Ok.
+OK.
 
 394
 00:15:32,433 --> 00:15:34,894
@@ -1800,7 +1800,7 @@ Tipo uma corridinha?
 
 398
 00:15:40,483 --> 00:15:43,653
-(SUSPIRA) Ok.
+(SUSPIRA) OK.
 
 399
 00:15:43,736 --> 00:15:44,821
@@ -1808,7 +1808,7 @@ Certo.
 
 400
 00:15:44,904 --> 00:15:46,447
-Ok.
+OK.
 1, 2, 3...
 
 401
@@ -1896,70 +1896,69 @@ nada direito.
 419
 00:16:35,705 --> 00:16:38,625
 Sabe, tem alguém aqui dentro;
-alguém que precisa que eu esteja pronta.
 
 420
+00:16:38,708 --> 00:16:40,543
+alguém que precisa que eu esteja pronta.
+
+421
 00:16:40,627 --> 00:16:43,755
 Eu sei o que você precisa.
 Prática!
 
-421
+422
 00:16:43,838 --> 00:16:45,757
 Eu tenho um filho de seis anos
 que adoraria que alguém
 
-422
+423
 00:16:45,840 --> 00:16:46,925
 o levasse ao parque amanhã.
 
-423
+424
 00:16:47,008 --> 00:16:48,718
 Interessada?
 
-424
+425
 00:16:48,801 --> 00:16:50,136
 Sim, muito!
 
-425
+426
 00:16:50,220 --> 00:16:52,597
 BLAIR BONGARD:
 Ótimo.
 
-426
+427
 00:16:53,598 --> 00:16:55,767
 Você acabou de nos
 oferecer para cuidar de uma criança?
 
-427
+428
 00:16:55,850 --> 00:16:57,644
 Vamos precisar de lanchinhos
 de frutas orgânicas,
 
-428
+429
 00:16:57,727 --> 00:16:58,645
 repelente natural de insetos...
 
-429
+430
 00:16:58,728 --> 00:17:00,522
 Vamos cuidar do "Garoto Bolha"?
 
-430
+431
 00:17:00,605 --> 00:17:02,815
 Eu realmente não quero
 estragar tudo.
 
-431
+432
 00:17:02,899 --> 00:17:04,609
 Mas vai ser
 superdivertido!
 
-432
-00:17:04,692 --> 00:17:05,985
-É.
-
 433
 00:17:04,692 --> 00:17:05,985
-(RI)
+É.
 
 434
 00:17:06,069 --> 00:17:07,237
@@ -2001,7 +2000,7 @@ minha irmã.
 
 443
 00:17:33,763 --> 00:17:34,848
-Ok.
+OK.
 Sim, claro.
 
 444
@@ -2157,7 +2156,7 @@ Estou falando sério.
 477
 00:18:51,466 --> 00:18:52,592
 Me desculpe.
-Ok.
+OK.
 
 478
 00:18:52,675 --> 00:18:56,804
@@ -2197,7 +2196,7 @@ me perdoar?
 
 486
 00:19:10,652 --> 00:19:13,655
-Ok. Acho que sim.
+OK. Acho que sim.
 
 487
 00:19:15,490 --> 00:19:16,783
@@ -2272,7 +2271,7 @@ estou falando sério!
 
 502
 00:19:53,570 --> 00:19:55,405
-Ok, eu vou indo.
+OK, eu vou indo.
 
 503
 00:19:56,948 --> 00:19:59,534
