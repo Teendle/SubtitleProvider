@@ -933,7 +933,9 @@ Qual é a nota para isso?
 Ah...
 
 204
-00:08:39,770 --> 00:08:41
+00:08:38,770 --> 00:08:40,271
+Tirei C?!
+Hum...
 
 205
 00:08:41,898 --> 00:08:43,399
@@ -1856,320 +1858,317 @@ na minha cara!
 
 404
 00:17:26,589 --> 00:17:28,383
-
-405
-00:17:26,589 --> 00:17:28,383
 Estou resfriada.
 
-406
+405
 00:17:28,466 --> 00:17:31,594
 Você está resfriada?!
 Uma infecção pode me matar!
 
-407
+406
 00:17:31,678 --> 00:17:32,971
 Drew:
 Ei, pessoal, por que vocês não vão
 procurar o Adam?
 
-408
+407
 00:17:33,054 --> 00:17:34,556
 Ele está bem ali.
 
-409
+408
 00:17:35,974 --> 00:17:37,851
 O que eu estou fazendo aqui?
 
-410
+409
 00:17:37,934 --> 00:17:39,352
 E se eu pegar
 alguma coisa?
 
-411
+410
 00:17:39,435 --> 00:17:41,437
 Isso provavelmente
 seria ruim.
 
-412
+411
 00:17:41,521 --> 00:17:43,982
 Você tem que me levar
 de volta para o hospital agora!
 
-413
+412
 00:17:44,065 --> 00:17:45,650
 Ok.
 Eu vou pegar o carro.
 
-414
+413
 00:17:50,321 --> 00:17:54,534
 ♪♪♪
 
-415
+414
 00:17:54,617 --> 00:17:56,119
 Bonjour.
 
-416
+415
 00:17:57,704 --> 00:18:00,373
 Léo.
 
-417
+416
 00:18:00,456 --> 00:18:01,833
 Estou trabalhando, Alli.
 Muito ocupado.
 
-418
+417
 00:18:01,916 --> 00:18:03,418
 Bem, podemos conversar?
 
-419
+418
 00:18:03,501 --> 00:18:05,420
 Eu só tenho uns dez minutos
 até o toque de recolher.
 
-420
+419
 00:18:06,880 --> 00:18:08,882
 Ok, ano passado,
 eu tive uma oportunidade incrível.
 
-421
+420
 00:18:08,965 --> 00:18:10,091
 Mas depois de uma noite divertida
 com um cara,
 
-422
+421
 00:18:10,175 --> 00:18:13,094
 eu joguei tudo fora.
 
-423
+422
 00:18:13,178 --> 00:18:15,180
 Léo:
 O que isso tem a ver comigo?
 
-424
+423
 00:18:15,263 --> 00:18:16,848
 Alli:
 Porque eu deixo os caras me bagunçarem.
 
-425
+424
 00:18:16,931 --> 00:18:19,434
 Sempre!
 
-426
+425
 00:18:19,517 --> 00:18:21,686
 Em vez de ir ao Louvre
 para fazer minha tarefa,
 
-427
+426
 00:18:21,769 --> 00:18:24,397
 eu fiquei sentada neste café
 esperando você me chamar para sair!
 
-428
+427
 00:18:27,150 --> 00:18:28,735
 Você poderia ter
 explicado isso.
 
-429
+428
 00:18:28,818 --> 00:18:29,694
 Em vez de arruinar
 nosso encontro?
 
-430
+429
 00:18:29,777 --> 00:18:31,821
 Eu sei.
 
-431
+430
 00:18:31,905 --> 00:18:34,073
 Eu só...
 gosto tanto de você
 
-432
+431
 00:18:34,157 --> 00:18:35,825
 e eu queria que você
 gostasse de mim.
 
-433
+432
 00:18:37,327 --> 00:18:39,746
 O que você quer agora?
 
-434
+433
 00:18:39,829 --> 00:18:41,331
 Eu não sei!
 
-435
+434
 00:18:41,414 --> 00:18:44,501
 Meu cérebro está me dizendo
 para correr, rápido.
 
-436
+435
 00:18:44,584 --> 00:18:45,960
 Mas seu coração?
 
-437
+436
 00:18:46,044 --> 00:18:47,545
 Está disparado.
 
-438
+437
 00:18:51,508 --> 00:18:53,009
 (Ri)
 
-439
+438
 00:18:55,220 --> 00:18:57,305
 Você deve pensar que eu sou alguma maluca
 apaixonada.
 
-440
+439
 00:18:57,388 --> 00:18:58,890
 Não.
 
-441
+440
 00:19:00,642 --> 00:19:02,602
 Isso significa
 que eu tenho uma segunda chance?
 
-442
+441
 00:19:02,685 --> 00:19:04,354
 Você ainda tem seu projeto
 para terminar, não?
 
-443
+442
 00:19:04,437 --> 00:19:05,939
 Para entregar amanhã.
 
-444
+443
 00:19:07,857 --> 00:19:09,359
 Então vamos visitar
 o Louvre.
 
-445
+444
 00:19:13,488 --> 00:19:14,989
 (Ri)
 
-446
+445
 00:19:21,204 --> 00:19:22,914
 Você voltou!
 
-447
+446
 00:19:22,997 --> 00:19:24,916
 Onde você estava?!
 
-448
+447
 00:19:24,999 --> 00:19:28,211
 Hã, ganhando
 um troféu de participação.
 
-449
+448
 00:19:28,294 --> 00:19:29,921
 Eles quase acionaram
 um código amarelo para você!
 
-450
+449
 00:19:30,004 --> 00:19:32,465
 Isso significa enviar
 a polícia!
 
-451
+450
 00:19:32,549 --> 00:19:33,967
 Estou bem, Eli,
 sério.
 
-452
+451
 00:19:34,050 --> 00:19:35,635
 Mas e se você
 pegar alguma coisa?
 
-453
+452
 00:19:35,718 --> 00:19:37,136
 Eu sei.
 E se você começar
 a sangrar?
 
-454
+453
 00:19:37,220 --> 00:19:38,638
 Eu sei!
 E se você reagir
 à quimio?!
 
-455
+454
 00:19:38,721 --> 00:19:40,807
 Foi estúpido, ok?
 Eu sei.
 
-456
+455
 00:19:44,727 --> 00:19:46,229
 (Suspira profundamente)
 
-457
+456
 00:19:48,439 --> 00:19:50,859
 Eu não sei quanto tempo
 me resta...
 
-458
+457
 00:19:50,942 --> 00:19:52,986
 Clare, pare.
 Não, só...
 Só me deixe terminar.
 
-459
+458
 00:19:55,405 --> 00:19:57,991
 Então eu tenho que passar
 da melhor maneira possível.
 
-460
+459
 00:20:00,368 --> 00:20:01,870
 (Suspira)
 
-461
+460
 00:20:05,206 --> 00:20:06,708
 Eu fiquei muito preocupado hoje.
 
-462
+461
 00:20:12,213 --> 00:20:13,882
 Eu ficaria preocupado
 se você não estivesse.
 
-463
+462
 00:20:20,680 --> 00:20:22,182
 O que foi?
 
-464
+463
 00:20:22,932 --> 00:20:24,434
 É a minha ressonância?
 
-465
+464
 00:20:25,685 --> 00:20:27,395
 (Chorando)
 
-466
+465
 00:20:27,478 --> 00:20:28,980
 Deu negativo.
 
-467
+466
 00:20:30,773 --> 00:20:32,275
 (Suspiro de alívio)
 
-468
+467
 00:20:33,651 --> 00:20:35,862
 Agora, o médico disse
 que você ainda não está fora de perigo,
 
-469
+468
 00:20:35,945 --> 00:20:37,447
 mas...
 Mas nada!
 
-470
+469
 00:20:39,032 --> 00:20:40,909
 Eu vou lutar contra isso.
 
-471
+470
 00:20:40,992 --> 00:20:42,911
 Eu vou vencer!
 
-472
+471
 00:20:42,994 --> 00:20:45,038
 Ok, vem cá!
 
-473
+472
 00:20:45,121 --> 00:20:46,623
 (Todos riem)

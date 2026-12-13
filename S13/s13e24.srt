@@ -1,185 +1,185 @@
 1
 00:00:01,002 --> 00:00:02,212
 DETETIVE:
-VOCÊ PODE NOS CONTAR SOBRE
-O INCIDENTE QUE OCORREU
+Você pode nos contar sobre
+o incidente que ocorreu
 
 2
 00:00:02,295 --> 00:00:06,299
-NA FESTA DE MILES HOLLINGSWORTH
-ENVOLVENDO ZOE RIVAS?
+na festa de Miles Hollingsworth
+envolvendo Zoe Rivas?
 
 3
 00:00:06,382 --> 00:00:09,552
-EU NÃO ESTAVA LÁ,
-MAS EU PESQUISEI BASTANTE.
+Eu não estava lá,
+mas eu pesquisei bastante.
 
 4
 00:00:09,636 --> 00:00:12,514
-ACREDITO QUE A ZOE FOI AGREDIDA
-POR DOIS GAROTOS NESTE VÍDEO.
+Acredito que a Zoe foi agredida
+por dois garotos neste vídeo.
 
 5
 00:00:12,597 --> 00:00:13,848
-NINGUÉM SABIA QUEM ELES ERAM,
+Ninguém sabia quem eles eram,
 
 6
 00:00:13,932 --> 00:00:14,933
-MAS AÍ ALGUÉM ME ENVIOU
-IMAGENS DE SEGURANÇA
+mas aí alguém me enviou
+imagens de segurança
 
 7
 00:00:15,016 --> 00:00:16,518
-DAQUELA NOITE.
+daquela noite.
 
 8
 00:00:19,479 --> 00:00:23,650
-ESTE É WINSTON CHU
-E ESTE É MILES HOLLINGSWORTH.
+Este é Winston Chu
+e este é Miles Hollingsworth.
 
 9
 00:00:23,733 --> 00:00:24,734
 DETETIVE:
-SÃO ESSES OS GAROTOS
-QUE TE AGRESSARAM?
+São esses os garotos
+que te agressaram?
 
 10
 00:00:24,817 --> 00:00:26,319
-EU NÃO SEI.
+Eu não sei.
 
 11
 00:00:27,695 --> 00:00:29,322
 DETETIVE:
-MAS VOCÊ CONHECE ESSES GAROTOS?
+Mas você conhece esses garotos?
 
 12
 00:00:29,405 --> 00:00:30,907
-SIM.
+Sim.
 
 13
 00:00:32,325 --> 00:00:33,910
-EU TENTEI BEIJAR O MILES
-NA FESTA...
+Eu tentei beijar o Miles
+na festa...
 
 14
 00:00:33,993 --> 00:00:35,620
-EU ACHO.
+Eu acho.
 
 15
 00:00:35,703 --> 00:00:36,496
 DETETIVE:
-VOCÊ ACHA?
+Você acha?
 
 16
 00:00:36,579 --> 00:00:38,998
-OLHA, EU APAGUEI.
+Olha, eu apaguei.
 
 17
 00:00:39,082 --> 00:00:40,583
-EU ME LEMBRO DE ESTAR SOZINHA
-COM DOIS CARAS,
+Eu me lembro de estar sozinha
+com dois caras,
 
 18
 00:00:40,667 --> 00:00:45,380
-MAS EU NÃO TENHO IDEIA
-DE QUEM ELES ERAM
+mas eu não tenho ideia
+de quem eles eram
 
 19
 00:00:45,463 --> 00:00:47,549
-OU DO QUE ACONTECEU.
+ou do que aconteceu.
 
 20
 00:00:47,632 --> 00:00:49,342
 DETETIVE:
-É VOCÊ NO VÍDEO?
+É você no vídeo?
 
 21
 00:00:52,470 --> 00:00:54,597
-NÃO, EU...
-NÃO, EU NÃO FIZ NADA DE ERRADO.
+Não, eu...
+não, eu não fiz nada de errado.
 
 22
 00:00:56,224 --> 00:00:57,851
-POSSO IR PARA O TREINO DE BASQUETE?
+Posso ir para o treino de basquete?
 
 23
 00:00:57,934 --> 00:00:59,018
-ESTE É O ÚLTIMO
-ANTES DOS PLAYOFFS.
+Este é o último
+antes dos playoffs.
 
 24
 00:00:59,102 --> 00:01:00,812
 DETETIVE:
-RESPONDA A PERGUNTA.
+Responda a pergunta.
 
 25
 00:01:00,895 --> 00:01:02,480
 WINSTON:
-SIM, SOMOS NÓS
-NAS IMAGENS DE SEGURANÇA.
+Sim, somos nós
+nas imagens de segurança.
 
 26
 00:01:02,564 --> 00:01:04,732
-LEVAMOS A ZOE
-PARA A CASA DA PISCINA
+Levamos a Zoe
+para a casa da piscina
 
 27
 00:01:04,816 --> 00:01:06,359
-PARA QUE ELA PUDESSE DORMIR.
+para que ela pudesse dormir.
 
 28
 00:01:06,442 --> 00:01:08,903
-MAS NÃO SOMOS NÓS
-NO VÍDEO DA AGRESSÃO.
+Mas não somos nós
+no vídeo da agressão.
 
 29
 00:01:08,987 --> 00:01:09,404
 DETETIVE:
-EU VI ALGUMAS
-EVIDÊNCIAS BEM CONVINCENTES.
+Eu vi algumas
+evidências bem convincentes.
 
 30
 00:01:09,487 --> 00:01:10,989
-ESTÁ ERRADO!
+Está errado!
 
 31
 00:01:12,282 --> 00:01:14,492
-ME DESCULPE, DETETIVE,
-MAS... EU POSSO PROVAR!
+Me desculpe, detetive,
+mas... eu posso provar!
 
 32
 00:01:18,288 --> 00:01:19,831
-HÁ UM CÓDIGO DE TEMPO EMBUTIDO
-NO VÍDEO DA AGRESSÃO -
+Há um código de tempo embutido
+no vídeo da agressão -
 
 33
 00:01:19,914 --> 00:01:22,917
-22H15.
+22h15.
 
 34
 00:01:23,001 --> 00:01:25,128
-22H10, 22H16,
-TODOS JUSTIFICADOS.
+22h10, 22h16,
+todos justificados.
 
 35
 00:01:27,422 --> 00:01:30,049
-ACUSAÇÕES FALSAS
-SÃO MUITO SÉRIAS.
+Acusações falsas
+são muito sérias.
 
 36
 00:01:30,133 --> 00:01:32,969
-EU SINTO MUITO, MUITO MESMO.
-EU REALMENTE ACHEI QUE FOSSE ELES.
+Eu sinto muito, muito mesmo.
+Eu realmente achei que fosse eles.
 
 37
 00:01:33,052 --> 00:01:33,386
 DETETIVE:
-BEM, VAMOS TER
-QUE FICAR COM ISTO.
+Bem, vamos ter
+que ficar com isto.
 
 38
 00:01:33,469 --> 00:01:35,180
-CLARO.
+Claro.
 
 39
 00:01:35,263 --> 00:01:36,764
@@ -187,8 +187,8 @@ CLARO.
 
 40
 00:01:41,394 --> 00:01:42,562
-MAS SE NÃO FORAM ELES,
-QUEM FOI?
+Mas se não foram eles,
+quem foi?
 
 41
 00:01:42,645 --> 00:01:44,647
@@ -218,74 +218,74 @@ nos visite em: teendle.win
 47
 00:01:57,952 --> 00:01:59,454
 BECKY:
-ISTO É LOUCURA!
+Isto é loucura!
 
 48
 00:01:59,537 --> 00:02:01,372
-ELES ESTÃO INTERROGANDO
-TODOS OS GAROTOS DA ESCOLA?
+Eles estão interrogando
+todos os garotos da escola?
 
 49
 00:02:01,456 --> 00:02:02,373
-SIM, TODOS
-QUE ESTAVAM NA FESTA
+Sim, todos
+que estavam na festa
 
 50
 00:02:02,457 --> 00:02:03,416
-E TODOS
-QUE TWEETARAM FOTOS.
+e todos
+que tweetaram fotos.
 
 51
 00:02:03,499 --> 00:02:04,459
-O TIME DE BASQUETE
-INTEIRO?
+O time de basquete
+inteiro?
 
 52
 00:02:04,542 --> 00:02:06,044
-SIM. UM POR UM.
+Sim. Um por um.
 
 53
 00:02:08,630 --> 00:02:10,548
 (CHORA)
-A CULPA É TODA MINHA.
+A culpa é toda minha.
 
 54
 00:02:10,632 --> 00:02:13,510
-EU NUNCA DEVERIA TER
-ME ENVOLVIDO.
+Eu nunca deveria ter
+me envolvido.
 
 55
 00:02:13,593 --> 00:02:15,428
-EU VOU TIRAR
-MINHAS EVIDÊNCIAS AGORA,
+Eu vou tirar
+minhas evidências agora,
 
 56
 00:02:15,512 --> 00:02:16,554
-SE É QUE AINDA SOU BEM-VINDA
-NA SALA DO CONSELHO ESTUDANTIL.
+se é que ainda sou bem-vinda
+na sala do conselho estudantil.
 
 57
 00:02:16,638 --> 00:02:18,848
-EI, EI.
+Ei, ei.
 
 58
 00:02:18,932 --> 00:02:19,933
-SE ALGUÉM TE DER
-ALGUM PROBLEMA,
+Se alguém te der
+algum problema,
 
 59
 00:02:20,016 --> 00:02:22,685
-VOCÊ APENAS DIZ A ELES
-PARA FALAREM COM SEU IRMÃO.
+você apenas diz a eles
+para falarem com seu irmão.
 
 60
 00:02:22,769 --> 00:02:24,270
 (MEIO RISO)
-CERTO?
+Certo?
 
 61
 00:02:26,272 --> 00:02:26,648
-VAI FICAR TUDO BEM.
+Vai ficar tudo bem.
 OK.
 
 62
@@ -294,93 +294,93 @@ OK.
 
 63
 00:02:32,237 --> 00:02:33,488
-NÃO, VOCÊ NÃO TEM IDEIA
+Não, você não tem ideia
 
 64
 00:02:33,571 --> 00:02:35,031
-COMO ESTÁ SENDO PARA ELA
-AGORA.
+como está sendo para ela
+agora.
 
 65
 00:02:35,114 --> 00:02:37,408
-O CONSELHO ESTUDANTIL NÃO PODE
-CONTINUAR COM UM COMÍCIO!
+O conselho estudantil não pode
+continuar com um comício!
 
 66
 00:02:37,492 --> 00:02:38,660
 DALLAS:
-MAS ESTE É O PRIMEIRO JOGO
-DE BASQUETE DOS PLAYOFFS DE DEGRASSI
+Mas este é o primeiro jogo
+de basquete dos playoffs de Degrassi
 
 67
 00:02:38,743 --> 00:02:40,828
-EM DUAS TEMPORADAS.
+em duas temporadas.
 
 68
 00:02:40,912 --> 00:02:42,664
 DREW:
-É. A ESCOLA
-DEVE APOIAR O TIME.
+É. A escola
+deve apoiar o time.
 
 69
 00:02:42,747 --> 00:02:44,207
 CLARE:
-DOIS DOS QUAIS
-SÃO PREDADORES SEXUAIS.
+Dois dos quais
+são predadores sexuais.
 
 70
 00:02:44,290 --> 00:02:45,500
 DALLAS:
-MILES FOI LIBERADO.
+Miles foi liberado.
 
 71
 00:02:45,583 --> 00:02:46,960
-NÃO HÁ PROVA
-DE QUE MEUS GAROTOS FIZERAM ISSO.
+Não há prova
+de que meus garotos fizeram isso.
 
 72
 00:02:47,043 --> 00:02:48,378
 CLARE:
-NÃO HÁ PROVA DE QUE NÃO FIZERAM.
+Não há prova de que não fizeram.
 
 73
 00:02:48,461 --> 00:02:49,420
 DREW:
-MAS A POLÍCIA NÃO
-APRESENTOU ACUSAÇÕES.
+Mas a polícia não
+apresentou acusações.
 
 74
 00:02:49,504 --> 00:02:50,338
-A ESCOLA INTEIRA
-NÃO DEVE SER PUNIDA
+A escola inteira
+não deve ser punida
 
 75
 00:02:50,421 --> 00:02:52,131
-POR CAUSA DE DOIS IDIOTAS.
+por causa de dois idiotas.
 
 76
 00:02:52,215 --> 00:02:53,842
-NÃO FORAM APENAS DOIS CARAS,
-DREW!
+Não foram apenas dois caras,
+Drew!
 
 77
 00:02:53,925 --> 00:02:54,884
-TODOS NESTA FESTA
-DEIXARAM ISSO ACONTECER.
+Todos nesta festa
+deixaram isso acontecer.
 
 78
 00:02:54,968 --> 00:02:56,469
-VOCÊ DEIXOU ISSO ACONTECER.
+Você deixou isso acontecer.
 
 79
 00:02:59,681 --> 00:03:00,640
-SIMPLESMENTE NÃO É O MOMENTO CERTO
-PARA UM COMÍCIO.
+Simplesmente não é o momento certo
+para um comício.
 
 80
 00:03:00,723 --> 00:03:02,225
-NÃO DEVERÍAMOS NEM
-TER O JOGO.
+Não deveríamos nem
+ter o jogo.
 
 81
 00:03:04,102 --> 00:03:05,603
@@ -388,26 +388,26 @@ TER O JOGO.
 
 82
 00:03:17,282 --> 00:03:18,783
-DESCULPE.
+Desculpe.
 
 83
 00:03:20,618 --> 00:03:23,037
 (RISO DE ESCÁRNIO)
-VOCÊ NÃO FEZ O VÍDEO.
+Você não fez o vídeo.
 
 84
 00:03:23,454 --> 00:03:25,957
-EU ENVOLVI
-A POLÍCIA.
+Eu envolvi
+a polícia.
 
 85
 00:03:26,040 --> 00:03:27,542
-EU PARTI O CORAÇÃO DELA.
+Eu parti o coração dela.
 
 86
 00:03:29,627 --> 00:03:31,045
-ZOE ESTAVA BÊBADA NAQUELA FESTA
-POR MINHA CAUSA.
+Zoe estava bêbada naquela festa
+por minha causa.
 
 87
 00:03:31,129 --> 00:03:33,673
@@ -416,117 +416,117 @@ POR MINHA CAUSA.
 88
 00:03:33,756 --> 00:03:35,675
 BECKY:
-OK, ENTÃO COMO RESOLVEMOS ISSO?
+OK, então como resolvemos isso?
 
 89
 00:03:37,468 --> 00:03:38,678
-ATÉ TODOS DESCOBRIREM
+Até todos descobrirem
 
 90
 00:03:38,761 --> 00:03:39,846
-QUEM REALMENTE ESTAVA
-NAQUELE VÍDEO,
+quem realmente estava
+naquele vídeo,
 
 91
 00:03:39,929 --> 00:03:41,431
-NÃO PODEMOS.
+não podemos.
 
 92
 00:03:47,520 --> 00:03:49,772
-MILES MAIS WINSTON
-É IGUAL A...
+Miles mais Winston
+é igual a...
 
 93
 00:03:49,856 --> 00:03:51,357
-NÃO TARADOS!
-NÃO TARADOS. HA-HA!
+Não tarados!
+Não tarados. Ha-ha!
 
 94
 00:03:59,032 --> 00:04:01,326
-AGORA ESTOU LIVRE PARA ME CONCENTRAR
-NO GRANDE JOGO.
+Agora estou livre para me concentrar
+no grande jogo.
 
 95
 00:04:01,409 --> 00:04:02,952
-VOCÊ QUER LUGARES NA PRIMEIRA FILA
-PARA PODER ME APOIAR?
+Você quer lugares na primeira fila
+para poder me apoiar?
 
 96
 00:04:03,036 --> 00:04:04,454
-VOCÊ ESTÁ BRINCANDO?
+Você está brincando?
 
 97
 00:04:04,537 --> 00:04:05,830
-O QUÊ? ESTAMOS LIBERADOS,
-A SÉRIO.
+O quê? Estamos liberados,
+a sério.
 
 98
 00:04:05,914 --> 00:04:08,082
-CHEWY.
+Chewy.
 
 99
 00:04:08,166 --> 00:04:10,335
 NO JARgÃO POLICIAL
-OFICIAL,
+oficial,
 
 100
 00:04:10,418 --> 00:04:11,920
-NÃO SOMOS MAIS
-"PESSOAS DE INTERESSE".
+não somos mais
+"pessoas de interesse".
 
 101
 00:04:14,380 --> 00:04:15,173
-MILES, EU PENSEI
-QUE VOCÊ FICARIA FELIZ.
+Miles, eu pensei
+que você ficaria feliz.
 
 102
 00:04:15,256 --> 00:04:16,674
-ELES CANCELARAM
-O COMÍCIO.
+Eles cancelaram
+o comício.
 
 103
 00:04:16,758 --> 00:04:18,635
-O QUÊ? POR QUÊ?
-PORQUE OBVIAMENTE
-ELES ACHAM
+O quê? Por quê?
+Porque obviamente
+eles acham
 
 104
 00:04:18,718 --> 00:04:20,220
-QUE OS CARAS ESTAVAM
-NO TIME DE BASQUETE.
+que os caras estavam
+no time de basquete.
 
 105
 00:04:20,303 --> 00:04:22,597
-BEM,
-ELES NÃO PODERIAM TER ESTADO.
+Bem,
+eles não poderiam ter estado.
 
 106
 00:04:22,680 --> 00:04:23,681
-MAS É VOCÊ
-NESSAS FOTOS DA FESTA,
+Mas é você
+nessas fotos da festa,
 
 107
 00:04:23,765 --> 00:04:25,433
-NÃO É,
+não é,
 
 108
 00:04:25,517 --> 00:04:27,727
-CARREGANDO A ZOE, SEMI-NUA,
-PELA FESTA?
+carregando a Zoe, semi-nua,
+pela festa?
 
 109
 00:04:27,810 --> 00:04:28,561
-OLHA,
-EU JÁ TE DISSE-
+Olha,
+eu já te disse-
 
 110
 00:04:28,645 --> 00:04:30,271
-VOCÊ NÃO APALPOU ELA.
+você não apalpou ela.
 
 111
 00:04:32,649 --> 00:04:35,652
-MAS O QUE MAIS ACONTECEU?
-POR QUE VOCÊ ESTAVA COM ELA?
+Mas o que mais aconteceu?
+Por que você estava com ela?
 
 112
 00:04:37,820 --> 00:04:39,322
@@ -534,110 +534,110 @@ POR QUE VOCÊ ESTAVA COM ELA?
 
 113
 00:04:43,076 --> 00:04:44,577
-EU NÃO FIZ NADA DE ERRADO!
+Eu não fiz nada de errado!
 
 114
 00:04:46,538 --> 00:04:48,915
-DOIS CARAS FIZERAM O VÍDEO.
-PODERIAM TER SIDO QUAISQUER DOIS!
+Dois caras fizeram o vídeo.
+Poderiam ter sido quaisquer dois!
 
 115
 00:04:48,998 --> 00:04:49,916
 DREW:
-ENTÃO, O QUÊ, PRECISAMOS ENCONTRAR
-TODA FOTO
+Então, o quê, precisamos encontrar
+toda foto
 
 116
 00:04:49,999 --> 00:04:52,502
-COM, O QUÊ, DOIS CARAS NELA?!
+com, o quê, dois caras nela?!
 
 117
 00:04:52,585 --> 00:04:55,713
-BECKY: BINGO!
-IMOGEN: PESSOAL!
+BECKY: Bingo!
+IMOGEN: Pessoal!
 
 118
 00:04:55,797 --> 00:04:58,216
 IMOGEN:
-VOCÊS NÃO ACHAM QUE A POLÍCIA JÁ
-PENSOU SOBRE ISSO?
+Vocês não acham que a polícia já
+pensou sobre isso?
 
 119
 00:04:58,299 --> 00:05:00,969
 BECKY:
-BEM, NÃO É NOSSO DEVER AJUDAR
-COMO CIDADÃOS PREOCUPADOS?
+Bem, não é nosso dever ajudar
+como cidadãos preocupados?
 
 120
 00:05:01,052 --> 00:05:03,054
-POR QUE VOCÊ SE IMPORTA?
-VOCÊ MAL CONHECE A ZOE.
+Por que você se importa?
+Você mal conhece a Zoe.
 
 121
 00:05:03,137 --> 00:05:04,681
 BECKY:
-BEM, E SE TIVESSE SIDO EU?
+Bem, e se tivesse sido eu?
 
 122
 00:05:04,764 --> 00:05:06,307
 IMOGEN:
-VOCÊ NÃO BEBE.
+Você não bebe.
 
 123
 00:05:06,391 --> 00:05:08,017
 BECKY:
-E SE EU TENTASSE?
-EU NÃO SEI COMO BEBER.
+E se eu tentasse?
+Eu não sei como beber.
 
 124
 00:05:08,101 --> 00:05:08,768
-E SE EU TIVESSE DESMAIADO
-NAQUELA FESTA?
+E se eu tivesse desmaiado
+naquela festa?
 
 125
 00:05:08,852 --> 00:05:10,353
-E SE VOCÊ TIVESSE?
+E se você tivesse?
 
 126
 00:05:11,855 --> 00:05:15,650
-OLHA, PESSOAL,
-TODOS ESTÃO SENDO CULPADOS.
+Olha, pessoal,
+todos estão sendo culpados.
 
 127
 00:05:15,733 --> 00:05:16,609
-CERTO,
-AQUELE IDIOTA ANÔNIMO,
+Certo,
+aquele idiota anônimo,
 
 128
 00:05:16,693 --> 00:05:17,485
-O OBSERVADOR,
-TEM POSTADO FOTOS
+o observador,
+tem postado fotos
 
 129
 00:05:17,569 --> 00:05:19,445
-DE TODOS OS GAROTOS DA ESCOLA
+de todos os garotos da escola
 
 130
 00:05:19,529 --> 00:05:21,990
-COM A MARCA "ESTUPRADOR"
-NELA, CERTO?
+com a marca "estuprador"
+nela, certo?
 
 131
 00:05:22,073 --> 00:05:23,575
-INCLUINDO EU!
+Incluindo eu!
 
 132
 00:05:24,909 --> 00:05:26,327
-E AQUELES CARAS,
+E aqueles caras,
 
 133
 00:05:26,411 --> 00:05:28,121
-OS VERDADEIROS CARAS
-QUE FIZERAM ISSO COM A ZOE,
+os verdadeiros caras
+que fizeram isso com a Zoe,
 
 134
 00:05:28,204 --> 00:05:30,039
-ELES AINDA ESTÃO POR AÍ.
+eles ainda estão por aí.
 
 135
 00:05:33,877 --> 00:05:35,378
@@ -645,12 +645,12 @@ OK.
 
 136
 00:05:37,297 --> 00:05:38,756
-ENTÃO ESTAMOS OLHANDO
-TODAS AS FOTOS
+Então estamos olhando
+todas as fotos
 
 137
 00:05:38,840 --> 00:05:40,341
-COM DOIS CARAS JUNTOS.
+com dois caras juntos.
 
 138
 00:05:44,179 --> 00:05:45,680
@@ -659,318 +659,320 @@ OK.
 139
 00:05:48,224 --> 00:05:50,435
 MÉDICA:
-ZOE...
+Zoe...
 
 140
 00:05:50,518 --> 00:05:54,981
-ESTA É UMA SITUAÇÃO DELICADA,
-MAS EU TENHO SEUS RESULTADOS.
+Esta é uma situação delicada,
+mas eu tenho seus resultados.
 
 141
 00:05:55,064 --> 00:05:56,441
-VOCÊ GOSTARIA QUE EU CHAMASSE
-SUA MÃE?
+Você gostaria que eu chamasse
+sua mãe?
 
 142
 00:05:56,524 --> 00:05:57,901
-A MENOS QUE EU ESTEJA MORRENDO,
+A menos que eu esteja morrendo,
 
 143
 00:05:57,984 --> 00:05:59,110
-ELA PODE FICAR
-NA SALA DE ESPERA.
+ela pode ficar
+na sala de espera.
 
 144
 00:05:59,194 --> 00:06:00,695
 MÉDICA:
-TEM CERTEZA?
+Tem certeza?
 
 145
 00:06:03,281 --> 00:06:06,743
-OK. BEM, NÃO HÁ EVIDÊNCIAS
-DE GRAVIDEZ AINDA.
+OK. Bem, não há evidências
+de gravidez ainda.
 
 146
 00:06:06,826 --> 00:06:09,829
-TESTAMOS PARA
+Testamos para
 AS DSTs PADRÃO E HIV.
 
 147
 00:06:09,913 --> 00:06:12,790
-MAS MESMO QUE OS RESULTADOS
-SEJAM NEGATIVOS AGORA,
+Mas mesmo que os resultados
+sejam negativos agora,
 
 148
 00:06:12,874 --> 00:06:15,502
-TEREMOS QUE TESTAR NOVAMENTE
-EM ALGUNS MESES.
+teremos que testar novamente
+em alguns meses.
 
 149
 00:06:15,585 --> 00:06:17,086
-ISSO É REALMENTE NECESSÁRIO?
+Isso é realmente necessário?
 
 150
 00:06:19,214 --> 00:06:21,841
 MÉDICA:
-SEU EXAME MOSTROU SINAIS
-DE TRAUMA NA ÁREA VAGINAL.
+Seu exame mostrou sinais
+de trauma na área vaginal.
 
 151
 00:06:24,719 --> 00:06:26,596
-EU FUI ESTUPRADA?
+Eu fui estuprada?
 
 152
 00:06:26,679 --> 00:06:28,640
 MÉDICA:
-PROVAVELMENTE NÃO RELAÇÃO SEXUAL...
+Provavelmente não relação sexual...
 
 153
 00:06:28,723 --> 00:06:30,892
-MAS HOUVE INSERÇÃO.
+Mas houve inserção.
 
 154
 00:06:30,975 --> 00:06:32,560
-SE VOCÊ TIVESSE VINDO ANTES,
+Se você tivesse vindo antes,
 
 155
 00:06:32,644 --> 00:06:34,312
-PODERÍAMOS TER
-UM CENÁRIO MAIS CLARO.
+poderíamos ter
+um cenário mais claro.
 
 156
 00:06:45,949 --> 00:06:47,659
-EI, GATINHA!
-ONDE VAMOS ALMOÇAR?
+Ei, gatinha!
+Onde vamos almoçar?
 
 157
 00:06:50,328 --> 00:06:51,287
 FRANKIE:
-EU ESTAVA INDO PARA O REFEITÓRIO,
+Eu estava indo para o refeitório,
 
 158
 00:06:51,371 --> 00:06:53,039
-MAS, HUM,
-TALVEZ POSSAMOS COMER LÁ FORA.
+mas, hum,
+talvez possamos comer lá fora.
 
 159
 00:06:53,998 --> 00:06:55,500
-POR QUÊ?
+Por quê?
 
 160
 00:06:59,462 --> 00:07:01,214
-AS PESSOAS ESTÃO BRAVAS COM VOCÊ.
+As pessoas estão bravas com você.
 
 161
 00:07:01,297 --> 00:07:03,633
-COMIGO?
+Comigo?
 
 162
 00:07:03,716 --> 00:07:05,176
-O COMÍCIO FOI CANCELADO
-POR CAUSA DAS ACUSAÇÕES.
+O comício foi cancelado
+por causa das acusações.
 
 163
 00:07:05,260 --> 00:07:06,719
-QUE EU NÃO FIZ.
+Que eu não fiz.
 
 164
 00:07:06,803 --> 00:07:08,596
-MAS TODOS ACHAM
-QUE VOCÊ FEZ.
+Mas todos acham
+que você fez.
 
 165
 00:07:10,390 --> 00:07:11,933
-ELES DIZEM...
+Eles dizem...
 
 166
 00:07:12,016 --> 00:07:13,518
-O QUÊ?
+O quê?
 
 167
 00:07:15,061 --> 00:07:15,895
-ELES DIZEM QUE VOCÊ TRANSOU
-COM AQUELES CARAS
+Eles dizem que você transou
+com aqueles caras
 
 168
 00:07:15,979 --> 00:07:17,480
-E SE ARREPENDEU,
+e se arrependeu,
 
 169
 00:07:20,275 --> 00:07:21,776
-ENTÃO VOCÊ GRITOU ESTUPRO.
+então você gritou estupro.
 
 170
 00:07:24,237 --> 00:07:25,613
-VOCÊ NÃO ACREDITA NISSO,
-ACREDITA?
+Você não acredita nisso,
+acredita?
 
 171
 00:07:25,697 --> 00:07:27,073
-FOI MAIS OU MENOS O QUE ACONTECEU
-COM O DREW,
+Foi mais ou menos o que aconteceu
+com o Drew,
 
 172
 00:07:27,156 --> 00:07:28,074
-E VOCÊ ESTAVA ANDANDO
-POR AQUELA FESTA
+e você estava andando
+por aquela festa
 
 173
 00:07:28,157 --> 00:07:29,492
-DIZENDO QUE QUERIA
-FICAR COM UNS CARAS.
+dizendo que queria
+ficar com uns caras.
 
 174
 00:07:29,576 --> 00:07:31,452
-ENTÃO, O QUÊ,
-EU ESTAVA PEDINDO POR ISSO?!
+Então, o quê,
+eu estava pedindo por isso?!
 
 175
 00:07:35,206 --> 00:07:38,001
-VOCÊ TAMBÉM, NÉ?
+Você também, né?
 
 176
 00:07:38,084 --> 00:07:41,713
-VÁ EM FRENTE,
-ALMOCE SEM MIM.
+Vá em frente,
+almoce sem mim.
 
 177
 00:07:41,796 --> 00:07:43,423
-EU VOU FICAR BEM
-SOZINHA.
+Eu vou ficar bem
+sozinha.
 
 178
 00:07:54,309 --> 00:07:54,851
 BECKY:
-ESTES SÃO OS PARES DE CARAS
-QUE FORAM VISTOS JUNTOS
+Estes são os pares de caras
+que foram vistos juntos
 
 179
 00:07:54,934 --> 00:07:56,436
-NA FESTA.
+na festa.
 
 180
 00:07:57,020 --> 00:07:58,521
-AGORA O QUE FAZEMOS?
+Agora o que fazemos?
 
 181
 00:08:00,356 --> 00:08:01,858
-BECKY: EU NÃO SEI.
-GRACE: EU SEI.
+BECKY: Eu não sei.
+GRACE: Eu sei.
 
 182
 00:08:04,611 --> 00:08:05,320
-NÃO SE PREOCUPEM,
-EU JÁ SEI SOBRE
+Não se preocupem,
+eu já sei sobre
 
 183
 00:08:05,403 --> 00:08:07,488
-SUA PEQUENA GALERIA
-DE VILÕES.
+sua pequena galeria
+de vilões.
 
 184
 00:08:07,572 --> 00:08:09,073
-HUM, QUEM É VOCÊ?
+Hum, quem é você?
 
 185
 00:08:10,909 --> 00:08:14,245
-DEFENSORA DA JUSTIÇA,
-AMIGA DOS OPRIMIDOS.
+Defensora da justiça,
+amiga dos oprimidos.
 
 186
 00:08:14,329 --> 00:08:17,290
-IMOGEN
+IMOGEN:
+Espera, essa é a bio do
+Twitter do watcher.
 
 187
 00:08:17,373 --> 00:08:19,292
-VOCÊ É O OBSERVADOR?!
+Você é o observador?!
 
 188
 00:08:19,375 --> 00:08:20,877
 DREW:
-VOCÊ É UM IMBECIL.
+Você é um imbecil.
 
 189
 00:08:20,960 --> 00:08:22,504
-VOCÊ É A RAZÃO
-PELA QUAL EU FIZ UMA FALSA ACUSAÇÃO
+Você é a razão
+pela qual eu fiz uma falsa acusação
 
 190
 00:08:22,587 --> 00:08:23,463
-PARA A POLÍCIA.
-EU SEI,
-E EU QUERO CONSERTAR ISSO.
+para a polícia.
+Eu sei,
+e eu quero consertar isso.
 
 191
 00:08:23,546 --> 00:08:25,673
-POR QUE DEVERÍAMOS CONFIAR EM VOCÊ?
+Por que deveríamos confiar em você?
 
 192
 00:08:25,757 --> 00:08:26,883
 GRACE:
-ESTOU DEIXANDO VOCÊS SABEREM
-MINHA VERDADEIRA IDENTIDADE.
+Estou deixando vocês saberem
+minha verdadeira identidade.
 
 193
 00:08:26,966 --> 00:08:28,468
-DERROTA O PROPÓSITO
-DE SER ANÔNIMO.
+Derrota o propósito
+de ser anônimo.
 
 194
 00:08:28,551 --> 00:08:30,053
-OK, O QUE FAZEMOS?
+OK, o que fazemos?
 
 195
 00:08:34,682 --> 00:08:35,975
 GRACE:
-ENVIE UM E-MAIL ANÔNIMO
-PARA UM CARA DE CADA PAR.
+Envie um e-mail anônimo
+para um cara de cada par.
 
 196
 00:08:36,059 --> 00:08:37,393
-DIGA ALGO COMO,
+Diga algo como,
 
 197
 00:08:37,477 --> 00:08:39,354
-"EU SEI QUE FOI VOCÊ
-QUEM AGREDIU A ZOE.
+"eu sei que foi você
+quem agrediu a Zoe.
 
 198
 00:08:39,437 --> 00:08:41,231
-SEU AMIGO JÁ
-TE DEDUROU."
+Seu amigo já
+te dedurou."
 
 199
 00:08:41,314 --> 00:08:42,148
-ENTÃO ESPERAMOS
-E OBSERVAMOS.
+Então esperamos
+e observamos.
 
 200
 00:08:42,232 --> 00:08:44,692
-ESPERAR O QUÊ?
+Esperar o quê?
 
 201
 00:08:44,776 --> 00:08:46,194
-UM DESSES CARAS
-CONFRONTAR SEU AMIGO.
+Um desses caras
+confrontar seu amigo.
 
 202
 00:08:46,277 --> 00:08:47,946
-NINGUÉM GOSTA DE UM DEDO-DURO.
+Ninguém gosta de um dedo-duro.
 
 203
 00:08:48,029 --> 00:08:50,240
-APRENDE RÁPIDO.
-ESTRELA DE OURO PARA VOCÊ.
+Aprende rápido.
+Estrela de ouro para você.
 
 204
 00:08:50,323 --> 00:08:52,283
-ISSO VAI FUNCIONAR MESMO?
+Isso vai funcionar mesmo?
 
 205
 00:08:52,367 --> 00:08:53,493
 GRACE:
-SE NÃO, EU TENHO ALGUNS
-OUTROS TRUNFOS NA MANGA.
+Se não, eu tenho alguns
+outros trunfos na manga.
 
 206
 00:08:53,576 --> 00:08:55,078
@@ -979,316 +981,316 @@ OUTROS TRUNFOS NA MANGA.
 207
 00:08:57,205 --> 00:08:58,540
 DALLAS: (ANÚNCIO)
-DEVIDO A CIRCUNSTÂNCIAS IMPREVISTAS
+Devido a circunstâncias imprevistas
 
 208
 00:08:58,623 --> 00:08:59,624
-O COMÍCIO DE PLAYOFFS
-FOI CANCELADO,
+o comício de playoffs
+foi cancelado,
 
 209
 00:08:59,707 --> 00:09:01,459
-NO ENTANTO,
-O JOGO CONTINUA.
+no entanto,
+o jogo continua.
 
 210
 00:09:01,543 --> 00:09:02,043
-VENHAM
-E APOIEM NOSSOS GAROTOS.
+Venham
+e apoiem nossos garotos.
 
 211
 00:09:02,126 --> 00:09:03,628
-VAMOS, PANTERAS!
+Vamos, Panteras!
 
 212
 00:09:07,423 --> 00:09:08,258
-EU PAGUEI SEU PARCEIRO
-PARA TROCAR COMIGO.
+Eu paguei seu parceiro
+para trocar comigo.
 
 213
 00:09:08,341 --> 00:09:11,469
-VOCÊ É MINHA POR UMA HORA.
+Você é minha por uma hora.
 
 214
 00:09:11,553 --> 00:09:13,805
-EU SÓ QUERO TRABALHAR
-NA MINHA TAREFA.
+Eu só quero trabalhar
+na minha tarefa.
 
 215
 00:09:13,888 --> 00:09:15,849
-OK, OLHA,
-EU SEI QUE A VIDA É UMA MERDA PARA VOCÊ,
+OK, olha,
+eu sei que a vida é uma merda para você,
 
 216
 00:09:15,932 --> 00:09:17,058
-MAS EU PRECISO QUE VOCÊ
-DIGA À MAYA
+mas eu preciso que você
+diga à Maya
 
 217
 00:09:17,141 --> 00:09:18,560
-QUE NADA ACONTECEU
-ENTRE NÓS.
+que nada aconteceu
+entre nós.
 
 218
 00:09:18,643 --> 00:09:20,687
-ENTÃO VOCÊ QUER QUE EU
-ENVIE UM MEMORANDO A ELA?
+Então você quer que eu
+envie um memorando a ela?
 
 219
 00:09:20,770 --> 00:09:23,815
 É,
-OU APENAS FALE COM ELA.
+ou apenas fale com ela.
 
 220
 00:09:23,898 --> 00:09:25,650
-EU PRECISO QUE AS COISAS
-VOLTEM AO NORMAL.
+Eu preciso que as coisas
+voltem ao normal.
 
 221
 00:09:28,111 --> 00:09:29,654
-VOCÊ SABE
-COMO É
+Você sabe
+como é
 
 222
 00:09:29,737 --> 00:09:32,699
-NÃO SABER
-O QUE ACONTECEU COM VOCÊ?
+não saber
+o que aconteceu com você?
 
 223
 00:09:32,782 --> 00:09:36,202
-NÃO SABER
-SE ALGUÉM TE TOCOU?
+Não saber
+se alguém te tocou?
 
 224
 00:09:36,286 --> 00:09:37,787
-É, EU NÃO CONSIGO IMAGINAR,
-MAS NÃO É MINHA CULPA.
+É, eu não consigo imaginar,
+mas não é minha culpa.
 
 225
 00:09:37,871 --> 00:09:40,915
-QUER SABER?
-MEIO QUE É.
+Quer saber?
+Meio que é.
 
 226
 00:09:40,999 --> 00:09:42,792
 (ESCÁRNIOS)
-EU NÃO FIZ NADA.
-EXATAMENTE!
+Eu não fiz nada.
+Exatamente!
 
 227
 00:09:42,876 --> 00:09:45,336
-VOCÊ VIU O QUANTO EU ESTAVA BÊBADA
-E VOCÊ NÃO FEZ NADA.
+Você viu o quanto eu estava bêbada
+e você não fez nada.
 
 228
 00:09:47,297 --> 00:09:48,798
-ME DEIXOU EM ALGUM LUGAR.
+Me deixou em algum lugar.
 
 229
 00:09:49,883 --> 00:09:51,342
-O QUE EU DEVERIA TER FEITO?
+O que eu deveria ter feito?
 
 230
 00:09:51,426 --> 00:09:54,971
-ALGO, QUALQUER COISA!
-TER CERTEZA DE QUE EU ESTAVA SEGURA.
+Algo, qualquer coisa!
+Ter certeza de que eu estava segura.
 
 231
 00:09:55,054 --> 00:09:56,723
-VOCÊ DEIXOU ELES
-FAZEREM ISSO COMIGO!
+Você deixou eles
+fazerem isso comigo!
 
 232
 00:10:13,031 --> 00:10:14,991
 IMOGEN:
-VIU ALGO ESTRANHO?
+Viu algo estranho?
 
 233
 00:10:15,074 --> 00:10:18,203
 BECKY:
-SIM, ESTES DOIS,
-MAS ATÉ AGORA NENHUMA REAÇÃO.
+Sim, estes dois,
+mas até agora nenhuma reação.
 
 234
 00:10:18,286 --> 00:10:19,287
 IMOGEN:
-BEM, MEUS CARAS PARECIAM
-MUITO CONFUSOS,
+Bem, meus caras pareciam
+muito confusos,
 
 235
 00:10:19,370 --> 00:10:21,456
-ENTÃO OBVIAMENTE NÃO ERAM ELES.
+então obviamente não eram eles.
 
 236
 00:10:21,539 --> 00:10:22,540
 BECKY:
-NÃO SE PREOCUPE. TENHO QUASE CERTEZA
-DE QUE SÃO ESTES DOIS CANALHAS.
+Não se preocupe. Tenho quase certeza
+de que são estes dois canalhas.
 
 237
 00:10:22,624 --> 00:10:23,833
 NEIL:
-QUE DIABOS, CARA?!
+Que diabos, cara?!
 
 238
 00:10:23,917 --> 00:10:24,876
-VOCÊ DISSE
-QUE ÍAMOS FICAR QUIETOS!
+Você disse
+que íamos ficar quietos!
 
 239
 00:10:24,959 --> 00:10:27,003
 LUKE:
-OK, CARA, RELAXA!
+OK, cara, relaxa!
 
 240
 00:10:27,086 --> 00:10:27,837
-OLHA, EU NÃO DISSE NADA
-A NINGUÉM.
+Olha, eu não disse nada
+a ninguém.
 
 241
 00:10:27,921 --> 00:10:29,631
-O QUE ACONTECEU?
+O que aconteceu?
 
 242
 00:10:29,714 --> 00:10:31,508
 NEIL:
-ALGUÉM ME ENVIOU UM E-MAIL
-ESTA MANHÃ
+Alguém me enviou um e-mail
+esta manhã
 
 243
 00:10:31,591 --> 00:10:33,635
-E ESTÃO DIZENDO
-QUE VOCÊ CONTOU A ELES.
+e estão dizendo
+que você contou a eles.
 
 244
 00:10:33,718 --> 00:10:36,095
-LUKE: CONTOU O QUÊ A ELES?
-NEIL: CONTOU A ELES O QUE FIZEMOS.
+LUKE: Contou o quê a eles?
+NEIL: Contou a eles o que fizemos.
 
 245
 00:10:36,721 --> 00:10:38,223
-AI MEU DEUS.
-BECKY...
+Ai meu Deus.
+Becky...
 
 246
 00:10:39,224 --> 00:10:41,142
-NÃO. NÃO.
+Não. Não.
 
 247
 00:10:41,226 --> 00:10:43,269
-LUKE, LUKE NÃO PODERIA
-TER ESTADO ENVOLVIDO.
+Luke, Luke não poderia
+ter estado envolvido.
 
 248
 00:10:43,353 --> 00:10:44,896
-ESSES SÃO OS ÚNICOS DOIS
-QUE REAGIRAM.
+Esses são os únicos dois
+que reagiram.
 
 249
 00:10:44,979 --> 00:10:46,606
 É,
-MAS ELE É MEU IRMÃO.
+mas ele é meu irmão.
 
 250
 00:10:46,689 --> 00:10:47,315
-ELE JÁ FALOU
-COM A POLÍCIA.
+Ele já falou
+com a polícia.
 
 251
 00:10:47,398 --> 00:10:48,608
-ELE FOI LIBERADO.
+Ele foi liberado.
 
 252
 00:10:48,691 --> 00:10:50,777
-ASSIM COMO TODOS,
-BASICAMENTE.
+Assim como todos,
+basicamente.
 
 253
 00:10:50,860 --> 00:10:52,362
-NÃO PARECIA A VOZ DELE
-NO VÍDEO.
+Não parecia a voz dele
+no vídeo.
 
 254
 00:10:52,445 --> 00:10:54,322
-NÃO PARECIA A VOZ DE NINGUÉM,
-PARECIA UM ROBÔ.
+Não parecia a voz de ninguém,
+parecia um robô.
 
 255
 00:10:54,405 --> 00:10:55,657
-OK, ENTÃO TALVEZ
-TENHA SIDO UM ROBÔ.
+OK, então talvez
+tenha sido um robô.
 
 256
 00:10:55,740 --> 00:10:57,825
-TODOS ESTÃO COM MEDO,
-BECKS,
+Todos estão com medo,
+Becks,
 
 257
 00:10:57,909 --> 00:11:00,537
-E AQUELA GAROTA GRACE
-VAI DESCOBRIR DE QUALQUER JEITO.
+e aquela garota Grace
+vai descobrir de qualquer jeito.
 
 258
 00:11:00,620 --> 00:11:02,288
-DEIXA EU
-FALAR COM ELE, OK?
+Deixa eu
+falar com ele, OK?
 
 259
 00:11:07,126 --> 00:11:08,795
 LUKE:
-OLHA, CARA,
-EU NÃO CONTEI A UMA ÚNICA PESSOA.
+Olha, cara,
+eu não contei a uma única pessoa.
 
 260
 00:11:08,878 --> 00:11:11,089
-A SÉRIO, SÓ RELAXA.
+A sério, só relaxa.
 
 261
 00:11:11,172 --> 00:11:13,132
-ESTAMOS BEM.
-NINGUÉM AQUI SABE.
+Estamos bem.
+Ninguém aqui sabe.
 
 262
 00:11:13,216 --> 00:11:13,633
-SÓ... EU FALO COM VOCÊ
-DEPOIS DA AULA, TUDO BEM?
+Só... eu falo com você
+depois da aula, tudo bem?
 
 263
 00:11:13,716 --> 00:11:15,218
-CALA A BOCA.
+Cala a boca.
 
 264
 00:11:33,069 --> 00:11:35,363
-AH! SEU XERETA,
-O QUE VOCÊ ESTÁ FAZENDO?
+Ah! Seu xereta,
+o que você está fazendo?
 
 265
 00:11:35,446 --> 00:11:38,116
-HUM, EU ESQUECI
-MEU PROJETO DE CIÊNCIAS.
+Hum, eu esqueci
+meu projeto de ciências.
 
 266
 00:11:38,199 --> 00:11:39,158
-HUM, POSSO USAR SEU TELEFONE
-PARA LIGAR PARA A MAMÃE
+Hum, posso usar seu telefone
+para ligar para a mamãe
 
 267
 00:11:39,242 --> 00:11:40,869
-PARA ELA TRAZER?
+para ela trazer?
 
 268
 00:11:40,952 --> 00:11:41,411
-O QUE ACONTECEU
-COM SEU TELEFONE?
+O que aconteceu
+com seu telefone?
 
 269
 00:11:41,494 --> 00:11:43,788
-EU ESQUECI ELE TAMBÉM!
+Eu esqueci ele também!
 
 270
 00:11:43,872 --> 00:11:45,790
 (COM UMA RISADA)
-EU SOU TÃO ESQUECIDA.
+Eu sou tão esquecida.
 
 271
 00:11:45,874 --> 00:11:47,375
@@ -1296,8 +1298,8 @@ EU SOU TÃO ESQUECIDA.
 
 272
 00:11:50,420 --> 00:11:51,921
-OBRIGADO.
-DE NADA.
+Obrigado.
+De nada.
 
 273
 00:11:56,384 --> 00:11:57,886
@@ -1309,8 +1311,8 @@ DE NADA.
 
 275
 00:12:33,463 --> 00:12:36,257
-EI, A MAMÃE NÃO ESTÁ EM UMA PEÇA
-COM A VOVÓ ESTA TARDE?
+Ei, a mamãe não está em uma peça
+com a vovó esta tarde?
 
 276
 00:12:41,304 --> 00:12:42,805
@@ -1319,84 +1321,84 @@ COM A VOVÓ ESTA TARDE?
 277
 00:12:49,437 --> 00:12:51,814
 LUKE: (NO VÍDEO)
-(RI) CARA, MAIS UMA,
-MAIS UMA. VAI.
+(RI) Cara, mais uma,
+mais uma. Vai.
 
 278
 00:12:59,948 --> 00:13:01,449
 LUKE:
-EI, O QUE VOCÊ ESTÁ FAZENDO?
+Ei, o que você está fazendo?
 
 279
 00:13:04,661 --> 00:13:06,955
-ME DIZ
-QUE ESTE NÃO É VOCÊ.
+Me diz
+que este não é você.
 
 280
 00:13:07,038 --> 00:13:09,290
-BECKY-
-ME DIZ QUE O QUE ESTOU VENDO
-NÃO É REAL.
+Becky-
+me diz que o que estou vendo
+não é real.
 
 281
 00:13:09,374 --> 00:13:10,959
-OK, OLHA,
-NÃO É COMO PARECE.
+OK, olha,
+não é como parece.
 
 282
 00:13:11,042 --> 00:13:12,502
-ELA NOS BEIJOU.
-ELA ESTAVA A FIM.
+Ela nos beijou.
+Ela estava a fim.
 
 283
 00:13:12,585 --> 00:13:14,212
-ELA ESTAVA MUITO BÊBADA!
+Ela estava muito bêbada!
 
 284
 00:13:14,295 --> 00:13:15,839
-ELA FICOU NOS PERGUNTANDO
-SE ACHÁVAMOS ELA SEXY.
+Ela ficou nos perguntando
+se achávamos ela sexy.
 
 285
 00:13:15,922 --> 00:13:17,674
-ELA QUERIA FICAR
-COM A GENTE.
+Ela queria ficar
+com a gente.
 
 286
 00:13:17,757 --> 00:13:20,009
-LUKE...
+Luke...
 
 287
 00:13:20,093 --> 00:13:21,302
-OLHA, BECKY,
-EU NUNCA MACHUCARIA NINGUÉM.
+Olha, Becky,
+eu nunca machucaria ninguém.
 
 288
 00:13:21,386 --> 00:13:23,680
-VOCÊ TEM QUE ACREDITAR EM MIM.
+Você tem que acreditar em mim.
 
 289
 00:13:23,763 --> 00:13:25,557
-ME DEVOLVE MEU TELEFONE.
-A AULA VAI COMEÇAR EM BREVE.
+Me devolve meu telefone.
+A aula vai começar em breve.
 
 290
 00:13:25,640 --> 00:13:27,141
-EU NÃO POSSO.
+Eu não posso.
 
 291
 00:13:30,395 --> 00:13:34,107
-O QUÊ, VOCÊ MOSTRARIA O VÍDEO
-PARA A POLÍCIA?
+O quê, você mostraria o vídeo
+para a polícia?
 
 292
 00:13:34,190 --> 00:13:36,109
-EU SOU SEU IRMÃO.
-DE QUE LADO VOCÊ ESTÁ?
+Eu sou seu irmão.
+De que lado você está?
 
 293
 00:13:40,154 --> 00:13:41,781
-EU AINDA NÃO DECIDI.
+Eu ainda não decidi.
 
 294
 00:13:51,291 --> 00:13:53,626
@@ -1408,126 +1410,126 @@ EU AINDA NÃO DECIDI.
 
 296
 00:14:10,602 --> 00:14:12,103
-POSSO AJUDAR?
+Posso ajudar?
 
 297
 00:14:12,187 --> 00:14:14,105
-SIM.
+Sim.
 
 298
 00:14:14,189 --> 00:14:17,483
-DESISTINDO
-DESSA HISTÓRIA TODA.
+Desistindo
+dessa história toda.
 
 299
 00:14:17,567 --> 00:14:18,860
-EU NÃO TENHO PERMISSÃO
-PARA MALHAR AGORA?
+Eu não tenho permissão
+para malhar agora?
 
 300
 00:14:18,943 --> 00:14:20,445
-NÃO, AS ACUSAÇÕES.
+Não, as acusações.
 
 301
 00:14:22,614 --> 00:14:24,824
-EU NÃO QUIS FAZER
-NADA DE ERRADO.
+Eu não quis fazer
+nada de errado.
 
 302
 00:14:27,076 --> 00:14:29,162
-VOCÊ...
+Você...
 
 303
 00:14:29,245 --> 00:14:31,164
-OLHA, ESTÁVAMOS FESTEJANDO,
-ESTÁVAMOS NOS DIVERTINDO.
+Olha, estávamos festejando,
+estávamos nos divertindo.
 
 304
 00:14:31,247 --> 00:14:32,373
-VOCÊ GOSTOU.
+Você gostou.
 
 305
 00:14:32,457 --> 00:14:33,625
-EU NÃO ME LEMBRO.
+Eu não me lembro.
 
 306
 00:14:33,708 --> 00:14:35,210
-ENTÃO NÃO PODEMOS
-ESQUECER?
+Então não podemos
+esquecer?
 
 307
 00:14:40,882 --> 00:14:43,259
-COMO?
+Como?
 
 308
 00:14:43,343 --> 00:14:44,469
 LUKE:
-NÓS APENAS...
-NÓS APENAS DEIXAMOS PARA TRÁS,
+Nós apenas...
+nós apenas deixamos para trás,
 
 309
 00:14:44,552 --> 00:14:46,804
-FINGIMOS QUE NUNCA ACONTECEU.
+fingimos que nunca aconteceu.
 
 310
 00:14:46,888 --> 00:14:48,348
-OLHA, NINGUÉM VAI
-ACREDITAR EM VOCÊ DE QUALQUER JEITO.
+Olha, ninguém vai
+acreditar em você de qualquer jeito.
 
 311
 00:14:48,431 --> 00:14:50,350
-EU SOU UM BOM CRISTÃO,
-EU SOU UMA ESTRELA DO HÓQUEI,
+Eu sou um bom cristão,
+eu sou uma estrela do hóquei,
 
 312
 00:14:50,433 --> 00:14:52,101
-EU ESTOU NO TIME DE BASQUETE.
+eu estou no time de basquete.
 
 313
 00:14:56,356 --> 00:14:57,482
-OLHA, VOCÊ VAI ARRUINAR MINHA VIDA
-SE CONTINUAR COM ISSO.
+Olha, você vai arruinar minha vida
+se continuar com isso.
 
 314
 00:14:57,565 --> 00:14:59,651
-A MINHA JÁ ESTÁ ARRUINADA!
+A minha já está arruinada!
 
 315
 00:14:59,734 --> 00:15:00,985
-É, MAS É PORQUE AS PESSOAS
-ACHAM QUE ALGO ACONTECEU.
+É, mas é porque as pessoas
+acham que algo aconteceu.
 
 316
 00:15:01,069 --> 00:15:03,154
-EU DIREI A ELAS
-QUE NÃO ACONTECEU.
+Eu direi a elas
+que não aconteceu.
 
 317
 00:15:03,238 --> 00:15:03,738
-EU DIREI ÀS PESSOAS
-QUE NÃO FOI ALÉM
+Eu direi às pessoas
+que não foi além
 
 318
 00:15:03,821 --> 00:15:06,824
-DO VÍDEO.
+do vídeo.
 
 319
 00:15:06,908 --> 00:15:09,077
-OLHA, AS PESSOAS FINALMENTE
-VÃO CALAR A BOCA SOBRE ISSO,
+Olha, as pessoas finalmente
+vão calar a boca sobre isso,
 
 320
 00:15:09,160 --> 00:15:10,578
-E AÍ PODEMOS ESQUECER
-E SEGUIR EM FRENTE.
+e aí podemos esquecer
+e seguir em frente.
 
 321
 00:15:10,662 --> 00:15:12,163
-NÓS DOIS.
+Nós dois.
 
 322
 00:15:16,918 --> 00:15:18,419
-POR FAVOR.
+Por favor.
 
 323
 00:15:29,472 --> 00:15:30,974
@@ -1536,17 +1538,17 @@ POR FAVOR.
 324
 00:15:32,976 --> 00:15:34,310
 DALLAS:
-CERTO, GAROTOS,
-É ISSO.
+Certo, garotos,
+é isso.
 
 325
 00:15:34,394 --> 00:15:35,895
-OS PLAYOFFS.
+Os playoffs.
 
 326
 00:15:35,979 --> 00:15:37,522
-VAMOS NOS ESFORÇAR
-LÁ FORA!
+Vamos nos esforçar
+lá fora!
 
 327
 00:15:37,605 --> 00:15:39,983
@@ -1556,92 +1558,92 @@ PANTERAS:
 328
 00:15:40,066 --> 00:15:41,192
 TRISTAN:
-EU ME ESFORÇARIA MUITO MAIS
+Eu me esforçaria muito mais
 
 329
 00:15:41,276 --> 00:15:43,903
-SE AINDA TIVÉSSEMOS
-NOSSO COMÍCIO.
+se ainda tivéssemos
+nosso comício.
 
 330
 00:15:43,987 --> 00:15:47,699
 MILES:
-QUEM SE IMPORTA COM O COMÍCIO?
+Quem se importa com o comício?
 
 331
 00:15:47,782 --> 00:15:48,491
 TRISTAN:
-EU SÓ QUERIA PULAR
-POR AQUELE ARO EM CHAMAS
+Eu só queria pular
+por aquele aro em chamas
 
 332
 00:15:48,575 --> 00:15:50,493
-ENQUANTO A MULTIDÃO APLAUDIA!
+enquanto a multidão aplaudia!
 
 333
 00:15:50,577 --> 00:15:53,246
 MILES:
-MESMO QUANDO ALGUÉM NESTE TIME
-AGREDIU A ZOE?!
+Mesmo quando alguém neste time
+agrediu a Zoe?!
 
 334
 00:15:53,329 --> 00:15:54,998
 LUKE:
-BEM, AINDA NÃO HÁ PROVAS.
+Bem, ainda não há provas.
 
 335
 00:15:55,081 --> 00:15:56,499
 MILES:
-QUAL É,
+Qual é,
 
 336
 00:15:56,583 --> 00:15:57,292
-O CARA NO VÍDEO
-ESTÁ USANDO UMA JAQUETA DE BASQUETE.
+o cara no vídeo
+está usando uma jaqueta de basquete.
 
 337
 00:15:57,375 --> 00:15:58,793
-QUALQUER UM PODERIA TER PEGADO UMA.
+Qualquer um poderia ter pegado uma.
 
 338
 00:15:58,877 --> 00:16:01,546
 MILES:
-É, ISSO É BESTEIRA
-E VOCÊ SABE!
+É, isso é besteira
+e você sabe!
 
 339
 00:16:01,629 --> 00:16:03,131
-ENTÃO QUEM FEZ?
-HEIN?!
+Então quem fez?
+Hein?!
 
 340
 00:16:04,424 --> 00:16:07,802
 DALLAS:
-CHEGA DISSO, SHERLOCK.
+Chega disso, sherlock.
 
 341
 00:16:07,886 --> 00:16:09,762
-SOMOS UM TIME!
-FICAMOS JUNTOS!
+Somos um time!
+Ficamos juntos!
 
 342
 00:16:11,931 --> 00:16:13,725
-DESCULPE, EU NÃO POSSO.
+Desculpe, eu não posso.
 
 343
 00:16:13,808 --> 00:16:15,310
 JOGADOR:
-QUAL É, CARA.
+Qual é, cara.
 
 344
 00:16:18,271 --> 00:16:20,148
 DALLAS:
-ESQUEÇA ELE.
-VAMOS MUDAR O ATAQUE.
+Esqueça ele.
+Vamos mudar o ataque.
 
 345
 00:16:20,231 --> 00:16:21,649
-TEMOS UM JOGO PARA GANHAR.
+Temos um jogo para ganhar.
 
 346
 00:16:21,733 --> 00:16:23,234
@@ -1650,33 +1652,33 @@ TEMOS UM JOGO PARA GANHAR.
 347
 00:16:28,114 --> 00:16:29,866
 FRANKIE:
-MILES! PARA ONDE VOCÊ VAI?
+Miles! Para onde você vai?
 
 348
 00:16:37,916 --> 00:16:40,668
-VAI AO JOGO?
+Vai ao jogo?
 
 349
 00:16:40,752 --> 00:16:41,920
-EU REAGI DEMAIS ANTES.
+Eu reagi demais antes.
 
 350
 00:16:42,003 --> 00:16:44,297
-NÃO, VOCÊ NÃO REAGIU.
+Não, você não reagiu.
 
 351
 00:16:44,380 --> 00:16:46,674
-OK, EU ERREI, MAYA.
-EU SEI DISSO.
+OK, eu errei, Maya.
+Eu sei disso.
 
 352
 00:16:46,758 --> 00:16:48,259
-EU SINTO MUITO.
+Eu sinto muito.
 
 353
 00:16:51,471 --> 00:16:52,597
-VOCÊ NÃO DEVERIA ESTAR
-AQUECENDO?
+Você não deveria estar
+aquecendo?
 
 354
 00:16:52,680 --> 00:16:54,474
@@ -1684,373 +1686,377 @@ AQUECENDO?
 
 355
 00:16:54,557 --> 00:16:57,310
-NÃO, EU NÃO VOU JOGAR
-COM AQUELES IDIOTAS.
+Não, eu não vou jogar
+com aqueles idiotas.
 
 356
 00:16:57,393 --> 00:17:00,063
-ELES NÃO SE IMPORTAM
-COM O QUE ACONTECEU COM A ZOE.
+Eles não se importam
+com o que aconteceu com a Zoe.
 
 357
 00:17:00,146 --> 00:17:01,981
-VAMOS, VAMOS.
+Vamos, vamos.
 
 358
 00:17:02,065 --> 00:17:03,900
-ESPERE. VOCÊ NÃO QUER
-VER AQUELES IDIOTAS
+Espere. Você não quer
+ver aqueles idiotas
 
 359
 00:17:03,983 --> 00:17:06,694
-SEREM MASSACRADOS
-SEM VOCÊ?
+serem massacrados
+sem você?
 
 360
 00:17:11,699 --> 00:17:13,201
-VAMOS.
+Vamos.
 
 361
 00:17:17,747 --> 00:17:19,123
-PARA ONDE VOCÊ VAI?
+Para onde você vai?
 
 362
 00:17:19,207 --> 00:17:22,293
-PARA CASA. DÃ!
+Para casa. Dã!
 
 363
 00:17:22,377 --> 00:17:24,754
-BEM, NÓS SÓ QUERÍAMOS
-TER CERTEZA DE QUE VOCÊ ESTÁ BEM.
+Bem, nós só queríamos
+ter certeza de que você está bem.
 
 364
 00:17:24,838 --> 00:17:27,674
-VOCÊ SABE, DEPOIS DE TUDO
-O QUE ACONTECEU.
+Você sabe, depois de tudo
+o que aconteceu.
 
 365
 00:17:27,757 --> 00:17:30,260
 ZOE:
-FOI APENAS UM VÍDEO DE BRINCADEIRA, MAYA,
-AÍ UM BOATO SE ESPALHOU.
+Foi apenas um vídeo de brincadeira, Maya,
+aí um boato se espalhou.
 
 366
-00:17:43,398 --> 00:17:44,899
-DE JEITO NENHUM!
+00:17:30,343 --> 00:17:31,845
+Sério?
 
 367
-00:17:50,405 --> 00:17:53,324
-(CACOFONIA DE CONVERSAS,
-SALTOS DE ZOE CLICAM RAPIDAMENTE)
+00:17:43,398 --> 00:17:44,899
+De jeito nenhum!
 
 368
+00:17:50,405 --> 00:17:53,324
+(CACOFONIA DE CONVERSAS,
+Saltos de Zoe clicam rapidamente)
+
+369
 00:17:53,408 --> 00:17:56,035
 LUKE:
 (GRUNHIDO ASSUSTADO)
-QUE DIABOS VOCÊ ESTÁ FAZENDO?
-
-369
-00:17:56,119 --> 00:17:58,496
-FAZENDO UM ANÚNCIO.
+Que diabos você está fazendo?
 
 370
-00:17:58,580 --> 00:18:00,540
-TODOS QUEREM CONHECER MEU CO-PROTAGONISTA
-DO VÍDEO?
+00:17:56,119 --> 00:17:58,496
+Fazendo um anúncio.
 
 371
-00:18:00,623 --> 00:18:02,125
-AQUI ESTÁ ELE!
+00:17:58,580 --> 00:18:00,540
+Todos querem conhecer meu co-protagonista
+do vídeo?
 
 372
-00:18:03,710 --> 00:18:06,296
-LUKE:
-VOCÊ NÃO PODE SIMPLESMENTE ACUSAR
-ALGUÉM DE...
+00:18:00,623 --> 00:18:02,125
+Aqui está ele!
 
 373
-00:18:06,379 --> 00:18:07,922
-ESSA GAROTA É LOUCA!
+00:18:03,710 --> 00:18:06,296
+LUKE:
+Você não pode simplesmente acusar
+alguém de...
 
 374
-00:18:08,006 --> 00:18:10,091
-ZOE:
-EU SOU LOUCA?!
+00:18:06,379 --> 00:18:07,922
+Essa garota é louca!
 
 375
-00:18:10,175 --> 00:18:13,636
-EU ESTAVA BÊBADA E INDEFESA
-E VOCÊ ME AGREDIU!
+00:18:08,006 --> 00:18:10,091
+ZOE:
+Eu sou louca?!
 
 376
-00:18:13,720 --> 00:18:16,264
-NÃO É COMO SE VOCÊ TIVESSE
-ALGUMA PROVA.
+00:18:10,175 --> 00:18:13,636
+Eu estava bêbada e indefesa
+e você me agrediu!
 
 377
-00:18:16,347 --> 00:18:17,432
-EU NÃO PRECISO DE PROVAS
-PARA FAZER ISSO!
+00:18:13,720 --> 00:18:16,264
+Não é como se você tivesse
+alguma prova.
 
 378
+00:18:16,347 --> 00:18:17,432
+Eu não preciso de provas
+para fazer isso!
+
+379
 00:18:17,515 --> 00:18:18,600
 (GRUNHIDOS DE LUTA)
 
-379
+380
 00:18:18,683 --> 00:18:20,185
 LUKE:
-PARE! SE ACALME!
-
-380
-00:18:21,477 --> 00:18:23,188
-LUKE: PARE! EI!
-BECKY: PARE! PARE!
+Pare! Se acalme!
 
 381
-00:18:23,271 --> 00:18:24,898
-VOCÊ NÃO PRECISA FAZER ISSO!
+00:18:21,477 --> 00:18:23,188
+LUKE: Pare! Ei!
+BECKY: Pare! Pare!
 
 382
-00:18:24,981 --> 00:18:26,524
-ZOE:
-NÃO HÁ MAIS NADA
-QUE EU POSSA FAZER!
+00:18:23,271 --> 00:18:24,898
+Você não precisa fazer isso!
 
 383
-00:18:26,608 --> 00:18:28,735
-BECKY:
-HÁ SIM.
-EU TENHO PROVAS DE QUE FOI ELE.
+00:18:24,981 --> 00:18:26,524
+ZOE:
+Não há mais nada
+que eu possa fazer!
 
 384
-00:18:30,278 --> 00:18:32,530
-LUKE:
-BECKY, NÃO.
+00:18:26,608 --> 00:18:28,735
+BECKY:
+Há sim.
+Eu tenho provas de que foi ele.
 
 385
-00:18:32,614 --> 00:18:34,407
-BECKY:
-EU TENHO O TELEFONE DELE.
-HÁ MAIS VÍDEOS.
+00:18:30,278 --> 00:18:32,530
+LUKE:
+Becky, não.
 
 386
-00:18:34,490 --> 00:18:36,159
-ENTREGUE PARA A POLÍCIA!
+00:18:32,614 --> 00:18:34,407
+BECKY:
+Eu tenho o telefone dele.
+Há mais vídeos.
 
 387
-00:18:36,242 --> 00:18:37,785
-MILES:
-EI, EI, AMIGO. PARE.
+00:18:34,490 --> 00:18:36,159
+Entregue para a polícia!
 
 388
-00:18:37,869 --> 00:18:39,537
-LUKE:
-RELAXA UM SEGUNDO.
-MILES, ME SOLTA.
+00:18:36,242 --> 00:18:37,785
+MILES:
+Ei, ei, amigo. Pare.
 
 389
-00:18:39,621 --> 00:18:41,873
-EU NÃO... EI!
-EU NÃO FIZ NADA!
+00:18:37,869 --> 00:18:39,537
+LUKE:
+Relaxa um segundo.
+Miles, me solta.
 
 390
-00:18:41,956 --> 00:18:43,583
-SIMPSON:
-EI! JÁ CHEGA!
-JÁ CHEGA! JÁ CHEGA!
+00:18:39,621 --> 00:18:41,873
+Eu não... ei!
+Eu não fiz nada!
 
 391
-00:18:43,666 --> 00:18:46,044
-TODOS, PAREM!
-QUAL É, CHEGA!
+00:18:41,956 --> 00:18:43,583
+SIMPSON:
+Ei! Já chega!
+Já chega! Já chega!
 
 392
-00:18:46,127 --> 00:18:47,879
-JÁ CHEGA!
-SE ACALMEM! SE ACALMEM!
+00:18:43,666 --> 00:18:46,044
+Todos, parem!
+Qual é, chega!
 
 393
+00:18:46,127 --> 00:18:47,879
+Já chega!
+Se acalmem! Se acalmem!
+
+394
 00:18:51,049 --> 00:18:52,926
 ("Brave" por Sara Bareilles toca)
 
-394
+395
 00:19:01,476 --> 00:19:03,728
 ♪ Você pode ser incrível ♪
 
-395
+396
 00:19:03,811 --> 00:19:06,564
 ♪ Você pode transformar uma frase
 em uma arma ou uma droga ♪
 
-396
+397
 00:19:06,648 --> 00:19:08,942
 ♪ Você pode ser o excluído ♪
 
-397
+398
 00:19:09,025 --> 00:19:11,778
 ♪ Ou ser a reação
 à falta de amor de alguém ♪
 
-398
+399
 00:19:13,988 --> 00:19:17,742
 ♪ Ou você pode começar
 a falar ♪
 
-399
+400
 00:19:17,825 --> 00:19:20,328
 ♪ Nada vai te machucar
 do jeito que as palavras machucam ♪
 
-400
+401
 00:19:20,411 --> 00:19:22,497
 ♪ Quando elas se instalam
 sob sua pele ♪
 
-401
+402
 00:19:22,580 --> 00:19:25,166
 ♪ Guardadas por dentro
 e sem luz solar ♪
 
-402
+403
 00:19:25,250 --> 00:19:26,751
 ♪ Às vezes uma sombra vence ♪
 
-403
+404
 00:19:30,797 --> 00:19:32,048
 DREW:
-MEIO DOCE, SEM GORDURA,
-FRAPPUCCINO DE MOCACCINO, CERTO?
+Meio doce, sem gordura,
+frappuccino de mocaccino, certo?
 
-404
+405
 00:19:32,131 --> 00:19:35,009
 ♪ Diga o que você quiser dizer ♪
 
-405
+406
 00:19:35,093 --> 00:19:36,594
 (SUSPEITOSAMENTE)
-CERTO...
-
-406
-00:19:38,388 --> 00:19:39,889
-O QUE ESTÁ ACONTECENDO?
+Certo...
 
 407
-00:19:41,516 --> 00:19:42,183
-TRISTAN:
-ESTAMOS AQUI PARA TE ACOMPANHAR
-ATÉ A AULA,
+00:19:38,388 --> 00:19:39,889
+O que está acontecendo?
 
 408
-00:19:42,267 --> 00:19:44,143
-SENTAR COM VOCÊ NO ALMOÇO,
+00:19:41,516 --> 00:19:42,183
+TRISTAN:
+Estamos aqui para te acompanhar
+até a aula,
 
 409
-00:19:44,227 --> 00:19:46,771
-E BASICAMENTE GARANTIR
-QUE NINGUÉM TE INCOMODE.
+00:19:42,267 --> 00:19:44,143
+sentar com você no almoço,
 
 410
-00:19:46,855 --> 00:19:47,981
-MILES:
-QUEREMOS QUE VOCÊ SAIBA
-QUE VOCÊ NÃO ESTÁ SOZINHA.
+00:19:44,227 --> 00:19:46,771
+e basicamente garantir
+que ninguém te incomode.
 
 411
-00:19:48,064 --> 00:19:50,483
-ESTAMOS COM VOCÊ.
+00:19:46,855 --> 00:19:47,981
+MILES:
+Queremos que você saiba
+que você não está sozinha.
 
 412
+00:19:48,064 --> 00:19:50,483
+Estamos com você.
+
+413
 00:19:50,567 --> 00:19:53,361
 ♪ Eu quero ver você ser corajosa ♪
 
-413
+414
 00:19:53,444 --> 00:19:55,822
 MAYA:
-VOCÊ PODE PEGÁ-LO EMPRESTADO
-POR HOJE.
+Você pode pegá-lo emprestado
+por hoje.
 
-414
+415
 00:19:55,905 --> 00:19:57,448
 ♪ Eu só quero ver você ♪
 
-415
-00:19:57,532 --> 00:20:00,952
-OBRIGADA, PESSOAL.
-SIGNIFICA MUITO.
-
 416
+00:19:57,532 --> 00:20:00,952
+Obrigada, pessoal.
+Significa muito.
+
+417
 00:20:01,035 --> 00:20:03,413
 ♪ Eu quero ver você ser corajosa ♪
 
-417
+418
 00:20:03,496 --> 00:20:05,456
 ♪ Eu só quero ver você ♪
 
-418
+419
 00:20:05,540 --> 00:20:06,499
 ♪ Eu só quero ver você ♪
 
-419
-00:20:06,583 --> 00:20:08,501
-UM SEGUNDO.
-
 420
+00:20:06,583 --> 00:20:08,501
+Um segundo.
+
+421
 00:20:08,585 --> 00:20:11,254
 ♪ Só quero ver você ♪
 
-421
+422
 00:20:11,337 --> 00:20:13,631
 ♪ Eu quero ver você ser corajosa ♪
 
-422
+423
 00:20:13,715 --> 00:20:15,216
 ZOE:
-MUITO OBRIGADA.
-
-423
-00:20:17,844 --> 00:20:20,513
-EU NÃO SABIA
-QUE ELE ERA SEU IRMÃO.
+Muito obrigada.
 
 424
-00:20:20,597 --> 00:20:21,806
-ISSO É HORRÍVEL.
+00:20:17,844 --> 00:20:20,513
+Eu não sabia
+que ele era seu irmão.
 
 425
-00:20:21,890 --> 00:20:23,308
-NÃO VAI SER FÁCIL,
+00:20:20,597 --> 00:20:21,806
+Isso é horrível.
 
 426
-00:20:23,391 --> 00:20:26,603
-MAS É IMPORTANTE
-FAZER O QUE É CERTO.
+00:20:21,890 --> 00:20:23,308
+Não vai ser fácil,
 
 427
+00:20:23,391 --> 00:20:26,603
+mas é importante
+fazer o que é certo.
+
+428
 00:20:26,686 --> 00:20:29,772
 ♪ ...nada além de vazio ♪
 
-428
+429
 00:20:29,856 --> 00:20:32,108
 ♪ Por que você não conta a eles
 a verdade? ♪
 
-429
+430
 00:20:32,192 --> 00:20:34,569
 ♪ Eu quero ver você ser corajosa ♪
 
-430
+431
 00:20:34,652 --> 00:20:36,404
 ♪ Só quero ver você ♪
 
-431
+432
 00:20:36,487 --> 00:20:39,115
 ♪ Eu só quero ver você ♪
 
-432
+433
 00:20:39,199 --> 00:20:42,952
 ♪ Eu só quero ver você ♪
 
-433
+434
 00:20:43,036 --> 00:20:45,914
 ♪ Eu quero ver você ser corajosa ♪
 (Eu quero ver você)
