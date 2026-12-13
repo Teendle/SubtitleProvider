@@ -923,6 +923,8 @@ Vanessa?!
 204
 00:09:19,310 --> 00:09:20,520
 VANESSA:
+Ah, desculpe interromper
+seu encontrinho no porão.
 
 205
 00:09:20,603 --> 00:09:22,105
@@ -989,7 +991,7 @@ O que você está fazendo aqui?
 219
 00:09:57,140 --> 00:09:58,766
 Me matriculando em escolas,
- lembra?
+lembra?
 
 220
 00:09:58,850 --> 00:10:00,101

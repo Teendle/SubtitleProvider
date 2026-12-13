@@ -320,7 +320,7 @@ Te vejo depois da aula?
 00:02:53,675 --> 00:02:55,343
 MO:
 E aí! Como vai o próximo
-grande sucesso do WhisperHug?
+grande sucesso do Whisperhug?
 
 73
 00:02:55,426 --> 00:02:56,928
@@ -605,7 +605,7 @@ Eu sei que se minha mãe
 desse uma chance a ele,
 
 134
-00:04:57,131 --> 00:05:59,676
+00:04:57,131 --> 00:04:59,676
 ela veria
 o cara legal que ele é.
 
@@ -935,22 +935,22 @@ Para qual time você quer
 jogar?
 
 205
-00:08:03,442 --> 00:08:0
+00:08:02,442 --> 00:08:04,068
+(SUSPIRA) Hã...
 
 206
 00:08:04,152 --> 00:08:05,945
-(SUSPIRA) Hã...
-
-207
-00:08:06,029 --> 00:08:06,821
 Eu acho que para quem
 me escolher no draft.
 Hmm.
 
-208
-00:08:06,905 --> 00:08:08,406
+207
+00:08:06,029 --> 00:08:06,821
 (MAYA TOSSE
 E COSPE SUA BEBIDA)
+
+208
+00:08:06,905 --> 00:08:08,406
 Ah, me desculpa,
 eu...
 
@@ -1862,594 +1862,589 @@ verdade ou consequência.
 400
 00:15:49,158 --> 00:15:49,868
 Eu não sei
-o que
-
-401
-00:15:49,158 --> 00:15:49,868
-Eu não sei
 o que estou fazendo!
 
-402
+401
 00:15:49,951 --> 00:15:51,452
 Não é por isso!
 
-403
+402
 00:15:52,787 --> 00:15:54,539
 Então por quê?!
 
-404
+403
 00:15:54,622 --> 00:15:56,124
 Eu pensei que você gostasse de mim.
 
-405
+404
 00:15:56,207 --> 00:15:57,917
 É, eu pensei
 que você também gostasse de mim.
 
-406
+405
 00:15:58,001 --> 00:15:59,669
 Eu não entendo.
 
-407
+406
 00:15:59,752 --> 00:16:01,254
 Eu pensei que...
 
-408
+407
 00:16:04,090 --> 00:16:05,842
 Eu pensei que
 você não se importasse
 
-409
+408
 00:16:05,925 --> 00:16:07,260
 com todas essas coisas,
 
-410
+409
 00:16:07,343 --> 00:16:09,846
 tipo a minha estúpida
 carreira no hóquei.
 
-411
+410
 00:16:09,929 --> 00:16:12,015
 Eu pensei que tinha encontrado
 uma pessoa nesta escola
 
-412
+411
 00:16:12,098 --> 00:16:15,476
 que gostasse de mim por mim mesmo.
 
-413
+412
 00:16:15,560 --> 00:16:16,936
 Acontece que você é igual
 a todas as outras garotas.
 
-414
+413
 00:16:17,020 --> 00:16:18,438
 Não, eu não me importo
 com essas coisas,
 
-415
+414
 00:16:18,521 --> 00:16:20,231
 eu juro!
 
-416
+415
 00:16:20,315 --> 00:16:24,319
 Eu gosto de você,
 o cara da cabine de fotos.
 
-417
+416
 00:16:24,402 --> 00:16:26,613
 Eu só queria que você
 também gostasse de mim.
 
-418
+417
 00:16:29,282 --> 00:16:30,783
 Eu tenho que ir.
 
-419
+418
 00:16:37,790 --> 00:16:39,292
 (VOZES SOBREPOSTAS)
 
-420
+419
 00:16:40,710 --> 00:16:43,505
 (RISOS FELIZES)
 
-421
+420
 00:16:43,588 --> 00:16:45,548
 SR. TOWNSEND:
 O jantar é por minha conta.
 Espero que todos gostem de nachos.
 
-422
+421
 00:16:45,632 --> 00:16:47,133
 KC:
 Legal!
 
-423
+422
 00:16:50,178 --> 00:16:53,097
 Parabéns,
 Cupido,
 
-424
+423
 00:16:53,181 --> 00:16:55,099
 (CELULAR TOCA)
 Parece que a Lisa finalmente
 encontrou o amor verdadeiro.
 
-425
+424
 00:16:55,183 --> 00:16:57,352
 CONNOR:
 Então o Sr. Townsend é tipo
 o seu novo pai agora?
 
-426
+425
 00:16:57,435 --> 00:16:59,687
 Eles nem sequer
 saíram em um encontro ainda.
 
-427
+426
 00:16:59,771 --> 00:17:01,272
 BIANCA:
 E se eles se casarem
 e tiverem filhos?
 
-428
+427
 00:17:01,356 --> 00:17:02,690
 Pequenos KCs britânicos
 correndo por aí;
 
-429
+428
 00:17:02,774 --> 00:17:04,484
 isso seria fofo.
 
-430
+429
 00:17:04,567 --> 00:17:06,069
 KC:
 (RI)
 Calma lá.
 
-431
+430
 00:17:08,613 --> 00:17:10,740
 LISA:
 KC, posso falar com você
 um segundo?
 
-432
+431
 00:17:10,823 --> 00:17:12,492
 KC:
 Sim, claro.
 
-433
+432
 00:17:12,575 --> 00:17:13,701
 Eu sabia.
 
-434
+433
 00:17:13,785 --> 00:17:14,953
 Eu vi você
 e o Sr. T conversando.
 
-435
+434
 00:17:15,036 --> 00:17:15,662
 Ele te chamou para sair?
 
-436
+435
 00:17:15,745 --> 00:17:17,247
 Não, não é isso.
 
-437
+436
 00:17:17,330 --> 00:17:18,748
 Ei, qual é,
 nós tínhamos um acordo.
 
-438
+437
 00:17:18,831 --> 00:17:20,500
 Eu cumpri
 a minha parte do trato
 
-439
+438
 00:17:20,583 --> 00:17:22,585
 e agora você tem que sair
 com alguém.
 
-440
+439
 00:17:22,669 --> 00:17:22,961
 Eu acho que o Sr. Perino
 está solteiro.
 
-441
+440
 00:17:23,044 --> 00:17:24,712
 Não.
 
-442
+441
 00:17:24,796 --> 00:17:26,297
 Precisamos conversar
 sobre o Kevin.
 
-443
+442
 00:17:29,050 --> 00:17:31,219
 Quem?
 
-444
+443
 00:17:31,302 --> 00:17:35,473
 Kevin, seu pai.
 Ele acabou de ligar.
 
-445
+444
 00:17:35,557 --> 00:17:37,976
 Ele vai sair
 da cadeia mais cedo
 
-446
+445
 00:17:38,059 --> 00:17:39,602
 e quer te ver.
 
-447
+446
 00:17:44,148 --> 00:17:45,650
 FUNCIONÁRIO E ASHER:
 (RINDOM)
 
-448
+447
 00:17:49,153 --> 00:17:50,780
 Você arruinou tudo!
 
-449
+448
 00:17:54,701 --> 00:17:56,703
 Eu te admirava!
 
-450
+449
 00:17:56,786 --> 00:17:59,539
 Eu queria ser
 igual a você!
 
-451
+450
 00:17:59,622 --> 00:18:01,207
 E você se aproveitou
 de mim
 
-452
+451
 00:18:01,291 --> 00:18:04,919
 como se eu fosse uma garota
 boba e ingênua.
 
-453
+452
 00:18:05,003 --> 00:18:06,254
 Sinto muito que as coisas
 não tenham dado certo
 
-454
+453
 00:18:06,337 --> 00:18:08,173
 no "The Interpreter"
 para você.
 
-455
+454
 00:18:08,256 --> 00:18:10,008
 Boa sorte, Clare.
 
-456
+455
 00:18:10,091 --> 00:18:11,593
 (RI)
 Estagiárias.
 
-457
+456
 00:18:12,051 --> 00:18:13,928
 Você me assediou sexualmente!
 
-458
+457
 00:18:16,222 --> 00:18:19,309
 Asher Shostak
 me assediou sexualmente
 
-459
+458
 00:18:19,392 --> 00:18:21,186
 e o "The Interpreter" não vai medir
 esforços para protegê-lo!
 
-460
+459
 00:18:21,269 --> 00:18:22,854
 Ele se aproveita de garotas jovens!
 
-461
+460
 00:18:22,937 --> 00:18:23,646
 Não fiquem sozinhas
 em uma sala com ele!
 
-462
+461
 00:18:23,730 --> 00:18:25,773
 Não me toque!
 
-463
+462
 00:18:25,857 --> 00:18:27,358
 Estou indo embora.
 
-464
+463
 00:18:32,614 --> 00:18:33,531
 (PORTA BATE)
 
-465
+464
 00:18:33,615 --> 00:18:35,116
 (MAYA TOCA VIOLONCELO)
 
-466
+465
 00:18:36,868 --> 00:18:46,836
 ♪♪♪
 
-467
+466
 00:18:46,920 --> 00:18:51,799
 ♪♪♪
 
-468
+467
 00:18:51,883 --> 00:18:58,681
 ♪♪♪
 
-469
+468
 00:18:58,765 --> 00:19:00,266
 (PARA DE TOCAR)
 
-470
+469
 00:19:01,809 --> 00:19:03,311
 (BATIDAS LEVES)
 
-471
+470
 00:19:04,979 --> 00:19:06,481
 Oi.
 
-472
+471
 00:19:09,734 --> 00:19:11,236
 Sua irmã me deixou entrar.
 
-473
+472
 00:19:15,490 --> 00:19:17,283
 (SUSPIRA ALTO)
 Ok, olha.
 
-474
+473
 00:19:22,789 --> 00:19:25,834
 Eu pensei sobre
 o que você disse outro dia,
 
-475
+474
 00:19:25,917 --> 00:19:28,628
 e eu também estava nervoso.
 
-476
+475
 00:19:29,420 --> 00:19:30,880
 Eu nunca tive uma namorada
 antes e eu...
 
-477
+476
 00:19:30,964 --> 00:19:32,966
 (EXPIRA NERVOSAMENTE)
 
-478
+477
 00:19:33,049 --> 00:19:34,551
 Eu realmente queria...
 
-479
+478
 00:19:35,718 --> 00:19:37,220
 Eu só,
 eu não sabia...
 
-480
+479
 00:19:39,055 --> 00:19:41,057
 ♪ Então você não encontrou o amor ♪
 
-481
+480
 00:19:42,767 --> 00:19:44,269
 ♪ Ou salvação ♪
 
-482
+481
 00:19:45,854 --> 00:19:47,355
 ♪ No que eles fazem ♪
 
-483
+482
 00:19:49,315 --> 00:19:51,359
 ALLI:
 Podemos ir à polícia,
 falar com o pai do Dave.
 
-484
+483
 00:19:51,442 --> 00:19:52,694
 CLARE:
 (CHOROSA)
 Se eu for à polícia,
 
-485
+484
 00:19:52,777 --> 00:19:55,780
 eles vão me fazer sentir
 uma idiota de novo!
 
-486
+485
 00:19:55,864 --> 00:19:56,406
 ALLI:
 Você não sabe disso.
 
-487
+486
 00:19:56,489 --> 00:19:58,825
 Eu não tenho provas!
 
-488
+487
 00:19:58,908 --> 00:20:00,410
 É a minha palavra contra a dele
 
-489
+488
 00:20:00,493 --> 00:20:03,413
 e ele é o Asher
 Shostak!
 
-490
+489
 00:20:03,496 --> 00:20:05,623
 Eu sou apenas uma garota boba
 e obcecada.
 
-491
+490
 00:20:07,876 --> 00:20:09,419
 Eu deveria ter te escutado,
 Alli.
 
-492
+491
 00:20:09,502 --> 00:20:12,422
 Eu deveria ter ido falar com a Sra. Oh
 depois daquele primeiro beijo.
 
-493
+492
 00:20:14,048 --> 00:20:16,134
 E o Eli?
 
-494
+493
 00:20:16,217 --> 00:20:17,468
 (OFECA DE DOR)
 Isso o mataria.
 
-495
+494
 00:20:17,552 --> 00:20:19,053
 Ou ele mataria o Asher.
 
-496
+495
 00:20:20,805 --> 00:20:22,307
 Tomara.
 
-497
+496
 00:20:24,434 --> 00:20:25,685
 Eu nunca vi o Eli
 tão feliz antes.
 
-498
+497
 00:20:25,768 --> 00:20:28,271
 Eu não posso sobrecarregá-lo.
 
-499
+498
 00:20:28,354 --> 00:20:30,273
 Se precisar de alguma coisa,
 estou aqui.
 
-500
+499
 00:20:35,028 --> 00:20:36,529
 ELI:
 Ah, melhores amigas!
 
-501
+500
 00:20:38,364 --> 00:20:40,200
 Esperem,
 está tudo bem?
 
-502
+501
 00:20:40,283 --> 00:20:41,117
 AMBOS: (SOBREPOSTO)
 Sim, estamos apenas conversando
 sobre...
 
-503
+502
 00:20:41,201 --> 00:20:42,827
 "Diário de uma Paixão."
 A Alli indo embora.
 
-504
+503
 00:20:42,911 --> 00:20:44,495
 ALLI:
 É, essa combinação é demais.
 Eu tenho que ir!
 
-505
+504
 00:20:44,579 --> 00:20:46,080
 (RISO FORÇADO)
 
-506
+505
 00:20:50,376 --> 00:20:51,836
 Você sabe que meu aniversário
 é só daqui a algumas semanas,
 
-507
+506
 00:20:51,920 --> 00:20:52,921
 né?
 
-508
+507
 00:20:53,004 --> 00:20:54,506
 É, isso é melhor
 do que o seu aniversário.
 
-509
+508
 00:20:54,589 --> 00:20:56,090
 (EXPIRA FELIZMENTE)
 
-510
+509
 00:21:06,184 --> 00:21:07,227
 CLARE:
 Eu tinha esquecido que sairia hoje.
 
-511
+510
 00:21:07,310 --> 00:21:08,770
 ELI:
 Como se sente?
 
-512
+511
 00:21:08,853 --> 00:21:11,272
 Eu sacrifiquei muito
 para conseguir isso.
 
-513
+512
 00:21:11,356 --> 00:21:12,857
 E agora você nunca
 vai esquecer.
 
-514
+513
 00:21:12,941 --> 00:21:16,402
 ♪ Por quanto tempo podemos ignorar ♪
 
-515
+514
 00:21:16,486 --> 00:21:18,238
 ♪ Construir um pouco mais ♪
 
-516
+515
 00:21:18,321 --> 00:21:20,114
 Ah, não.
 
-517
+516
 00:21:20,198 --> 00:21:21,616
 Você odiou a escolha da moldura,
 né?
 
-518
+517
 00:21:21,699 --> 00:21:22,242
 Me desculpa.
 Não tinham muitas opções
 
-519
+518
 00:21:22,325 --> 00:21:23,618
 com um prazo tão curto.
 
-520
+519
 00:21:23,701 --> 00:21:24,118
 Sabe,
 eu posso trocar.
 
-521
+520
 00:21:24,202 --> 00:21:25,703
 Não. Não.
 
-522
+521
 00:21:29,123 --> 00:21:30,458
 Eu te amo.
 
-523
+522
 00:21:30,542 --> 00:21:33,211
 ♪ Ooh ooh-ooh-ooh ♪
 
-524
+523
 00:21:36,005 --> 00:21:38,216
 ♪ Ooh ooh-ooh-ooh ♪
 
-525
+524
 00:21:38,299 --> 00:21:39,133
 Está... Está muito,
 muito bonito.
 
-526
+525
 00:21:39,217 --> 00:21:40,677
 Obrigada.
 
-527
+526
 00:21:40,760 --> 00:21:41,928
 De nada.
 
-528
+527
 00:21:42,011 --> 00:21:43,888
 ♪ Ooh ooh-ooh-ooh ♪

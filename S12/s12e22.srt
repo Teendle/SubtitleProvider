@@ -1,7 +1,7 @@
 1
 00:00:01,252 --> 00:00:03,213
 FIONA:
-Certo, então o WhisperHug está
+Certo, então o Whisperhug está
 preparando os equipamentos.
 
 2
@@ -1169,7 +1169,7 @@ vocês poderão aproveitar
 251
 00:10:51,402 --> 00:10:53,112
 o estilo musical
-do WhisperHug!
+do Whisperhug!
 
 252
 00:10:53,196 --> 00:10:54,697
@@ -1252,7 +1252,7 @@ eu tenho que enfrentar isso.
 269
 00:11:57,468 --> 00:12:01,055
 ADAM:
-E aí! Nós somos o WhisperHug!
+E aí! Nós somos o Whisperhug!
 
 270
 00:12:01,139 --> 00:12:02,640
@@ -1790,7 +1790,7 @@ Foi o que o Jake disse.
 00:16:22,567 --> 00:16:23,818
 BECKY:
 Uma grande salva de palmas
-para o WhisperHug!
+para o Whisperhug!
 
 385
 00:16:23,902 --> 00:16:25,403
@@ -1889,7 +1889,7 @@ pelas generosas doações!
 
 406
 00:17:11,241 --> 00:17:11,824
-E aqui está WhisperHug
+E aqui está Whisperhug
 para nos tocar...
 
 407
